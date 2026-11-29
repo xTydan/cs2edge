@@ -49,7 +49,7 @@ jobs:
         run: node --check matches-data.js
 
       - name: Explain demo key usage
-        if: ${{ secrets.CITO_API_KEY == '' }}
+        if: ${{ env.CITO_API_KEY == 'pk_demo_cito_live_a06c129e0a9ce1c39c3035bd187541c4' }}
         run: |
           echo "Using Cito's public read-only demo key for the fixture feed."
           echo "For a more stable quota, add your own CITO_API_KEY repository secret."
