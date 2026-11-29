@@ -6,7 +6,7 @@ CS2EDGE is a responsive, English-language prototype for a Counter-Strike 2 map-a
 
 https://xtydan.github.io/cs2edge/
 
-## Current stage: fixture discovery
+## Current stage: fixture discovery + map-pool ingestion
 
 The repository contains two fixture collectors.
 
