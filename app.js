@@ -10,7 +10,7 @@ const demoFixtures = [
   {id:'fnatic-brute', time:'12:00', a:'fnatic', b:'BRUTE', event:'ROG Journey Winter 2026', format:'BO3', group:'other', tier:'Other'},
   {id:'betclic-alliance', time:'12:00', a:'Betclic', b:'Alliance', event:'ROG Journey Winter 2026', format:'BO3', group:'other', tier:'Other'}
 ];
-const mapNames = ['Ancient','Anubis','Dust2','Inferno','Mirage','Nuke','Overpass'];
+const mapNames = ['Ancient','Anubis','Dust2','Inferno','Mirage','Nuke','Cache'];
 function formatDate(value, options) {
   if (!value) return null;
   const parsed = new Date(value);
@@ -111,7 +111,7 @@ function teamsContent(){return `<div class="stat-groups">${[{h:'Team strength',x
 function vetoContent(){return `<div class="detail-top-grid"><article class="detail-card"><h3>Veto prediction</h3><p class="card-sub">Expected bans and picks based on team history</p><div class="big-placeholder">—</div><div class="placeholder-caption">Veto model not connected</div></article><article class="detail-card"><h3>Map probability</h3><p class="card-sub">Probability each map appears in the series</p><div class="empty-chart"></div></article><article class="detail-card"><h3>Official veto</h3><p class="card-sub">Updated when the map veto is published</p><div class="big-placeholder">—</div><div class="placeholder-caption">Awaiting official veto</div></article></div>`}
 function h2hContent(){return `<article class="detail-card"><h3>Head to head</h3><p class="card-sub">Historical meetings will be filtered by current roster relevance.</p><div class="team-compare"><div><strong>${currentMatch.a}</strong><div class="big-placeholder">—</div><small>Series wins</small></div><div><strong>${currentMatch.b}</strong><div class="big-placeholder">—</div><small>Series wins</small></div></div><table class="map-table"><thead><tr><th>DATE</th><th>EVENT</th><th>MAP</th><th>RESULT</th></tr></thead><tbody><tr><td colspan="4">Historical meetings will appear after data import.</td></tr></tbody></table></article>`}
 function renderDetailTab(tab){const content={overview:overviewContent,maps:mapsContent,teams:teamsContent,veto:vetoContent,h2h:h2hContent};$('#detailContent').innerHTML=(content[tab]||overviewContent)();}
-function renderMaps(){const names=['Ancient','Anubis','Dust2','Inferno','Mirage','Nuke','Overpass'];$('#mapCatalog').innerHTML=names.map((m,i)=>`<article class="map-card"><strong>${m}</strong><span>Competitive map pool</span><small>${i===6?'Legacy / event dependent':'Map metrics pending import'}</small></article>`).join('')}
+function renderMaps(){const names=['Ancient','Anubis','Dust2','Inferno','Mirage','Nuke','Cache'];$('#mapCatalog').innerHTML=names.map((m,i)=>`<article class="map-card"><strong>${m}</strong><span>Competitive map pool</span><small>${i===6?'Legacy / event dependent':'Map metrics pending import'}</small></article>`).join('')}
 
 document.addEventListener('click',e=>{
   const nav=e.target.closest('[data-view]');if(nav){switchView(nav.dataset.view);return;}
