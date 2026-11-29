@@ -155,7 +155,32 @@
       sourceLine();
   }
 
+  function renderDashboardSummary() {
+    const analyzed = $("#dashboardAnalyzedCount");
+    const analyzedNote = $("#dashboardAnalyzedNote");
+    const edgeCount = $("#dashboardEdgeCount");
+    const edgeNote = $("#dashboardEdgeNote");
+    const coverage = $("#dashboardCoverageCount");
+    const coverageNote = $("#dashboardCoverageNote");
+    const strongSignals = data.map_signals.filter(row => Math.abs(row.score) >= 8).length;
+    if (analyzed) analyzed.textContent = String(data.collected_matchups);
+    if (analyzedNote) analyzedNote.textContent = "Matchup comparisons with map-pool data";
+    if (edgeCount) edgeCount.textContent = String(strongSignals);
+    if (edgeNote) edgeNote.textContent = "Experimental index signals · not match predictions";
+    if (coverage) coverage.textContent = data.eligible_matchups
+      ? data.collected_matchups + " / " + data.eligible_matchups
+      : String(data.collected_matchups);
+    if (coverageNote) coverageNote.textContent = "Collected / eligible provider comparisons";
+    const status = $(".data-status");
+    if (status) {
+      status.innerHTML = '<i></i> Fixture feed connected · map data partial';
+      status.classList.add("is-connected");
+      status.setAttribute("title", "Upcoming fixtures are connected; map-pool comparisons cover only the collected subset.");
+    }
+  }
+
   function renderAll() {
+    renderDashboardSummary();
     renderAnalytics();
     renderTeams();
     renderMaps();
