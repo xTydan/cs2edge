@@ -45,6 +45,9 @@ jobs:
         if: ${{ env.CITO_API_KEY != '' }}
         run: python collector/cito_collector.py --output matches-data.js --pretty
 
+      - name: Validate frontend data payload
+        run: node --check matches-data.js
+
       - name: Explain missing API key
         if: ${{ env.CITO_API_KEY == '' }}
         run: |
