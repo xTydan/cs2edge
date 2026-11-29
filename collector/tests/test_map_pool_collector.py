@@ -7,6 +7,7 @@ from pathlib import Path
 
 from collector.map_pool_collector import (
     MapPoolCollectionError,
+    assess_map_advantage,
     collect,
     load_matches,
     normalize_map_row,
@@ -66,6 +67,18 @@ class MapPoolNormalizationTests(unittest.TestCase):
         self.assertNotIn("cs2edge_score", result["maps"][0])
         self.assertEqual(result["source"], "Cito API")
 
+    def test_map_advantage_is_directional_and_sample_shrunk(self):
+        result = assess_map_advantage({"played":19,"wins":11,"avgRoundDiff":0.6}, {"played":17,"wins":13,"avgRoundDiff":2.6})
+        self.assertEqual(result["status"], "calculated")
+        self.assertEqual(result["confidence"], "high")
+        self.assertEqual(result["edge"], "opponent")
+        self.assertLess(result["score"], 0)
+
+    def test_map_advantage_rejects_tiny_and_missing_samples(self):
+        tiny = assess_map_advantage({"played":4,"wins":3,"avgRoundDiff":1.8}, {"played":1,"wins":1,"avgRoundDiff":6.0})
+        missing = assess_map_advantage({"played":0,"wins":0,"avgRoundDiff":None}, {"played":16,"wins":11,"avgRoundDiff":1.6})
+        self.assertIsNone(tiny["score"]); self.assertEqual(tiny["confidence"], "insufficient")
+        self.assertIsNone(missing["score"]); self.assertEqual(missing["status"], "insufficient_data")
     def test_rejects_malformed_map_list(self):
         with self.assertRaises(MapPoolCollectionError):
             normalize_matchup({}, {"success": True, "data": {"maps": None}}, "now")
