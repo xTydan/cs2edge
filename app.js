@@ -1,5 +1,5 @@
 
-const fixtures = [
+const demoFixtures = [
   {id:'1win-nemiga', time:'07:00', a:'1win', b:'Nemiga', event:'PGL Major Singapore 2026 Stage 2', format:'BO3', group:'major', tier:'Major'},
   {id:'liquid-mibr', time:'07:00', a:'Liquid', b:'MIBR', event:'PGL Major Singapore 2026 Stage 2', format:'BO3', group:'major', tier:'Major'},
   {id:'astralis-mongolz', time:'09:30', a:'Astralis', b:'The MongolZ', event:'PGL Major Singapore 2026 Stage 2', format:'BO3', group:'major', tier:'Major'},
@@ -11,6 +11,43 @@ const fixtures = [
   {id:'betclic-alliance', time:'12:00', a:'Betclic', b:'Alliance', event:'ROG Journey Winter 2026', format:'BO3', group:'other', tier:'Other'}
 ];
 const mapNames = ['Ancient','Anubis','Dust2','Inferno','Mirage','Nuke','Overpass'];
+function formatDate(value, options) {
+  if (!value) return null;
+  const parsed = new Date(value);
+  if (Number.isNaN(parsed.getTime())) return null;
+  return parsed.toLocaleDateString(undefined, options);
+}
+function formatTime(value) {
+  if (!value) return '—';
+  const parsed = new Date(value);
+  if (Number.isNaN(parsed.getTime())) return '—';
+  return parsed.toLocaleTimeString(undefined, {hour:'2-digit',minute:'2-digit'});
+}
+const hasImportedFixturePayload = Boolean(
+  window.CS2EDGE_DATA &&
+  window.CS2EDGE_DATA.data_status === 'fixture_discovery_only' &&
+  Array.isArray(window.CS2EDGE_DATA.matches)
+);
+const importedFixtures = hasImportedFixturePayload ? window.CS2EDGE_DATA.matches.map(item => {
+  const startsAt = item.starts_at_utc || null;
+  const eventName = item.event || 'Event TBA';
+  return {
+    id: item.match_id,
+    time: formatTime(startsAt),
+    dateLabel: formatDate(startsAt, {day:'2-digit',month:'short'}) || 'Date TBA',
+    fullDateLabel: formatDate(startsAt, {day:'numeric',month:'long',year:'numeric'}) || 'Date to be confirmed',
+    startsAt,
+    a: item.team_a || 'TBA',
+    b: item.team_b || 'TBA',
+    event: eventName,
+    format: item.best_of ? 'BO' + item.best_of : 'TBA',
+    group: /major/i.test(eventName) ? 'major' : 'other',
+    tier: item.event_tier || 'Unranked',
+    source: item.source || 'data provider',
+    status: item.status || 'upcoming'
+  };
+}) : [];
+const fixtures = hasImportedFixturePayload ? importedFixtures : demoFixtures;
 let currentFilter='all';
 let currentMatch=fixtures[0];
 const $ = (s,root=document)=>root.querySelector(s);
@@ -19,11 +56,23 @@ const $$ = (s,root=document)=>[...root.querySelectorAll(s)];
 function fixtureRow(f){
   return `<div class="match-row"><div class="match-time">${f.time}</div><div><div class="match-teams"><span class="team-name">${f.a}</span><span class="versus">vs</span><span class="team-name">${f.b}</span></div><div class="event-name">${f.event}</div></div><div class="match-format">${f.format}</div><button class="row-arrow" data-open-match="${f.id}" aria-label="Open ${f.a} vs ${f.b}">→</button></div>`;
 }
-function renderDashboard(){ $('#dashboardMatches').innerHTML=fixtures.slice(0,5).map(f=>fixtureRow(f)).join(''); }
+function renderDashboard(){
+  $('#dashboardMatches').innerHTML = fixtures.length
+    ? fixtures.slice(0,5).map(f=>fixtureRow(f)).join('')
+    : '<div class="empty-list-note">No upcoming matches were returned by the connected data source.</div>';
+  const count = $('#matchesScheduledCount');
+  if (count) count.textContent = String(fixtures.length).padStart(2,'0');
+  const note = $('#matchesDataNote');
+  if (note) note.textContent = hasImportedFixturePayload ? 'Upcoming fixtures · connected data feed' : 'Reference fixtures · live data not connected';
+  const dateLabel = $('#dashboardDate');
+  if (dateLabel) dateLabel.textContent = 'MATCH SCANNER · ' + new Date().toLocaleDateString(undefined,{day:'2-digit',month:'long',year:'numeric'}).toUpperCase();
+  const allCount = $('[data-filter="all"] span');
+  if (allCount) allCount.textContent = String(fixtures.length);
+}
 function renderMatches(){
   const term=($('#matchSearch')?.value||'').trim().toLowerCase();
   const filtered=fixtures.filter(f=>(currentFilter==='all'||f.group===currentFilter)&&(`${f.a} ${f.b} ${f.event}`).toLowerCase().includes(term));
-  $('#matchesTable').innerHTML=filtered.map(f=>`<tr><td><strong>${f.time}</strong><br><span class="table-event">30 Nov</span></td><td><span class="table-match" data-open-match="${f.id}"><span class="team-pair">${f.a} <span class="versus">vs</span> ${f.b}</span></span></td><td><span class="table-event">${f.event}</span></td><td><span class="table-tag">${f.format}</span></td><td><span class="data-pending">Pending</span></td><td><button class="view-match" data-open-match="${f.id}">View →</button></td></tr>`).join('') || `<tr><td colspan="6" class="data-pending">No matches match your search.</td></tr>`;
+  $('#matchesTable').innerHTML=filtered.map(f=>`<tr><td><strong>${f.time}</strong><br><span class="table-event">${f.dateLabel || '30 Nov'}</span></td><td><span class="table-match" data-open-match="${f.id}"><span class="team-pair">${f.a} <span class="versus">vs</span> ${f.b}</span></span></td><td><span class="table-event">${f.event}</span></td><td><span class="table-tag">${f.format}</span></td><td><span class="data-pending">Pending</span></td><td><button class="view-match" data-open-match="${f.id}">View →</button></td></tr>`).join('') || `<tr><td colspan="6" class="data-pending">No matches match your search.</td></tr>`;
 }
 function switchView(name){
   $$('.view').forEach(v=>v.classList.remove('active'));
@@ -35,9 +84,10 @@ function switchView(name){
 }
 function openMatch(id){
   currentMatch=fixtures.find(f=>f.id===id)||fixtures[0];
+  if (!currentMatch) return;
   $('#detailEvent').textContent=currentMatch.event.toUpperCase();
   $('#detailTeamA').textContent=currentMatch.a;$('#detailTeamB').textContent=currentMatch.b;
-  $('#detailDate').textContent=`30 November 2026 · ${currentMatch.time}`;
+  $('#detailDate').textContent=`${currentMatch.fullDateLabel || '30 November 2026'} · ${currentMatch.time}`;
   $('#detailFormat').textContent=currentMatch.format;$('#detailTier').textContent=currentMatch.tier;
   $$('.detail-tab').forEach(b=>b.classList.toggle('active',b.dataset.tab==='overview'));
   renderDetailTab('overview');switchView('match-detail');
