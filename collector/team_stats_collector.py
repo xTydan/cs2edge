@@ -98,15 +98,25 @@ def normalize_team_stats(target: dict[str, str], payload: dict[str, Any], retrie
             "in_pool": row.get("inPool") if isinstance(row.get("inPool"), bool) else None,
             "last_played_at": text(row.get("latestPlayedAt")),
         })
-    side_fields = (
-        "ctRounds", "ctWins", "tRounds", "tWins", "pistolRounds", "pistolWins",
-        "ecoRounds", "ecoWins", "forceRounds", "forceWins", "fullBuyRounds", "fullBuyWins",
-        "ctWinPercent", "tWinPercent", "pistolWinPercent", "ecoWinPercent",
-        "forceWinPercent", "fullBuyWinPercent",
-    )
     side_economy = {
-        key: integer(side.get(key)) if key.endswith(("Rounds", "Wins")) else number(side.get(key))
-        for key in side_fields
+        "ct_rounds": integer(side.get("ctRounds")),
+        "ct_wins": integer(side.get("ctWins")),
+        "t_rounds": integer(side.get("tRounds")),
+        "t_wins": integer(side.get("tWins")),
+        "pistol_rounds": integer(side.get("pistolRounds")),
+        "pistol_wins": integer(side.get("pistolWins")),
+        "eco_rounds": integer(side.get("ecoRounds")),
+        "eco_wins": integer(side.get("ecoWins")),
+        "force_rounds": integer(side.get("forceRounds")),
+        "force_wins": integer(side.get("forceWins")),
+        "full_buy_rounds": integer(side.get("fullBuyRounds")),
+        "full_buy_wins": integer(side.get("fullBuyWins")),
+        "ct_win_percent": number(side.get("ctWinPercent")),
+        "t_win_percent": number(side.get("tWinPercent")),
+        "pistol_win_percent": number(side.get("pistolWinPercent")),
+        "eco_win_percent": number(side.get("ecoWinPercent")),
+        "force_win_percent": number(side.get("forceWinPercent")),
+        "full_buy_win_percent": number(side.get("fullBuyWinPercent")),
     }
     return {
         "team_id": text(data.get("teamId")) or target["team_id"],
