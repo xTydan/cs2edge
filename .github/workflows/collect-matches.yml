@@ -43,7 +43,7 @@ jobs:
 
       - name: Collect upcoming fixtures from Cito API
         if: ${{ env.CITO_API_KEY != '' }}
-        run: python collector/cito_collector.py --output data/matches.json --pretty
+        run: python collector/cito_collector.py --output matches-data.js --pretty
 
       - name: Explain missing API key
         if: ${{ env.CITO_API_KEY == '' }}
@@ -56,10 +56,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet -- data/matches.json; then
+          if git diff --quiet -- matches-data.js; then
             echo "No fixture changes."
           else
-            git add data/matches.json
+            git add matches-data.js
             git commit -m "Update upcoming CS2 match fixtures"
             git push
           fi
