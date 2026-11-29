@@ -6,6 +6,7 @@ on:
     paths:
       - "collector/**"
       - "workspace-data.js"
+      - "workspace-ui.js"
       - ".github/workflows/collector-tests.yml"
   pull_request:
     paths:
