@@ -20,6 +20,8 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
+    env:
+      CITO_API_KEY: ${{ secrets.CITO_API_KEY }}
     timeout-minutes: 5
     steps:
       - name: Checkout repository
@@ -40,13 +42,11 @@ jobs:
         run: python -m unittest -v
 
       - name: Collect upcoming fixtures from Cito API
-        if: ${{ secrets.CITO_API_KEY != '' }}
-        env:
-          CITO_API_KEY: ${{ secrets.CITO_API_KEY }}
+        if: ${{ env.CITO_API_KEY != '' }}
         run: python collector/cito_collector.py --output data/matches.json --pretty
 
       - name: Explain missing API key
-        if: ${{ secrets.CITO_API_KEY == '' }}
+        if: ${{ env.CITO_API_KEY == '' }}
         run: |
           echo "Fixture collection skipped. Add repository secret CITO_API_KEY to enable the scheduled feed."
           echo "HLTV returned HTTP 403 from the GitHub-hosted runner, so the job will not retry that source."
