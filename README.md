@@ -6,7 +6,7 @@ CS2EDGE is a responsive, English-language front-end prototype for a Counter-Stri
 
 Once GitHub Pages is enabled, the site is published at:
 
-https://xty...github.io/cs2edge/
+https://xtydan.github.io/cs2edge/
 
 ## Enable GitHub Pages
 
