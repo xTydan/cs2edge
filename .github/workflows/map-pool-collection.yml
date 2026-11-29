@@ -10,7 +10,7 @@ on:
         type: string
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   collect:
@@ -38,6 +38,24 @@ jobs:
           --output data/map-pool-comparisons.json
           --max-matchups "${{ inputs.max_matchups }}"
           --pretty
+      - name: Publish map-pool data for GitHub Pages
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          payload = json.loads(Path("data/map-pool-comparisons.json").read_text(encoding="utf-8"))
+          js = "window.CS2EDGE_MAP_POOL_DATA = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n"
+          Path("data/map-pool-comparisons.js").write_text(js, encoding="utf-8")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/map-pool-comparisons.js
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Cito map-pool comparison data"
+            git push
+          else
+            echo "Map-pool data unchanged; no commit needed."
+          fi
       - name: Upload map-pool data artifact
         uses: actions/upload-artifact@v4
         with:
