@@ -140,7 +140,7 @@ class CitoClient:
         })
         self.timeout = timeout
 
-    def get_map_pool_comparison(self, team_a_id: str, team_b_id: str, days: int = 180) -> dict[str, Any]:
+    def get_map_pool_comparison(self, team_a_id: str, team_b_id: str, days: int = 90) -> dict[str, Any]:
         if not team_a_id or not team_b_id or team_a_id == team_b_id:
             raise MapPoolCollectionError("A matchup requires two distinct, known team IDs.")
         path = (
@@ -228,7 +228,7 @@ def collect(matches: list[dict[str, Any]], client: CitoClient, max_matchups: int
         "data_status": "map_pool_comparison_only",
         "source": "Cito API",
         "collected_at": collected_at,
-        "lookback_days": 180,
+        "lookback_days": 90,
         "requested_matchups": min(eligible, max_matchups),
         "attempted_matchups": attempted,
         "eligible_matchups": eligible,
@@ -237,7 +237,7 @@ def collect(matches: list[dict[str, Any]], client: CitoClient, max_matchups: int
             "Map-pool comparisons are source data, not CS2EDGE predictions.",
             "Provider edge fields are preserved as provider-supplied values and are not presented as CS2EDGE model scores.",
             "Missing statistics remain null; unavailable data is never converted to zero.",
-            "The comparison window is 180 days and is restricted to the current Active Duty pool.",
+            "The comparison window is 90 days and is restricted to the current Active Duty pool.",
         ],
         "matchups": output,
     }
