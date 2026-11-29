@@ -52,7 +52,7 @@ jobs:
           echo "HLTV returned HTTP 403 from the GitHub-hosted runner, so the job will not retry that source."
 
       - name: Commit changed match data
-        if: ${{ secrets.CITO_API_KEY != '' }}
+        if: ${{ env.CITO_API_KEY != '' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
