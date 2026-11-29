@@ -159,7 +159,7 @@ def build_payload(matches: list[dict[str, Any]], meta: dict[str, Any]) -> dict[s
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="CS2EDGE Cito API fixture collector")
-    parser.add_argument("--output", default="data/matches.json")
+    parser.add_argument("--output", default="matches-data.js")
     parser.add_argument("--timeout", type=int, default=25)
     parser.add_argument("--pretty", action="store_true")
     args = parser.parse_args()
@@ -175,10 +175,8 @@ def main() -> int:
 
     output_path = Path(args.output)
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    output_path.write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2 if args.pretty else None) + "\n",
-        encoding="utf-8",
-    )
+    serialized = "window.CS2EDGE_DATA = " + json.dumps(payload, ensure_ascii=False, indent=2 if args.pretty else None) + ";\\n"
+    output_path.write_text(serialized, encoding="utf-8")
     LOG.info("Saved %s upcoming matches to %s", len(matches), output_path)
     if meta.get("hasNext"):
         LOG.warning(
