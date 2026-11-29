@@ -31,8 +31,8 @@ class FakeCitoClient:
                     "mapName": "Mirage",
                     "mapSlug": "mirage",
                     "inPool": True,
-                    "team": {"played": 10, "wins": 7, "losses": 3, "winRate": 70.0, "sample": "medium"},
-                    "opponent": {"played": 8, "wins": 3, "losses": 5, "winRate": 37.5, "sample": "medium"},
+                    "team": {"played": 10, "wins": 7, "losses": 3, "winRate": 70.0, "avgRoundDiff": 1.7, "sample": "medium"},
+                    "opponent": {"played": 8, "wins": 3, "losses": 5, "winRate": 37.5, "avgRoundDiff": -0.5, "sample": "medium"},
                     "edge": {"edge": "team", "basis": "win_rate", "winRateDiff": 32.5},
                 }],
             },
@@ -54,7 +54,7 @@ class MapPoolNormalizationTests(unittest.TestCase):
         self.assertIsNone(row["opponent"]["played"])
         self.assertIsNone(row["provider_edge"]["win_rate_diff_pct_points"])
 
-    def test_normalizes_source_comparison_without_creating_model_score(self):
+    def test_normalizes_source_comparison_and_calculates_cs2edge_assessment(self):
         match = {
             "match_id": "cs2-match-test", "team_a_id": "cs2-team-a",
             "team_b_id": "cs2-team-b", "team_a": "Alpha", "team_b": "Bravo",
@@ -64,7 +64,11 @@ class MapPoolNormalizationTests(unittest.TestCase):
         self.assertEqual(result["maps"][0]["team"]["win_rate_pct"], 70.0)
         self.assertEqual(result["maps"][0]["opponent"]["played"], 8)
         self.assertEqual(result["maps"][0]["provider_edge"]["edge"], "team")
-        self.assertNotIn("cs2edge_score", result["maps"][0])
+        assessment = result["maps"][0]["cs2edge_assessment"]
+        self.assertEqual(assessment["status"], "calculated")
+        self.assertEqual(assessment["version"], "experimental_1")
+        self.assertEqual(assessment["edge"], "team")
+        self.assertIsInstance(assessment["score"], float)
         self.assertEqual(result["source"], "Cito API")
 
     def test_map_advantage_is_directional_and_sample_shrunk(self):
