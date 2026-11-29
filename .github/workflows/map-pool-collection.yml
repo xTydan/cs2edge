@@ -9,6 +9,10 @@ on:
         default: "5"
         type: string
 
+concurrency:
+  group: cs2edge-map-pool-collection
+  cancel-in-progress: false
+
 permissions:
   contents: write
   pages: write
