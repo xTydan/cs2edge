@@ -1,0 +1,1 @@
+window.CS2EDGE_TEAM_STATS_DATA = {"schema_version":1,"project":"CS2EDGE","data_status":"team_map_stats","source":"Cito API","collected_at":null,"lookback_days":90,"requested_teams":0,"attempted_teams":0,"collected_teams":0,"notes":["Team side and economy data has not been collected yet."],"teams":{}};
