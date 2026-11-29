@@ -175,7 +175,7 @@ def main() -> int:
 
     output_path = Path(args.output)
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    serialized = "window.CS2EDGE_DATA = " + json.dumps(payload, ensure_ascii=False, indent=2 if args.pretty else None) + ";\\n"
+    serialized = "window.CS2EDGE_DATA = " + json.dumps(payload, ensure_ascii=False, indent=2 if args.pretty else None) + ";"
     output_path.write_text(serialized, encoding="utf-8")
     LOG.info("Saved %s upcoming matches to %s", len(matches), output_path)
     if meta.get("hasNext"):
