@@ -9,6 +9,10 @@ on:
         default: "10"
         type: string
 
+concurrency:
+  group: cs2edge-team-stats-collection
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
