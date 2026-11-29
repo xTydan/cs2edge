@@ -8,7 +8,7 @@ on:
       - ".github/workflows/collect-matches.yml"
   workflow_dispatch:
   schedule:
-    - cron: "23 * * * *"
+    - cron: "13 */2 * * *"
 
 permissions:
   contents: write
@@ -39,10 +39,20 @@ jobs:
         working-directory: collector
         run: python -m unittest -v
 
-      - name: Collect HLTV fixtures
-        run: python collector/hltv_collector.py --output data/matches.json --pretty
+      - name: Collect upcoming fixtures from Cito API
+        if: ${{ secrets.CITO_API_KEY != '' }}
+        env:
+          CITO_API_KEY: ${{ secrets.CITO_API_KEY }}
+        run: python collector/cito_collector.py --output data/matches.json --pretty
+
+      - name: Explain missing API key
+        if: ${{ secrets.CITO_API_KEY == '' }}
+        run: |
+          echo "Fixture collection skipped. Add repository secret CITO_API_KEY to enable the scheduled feed."
+          echo "HLTV returned HTTP 403 from the GitHub-hosted runner, so the job will not retry that source."
 
       - name: Commit changed match data
+        if: ${{ secrets.CITO_API_KEY != '' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -50,6 +60,6 @@ jobs:
             echo "No fixture changes."
           else
             git add data/matches.json
-            git commit -m "Update HLTV match fixtures"
+            git commit -m "Update upcoming CS2 match fixtures"
             git push
           fi
