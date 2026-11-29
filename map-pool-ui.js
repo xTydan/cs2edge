@@ -291,6 +291,7 @@
       metric("Team match sample", match.sample?.teamMatches ?? "—", "A / B: " + (match.sample?.opponentMatches ?? "—")) +
       metric("Matches with veto", match.sample?.teamMatchesWithVeto ?? "—", "A / B: " + (match.sample?.opponentMatchesWithVeto ?? "—")) +
       metric("Overall Elo / ranking", "Unavailable", "Not included in this endpoint") +
+      metric("Team side data", sourceA || sourceB ? "Collected" : "Not collected", "Run Actions → Collect CS2 team stats · max 10 teams") +
       metric("Player / utility detail", "Unavailable", "Only team-level CT/T and economy aggregates are collected") +
       '</div></article></div>' +
       '<article class="detail-card"><h3>Map-level team profile</h3><p class="card-sub">Source measurements, not a model rating. Missing fields remain unavailable.</p><div class="table-wrap"><table class="map-table map-pool-table"><thead><tr><th>MAP</th><th>' + esc(match.team_a) + ' PLAYED</th><th>RECORD</th><th>WIN RATE</th><th>AVG RD</th><th>SAMPLE</th><th>' + esc(match.team_b) + ' PLAYED</th><th>RECORD</th><th>WIN RATE</th><th>AVG RD</th></tr></thead><tbody>' + tableRows + '</tbody></table></div>' +
