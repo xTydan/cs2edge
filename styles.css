@@ -212,3 +212,60 @@
   outline:2px solid #2878e8;
   outline-offset:-2px;
 }
+
+
+/* CS2EDGE populated match tabs */
+#detailContent .cs2-metric-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:9px;
+  margin-top:12px;
+}
+#detailContent .cs2-metric{
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+  padding:12px;
+  border:1px solid #e3ebf5;
+  border-radius:9px;
+  background:#f7faff;
+}
+#detailContent .cs2-metric>span{
+  color:#627891;
+  font-size:10px;
+  line-height:1.4;
+}
+#detailContent .cs2-metric>strong{
+  color:#173d66;
+  font:800 17px Manrope,sans-serif;
+  line-height:1.25;
+  overflow-wrap:anywhere;
+}
+#detailContent .cs2-metric>small{
+  color:#7c8fa6;
+  font-size:9px;
+  line-height:1.45;
+}
+#detailContent .cs2-data-notice{
+  padding:13px 15px;
+  border:1px solid #dfe8f3;
+  border-left:3px solid #6c91bd;
+  border-radius:8px;
+  background:#f5f8fc;
+  color:#526a85;
+  font-size:11px;
+  line-height:1.65;
+}
+#detailContent .detail-card .map-table td strong{
+  color:#1b3c61;
+  font:800 12px Manrope,sans-serif;
+}
+#detailContent .detail-card .map-table td{
+  font-size:11px;
+}
+@media(max-width:760px){
+  #detailContent .cs2-metric-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  #detailContent .cs2-metric{padding:10px}
+  #detailContent .cs2-metric>strong{font-size:15px}
+}
