@@ -47,4 +47,21 @@ assert.equal(empty.team_count, 0);
 assert.equal(empty.map_count, 0);
 assert.equal(empty.ranked_teams.length, 0);
 
+
+const fs = require("node:fs");
+const path = require("node:path");
+const vm = require("node:vm");
+const browserContext = { window: {} };
+const realPayloadSource = fs.readFileSync(path.join(__dirname, "../../data/map-pool-comparisons.js"), "utf8");
+vm.runInNewContext(realPayloadSource, browserContext);
+const realData = buildWorkspaceData(browserContext.window.CS2EDGE_MAP_POOL_DATA);
+assert.ok(realData.collected_matchups > 0, "published map-pool payload should contain collected matchups");
+assert.ok(realData.team_count > 0, "published map-pool payload should resolve teams");
+assert.ok(realData.map_count > 0, "published map-pool payload should resolve maps");
+for (const team of realData.teams) {
+  assert.ok(team.maps_played >= 0);
+  assert.ok(team.win_rate_pct === null || (team.win_rate_pct >= 0 && team.win_rate_pct <= 100));
+  assert.equal(new Set(team.maps.map(row => row.map)).size, team.maps.length, "team-map rows must be deduplicated");
+}
+
 console.log("workspace-data: all tests passed");
