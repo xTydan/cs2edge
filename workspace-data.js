@@ -118,6 +118,7 @@
       return {
         id: team.id, name: team.name, maps,
         matchup_count: team.matchups.size,
+        match_ids: Array.from(team.matchups),
         map_records: maps.length,
         maps_played: played, wins, losses,
         win_rate_pct: played > 0 ? wins / played * 100 : null,
