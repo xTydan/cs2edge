@@ -140,7 +140,7 @@
     }).join("");
 
     const retrieved = match.retrieved_at ? new Date(match.retrieved_at).toLocaleString() : "—";
-    const header = (label, tip) => '<th title="' + esc(tip) + '" aria-label="' + esc(tip) + '">' + label + ' <span class="table-help" aria-hidden="true">ⓘ</span></th>';
+    const header = (label, tip) => '<th data-tooltip="' + esc(tip) + '" tabindex="0" aria-label="' + esc(tip) + '">' + label + ' <span class="table-help" aria-hidden="true">ⓘ</span></th>';
     card.innerHTML =
       '<h3>Map-by-map performance</h3><p class="card-sub">Cito source measurements are separate from the experimental CS2EDGE index.</p>' +
       '<div class="map-index-note"><strong>Experimental Map Advantage Index v1</strong><span>70% sample-shrunk map win-rate difference + 30% sample-shrunk average round-differential difference. Minimum 5 maps per team. Descriptive only: not opponent-adjusted and not a match prediction. Veto and H2H are context, not score inputs.</span></div>' +
@@ -157,6 +157,35 @@
       '<div class="map-pool-footnote">Source: Cito API · ' + esc(match.window?.days || pool.lookback_days || "—") +
       '-day window · retrieved ' + esc(retrieved) + ' · team match samples: ' + esc(match.sample?.teamMatches ?? "—") +
       ' / ' + esc(match.sample?.opponentMatches ?? "—") + '. Missing values remain unavailable; small samples are not treated as strong evidence.</div>';
+    // Render outside the horizontally scrolling table so the explanation is never clipped.
+    let tooltip = document.getElementById("cs2edge-column-tooltip");
+    if (!tooltip) {
+      tooltip = document.createElement("div");
+      tooltip.id = "cs2edge-column-tooltip";
+      tooltip.className = "cs2edge-column-tooltip";
+      tooltip.setAttribute("role", "tooltip");
+      document.body.appendChild(tooltip);
+    }
+    card.querySelectorAll(".map-pool-table th[data-tooltip]").forEach(th => {
+      const show = () => {
+        tooltip.textContent = th.getAttribute("data-tooltip") || "";
+        tooltip.classList.add("visible");
+        const rect = th.getBoundingClientRect();
+        const width = Math.min(320, window.innerWidth - 24);
+        tooltip.style.width = width + "px";
+        const left = Math.max(12, Math.min(rect.left + rect.width / 2 - width / 2, window.innerWidth - width - 12));
+        tooltip.style.left = left + "px";
+        tooltip.style.top = Math.max(12, rect.bottom + 9) + "px";
+        if (rect.bottom + 9 + tooltip.offsetHeight > window.innerHeight) {
+          tooltip.style.top = Math.max(12, rect.top - tooltip.offsetHeight - 9) + "px";
+        }
+      };
+      const hide = () => tooltip.classList.remove("visible");
+      th.onmouseenter = show;
+      th.onmouseleave = hide;
+      th.onfocus = show;
+      th.onblur = hide;
+    });
   }
 
   window.renderDetailTab = function (tab) {
