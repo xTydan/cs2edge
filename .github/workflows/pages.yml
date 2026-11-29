@@ -28,12 +28,21 @@ jobs:
           test -f detail-consistency.css
           test -f app.js
           test -f map-pool-ui.js
+          test -f workspace-data.js
+          test -f workspace-ui.js
+          test -f workspace.css
           test -f data/map-pool-comparisons.js
           test -f detail-consistency.css
           grep -q 'detail-consistency.css' index.html
           grep -q 'data/team-stats.js' index.html
+          grep -q 'workspace-data.js' index.html
+          grep -q 'workspace-ui.js' index.html
+          grep -q 'workspace.css' index.html
           if [ -f data/team-stats.js ]; then node --check data/team-stats.js; fi
           node --check app.js
+          node --check workspace-data.js
+          node --check workspace-ui.js
+          node collector/tests/test_workspace_data.cjs
           node --check map-pool-ui.js
           node --check data/map-pool-comparisons.js
 
