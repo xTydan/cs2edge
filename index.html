@@ -52,7 +52,7 @@
           <article class="metric-card"><div class="metric-top"><span>Data coverage</span><span class="metric-icon green">▤</span></div><strong>—</strong><small>Will be measured per match</small></article>
         </div>
         <div class="content-grid dashboard-grid">
-          <section class="panel matches-panel"><div class="panel-heading"><div><h3>Reference matches</h3><p>Fixtures transcribed from the supplied HLTV screenshot</p></div><button class="text-button" data-goto="matches">View all →</button></div><div class="match-list" id="dashboardMatches"></div></section>
+          <section class="panel matches-panel"><div class="panel-heading"><div><h3 id="matchesPanelTitle">Reference matches</h3><p id="matchesPanelSubtitle">Fixtures transcribed from the supplied HLTV screenshot</p></div><button class="text-button" data-goto="matches">View all →</button></div><div class="match-list" id="dashboardMatches"></div></section>
           <section class="panel focus-panel"><div class="panel-heading"><div><h3>What the engine looks for</h3><p>Priority signals for map mismatch</p></div><span class="soft-tag">CORE MODEL</span></div><div class="focus-list">
             <div class="focus-item"><span class="focus-number">01</span><div><strong>Map-specific strength</strong><p>Results adjusted for sample size and opponent quality.</p></div></div>
             <div class="focus-item"><span class="focus-number">02</span><div><strong>Side performance</strong><p>CT/T splits, pistol rounds and round conversion.</p></div></div>
@@ -68,7 +68,7 @@
         <section class="panel"><div class="toolbar"><div class="filter-pills" id="matchFilters"><button class="filter-pill active" data-filter="all">All matches <span>9</span></button><button class="filter-pill" data-filter="major">Major</button><button class="filter-pill" data-filter="other">Other events</button></div><label class="search-box"><span>⌕</span><input id="matchSearch" type="search" placeholder="Search teams or tournaments" /></label></div>
           <div class="table-wrap"><table class="match-table"><thead><tr><th>TIME</th><th>MATCH</th><th>TOURNAMENT</th><th>FORMAT</th><th>DATA</th><th></th></tr></thead><tbody id="matchesTable"></tbody></table></div>
         </section>
-        <div class="source-note"><b>Data note</b><span>Fixtures are transcribed from the supplied HLTV screenshot. Live ingestion is not connected.</span></div>
+        <div class="source-note"><b>Data note</b><span id="matchesSourceNote">Fixtures are transcribed from the supplied HLTV screenshot. Live ingestion is not connected.</span></div>
       </section>
 
       <section class="view" id="view-match-detail">
