@@ -79,13 +79,22 @@
         <div class="detail-content" id="detailContent"></div>
       </section>
 
-      <section class="view" id="view-analytics"><div class="page-heading"><p class="eyebrow">RESEARCH WORKSPACE</p><h1>Analytics<span class="heading-period">.</span></h1><p class="page-subtitle">A deeper view of map, round and team-level performance.</p></div>
-        <div class="analytics-hero panel"><div><span class="soft-tag">MODEL DEVELOPMENT</span><h2>Build the signal before showing the score.</h2><p>The analytics workspace will compare map-specific performance, round profiles, utility usage and roster stability. Each feature will be validated against historical matches before it influences a prediction.</p></div><div class="analytics-illustration"><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>DATA → FEATURES → MODEL</span></div></div>
-        <div class="three-col"><article class="panel mini-feature"><span class="mini-icon blue">▦</span><h3>Map performance</h3><p>Win rates, map-specific Elo, sample size and opponent-adjusted results.</p><span class="coming-label">PLANNED MODULE</span></article><article class="panel mini-feature"><span class="mini-icon orange">◉</span><h3>Round analytics</h3><p>CT/T splits, pistol rounds, opening duels and economy conversion.</p><span class="coming-label">PLANNED MODULE</span></article><article class="panel mini-feature"><span class="mini-icon green">✳</span><h3>Utility & impact</h3><p>Grenade damage, flash assists, trades and player contribution.</p><span class="coming-label">PLANNED MODULE</span></article></div>
+      <section class="view" id="view-analytics">
+        <div class="page-heading"><p class="eyebrow">RESEARCH WORKSPACE</p><h1>Analytics<span class="heading-period">.</span></h1><p class="page-subtitle">Evidence, sample coverage and experimental map-level signals from collected comparisons.</p></div>
+        <div id="analyticsWorkspace" class="workspace-content"></div>
       </section>
-      <section class="view" id="view-teams"><div class="page-heading"><p class="eyebrow">TEAM DATABASE</p><h1>Teams<span class="heading-period">.</span></h1><p class="page-subtitle">Team profiles will be assembled from verified match and roster records.</p></div><section class="panel empty-panel"><div class="empty-icon">♧</div><h2>Team database is not connected yet</h2><p>Once the collector is running, team pages will include recent form, map pool, lineup history, round performance and opponent-adjusted ratings.</p><button class="button button-primary" data-goto="matches">Browse reference matches →</button></section></section>
-      <section class="view" id="view-maps"><div class="page-heading"><p class="eyebrow">MAP POOL</p><h1>Maps<span class="heading-period">.</span></h1><p class="page-subtitle">Compare teams across the active competitive map pool.</p></div><div class="map-catalog" id="mapCatalog"></div><div class="source-note"><b>Map data pending</b><span>Map ratings, veto tendencies and sample sizes will populate after the data pipeline is connected.</span></div></section>
-      <section class="view" id="view-rankings"><div class="page-heading"><p class="eyebrow">COMPETITIVE LANDSCAPE</p><h1>Rankings<span class="heading-period">.</span></h1><p class="page-subtitle">A dedicated ranking can later combine overall strength and map-specific ratings.</p></div><section class="panel empty-panel"><div class="empty-icon">♜</div><h2>Rankings are not imported</h2><p>We will preserve source rankings separately from CS2EDGE's own team and map ratings. The two should never be confused.</p></section></section>
+      <section class="view" id="view-teams">
+        <div class="page-heading"><p class="eyebrow">TEAM DATABASE</p><h1>Teams<span class="heading-period">.</span></h1><p class="page-subtitle">Profiles built from unique team and map samples in the connected comparison dataset.</p></div>
+        <div id="teamsWorkspace" class="workspace-content"></div>
+      </section>
+      <section class="view" id="view-maps">
+        <div class="page-heading"><p class="eyebrow">MAP POOL</p><h1>Maps<span class="heading-period">.</span></h1><p class="page-subtitle">Compare the collected map samples, results and historical veto tendencies across teams.</p></div>
+        <div id="mapsWorkspace" class="workspace-content"></div>
+      </section>
+      <section class="view" id="view-rankings">
+        <div class="page-heading"><p class="eyebrow">COMPETITIVE LANDSCAPE</p><h1>Rankings<span class="heading-period">.</span></h1><p class="page-subtitle">A provisional ranking of teams by weighted map results, with minimum sample requirements.</p></div>
+        <div id="rankingsWorkspace" class="workspace-content"></div>
+      </section>
       <section class="view" id="view-history"><div class="page-heading"><p class="eyebrow">MODEL TRANSPARENCY</p><h1>Prediction history<span class="heading-period">.</span></h1><p class="page-subtitle">Every model output will be timestamped and stored before a match begins.</p></div><section class="panel empty-panel"><div class="empty-icon">↺</div><h2>No predictions recorded</h2><p>This is intentional. We will not display synthetic win probabilities or claim model accuracy before the backtesting and live tracking systems are ready.</p></section></section>
     </main>
   </div>
@@ -94,6 +103,8 @@
   <script src="app.js"></script>
   <script src="data/map-pool-comparisons.js"></script>
   <script src="data/team-stats.js"></script>
+  <script src="workspace-data.js"></script>
   <script src="map-pool-ui.js"></script>
+  <script src="workspace-ui.js"></script>
 </body>
 </html>
