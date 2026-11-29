@@ -21,7 +21,7 @@ Run locally:
 
 ```bash
 python -m pip install -r collector/requirements.txt
-python collector/hltv_collector.py --output data/matches.json --pretty
+python collector/hltv_collector.py --output matches-preview.json --pretty
 ```
 
 ### Cito API fixture feed
@@ -35,14 +35,14 @@ The scheduled GitHub Actions workflow uses the Cito API upcoming-matches endpoin
 
 The free Cito plan currently documents 500 requests per 30-day period. The workflow is scheduled every two hours to keep its fixture-feed polling within that nominal allowance, assuming one request per run. It requests up to 100 upcoming matches in one page and logs a warning if the provider reports additional pages. Check your account's quota before increasing the schedule.
 
-The Cito CS2 API is documented as beta. Its match identifiers are kept separate from future HLTV IDs. HLTV links are not guessed or generated.
+Cito’s current terms permit analytics and research tools for individual bettors, including statistics, models and odds comparison, provided the product is not operated by or for a sportsbook, bookmaker or wagering operator. They prohibit sportsbook/bookmaker operations, redistributing Cito data as a standalone feed/API, and reselling data. The API is an independent aggregator, not an official or rights-cleared feed. Check the current terms and your intended use before commercial launch.\n\nThe Cito CS2 API is documented as beta. Its match identifiers are kept separate from future HLTV IDs. HLTV links are not guessed or generated. The adapter writes a small application payload (`matches-data.js`) for the website UI; it does not expose a separate JSON feed or retain the provider response.
 
 ## Automated collection
 
 The workflow:
 - Runs parser tests.
 - Collects fixtures from Cito only when `CITO_API_KEY` is configured.
-- Commits `data/matches.json` only when the file changes.
+- Commits the minimal `matches-data.js` application payload only when it changes.
 - Skips fixture collection cleanly when no key is configured.
 
 ## Current limitations
