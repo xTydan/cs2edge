@@ -64,5 +64,6 @@ jobs:
           else
             git add matches-data.js
             git commit -m "Update upcoming CS2 match fixtures"
+            git pull --rebase origin main
             git push
           fi
