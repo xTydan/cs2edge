@@ -151,7 +151,7 @@
       '<section class="panel workspace-panel">' + sectionHeader("Below minimum sample", "These teams are visible for transparency but are not assigned a rank.") +
       (data.unranked_teams.length ? '<div class="workspace-chip-list">' + data.unranked_teams.map(team => '<span>' + esc(team.name) + ' · ' + team.maps_played + ' maps</span>').join("") + '</div>' : '<p class="workspace-muted">None</p>') +
       '</section>' +
-      '<div class="workspace-note">Ranking methodology: aggregate unique map wins and losses over the provider's 90-day window, then sort by weighted win rate, average round differential and sample size. It does not account for opponent strength, roster quality, LAN status or match importance.</div>' +
+      '<div class="workspace-note">Ranking methodology: aggregate unique map wins and losses over the provider&#39;s 90-day window, then sort by weighted win rate, average round differential and sample size. It does not account for opponent strength, roster quality, LAN status or match importance.</div>' +
       sourceLine();
   }
 
