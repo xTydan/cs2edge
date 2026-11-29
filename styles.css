@@ -11,3 +11,21 @@
 .map-edge-label.even{background:#edf4ff;color:#3976bd}
 .map-edge-label.unknown{background:#f1f3f6;color:#8794a5}
 .map-pool-footnote{margin-top:13px;padding:10px 12px;border-radius:8px;background:#f5f8fc;color:#77879a;font-size:10px;line-height:1.5}
+
+/* CS2EDGE map-pool table */
+.map-pool-table{min-width:1080px}
+.map-pool-table th{white-space:nowrap;font-size:9px;letter-spacing:.45px;color:#71839b;padding:13px 10px;background:#f8faff}
+.map-pool-table td{padding:13px 10px;vertical-align:middle;font-size:11px;line-height:1.45;color:#334d6d}
+.map-pool-table td strong{display:block;font:800 13px Manrope;color:#1c385b;white-space:nowrap}
+.map-pool-sample{display:block;margin-top:4px;color:#8192a8;font-size:9px;line-height:1.35;white-space:nowrap}
+.map-pool-table .map-badge{display:inline-block;font-size:10px}
+.map-edge-label,.map-score{display:inline-block;font-weight:800;font-size:10px;line-height:1.3;white-space:nowrap}
+.map-edge-label.team,.map-edge-label.opponent,.map-score.team,.map-score.opponent{color:#187d61}
+.map-edge-label.even,.map-score.even{color:#9a6a22}
+.map-edge-label.unknown,.map-score.unknown{color:#7d8ba0}
+.map-score{font:800 15px Manrope;color:#1d385a}
+.map-index-note{display:grid;gap:4px;padding:11px 13px;margin:0 0 13px;border:1px solid #dfeafa;border-left:3px solid #4388df;border-radius:8px;background:#f7faff}
+.map-index-note strong{font:800 10px Manrope;color:#285789}
+.map-index-note span{font-size:10px;line-height:1.5;color:#687f9b}
+.map-pool-footnote{font-size:9px;line-height:1.6;color:#8090a4;margin-top:12px}
+@media(max-width:760px){.map-pool-table{min-width:980px}.map-index-note{padding:10px}}
