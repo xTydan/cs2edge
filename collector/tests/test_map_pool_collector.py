@@ -1,8 +1,41 @@
 from __future__ import annotations
 
+import json
+import tempfile
 import unittest
+from pathlib import Path
 
-from collector.map_pool_collector import MapPoolCollectionError, normalize_map_row, normalize_matchup
+from collector.map_pool_collector import (
+    MapPoolCollectionError,
+    collect,
+    load_matches,
+    normalize_map_row,
+    normalize_matchup,
+)
+
+
+class FakeCitoClient:
+    def __init__(self):
+        self.calls = []
+
+    def get_map_pool_comparison(self, team_a_id, team_b_id):
+        self.calls.append((team_a_id, team_b_id))
+        return {
+            "success": True,
+            "data": {
+                "window": {"days": 180},
+                "sample": {"teamMatches": 20, "opponentMatches": 18},
+                "pool": {"current": ["Mirage"]},
+                "maps": [{
+                    "mapName": "Mirage",
+                    "mapSlug": "mirage",
+                    "inPool": True,
+                    "team": {"played": 10, "wins": 7, "losses": 3, "winRate": 70.0, "sample": "medium"},
+                    "opponent": {"played": 8, "wins": 3, "losses": 5, "winRate": 37.5, "sample": "medium"},
+                    "edge": {"edge": "team", "basis": "win_rate", "winRateDiff": 32.5},
+                }],
+            },
+        }
 
 
 class MapPoolNormalizationTests(unittest.TestCase):
@@ -25,21 +58,8 @@ class MapPoolNormalizationTests(unittest.TestCase):
             "match_id": "cs2-match-test", "team_a_id": "cs2-team-a",
             "team_b_id": "cs2-team-b", "team_a": "Alpha", "team_b": "Bravo",
         }
-        source = {
-            "success": True,
-            "data": {
-                "window": {"days": 180},
-                "sample": {"teamMatches": 20, "opponentMatches": 18},
-                "pool": {"current": ["Mirage"]},
-                "maps": [{
-                    "mapName": "Mirage", "mapSlug": "mirage", "inPool": True,
-                    "team": {"played": 10, "wins": 7, "losses": 3, "winRate": 70.0, "sample": "medium"},
-                    "opponent": {"played": 8, "wins": 3, "losses": 5, "winRate": 37.5, "sample": "medium"},
-                    "edge": {"edge": "team", "basis": "win_rate", "winRateDiff": 32.5},
-                }],
-            },
-        }
-        result = normalize_matchup(match, source, "2026-11-29T00:00:00+00:00")
+        result = normalize_matchup(match, FakeCitoClient().get_map_pool_comparison("a", "b"),
+                                   "2026-11-29T00:00:00+00:00")
         self.assertEqual(result["maps"][0]["team"]["win_rate_pct"], 70.0)
         self.assertEqual(result["maps"][0]["opponent"]["played"], 8)
         self.assertEqual(result["maps"][0]["provider_edge"]["edge"], "team")
@@ -49,6 +69,28 @@ class MapPoolNormalizationTests(unittest.TestCase):
     def test_rejects_malformed_map_list(self):
         with self.assertRaises(MapPoolCollectionError):
             normalize_matchup({}, {"success": True, "data": {"maps": None}}, "now")
+
+    def test_loads_existing_website_payload_script(self):
+        payload = {"data_status": "fixture_discovery_only", "matches": [
+            {"match_id": "m1", "team_a_id": "a", "team_b_id": "b"}
+        ]}
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "matches-data.js"
+            path.write_text("window.CS2EDGE_DATA = " + json.dumps(payload) + ";", encoding="utf-8")
+            self.assertEqual(load_matches(path), payload["matches"])
+
+    def test_api_call_cap_and_pair_deduplication(self):
+        matches = [
+            {"match_id": "m1", "team_a_id": "a", "team_b_id": "b", "team_a": "A", "team_b": "B"},
+            {"match_id": "m2", "team_a_id": "b", "team_b_id": "a", "team_a": "B", "team_b": "A"},
+            {"match_id": "m3", "team_a_id": "c", "team_b_id": "d", "team_a": "C", "team_b": "D"},
+        ]
+        client = FakeCitoClient()
+        result = collect(matches, client, max_matchups=1, pause_seconds=0)
+        self.assertEqual(len(client.calls), 1)
+        self.assertEqual(result["attempted_matchups"], 1)
+        self.assertEqual(result["eligible_matchups"], 2)
+        self.assertEqual(result["collected_matchups"], 1)
 
 
 if __name__ == "__main__":
