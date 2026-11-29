@@ -128,3 +128,62 @@
   #detailContent .map-pool-table td small{font-size:11px}
   #detailContent .map-index-note span{font-size:11px}
 }
+
+
+/* Match overview: populated source insights */
+#detailContent .overview-insight-value{
+  margin:14px 0 7px;
+  color:#173d66;
+  font:900 27px Manrope,sans-serif;
+  letter-spacing:-.6px;
+  line-height:1.2;
+}
+#detailContent .overview-insight-text{
+  font-size:19px;
+  letter-spacing:-.25px;
+}
+#detailContent .overview-insight-team{
+  color:#16734f;
+  font:800 13px Manrope,sans-serif;
+  margin:4px 0 9px;
+}
+#detailContent .overview-insight-note{
+  color:#405a78;
+  font-size:12px;
+  line-height:1.6;
+}
+#detailContent .overview-insight-foot{
+  color:#6b8098;
+  font-size:10px;
+  line-height:1.5;
+  margin-top:10px;
+  padding-top:9px;
+  border-top:1px solid #e3ebf4;
+}
+#detailContent .map-pool-table th[title]{
+  cursor:help;
+  position:relative;
+}
+#detailContent .table-help{
+  display:inline-grid;
+  place-items:center;
+  width:14px;
+  height:14px;
+  margin-left:3px;
+  border:1px solid #9aacc1;
+  border-radius:50%;
+  color:#526b88;
+  font-size:9px;
+  font-weight:800;
+  vertical-align:middle;
+}
+#detailContent .map-pool-table th[title]:hover .table-help,
+#detailContent .map-pool-table th[title]:focus .table-help{
+  color:#fff;
+  background:#286bb2;
+  border-color:#286bb2;
+}
+@media(max-width:760px){
+  #detailContent .overview-insight-value{font-size:24px}
+  #detailContent .overview-insight-text{font-size:18px}
+}
