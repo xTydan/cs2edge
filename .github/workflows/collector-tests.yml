@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "collector/**"
+      - "workspace-data.js"
       - ".github/workflows/collector-tests.yml"
   pull_request:
     paths:
@@ -30,3 +31,8 @@ jobs:
         run: python -m compileall -q collector
       - name: Run offline collector tests
         run: python -m unittest discover -s collector/tests -v
+      - name: Validate workspace JavaScript
+        run: |
+          node --check workspace-data.js
+          node --check workspace-ui.js
+          node collector/tests/test_workspace_data.cjs
