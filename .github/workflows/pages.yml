@@ -25,9 +25,11 @@ jobs:
         run: |
           test -f index.html
           test -f styles.css
+          test -f detail-consistency.css
           test -f app.js
           test -f map-pool-ui.js
           test -f data/map-pool-comparisons.js
+          grep -q 'detail-consistency.css' index.html
           node --check app.js
           node --check map-pool-ui.js
           node --check data/map-pool-comparisons.js
