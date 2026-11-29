@@ -54,3 +54,22 @@ This stage collects upcoming fixture metadata only. It does **not** yet collect 
 GitHub Pages serves the static frontend only. GitHub Actions is an initial scheduled collector. A separate backend/database will eventually be needed for deeper history, richer data ingestion, authenticated users and model inference.
 
 Never store API keys or secrets in this public repository.
+
+
+### Map-pool comparison collector (manual, quota-capped)
+
+A separate collector requests Cito's documented team-vs-team map-pool endpoint for upcoming fixtures. It captures the current Active Duty pool, each team's map record, sample size, round differential, veto tendencies and the provider's own edge fields. These are stored as **source measurements**, not CS2EDGE predictions.
+
+Run locally:
+
+```bash
+python -m pip install -r collector/requirements.txt
+python -m unittest discover -s collector/tests -v
+python collector/map_pool_collector.py --input matches-data.js --output data/map-pool-comparisons.json --max-matchups 5 --pretty
+```
+
+Set `CITO_API_KEY` in the environment before running. The default cap is five matchup requests; the CLI refuses values above 50. The GitHub Actions workflow `Collect CS2 map-pool comparisons` is manual-only and uploads the result as a 14-day artifact. It is intentionally not scheduled: the existing free Cito quota is shared with fixture discovery, and automatic enrichment of every scheduled matchup could exhaust it quickly. Run it manually with a small cap until the account's actual remaining quota is confirmed.
+
+The collector preserves nulls for missing fields, records retrieval time and the 180-day comparison window, rejects malformed responses, and stops on rate-limit/quota errors. It does not create an advantage score or prediction. Three normalization tests cover missing values, source-field normalization and malformed responses.
+
+Cito's endpoint reference: `GET /api/v1/cs2/teams/{teamId}/map-pool/vs/{opponentId}`. Availability, sample sizes and pool status are supplied by the provider and can vary by team and match coverage.
