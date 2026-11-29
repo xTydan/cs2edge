@@ -38,7 +38,7 @@
 
       <section class="view active" id="view-dashboard">
         <div class="page-heading heading-with-action">
-          <div><p class="eyebrow">DEMO ENVIRONMENT · 30 NOVEMBER 2026</p><h1>Match intelligence<span class="heading-period">.</span></h1><p class="page-subtitle">Find map mismatches before the veto tells the story.</p></div>
+          <div><p class="eyebrow">MATCH SCANNER · GLOBAL SCHEDULE</p><h1>Match intelligence<span class="heading-period">.</span></h1><p class="page-subtitle">Find map mismatches before the veto tells the story.</p></div>
           <button class="button button-primary" data-goto="matches">Explore matches <span>→</span></button>
         </div>
         <div class="hero-panel">
@@ -46,7 +46,7 @@
           <div class="hero-art" aria-hidden="true"><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="art-card"><span>MAP EDGE</span><b>Mirage</b><small>Team comparison</small><div class="art-bars"><i></i><i></i></div></div><div class="art-orb"></div></div>
         </div>
         <div class="metric-grid">
-          <article class="metric-card"><div class="metric-top"><span>Matches scheduled</span><span class="metric-icon blue">◷</span></div><strong>09</strong><small>From supplied reference schedule</small></article>
+          <article class="metric-card"><div class="metric-top"><span>Matches scheduled</span><span class="metric-icon blue">◷</span></div><strong id="matchesScheduledCount">09</strong><small id="matchesDataNote">Reference fixtures · live data not connected</small></article>
           <article class="metric-card"><div class="metric-top"><span>Matches analyzed</span><span class="metric-icon violet">⌁</span></div><strong>—</strong><small>Collector not connected yet</small></article>
           <article class="metric-card"><div class="metric-top"><span>Map mismatches</span><span class="metric-icon orange">◇</span></div><strong>—</strong><small>Waiting for validated model</small></article>
           <article class="metric-card"><div class="metric-top"><span>Data coverage</span><span class="metric-icon green">▤</span></div><strong>—</strong><small>Will be measured per match</small></article>
@@ -89,6 +89,7 @@
     </main>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="matches-data.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
