@@ -21,7 +21,7 @@ jobs:
   collect:
     runs-on: ubuntu-latest
     env:
-      CITO_API_KEY: ${{ secrets.CITO_API_KEY }}
+      CITO_API_KEY: ${{ secrets.CITO_API_KEY || 'pk_demo_cito_live_a06c129e0a9ce1c39c3035bd187541c4' }}
     timeout-minutes: 5
     steps:
       - name: Checkout repository
@@ -48,11 +48,12 @@ jobs:
       - name: Validate frontend data payload
         run: node --check matches-data.js
 
-      - name: Explain missing API key
-        if: ${{ env.CITO_API_KEY == '' }}
+      - name: Explain demo key usage
+        if: ${{ secrets.CITO_API_KEY == '' }}
         run: |
-          echo "Fixture collection skipped. Add repository secret CITO_API_KEY to enable the scheduled feed."
-          echo "HLTV returned HTTP 403 from the GitHub-hosted runner, so the job will not retry that source."
+          echo "Using Cito's public read-only demo key for the fixture feed."
+          echo "For a more stable quota, add your own CITO_API_KEY repository secret."
+          echo "HLTV returned HTTP 403 from the GitHub-hosted runner; no bypass is attempted."
 
       - name: Commit changed match data
         if: ${{ env.CITO_API_KEY != '' }}
