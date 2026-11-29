@@ -177,7 +177,7 @@ class CitoClient:
 def load_matches(path: Path) -> list[dict[str, Any]]:
     raw = path.read_text(encoding="utf-8")
     if path.suffix.lower() == ".js":
-        match = re.search(r"window\\.CS2EDGE_DATA\\s*=\\s*(\\{.*\\})\\s*;?\\s*$", raw, re.DOTALL)
+        match = re.search(r"window\.CS2EDGE_DATA\s*=\s*(\{.*\})\s*;?\s*$", raw, re.DOTALL)
         if not match:
             raise MapPoolCollectionError("Could not find window.CS2EDGE_DATA object in the JS file.")
         raw = match.group(1)
@@ -272,7 +272,7 @@ def main() -> int:
     output_path = Path(args.output)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2 if args.pretty else None) + "\\n",
+        json.dumps(payload, ensure_ascii=False, indent=2 if args.pretty else None) + "\n",
         encoding="utf-8",
     )
     LOG.info(
