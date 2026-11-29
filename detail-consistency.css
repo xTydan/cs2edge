@@ -200,6 +200,7 @@
 #view-match-detail .empty-chart { border: 1px solid #e8eef6; }
 @media (max-width: 1150px) {
   #view-match-detail .detail-top-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  #view-match-detail .detail-top-grid > .detail-card:first-child { grid-column: auto; }
   #view-match-detail .stat-groups { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
 @media (max-width: 760px) {
