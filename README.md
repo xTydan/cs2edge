@@ -1,37 +1,44 @@
 # CS2EDGE
 
-CS2EDGE is a responsive, English-language front-end prototype for a Counter-Strike 2 map-advantage and match-intelligence platform.
+CS2EDGE is a responsive, English-language prototype for a Counter-Strike 2 map-advantage and match-intelligence platform.
 
-## Live site
-
-Once GitHub Pages is enabled, the site is published at:
+## Website
 
 https://xtydan.github.io/cs2edge/
 
-## Enable GitHub Pages
+## Current stage: fixture discovery
 
-1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch **main** and folder **/(root)**.
-4. Save and wait for the first deployment to complete.
+The first data collector:
+- Fetches the public HLTV matches page using a normal HTTP request.
+- Finds match links and extracts available fixture metadata.
+- Stores the results in `data/matches.json`.
+- Preserves missing values as `null`; it does not invent team names, dates or times.
+- Fails visibly if HLTV responds with an access challenge, rate limit or unexpected page.
+
+The collector currently does **not** fetch detailed match statistics, map history, veto, round data, utility data or odds. Those are later stages after fixture discovery and entity matching are verified.
 
 ## Run locally
 
-Open `index.html` in a modern browser. No build tools or package installation are required.
+```bash
+python -m pip install -r collector/requirements.txt
+python collector/hltv_collector.py --output data/matches.json --pretty
+```
 
-## Included screens
+Run parser tests:
 
-- Dashboard
-- Matches (search and event filters)
-- Match analysis: Overview, Map Analysis, Team Stats, Veto and Head to Head
-- Analytics
-- Teams
-- Maps
-- Rankings
-- Prediction History
+```bash
+cd collector
+python -m unittest -v
+```
 
-## Data status
+## Automated collection
 
-This is a UI prototype only. The fixtures are transcribed from the example schedule supplied in the project conversation. Match probabilities, live match data, map metrics, rankings, odds and advanced metrics are not connected and are intentionally not fabricated.
+GitHub Actions runs the collector hourly and can also be started manually from the **Actions** tab.
 
-The future Python collector, database and prediction engine need a separate backend/host. Do not put API keys or secrets in this public repository.
+The workflow commits `data/matches.json` only when the file changes. The workflow needs **Settings → Actions → General → Workflow permissions → Read and write permissions** to be enabled.
+
+## Architecture notes
+
+GitHub Pages serves the static frontend only. GitHub Actions is used as an initial scheduled collector and publishes the JSON file into the repository. A separate backend/database will be needed later for higher-frequency jobs, larger historical datasets, authenticated users and model inference.
+
+Never store API keys or secrets in this public repository.
