@@ -64,6 +64,12 @@ function renderDashboard(){
   if (count) count.textContent = String(fixtures.length).padStart(2,'0');
   const note = $('#matchesDataNote');
   if (note) note.textContent = hasImportedFixturePayload ? 'Upcoming fixtures · connected data feed' : 'Reference fixtures · live data not connected';
+  const panelTitle = $('#matchesPanelTitle');
+  if (panelTitle) panelTitle.textContent = hasImportedFixturePayload ? 'Upcoming matches' : 'Reference matches';
+  const panelSubtitle = $('#matchesPanelSubtitle');
+  if (panelSubtitle) panelSubtitle.textContent = hasImportedFixturePayload ? 'Fixtures supplied by the configured match-data provider' : 'Fixtures transcribed from the supplied HLTV screenshot';
+  const sourceNote = $('#matchesSourceNote');
+  if (sourceNote) sourceNote.textContent = hasImportedFixturePayload ? 'Fixture metadata is imported automatically. Detailed HLTV statistics and map models are not connected yet.' : 'Reference fixtures are shown until an automated data source is configured.';
   const dateLabel = $('#dashboardDate');
   if (dateLabel) dateLabel.textContent = 'MATCH SCANNER · ' + new Date().toLocaleDateString(undefined,{day:'2-digit',month:'long',year:'numeric'}).toUpperCase();
   const allCount = $('[data-filter="all"] span');
