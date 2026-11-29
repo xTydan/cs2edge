@@ -1,6 +1,11 @@
 name: CS2EDGE Match Collector
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "collector/**"
+      - ".github/workflows/collect-matches.yml"
   workflow_dispatch:
   schedule:
     - cron: "23 * * * *"
