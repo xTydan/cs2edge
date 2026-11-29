@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f4f7fc" />
+  <title>CS2EDGE — Match Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="CS2EDGE home"><span class="brand-mark">C</span><span>CS2<span class="brand-blue">EDGE</span></span></a>
+      <div class="sidebar-label">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="dashboard"><span class="nav-icon">▦</span>Dashboard</button>
+        <button class="nav-item" data-view="matches"><span class="nav-icon">◷</span>Matches</button>
+        <button class="nav-item" data-view="analytics"><span class="nav-icon">▥</span>Analytics</button>
+        <button class="nav-item" data-view="teams"><span class="nav-icon">♧</span>Teams</button>
+        <button class="nav-item" data-view="maps"><span class="nav-icon">▧</span>Maps</button>
+        <button class="nav-item" data-view="rankings"><span class="nav-icon">♜</span>Rankings</button>
+        <button class="nav-item" data-view="history"><span class="nav-icon">↺</span>Prediction history</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-callout"><div class="callout-icon">✦</div><strong>Intelligence, not noise.</strong><p>Map-level context, team form and match research in one place.</p></div>
+        <div class="sidebar-foot"><span class="status-dot"></span> Prototype environment</div>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+        <div class="breadcrumb"><span>CS2EDGE</span><b>/</b><strong id="topbarSection">Dashboard</strong></div>
+        <div class="top-actions"><span class="data-status"><i></i> Data connection pending</span><button class="icon-button" title="Notifications" aria-label="Notifications">♧</button><button class="profile-button" title="Profile">JD</button></div>
+      </header>
+
+      <section class="view active" id="view-dashboard">
+        <div class="page-heading heading-with-action">
+          <div><p class="eyebrow">DEMO ENVIRONMENT · 30 NOVEMBER 2026</p><h1>Match intelligence<span class="heading-period">.</span></h1><p class="page-subtitle">Find map mismatches before the veto tells the story.</p></div>
+          <button class="button button-primary" data-goto="matches">Explore matches <span>→</span></button>
+        </div>
+        <div class="hero-panel">
+          <div class="hero-copy"><span class="hero-kicker"><span class="live-pulse"></span> CS2 MATCH RESEARCH</span><h2>Look beyond the win rate.</h2><p>Compare map strength, round patterns, team form and veto context to uncover meaningful matchup differences.</p><button class="button button-white" data-open-match="1win-nemiga">View example analysis <span>→</span></button></div>
+          <div class="hero-art" aria-hidden="true"><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="art-card"><span>MAP EDGE</span><b>Mirage</b><small>Team comparison</small><div class="art-bars"><i></i><i></i></div></div><div class="art-orb"></div></div>
+        </div>
+        <div class="metric-grid">
+          <article class="metric-card"><div class="metric-top"><span>Matches scheduled</span><span class="metric-icon blue">◷</span></div><strong>09</strong><small>From supplied reference schedule</small></article>
+          <article class="metric-card"><div class="metric-top"><span>Matches analyzed</span><span class="metric-icon violet">⌁</span></div><strong>—</strong><small>Collector not connected yet</small></article>
+          <article class="metric-card"><div class="metric-top"><span>Map mismatches</span><span class="metric-icon orange">◇</span></div><strong>—</strong><small>Waiting for validated model</small></article>
+          <article class="metric-card"><div class="metric-top"><span>Data coverage</span><span class="metric-icon green">▤</span></div><strong>—</strong><small>Will be measured per match</small></article>
+        </div>
+        <div class="content-grid dashboard-grid">
+          <section class="panel matches-panel"><div class="panel-heading"><div><h3>Reference matches</h3><p>Fixtures transcribed from the supplied HLTV screenshot</p></div><button class="text-button" data-goto="matches">View all →</button></div><div class="match-list" id="dashboardMatches"></div></section>
+          <section class="panel focus-panel"><div class="panel-heading"><div><h3>What the engine looks for</h3><p>Priority signals for map mismatch</p></div><span class="soft-tag">CORE MODEL</span></div><div class="focus-list">
+            <div class="focus-item"><span class="focus-number">01</span><div><strong>Map-specific strength</strong><p>Results adjusted for sample size and opponent quality.</p></div></div>
+            <div class="focus-item"><span class="focus-number">02</span><div><strong>Side performance</strong><p>CT/T splits, pistol rounds and round conversion.</p></div></div>
+            <div class="focus-item"><span class="focus-number">03</span><div><strong>Veto scenarios</strong><p>Likely picks, bans and decider-map possibilities.</p></div></div>
+            <div class="focus-item"><span class="focus-number">04</span><div><strong>Roster context</strong><p>Lineup changes and player contributions.</p></div></div>
+          </div><div class="note-box"><span>i</span><p>Predictions are disabled until the data pipeline and backtesting are in place.</p></div></section>
+        </div>
+        <footer class="page-footer">CS2EDGE · Independent match research platform <span>Prototype data only</span></footer>
+      </section>
+
+      <section class="view" id="view-matches">
+        <div class="page-heading"><p class="eyebrow">FIXTURE CENTRE</p><h1>Matches<span class="heading-period">.</span></h1><p class="page-subtitle">Browse the reference schedule and open a match to inspect its analytical profile.</p></div>
+        <section class="panel"><div class="toolbar"><div class="filter-pills" id="matchFilters"><button class="filter-pill active" data-filter="all">All matches <span>9</span></button><button class="filter-pill" data-filter="major">Major</button><button class="filter-pill" data-filter="other">Other events</button></div><label class="search-box"><span>⌕</span><input id="matchSearch" type="search" placeholder="Search teams or tournaments" /></label></div>
+          <div class="table-wrap"><table class="match-table"><thead><tr><th>TIME</th><th>MATCH</th><th>TOURNAMENT</th><th>FORMAT</th><th>DATA</th><th></th></tr></thead><tbody id="matchesTable"></tbody></table></div>
+        </section>
+        <div class="source-note"><b>Data note</b><span>Fixtures are transcribed from the supplied HLTV screenshot. Live ingestion is not connected.</span></div>
+      </section>
+
+      <section class="view" id="view-match-detail">
+        <button class="back-link" data-goto="matches">← Back to matches</button>
+        <div class="match-detail-header"><div><p class="eyebrow" id="detailEvent">PGL MAJOR SINGAPORE 2026 · STAGE 2</p><h1><span id="detailTeamA">1win</span> <span class="vs-word">vs</span> <span id="detailTeamB">Nemiga</span><span class="heading-period">.</span></h1><p class="page-subtitle"><span id="detailDate">30 November 2026 · 07:00</span><span class="meta-separator">·</span><span id="detailFormat">BO3</span><span class="meta-separator">·</span><span id="detailTier">Major</span></p></div><div class="detail-status"><span class="status-dot"></span> Awaiting data connection</div></div>
+        <div class="detail-tabs" id="detailTabs"><button class="detail-tab active" data-tab="overview">Overview</button><button class="detail-tab" data-tab="maps">Map analysis</button><button class="detail-tab" data-tab="teams">Team stats</button><button class="detail-tab" data-tab="veto">Veto</button><button class="detail-tab" data-tab="h2h">Head to head</button></div>
+        <div class="detail-content" id="detailContent"></div>
+      </section>
+
+      <section class="view" id="view-analytics"><div class="page-heading"><p class="eyebrow">RESEARCH WORKSPACE</p><h1>Analytics<span class="heading-period">.</span></h1><p class="page-subtitle">A deeper view of map, round and team-level performance.</p></div>
+        <div class="analytics-hero panel"><div><span class="soft-tag">MODEL DEVELOPMENT</span><h2>Build the signal before showing the score.</h2><p>The analytics workspace will compare map-specific performance, round profiles, utility usage and roster stability. Each feature will be validated against historical matches before it influences a prediction.</p></div><div class="analytics-illustration"><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>DATA → FEATURES → MODEL</span></div></div>
+        <div class="three-col"><article class="panel mini-feature"><span class="mini-icon blue">▦</span><h3>Map performance</h3><p>Win rates, map-specific Elo, sample size and opponent-adjusted results.</p><span class="coming-label">PLANNED MODULE</span></article><article class="panel mini-feature"><span class="mini-icon orange">◉</span><h3>Round analytics</h3><p>CT/T splits, pistol rounds, opening duels and economy conversion.</p><span class="coming-label">PLANNED MODULE</span></article><article class="panel mini-feature"><span class="mini-icon green">✳</span><h3>Utility & impact</h3><p>Grenade damage, flash assists, trades and player contribution.</p><span class="coming-label">PLANNED MODULE</span></article></div>
+      </section>
+      <section class="view" id="view-teams"><div class="page-heading"><p class="eyebrow">TEAM DATABASE</p><h1>Teams<span class="heading-period">.</span></h1><p class="page-subtitle">Team profiles will be assembled from verified match and roster records.</p></div><section class="panel empty-panel"><div class="empty-icon">♧</div><h2>Team database is not connected yet</h2><p>Once the collector is running, team pages will include recent form, map pool, lineup history, round performance and opponent-adjusted ratings.</p><button class="button button-primary" data-goto="matches">Browse reference matches →</button></section></section>
+      <section class="view" id="view-maps"><div class="page-heading"><p class="eyebrow">MAP POOL</p><h1>Maps<span class="heading-period">.</span></h1><p class="page-subtitle">Compare teams across the active competitive map pool.</p></div><div class="map-catalog" id="mapCatalog"></div><div class="source-note"><b>Map data pending</b><span>Map ratings, veto tendencies and sample sizes will populate after the data pipeline is connected.</span></div></section>
+      <section class="view" id="view-rankings"><div class="page-heading"><p class="eyebrow">COMPETITIVE LANDSCAPE</p><h1>Rankings<span class="heading-period">.</span></h1><p class="page-subtitle">A dedicated ranking can later combine overall strength and map-specific ratings.</p></div><section class="panel empty-panel"><div class="empty-icon">♜</div><h2>Rankings are not imported</h2><p>We will preserve source rankings separately from CS2EDGE's own team and map ratings. The two should never be confused.</p></section></section>
+      <section class="view" id="view-history"><div class="page-heading"><p class="eyebrow">MODEL TRANSPARENCY</p><h1>Prediction history<span class="heading-period">.</span></h1><p class="page-subtitle">Every model output will be timestamped and stored before a match begins.</p></div><section class="panel empty-panel"><div class="empty-icon">↺</div><h2>No predictions recorded</h2><p>This is intentional. We will not display synthetic win probabilities or claim model accuracy before the backtesting and live tracking systems are ready.</p></section></section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
