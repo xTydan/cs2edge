@@ -26,14 +26,14 @@ python collector/hltv_collector.py --output matches-preview.json --pretty
 
 ### Cito API fixture feed
 
-The scheduled GitHub Actions workflow uses the Cito API upcoming-matches endpoint after a repository secret is configured.
+The scheduled GitHub Actions workflow uses Cito's upcoming-matches endpoint. It currently has a public, read-only demo-key fallback from Cito's official Quickstart, so the first fixture-feed test does not require registration. The demo key allows 50 requests per day per IP; this workflow polls every two hours (12 scheduled calls per day under normal operation). Manual runs also consume that allowance.
 
-1. Create a Cito API account and obtain a CS2 API key.
-2. In this repository open **Settings → Secrets and variables → Actions → New repository secret**.
-3. Create a secret named `CITO_API_KEY` and paste the key as its value.
-4. Run **Actions → CS2EDGE Match Collector → Run workflow** to test it.
+For a more stable quota, create a free Cito account (500 requests per month, no payment card) and add your own key:
+1. Open **Settings → Secrets and variables → Actions → New repository secret** in this repository.
+2. Name the secret `CITO_API_KEY` and paste your key as its value.
+3. Your key automatically overrides the public demo key on the next run.
 
-The free Cito plan currently documents 500 requests per 30-day period. The workflow is scheduled every two hours to keep its fixture-feed polling within that nominal allowance, assuming one request per run. It requests up to 100 upcoming matches in one page and logs a warning if the provider reports additional pages. Check your account's quota before increasing the schedule.
+The collector requests up to 100 upcoming matches in one page and logs a warning if the provider reports additional pages. Check your account's quota before increasing the schedule.
 
 Cito’s current terms permit analytics and research tools for individual bettors, including statistics, models and odds comparison, provided the product is not operated by or for a sportsbook, bookmaker or wagering operator. They prohibit sportsbook/bookmaker operations, redistributing Cito data as a standalone feed/API, and reselling data. The API is an independent aggregator, not an official or rights-cleared feed. Check the current terms and your intended use before commercial launch.
 
