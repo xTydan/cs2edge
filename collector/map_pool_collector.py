@@ -1,0 +1,286 @@
+from __future__ import annotations
+
+import argparse
+import json
+import logging
+import os
+import re
+import sys
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+from urllib.parse import quote
+
+import requests
+
+API_ROOT = "https://api.citoapi.com/api/v1"
+LOG = logging.getLogger("cs2edge.map_pool_collector")
+
+
+class MapPoolCollectionError(RuntimeError):
+    """Raised when matchup map-pool data cannot be trusted or fetched."""
+
+
+def _number(value: Any) -> float | None:
+    if isinstance(value, bool) or value is None:
+        return None
+    try:
+        result = float(value)
+    except (TypeError, ValueError):
+        return None
+    return result if result == result and abs(result) != float("inf") else None
+
+
+def _integer(value: Any) -> int | None:
+    number = _number(value)
+    return int(number) if number is not None and number.is_integer() else None
+
+
+def _text(value: Any) -> str | None:
+    if value is None:
+        return None
+    result = str(value).strip()
+    return result or None
+
+
+def _veto_value(team: dict[str, Any], field: str) -> float | None:
+    veto = team.get("veto")
+    return _number(veto.get(field)) if isinstance(veto, dict) else None
+
+
+def normalize_map_row(row: dict[str, Any]) -> dict[str, Any]:
+    """Keep source measurements and sample sizes; never turn missing data into zero."""
+    team = row.get("team") if isinstance(row.get("team"), dict) else {}
+    opponent = row.get("opponent") if isinstance(row.get("opponent"), dict) else {}
+    h2h = row.get("headToHead") if isinstance(row.get("headToHead"), dict) else {}
+    edge = row.get("edge") if isinstance(row.get("edge"), dict) else {}
+
+    def side_stats(side: dict[str, Any]) -> dict[str, Any]:
+        return {
+            "played": _integer(side.get("played")),
+            "wins": _integer(side.get("wins")),
+            "losses": _integer(side.get("losses")),
+            "win_rate_pct": _number(side.get("winRate")),
+            "round_diff": _integer(side.get("roundDiff")),
+            "avg_round_diff": _number(side.get("avgRoundDiff")),
+            "sample": _text(side.get("sample")),
+            "last_played_at": _text(side.get("lastPlayedAt")),
+            "pick_rate_pct": _veto_value(side, "pickRate"),
+            "ban_rate_pct": _veto_value(side, "banRate"),
+            "veto_sample_matches": _integer((side.get("veto") or {}).get("matches"))
+                if isinstance(side.get("veto"), dict) else None,
+        }
+
+    objective = row.get("objectiveStats")
+    return {
+        "map": _text(row.get("mapNameCanonical") or row.get("mapName")),
+        "map_slug": _text(row.get("mapSlug")),
+        "in_current_pool": row.get("inPool") if isinstance(row.get("inPool"), bool) else None,
+        "pool_status": _text(row.get("poolStatus")),
+        "team": side_stats(team),
+        "opponent": side_stats(opponent),
+        "head_to_head": {
+            "played": _integer(h2h.get("played")),
+            "team_wins": _integer(h2h.get("teamWins")),
+            "opponent_wins": _integer(h2h.get("opponentWins")),
+            "sample": _text(h2h.get("sample")),
+        },
+        "provider_edge": {
+            "edge": _text(edge.get("edge")),
+            "basis": _text(edge.get("basis")),
+            "win_rate_diff_pct_points": _number(edge.get("winRateDiff")),
+            "avg_round_diff_diff": _number(edge.get("avgRoundDiffDiff")),
+            "summary": _text(edge.get("summary")),
+        },
+        "objective_data_available": (
+            objective.get("dataAvailable")
+            if isinstance(objective, dict) and isinstance(objective.get("dataAvailable"), bool)
+            else None
+        ),
+    }
+
+
+def normalize_matchup(match: dict[str, Any], payload: dict[str, Any], retrieved_at: str) -> dict[str, Any]:
+    data = payload.get("data")
+    if not isinstance(data, dict) or not isinstance(data.get("maps"), list):
+        raise MapPoolCollectionError("Cito map-pool response is missing its data.maps array.")
+    maps = [normalize_map_row(row) for row in data["maps"] if isinstance(row, dict)]
+    maps = [row for row in maps if row["map"]]
+    pool = data.get("pool") if isinstance(data.get("pool"), dict) else {}
+    return {
+        "match_id": _text(match.get("match_id") or match.get("id")),
+        "team_a_id": _text(match.get("team_a_id") or match.get("team1Id")),
+        "team_b_id": _text(match.get("team_b_id") or match.get("team2Id")),
+        "team_a": _text(match.get("team_a") or match.get("team1Name")),
+        "team_b": _text(match.get("team_b") or match.get("team2Name")),
+        "event": _text(match.get("event") or match.get("eventName")),
+        "starts_at_utc": _text(match.get("starts_at_utc") or match.get("startsAt")),
+        "source": "Cito API",
+        "source_endpoint": "/api/v1/cs2/teams/{teamA}/map-pool/vs/{teamB}",
+        "retrieved_at": retrieved_at,
+        "window": data.get("window") if isinstance(data.get("window"), dict) else None,
+        "sample": data.get("sample") if isinstance(data.get("sample"), dict) else None,
+        "current_pool": pool.get("current") if isinstance(pool.get("current"), list) else None,
+        "maps": maps,
+        "data_available": bool(maps),
+        "provider_data_quality": _text(data.get("dataQuality")),
+    }
+
+
+class CitoClient:
+    def __init__(self, api_key: str, timeout: int = 25, session: requests.Session | None = None):
+        if not api_key or not api_key.strip():
+            raise MapPoolCollectionError("CITO_API_KEY is missing.")
+        self.session = session or requests.Session()
+        self.session.headers.update({
+            "x-api-key": api_key.strip(),
+            "Accept": "application/json",
+            "User-Agent": "CS2EDGE-map-pool-collector/0.1 (+https://github.com/xTydan/cs2edge)",
+        })
+        self.timeout = timeout
+
+    def get_map_pool_comparison(self, team_a_id: str, team_b_id: str, days: int = 180) -> dict[str, Any]:
+        if not team_a_id or not team_b_id or team_a_id == team_b_id:
+            raise MapPoolCollectionError("A matchup requires two distinct, known team IDs.")
+        path = (
+            f"/cs2/teams/{quote(team_a_id, safe='')}/map-pool/vs/"
+            f"{quote(team_b_id, safe='')}"
+        )
+        try:
+            response = self.session.get(
+                API_ROOT + path, params={"days": days, "pool": "current"}, timeout=self.timeout
+            )
+        except requests.RequestException as exc:
+            raise MapPoolCollectionError(f"Could not reach Cito API: {exc}") from exc
+
+        if response.status_code == 401:
+            raise MapPoolCollectionError("Cito rejected CITO_API_KEY (HTTP 401).")
+        if response.status_code == 403:
+            raise MapPoolCollectionError("Cito denied this endpoint for the current API plan (HTTP 403).")
+        if response.status_code == 404:
+            raise MapPoolCollectionError("Cito could not resolve one of the team IDs (HTTP 404).")
+        if response.status_code == 429:
+            raise MapPoolCollectionError(
+                "Cito rate limit or monthly quota reached (HTTP 429); collector stopped without retrying."
+            )
+        try:
+            response.raise_for_status()
+            payload = response.json()
+        except (requests.RequestException, ValueError) as exc:
+            raise MapPoolCollectionError(f"Invalid Cito response: {exc}") from exc
+        if not isinstance(payload, dict) or payload.get("success") is not True:
+            raise MapPoolCollectionError("Cito returned an unsuccessful or malformed response.")
+        return payload
+
+
+def load_matches(path: Path) -> list[dict[str, Any]]:
+    raw = path.read_text(encoding="utf-8")
+    if path.suffix.lower() == ".js":
+        match = re.search(r"window\\.CS2EDGE_DATA\\s*=\\s*(\\{.*\\})\\s*;?\\s*$", raw, re.DOTALL)
+        if not match:
+            raise MapPoolCollectionError("Could not find window.CS2EDGE_DATA object in the JS file.")
+        raw = match.group(1)
+    try:
+        payload = json.loads(raw)
+    except json.JSONDecodeError as exc:
+        raise MapPoolCollectionError(f"Input file is not valid JSON/CS2EDGE data: {exc}") from exc
+    matches = payload.get("matches") if isinstance(payload, dict) else None
+    if not isinstance(matches, list):
+        raise MapPoolCollectionError("Input payload does not contain a matches array.")
+    return [item for item in matches if isinstance(item, dict)]
+
+
+def collect(matches: list[dict[str, Any]], client: CitoClient, max_matchups: int, pause_seconds: float) -> dict[str, Any]:
+    collected_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    output: list[dict[str, Any]] = []
+    seen_pairs: set[tuple[str, str]] = set()
+    eligible = 0
+    attempted = 0
+
+    for match in matches:
+        team_a_id = _text(match.get("team_a_id") or match.get("team1Id"))
+        team_b_id = _text(match.get("team_b_id") or match.get("team2Id"))
+        if not team_a_id or not team_b_id or team_a_id == team_b_id:
+            continue
+        pair = tuple(sorted((team_a_id, team_b_id)))
+        if pair in seen_pairs:
+            continue
+        seen_pairs.add(pair)
+        eligible += 1
+        if attempted >= max_matchups:
+            continue
+        attempted += 1
+        try:
+            raw = client.get_map_pool_comparison(team_a_id, team_b_id)
+            output.append(normalize_matchup(match, raw, collected_at))
+            LOG.info("Collected map-pool comparison: %s vs %s", match.get("team_a") or team_a_id, match.get("team_b") or team_b_id)
+        except MapPoolCollectionError as exc:
+            LOG.error("Match %s skipped: %s", match.get("match_id") or match.get("id") or "unknown", exc)
+            if "quota" in str(exc).lower() or "rate limit" in str(exc).lower():
+                raise
+        if pause_seconds > 0 and attempted < max_matchups:
+            time.sleep(pause_seconds)
+
+    return {
+        "schema_version": 1,
+        "project": "CS2EDGE",
+        "data_status": "map_pool_comparison_only",
+        "source": "Cito API",
+        "collected_at": collected_at,
+        "lookback_days": 180,
+        "requested_matchups": min(eligible, max_matchups),
+        "attempted_matchups": attempted,
+        "eligible_matchups": eligible,
+        "collected_matchups": len(output),
+        "notes": [
+            "Map-pool comparisons are source data, not CS2EDGE predictions.",
+            "Provider edge fields are preserved as provider-supplied values and are not presented as CS2EDGE model scores.",
+            "Missing statistics remain null; unavailable data is never converted to zero.",
+            "The comparison window is 180 days and is restricted to the current Active Duty pool.",
+        ],
+        "matchups": output,
+    }
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Collect Cito map-pool comparisons for upcoming CS2 matches.")
+    parser.add_argument("--input", default="matches-data.js", help="Upcoming matches JSON or matches-data.js")
+    parser.add_argument("--output", default="data/map-pool-comparisons.json")
+    parser.add_argument("--max-matchups", type=int, default=5, help="Hard cap on API calls; default 5.")
+    parser.add_argument("--pause", type=float, default=1.0, help="Seconds between API calls.")
+    parser.add_argument("--timeout", type=int, default=25)
+    parser.add_argument("--pretty", action="store_true")
+    args = parser.parse_args()
+
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
+    if args.max_matchups < 1 or args.max_matchups > 50:
+        LOG.error("--max-matchups must be between 1 and 50.")
+        return 2
+    if args.pause < 0:
+        LOG.error("--pause cannot be negative.")
+        return 2
+
+    try:
+        matches = load_matches(Path(args.input))
+        client = CitoClient(os.environ.get("CITO_API_KEY", ""), timeout=args.timeout)
+        payload = collect(matches, client, args.max_matchups, args.pause)
+    except (OSError, MapPoolCollectionError) as exc:
+        LOG.error("%s", exc)
+        return 2
+
+    output_path = Path(args.output)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    output_path.write_text(
+        json.dumps(payload, ensure_ascii=False, indent=2 if args.pretty else None) + "\\n",
+        encoding="utf-8",
+    )
+    LOG.info(
+        "Saved %s/%s matchup comparisons to %s",
+        payload["collected_matchups"], payload["eligible_matchups"], output_path,
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
