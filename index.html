@@ -49,9 +49,9 @@
         </div>
         <div class="metric-grid">
           <article class="metric-card"><div class="metric-top"><span>Matches scheduled</span><span class="metric-icon blue">◷</span></div><strong id="matchesScheduledCount">09</strong><small id="matchesDataNote">Reference fixtures · live data not connected</small></article>
-          <article class="metric-card"><div class="metric-top"><span>Matches analyzed</span><span class="metric-icon violet">⌁</span></div><strong>—</strong><small>Collector not connected yet</small></article>
-          <article class="metric-card"><div class="metric-top"><span>Map mismatches</span><span class="metric-icon orange">◇</span></div><strong>—</strong><small>Waiting for validated model</small></article>
-          <article class="metric-card"><div class="metric-top"><span>Data coverage</span><span class="metric-icon green">▤</span></div><strong>—</strong><small>Will be measured per match</small></article>
+          <article class="metric-card"><div class="metric-top"><span>Matchups with map data</span><span class="metric-icon violet">⌁</span></div><strong id="dashboardAnalyzedCount">—</strong><small id="dashboardAnalyzedNote">Waiting for collected comparisons</small></article>
+          <article class="metric-card"><div class="metric-top"><span>Map edge signals</span><span class="metric-icon orange">◇</span></div><strong id="dashboardEdgeCount">—</strong><small id="dashboardEdgeNote">Experimental map-level index, not a match prediction</small></article>
+          <article class="metric-card"><div class="metric-top"><span>Map-pool coverage</span><span class="metric-icon green">▤</span></div><strong id="dashboardCoverageCount">—</strong><small id="dashboardCoverageNote">Collected comparisons / eligible matchups</small></article>
         </div>
         <div class="content-grid dashboard-grid">
           <section class="panel matches-panel"><div class="panel-heading"><div><h3 id="matchesPanelTitle">Reference matches</h3><p id="matchesPanelSubtitle">Fixtures transcribed from the supplied HLTV screenshot</p></div><button class="text-button" data-goto="matches">View all →</button></div><div class="match-list" id="dashboardMatches"></div></section>
