@@ -14,7 +14,7 @@ const sample = {
       retrieved_at: "2026-11-29T10:00:00Z",
       maps: [
         { map: "Mirage", team: { played: 12, wins: 8, losses: 4, win_rate_pct: 66.7, round_diff: 12, avg_round_diff: 1, pick_rate_pct: 20, ban_rate_pct: 10, veto_sample_matches: 10 }, opponent: { played: 8, wins: 4, losses: 4, win_rate_pct: 50, round_diff: -2, avg_round_diff: -0.25, veto_sample_matches: 9 }, cs2edge_assessment: { status: "calculated", score: 12, edge: "team", confidence: "medium" } },
-        { map: "Nuke", team: { played: 3, wins: 1, losses: 2, win_rate_pct: 33.3, round_diff: -4 }, opponent: { played: 4, wins: 2, losses: 2, win_rate_pct: 50, round_diff: 0 }, cs2edge_assessment: { status: "insufficient_sample", score: null } }
+        { map: "Nuke", team: { played: 3, wins: 1, losses: 2, win_rate_pct: 33.3, round_diff: -4 }, opponent: { played: 1, wins: 0, losses: 1, win_rate_pct: 0, round_diff: -2 }, cs2edge_assessment: { status: "insufficient_sample", score: null } }
       ]
     },
     {
