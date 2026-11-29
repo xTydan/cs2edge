@@ -44,10 +44,9 @@ jobs:
           import json
           from pathlib import Path
           payload = json.loads(Path("data/team-stats.json").read_text(encoding="utf-8"))
-          js = "window.CS2EDGE_TEAM_STATS_DATA = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\\n"
+          js = "window.CS2EDGE_TEAM_STATS_DATA = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n"
           Path("data/team-stats.js").write_text(js, encoding="utf-8")
           PY
-          node --check collector/team_stats_collector.py
           node --check data/team-stats.js
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
