@@ -49,6 +49,24 @@ def _veto_value(team: dict[str, Any], field: str) -> float | None:
     return _number(veto.get(field)) if isinstance(veto, dict) else None
 
 
+def assess_map_advantage(team: dict[str, Any], opponent: dict[str, Any]) -> dict[str, Any]:
+    """Experimental descriptive index, not a match-win prediction."""
+    def values(side: dict[str, Any]):
+        played = _integer(side.get("played")); wins = _integer(side.get("wins")); avg = _number(side.get("avgRoundDiff"))
+        if played is None or wins is None or avg is None or played <= 0 or wins < 0 or wins > played: return None
+        return played, (wins + 4.0) / (played + 8.0), avg * played / (played + 5.0)
+    a, b = values(team), values(opponent)
+    if a is None or b is None:
+        return {"version":"experimental_1","score":None,"edge":None,"confidence":"insufficient","status":"insufficient_data","reason":"Required sample, wins or average round differential is unavailable."}
+    n = min(a[0], b[0])
+    if n < 5:
+        return {"version":"experimental_1","score":None,"edge":None,"confidence":"insufficient","status":"insufficient_sample","reason":"At least 5 maps per team are required."}
+    win_diff = a[1] - b[1]
+    round_diff = max(-1.0, min(1.0, (a[2] - b[2]) / 8.0))
+    score = round(100.0 * (0.70 * win_diff + 0.30 * round_diff), 1)
+    confidence = "high" if n >= 15 else "medium" if n >= 8 else "low"
+    edge = "team" if score >= 8 else "opponent" if score <= -8 else "even"
+    return {"version":"experimental_1","score":score,"edge":edge,"confidence":confidence,"status":"calculated","components":{"smoothed_win_rate_diff_pct_points":round(win_diff*100,1),"shrunk_avg_round_diff_diff":round(a[2]-b[2],2)},"reason":"Preliminary descriptive index; not opponent-adjusted and not a match prediction."}
 def normalize_map_row(row: dict[str, Any]) -> dict[str, Any]:
     """Keep source measurements and sample sizes; never turn missing data into zero."""
     team = row.get("team") if isinstance(row.get("team"), dict) else {}
@@ -93,6 +111,7 @@ def normalize_map_row(row: dict[str, Any]) -> dict[str, Any]:
             "avg_round_diff_diff": _number(edge.get("avgRoundDiffDiff")),
             "summary": _text(edge.get("summary")),
         },
+        "cs2edge_assessment": assess_map_advantage(team, opponent),
         "objective_data_available": (
             objective.get("dataAvailable")
             if isinstance(objective, dict) and isinstance(objective.get("dataAvailable"), bool)
@@ -235,7 +254,9 @@ def collect(matches: list[dict[str, Any]], client: CitoClient, max_matchups: int
         "collected_matchups": len(output),
         "notes": [
             "Map-pool comparisons are source data, not CS2EDGE predictions.",
-            "Provider edge fields are preserved as provider-supplied values and are not presented as CS2EDGE model scores.",
+            "Provider edge fields remain separate from the experimental CS2EDGE map advantage index.",
+            "Experimental index v1: 70% shrunk map win-rate difference and 30% shrunk average round-differential difference; requires at least 5 maps per team.",
+            "The experimental index is descriptive, not opponent-adjusted and not a match prediction; veto and H2H are context only.",
             "Missing statistics remain null; unavailable data is never converted to zero.",
             "The comparison window is 90 days and is restricted to the current Active Duty pool.",
         ],
