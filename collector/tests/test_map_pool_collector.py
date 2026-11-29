@@ -23,7 +23,7 @@ class FakeCitoClient:
         return {
             "success": True,
             "data": {
-                "window": {"days": 180},
+                "window": {"days": 90},
                 "sample": {"teamMatches": 20, "opponentMatches": 18},
                 "pool": {"current": ["Mirage"]},
                 "maps": [{
