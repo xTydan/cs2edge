@@ -187,3 +187,28 @@
   #detailContent .overview-insight-value{font-size:24px}
   #detailContent .overview-insight-text{font-size:18px}
 }
+
+
+/* Reliable column explanations: fixed to viewport, not clipped by table overflow */
+.cs2edge-column-tooltip{
+  position:fixed;
+  z-index:99999;
+  display:none;
+  box-sizing:border-box;
+  max-width:calc(100vw - 24px);
+  padding:11px 13px;
+  border:1px solid #355779;
+  border-radius:9px;
+  background:#102a46;
+  color:#f4f8ff;
+  box-shadow:0 8px 26px rgba(8,24,44,.28);
+  font:500 12px/1.55 Manrope,Arial,sans-serif;
+  white-space:normal;
+  pointer-events:none;
+}
+.cs2edge-column-tooltip.visible{display:block}
+#detailContent .map-pool-table th[data-tooltip]{cursor:help}
+#detailContent .map-pool-table th[data-tooltip]:focus-visible{
+  outline:2px solid #2878e8;
+  outline-offset:-2px;
+}
