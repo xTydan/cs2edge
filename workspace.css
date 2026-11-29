@@ -108,3 +108,6 @@
   .workspace-toolbar { align-items:flex-start; flex-direction:column; }
   .workspace-search { width:100%; }
 }
+
+.data-status.is-connected { color:#347c62; }
+.data-status.is-connected i { background:#2aa477; box-shadow:0 0 0 3px rgba(42,164,119,.12); }
