@@ -29,7 +29,10 @@ jobs:
           test -f app.js
           test -f map-pool-ui.js
           test -f data/map-pool-comparisons.js
+          test -f detail-consistency.css
           grep -q 'detail-consistency.css' index.html
+          grep -q 'data/team-stats.js' index.html
+          if [ -f data/team-stats.js ]; then node --check data/team-stats.js; fi
           node --check app.js
           node --check map-pool-ui.js
           node --check data/map-pool-comparisons.js
