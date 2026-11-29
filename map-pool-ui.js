@@ -1,6 +1,8 @@
 (function () {
   const originalRenderDetailTab = window.renderDetailTab;
   const pool = window.CS2EDGE_MAP_POOL_DATA || null;
+  const teamStatsPayload = window.CS2EDGE_TEAM_STATS_DATA || null;
+  const teamStatsById = teamStatsPayload && teamStatsPayload.teams ? teamStatsPayload.teams : {};
   const comparisons = pool && Array.isArray(pool.matchups) ? pool.matchups : [];
   const esc = value => String(value ?? "").replace(/[&<>"']/g, char => ({
     "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
@@ -19,6 +21,7 @@
     if (!reversed) return null;
     return {
       ...reversed, team_a: reversed.team_b, team_b: reversed.team_a,
+      team_a_id: reversed.team_b_id, team_b_id: reversed.team_a_id,
       maps: (reversed.maps || []).map(row => ({
         ...row, team: row.opponent, opponent: row.team,
         head_to_head: { ...row.head_to_head, team_wins: row.head_to_head?.opponent_wins, opponent_wins: row.head_to_head?.team_wins },
@@ -226,8 +229,10 @@
     }
     const rows = match.maps || [];
     const a = teamSummary(rows, "team"), b = teamSummary(rows, "opponent");
-    const best = (side) => side.topPick ? side.topPick.map + " · " + pct(side.topPick.team ? side.topPick.team.pick_rate_pct : null) : "—";
     const teamAName = esc(match.team_a), teamBName = esc(match.team_b);
+    const teamAStats = teamStatsById[match.team_a_id] || null;
+    const teamBStats = teamStatsById[match.team_b_id] || null;
+    const sideA = teamAStats?.side_economy || {}, sideB = teamBStats?.side_economy || {};
     const poolRows = rows.filter(row => row.in_current_pool !== false);
     const roundA = a.avgRoundDiff === null ? "—" : signed(a.avgRoundDiff) + " rds/map";
     const roundB = b.avgRoundDiff === null ? "—" : signed(b.avgRoundDiff) + " rds/map";
@@ -240,7 +245,9 @@
       '<article class="stat-group"><h4>Round quality</h4>' +
       metric("Weighted avg round diff", roundA, teamAName) +
       metric("Weighted avg round diff", roundB, teamBName) +
-      metric("Objective / CT-T data", rows.some(row => row.objective_data_available === true) ? "Partially available" : "Unavailable", "No CT/T or pistol-round breakdown in this feed") +
+      metric("CT round win rate A / B", pct(sideA.ct_win_percent) + " / " + pct(sideB.ct_win_percent), "CT rounds: " + val(sideA.ct_rounds) + " / " + val(sideB.ct_rounds) + " · 90-day team aggregate") +
+      metric("T round win rate A / B", pct(sideA.t_win_percent) + " / " + pct(sideB.t_win_percent), "T rounds: " + val(sideA.t_rounds) + " / " + val(sideB.t_rounds) + " · 90-day team aggregate") +
+      metric("Pistol win rate A / B", pct(sideA.pistol_win_percent) + " / " + pct(sideB.pistol_win_percent), "Pistol rounds: " + val(sideA.pistol_rounds) + " / " + val(sideB.pistol_rounds)) +
       '</article>' +
       '<article class="stat-group"><h4>Map context</h4>' +
       metric("Current pool maps", poolRows.length, "As identified by Cito") +
@@ -257,6 +264,8 @@
       return;
     }
     const rows = match.maps || [], a = teamSummary(rows, "team"), b = teamSummary(rows, "opponent");
+    const sourceA = teamStatsById[match.team_a_id] || null, sourceB = teamStatsById[match.team_b_id] || null;
+    const economyA = sourceA?.side_economy || {}, economyB = sourceB?.side_economy || {};
     const teamCards = (name, s) => '<article class="detail-card"><h3>' + esc(name) + '</h3><p class="card-sub">Cito map-pool aggregate · last ' + esc(match.window?.days || 90) + ' days</p><div class="cs2-metric-grid">' +
       metric("Map results", s.played, s.wins + " wins · " + s.losses + " losses") +
       metric("Weighted map win rate", pct(s.winRate), "Across returned map records") +
@@ -269,6 +278,14 @@
     }).join("");
     host.innerHTML =
       '<div class="detail-top-grid">' + teamCards(match.team_a,a) + teamCards(match.team_b,b) +
+      '<article class="detail-card"><h3>Round & economy profile</h3><p class="card-sub">Cito team aggregates · last 90 days · Team A / Team B</p><div class="cs2-metric-grid">' +
+      metric("CT win rate A / B", pct(economyA.ct_win_percent) + " / " + pct(economyB.ct_win_percent), "CT rounds: " + val(economyA.ct_rounds) + " / " + val(economyB.ct_rounds)) +
+      metric("T win rate A / B", pct(economyA.t_win_percent) + " / " + pct(economyB.t_win_percent), "T rounds: " + val(economyA.t_rounds) + " / " + val(economyB.t_rounds)) +
+      metric("Pistol win rate A / B", pct(economyA.pistol_win_percent) + " / " + pct(economyB.pistol_win_percent), "Pistol rounds: " + val(economyA.pistol_rounds) + " / " + val(economyB.pistol_rounds)) +
+      metric("Eco win rate A / B", pct(economyA.eco_win_percent) + " / " + pct(economyB.eco_win_percent), "Eco rounds: " + val(economyA.eco_rounds) + " / " + val(economyB.eco_rounds)) +
+      metric("Force-buy win rate A / B", pct(economyA.force_win_percent) + " / " + pct(economyB.force_win_percent), "Force rounds: " + val(economyA.force_rounds) + " / " + val(economyB.force_rounds)) +
+      metric("Full-buy win rate A / B", pct(economyA.full_buy_win_percent) + " / " + pct(economyB.full_buy_win_percent), "Full-buy rounds: " + val(economyA.full_buy_rounds) + " / " + val(economyB.full_buy_rounds)) +
+      '</div></article>' +
       '<article class="detail-card"><h3>Data coverage & limitations</h3><p class="card-sub">What this feed can and cannot support</p>' +
       '<div class="cs2-metric-grid">' +
       metric("Team match sample", match.sample?.teamMatches ?? "—", "A / B: " + (match.sample?.opponentMatches ?? "—")) +
