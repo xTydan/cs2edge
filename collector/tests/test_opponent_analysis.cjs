@@ -50,4 +50,31 @@ for (const team of actualTeams) {
   assert.ok(summary.weightedWinRate === null || (summary.weightedWinRate >= 0 && summary.weightedWinRate <= 100));
 }
 
+const shared = compareSharedOpponents({
+  alpha: { team_name: "Alpha", matches: [
+    { opponent_id: "shared-1", team_result: "W", result_type: "played", played_at: "2026-11-30T00:00:00Z" },
+    { opponent_id: "shared-2", team_result: "L", result_type: "played", played_at: "2026-11-29T00:00:00Z" },
+    { opponent_id: "alpha-only", team_result: "W", result_type: "played", played_at: "2026-11-29T00:00:00Z" },
+    { opponent_id: "shared-1", team_result: "W", result_type: "forfeit", is_forfeit: true, played_at: "2026-11-30T00:00:00Z" }
+  ] },
+  beta: { team_name: "Beta", matches: [
+    { opponent_id: "shared-1", team_result: "L", result_type: "played", played_at: "2026-11-30T00:00:00Z" },
+    { opponent_id: "shared-2", team_result: "W", result_type: "played", played_at: "2026-11-29T00:00:00Z" },
+    { opponent_id: "beta-only", team_result: "W", result_type: "played", played_at: "2026-11-29T00:00:00Z" }
+  ] }
+}, asOf, 30);
+assert.equal(shared.commonOpponentCount, 2);
+assert.equal(shared.teams[0].summary.matches, 2);
+assert.equal(shared.teams[1].summary.matches, 2);
+assert.equal(shared.teams[0].summary.wins, 1);
+assert.equal(shared.teams[1].summary.wins, 1);
+assert.ok(Math.abs(shared.weightedWinRateDifference) < 1e-9);
+
+const noShared = compareSharedOpponents({
+  alpha: { matches: [{ opponent_id: "a", team_result: "W", result_type: "played" }] },
+  beta: { matches: [{ opponent_id: "b", team_result: "W", result_type: "played" }] }
+}, asOf, 30);
+assert.equal(noShared.commonOpponentCount, 0);
+assert.equal(noShared.weightedWinRateDifference, null);
+
 console.log("opponent-analysis: all tests passed");
