@@ -294,7 +294,7 @@ def load_existing_matchups(path: Path | None) -> list[dict[str, Any]]:
     raw = path.read_text(encoding="utf-8")
     if path.suffix.lower() == ".js":
         match = re.search(
-            r"window\\.CS2EDGE_MAP_POOL_DATA\\s*=\\s*(\\{.*\\})\\s*;?\\s*$",
+            r"window\.CS2EDGE_MAP_POOL_DATA\s*=\s*(\{.*\})\s*;?\s*$",
             raw,
             re.DOTALL,
         )
