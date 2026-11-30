@@ -49,24 +49,101 @@ def _veto_value(team: dict[str, Any], field: str) -> float | None:
     return _number(veto.get(field)) if isinstance(veto, dict) else None
 
 
+def _wilson_interval(wins: int, played: int, z: float = 1.96) -> tuple[float, float]:
+    """Return a two-sided 95% Wilson interval for a binomial win rate."""
+    if played <= 0:
+        raise ValueError("played must be positive")
+    p = wins / played
+    z2 = z * z
+    denominator = 1.0 + z2 / played
+    center = (p + z2 / (2.0 * played)) / denominator
+    margin = z * ((p * (1.0 - p) / played + z2 / (4.0 * played * played)) ** 0.5) / denominator
+    return max(0.0, center - margin), min(1.0, center + margin)
+
+
 def assess_map_advantage(team: dict[str, Any], opponent: dict[str, Any]) -> dict[str, Any]:
-    """Experimental descriptive index, not a match-win prediction."""
+    """Experimental descriptive index; it is not opponent-adjusted or predictive."""
     def values(side: dict[str, Any]):
-        played = _integer(side.get("played")); wins = _integer(side.get("wins")); avg = _number(side.get("avgRoundDiff"))
-        if played is None or wins is None or avg is None or played <= 0 or wins < 0 or wins > played: return None
-        return played, (wins + 4.0) / (played + 8.0), avg * played / (played + 5.0)
+        played = _integer(side.get("played"))
+        wins = _integer(side.get("wins"))
+        avg_round_diff = _number(side.get("avgRoundDiff"))
+        if played is None or wins is None or played <= 0 or wins < 0 or wins > played:
+            return None
+        low, high = _wilson_interval(wins, played)
+        return {
+            "played": played,
+            "smoothed_win_rate": (wins + 4.0) / (played + 8.0),
+            "avg_round_diff": avg_round_diff,
+            "shrunk_round_diff": (
+                avg_round_diff * played / (played + 5.0)
+                if avg_round_diff is not None else None
+            ),
+            "wilson_95_pct": [round(low * 100.0, 1), round(high * 100.0, 1)],
+        }
+
     a, b = values(team), values(opponent)
     if a is None or b is None:
-        return {"version":"experimental_1","score":None,"edge":None,"confidence":"insufficient","status":"insufficient_data","reason":"Required sample, wins or average round differential is unavailable."}
-    n = min(a[0], b[0])
+        return {
+            "version": "experimental_2", "score": None, "edge": None,
+            "confidence": "insufficient", "status": "insufficient_data",
+            "reason": "Valid played-map and win counts are required for both teams.",
+        }
+    n = min(a["played"], b["played"])
     if n < 5:
-        return {"version":"experimental_1","score":None,"edge":None,"confidence":"insufficient","status":"insufficient_sample","reason":"At least 5 maps per team are required."}
-    win_diff = a[1] - b[1]
-    round_diff = max(-1.0, min(1.0, (a[2] - b[2]) / 8.0))
-    score = round(100.0 * (0.70 * win_diff + 0.30 * round_diff), 1)
-    confidence = "high" if n >= 15 else "medium" if n >= 8 else "low"
+        return {
+            "version": "experimental_2", "score": None, "edge": None,
+            "confidence": "insufficient", "status": "insufficient_sample",
+            "reason": "At least 5 maps per team are required.",
+        }
+
+    win_diff = a["smoothed_win_rate"] - b["smoothed_win_rate"]
+    round_available = a["shrunk_round_diff"] is not None and b["shrunk_round_diff"] is not None
+    if round_available:
+        round_diff = max(-1.0, min(
+            1.0, (a["shrunk_round_diff"] - b["shrunk_round_diff"]) / 8.0
+        ))
+        score = round(100.0 * (0.70 * win_diff + 0.30 * round_diff), 1)
+        basis = "win_rate_and_round_differential"
+    else:
+        round_diff = None
+        score = round(100.0 * win_diff, 1)
+        basis = "win_rate_only"
+    interval_width = (
+        (a["wilson_95_pct"][1] - a["wilson_95_pct"][0]) +
+        (b["wilson_95_pct"][1] - b["wilson_95_pct"][0])
+    ) / 100.0
+    confidence = (
+        "high" if n >= 20 and interval_width <= 0.65
+        else "medium" if n >= 10 and interval_width <= 0.95
+        else "low"
+    )
     edge = "team" if score >= 8 else "opponent" if score <= -8 else "even"
-    return {"version":"experimental_1","score":score,"edge":edge,"confidence":confidence,"status":"calculated","components":{"smoothed_win_rate_diff_pct_points":round(win_diff*100,1),"shrunk_avg_round_diff_diff":round(a[2]-b[2],2)},"reason":"Preliminary descriptive index; not opponent-adjusted and not a match prediction."}
+    reason = (
+        "Experimental descriptive index. Wilson intervals describe uncertainty in observed win rates; "
+        "the score is not opponent-adjusted and is not a match prediction."
+    )
+    if not round_available:
+        reason += " Average round differential was unavailable for at least one team, so the score uses win rates only."
+    return {
+        "version": "experimental_2",
+        "score": score,
+        "edge": edge,
+        "confidence": confidence,
+        "status": "calculated",
+        "basis": basis,
+        "components": {
+            "smoothed_win_rate_diff_pct_points": round(win_diff * 100.0, 1),
+            "shrunk_avg_round_diff_diff": (
+                round(a["shrunk_round_diff"] - b["shrunk_round_diff"], 2)
+                if round_available else None
+            ),
+            "team_win_rate_wilson_95_pct": a["wilson_95_pct"],
+            "opponent_win_rate_wilson_95_pct": b["wilson_95_pct"],
+            "combined_wilson_interval_width": round(interval_width, 3),
+        },
+        "reason": reason,
+    }
+
 def normalize_map_row(row: dict[str, Any]) -> dict[str, Any]:
     """Keep source measurements and sample sizes; never turn missing data into zero."""
     team = row.get("team") if isinstance(row.get("team"), dict) else {}
