@@ -237,7 +237,15 @@
     }
   });
   document.addEventListener("input", event => {
-    if (event.target && event.target.id === "worldRankingSearch") {\n      state.rankQuery = event.target.value;\n      const cursor = event.target.selectionStart;\n      renderRankings();\n      const next = $("#worldRankingSearch");\n      if (next) { next.focus(); next.setSelectionRange(cursor, cursor); }\n      return;\n    }\n    if (event.target && event.target.id === "workspaceTeamSearch") {
+    if (event.target && event.target.id === "worldRankingSearch") {
+      state.rankQuery = event.target.value;
+      const cursor = event.target.selectionStart;
+      renderRankings();
+      const next = $("#worldRankingSearch");
+      if (next) { next.focus(); next.setSelectionRange(cursor, cursor); }
+      return;
+    }
+    if (event.target && event.target.id === "workspaceTeamSearch") {
       state.teamQuery = event.target.value;
       const cursor = event.target.selectionStart;
       renderTeams();
