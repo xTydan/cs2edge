@@ -72,5 +72,38 @@
     };
   }
 
-  return { summarize };
+  function compareSharedOpponents(teamsById, asOfValue, halfLifeDays) {
+    const entries = Object.entries(teamsById && typeof teamsById === "object" ? teamsById : {})
+      .map(([id, team]) => ({
+        id,
+        name: team && team.team_name ? team.team_name : id,
+        matches: team && Array.isArray(team.matches) ? team.matches : []
+      }))
+      .filter(team => team.matches.some(isCompetitive));
+
+    if (entries.length < 2) return { commonOpponentCount: 0, teams: [], weightedWinRateDifference: null };
+
+    const opponentSets = entries.map(team => new Set(
+      team.matches.filter(isCompetitive).map(match => match.opponent_id).filter(Boolean)
+    ));
+    const commonIds = [...opponentSets[0]].filter(id => opponentSets.every(set => set.has(id)));
+    const teams = entries.map(team => {
+      const matches = team.matches.filter(match => isCompetitive(match) && commonIds.includes(match.opponent_id));
+      return {
+        id: team.id,
+        name: team.name,
+        sharedOpponentCount: commonIds.length,
+        summary: summarize(matches, asOfValue, halfLifeDays)
+      };
+    });
+    const first = teams[0] && teams[0].summary.weightedWinRate;
+    const second = teams[1] && teams[1].summary.weightedWinRate;
+    return {
+      commonOpponentCount: commonIds.length,
+      teams,
+      weightedWinRateDifference: Number.isFinite(first) && Number.isFinite(second) ? first - second : null
+    };
+  }
+
+  return { summarize, compareSharedOpponents };
 });
