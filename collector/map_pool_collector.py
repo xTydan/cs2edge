@@ -332,7 +332,7 @@ def collect(matches: list[dict[str, Any]], client: CitoClient, max_matchups: int
         "notes": [
             "Map-pool comparisons are source data, not CS2EDGE predictions.",
             "Provider edge fields remain separate from the experimental CS2EDGE map advantage index.",
-            "Experimental index v1: 70% shrunk map win-rate difference and 30% shrunk average round-differential difference; requires at least 5 maps per team.",
+            "Experimental index v2: 70% shrunk win-rate difference and 30% shrunk average round-differential difference when both are available; otherwise win-rate-only. Requires at least 5 maps per team; Wilson 95% intervals inform confidence.",
             "The experimental index is descriptive, not opponent-adjusted and not a match prediction; veto and H2H are context only.",
             "Missing statistics remain null; unavailable data is never converted to zero.",
             "The comparison window is 90 days and is restricted to the current Active Duty pool.",
