@@ -275,8 +275,8 @@ def main() -> int:
     args = parser.parse_args()
 
     logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
-    if args.max_matchups < 1 or args.max_matchups > 50:
-        LOG.error("--max-matchups must be between 1 and 50.")
+    if args.max_matchups < 1 or args.max_matchups > 2:
+        LOG.error("--max-matchups must be between 1 and 2 (temporary quota-saving cap).")
         return 2
     if args.pause < 0:
         LOG.error("--pause cannot be negative.")
