@@ -108,8 +108,32 @@
       });
     });
 
+    const collectedAtMs = dateValue(payload && payload.collected_at);
+    function sampleQuality(played) {
+      if (!Number.isInteger(played) || played < 5) return "insufficient";
+      if (played < 10) return "limited";
+      if (played < 20) return "developing";
+      return "strong";
+    }
+    function vetoCoverage(sample) {
+      if (!Number.isInteger(sample) || sample <= 0) return "unavailable";
+      if (sample < 5) return "thin";
+      if (sample < 10) return "limited";
+      return "usable";
+    }
+    function mapFreshness(lastPlayedAt) {
+      const last = dateValue(lastPlayedAt);
+      if (!last || !collectedAtMs || last > collectedAtMs) return { days: null, status: "unknown" };
+      const days = Math.floor((collectedAtMs - last) / 86400000);
+      return { days, status: days <= 14 ? "recent" : days <= 30 ? "aging" : "stale" };
+    }
+
     const teams = Array.from(teamsById.values()).map(team => {
-      const maps = Array.from(team.mapsByName.values()).sort((a,b) => a.map.localeCompare(b.map));
+      const maps = Array.from(team.mapsByName.values()).map(row => {
+        const freshness = mapFreshness(row.last_played_at);
+        return { ...row, sample_quality: sampleQuality(row.played), veto_coverage: vetoCoverage(row.veto_sample_matches),
+          freshness_days: freshness.days, freshness_status: freshness.status };
+      }).sort((a,b) => a.map.localeCompare(b.map));
       const played = maps.reduce((sum,row) => sum + row.played, 0);
       const wins = maps.reduce((sum,row) => sum + row.wins, 0);
       const losses = maps.reduce((sum,row) => sum + row.losses, 0);
@@ -138,7 +162,11 @@
         name: bucket.name, teams_with_data: usable.length,
         map_records: records.length, maps_played: played, wins, losses,
         win_rate_pct: played > 0 ? wins / played * 100 : null,
-        records: records.sort((a,b) => (b.win_rate_pct ?? -1) - (a.win_rate_pct ?? -1))
+        records: records.map(row => {
+          const freshness = mapFreshness(row.last_played_at);
+          return { ...row, sample_quality: sampleQuality(row.played), veto_coverage: vetoCoverage(row.veto_sample_matches),
+            freshness_days: freshness.days, freshness_status: freshness.status };
+        }).sort((a,b) => (b.win_rate_pct ?? -1) - (a.win_rate_pct ?? -1))
       };
     }).sort((a,b) => a.name.localeCompare(b.name));
 
