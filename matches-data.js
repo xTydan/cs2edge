@@ -3,7 +3,7 @@ window.CS2EDGE_DATA = {
   "project": "CS2EDGE",
   "source": "Cito API",
   "source_endpoint": "/api/v1/cs2/matches/upcoming",
-  "collected_at": "2026-11-30T20:14:59+00:00",
+  "collected_at": "2026-11-30T20:17:51+00:00",
   "match_count": 20,
   "data_status": "fixture_discovery_only",
   "source_meta": {
@@ -35,8 +35,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9485",
       "event_tier": "A",
       "stage": "Lower bracket round 4",
-      "last_synced_at": "2026-11-30T20:10:17.897Z",
-      "last_verified_at": "2026-11-30T20:10:17.897Z"
+      "last_synced_at": "2026-11-30T20:14:20.469Z",
+      "last_verified_at": "2026-11-30T20:14:20.469Z"
     },
     {
       "match_id": "cs2-match-2400912",
@@ -55,8 +55,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9513",
       "event_tier": null,
       "stage": "Upper bracket quarter-final",
-      "last_synced_at": "2026-11-30T20:10:16.446Z",
-      "last_verified_at": "2026-11-30T20:10:16.446Z"
+      "last_synced_at": "2026-11-30T20:14:19.472Z",
+      "last_verified_at": "2026-11-30T20:14:19.472Z"
     },
     {
       "match_id": "cs2-match-2400913",
@@ -75,8 +75,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9513",
       "event_tier": null,
       "stage": "Upper bracket quarter-final",
-      "last_synced_at": "2026-11-30T20:10:16.678Z",
-      "last_verified_at": "2026-11-30T20:10:16.678Z"
+      "last_synced_at": "2026-11-30T20:14:19.705Z",
+      "last_verified_at": "2026-11-30T20:14:19.705Z"
     },
     {
       "match_id": "cs2-match-2400914",
@@ -95,8 +95,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9513",
       "event_tier": null,
       "stage": "Upper bracket quarter-final",
-      "last_synced_at": "2026-11-30T20:10:17.371Z",
-      "last_verified_at": "2026-11-30T20:10:17.371Z"
+      "last_synced_at": "2026-11-30T20:14:19.934Z",
+      "last_verified_at": "2026-11-30T20:14:19.934Z"
     },
     {
       "match_id": "cs2-match-2400915",
@@ -115,8 +115,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9513",
       "event_tier": null,
       "stage": "Upper bracket quarter-final",
-      "last_synced_at": "2026-11-30T20:10:17.604Z",
-      "last_verified_at": "2026-11-30T20:10:17.604Z"
+      "last_synced_at": "2026-11-30T20:14:20.166Z",
+      "last_verified_at": "2026-11-30T20:14:20.166Z"
     },
     {
       "match_id": "cs2-match-2400612",
@@ -135,8 +135,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9304",
       "event_tier": "S",
       "stage": "Swiss round 5",
-      "last_synced_at": "2026-11-30T20:10:18.205Z",
-      "last_verified_at": "2026-11-30T20:10:18.205Z"
+      "last_synced_at": "2026-11-30T20:14:20.740Z",
+      "last_verified_at": "2026-11-30T20:14:20.740Z"
     },
     {
       "match_id": "cs2-match-2400613",
@@ -155,8 +155,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9304",
       "event_tier": "S",
       "stage": "Swiss round 5",
-      "last_synced_at": "2026-11-30T20:10:18.496Z",
-      "last_verified_at": "2026-11-30T20:10:18.496Z"
+      "last_synced_at": "2026-11-30T20:14:21.027Z",
+      "last_verified_at": "2026-11-30T20:14:21.027Z"
     },
     {
       "match_id": "cs2-match-2400614",
@@ -175,8 +175,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9304",
       "event_tier": "S",
       "stage": "Swiss round 5",
-      "last_synced_at": "2026-11-30T20:10:18.891Z",
-      "last_verified_at": "2026-11-30T20:10:18.891Z"
+      "last_synced_at": "2026-11-30T20:14:21.328Z",
+      "last_verified_at": "2026-11-30T20:14:21.328Z"
     },
     {
       "match_id": "cs2-match-2400706",
@@ -195,8 +195,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9436",
       "event_tier": "B",
       "stage": "Group B opening match",
-      "last_synced_at": "2026-11-30T20:10:19.168Z",
-      "last_verified_at": "2026-11-30T20:10:19.168Z"
+      "last_synced_at": "2026-11-30T20:14:21.878Z",
+      "last_verified_at": "2026-11-30T20:14:21.878Z"
     },
     {
       "match_id": "cs2-match-2400707",
@@ -215,8 +215,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9436",
       "event_tier": "B",
       "stage": "Group B opening match",
-      "last_synced_at": "2026-11-30T20:10:19.496Z",
-      "last_verified_at": "2026-11-30T20:10:19.496Z"
+      "last_synced_at": "2026-11-30T20:14:22.165Z",
+      "last_verified_at": "2026-11-30T20:14:22.165Z"
     },
     {
       "match_id": "cs2-match-2400908",
@@ -235,8 +235,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9485",
       "event_tier": "A",
       "stage": "Upper bracket semi-final",
-      "last_synced_at": "2026-11-30T20:10:19.753Z",
-      "last_verified_at": "2026-11-30T20:10:19.753Z"
+      "last_synced_at": "2026-11-30T20:14:22.432Z",
+      "last_verified_at": "2026-11-30T20:14:22.432Z"
     },
     {
       "match_id": "cs2-match-2400910",
@@ -255,8 +255,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9485",
       "event_tier": "A",
       "stage": "Lower bracket round 4",
-      "last_synced_at": "2026-11-30T20:10:20.023Z",
-      "last_verified_at": "2026-11-30T20:10:20.023Z"
+      "last_synced_at": "2026-11-30T20:14:22.710Z",
+      "last_verified_at": "2026-11-30T20:14:22.710Z"
     },
     {
       "match_id": "cs2-match-2400909",
@@ -275,8 +275,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9485",
       "event_tier": "A",
       "stage": "Upper bracket semi-final",
-      "last_synced_at": "2026-11-30T20:10:20.287Z",
-      "last_verified_at": "2026-11-30T20:10:20.287Z"
+      "last_synced_at": "2026-11-30T20:14:22.971Z",
+      "last_verified_at": "2026-11-30T20:14:22.971Z"
     },
     {
       "match_id": "cs2-match-2400911",
@@ -295,8 +295,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9485",
       "event_tier": "A",
       "stage": "Lower bracket round 4",
-      "last_synced_at": "2026-11-30T20:10:20.649Z",
-      "last_verified_at": "2026-11-30T20:10:20.649Z"
+      "last_synced_at": "2026-11-30T20:14:23.290Z",
+      "last_verified_at": "2026-11-30T20:14:23.290Z"
     },
     {
       "match_id": "cs2-match-2400916",
@@ -315,8 +315,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9485",
       "event_tier": "A",
       "stage": "Lower bracket round 4",
-      "last_synced_at": "2026-11-30T20:10:20.900Z",
-      "last_verified_at": "2026-11-30T20:10:20.900Z"
+      "last_synced_at": "2026-11-30T20:14:23.545Z",
+      "last_verified_at": "2026-11-30T20:14:23.545Z"
     },
     {
       "match_id": "cs2-match-2400711",
@@ -335,8 +335,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9436",
       "event_tier": "B",
       "stage": "Group C opening match",
-      "last_synced_at": "2026-11-30T20:10:21.247Z",
-      "last_verified_at": "2026-11-30T20:10:21.247Z"
+      "last_synced_at": "2026-11-30T20:14:23.826Z",
+      "last_verified_at": "2026-11-30T20:14:23.826Z"
     },
     {
       "match_id": "cs2-match-2400712",
@@ -355,8 +355,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9436",
       "event_tier": "B",
       "stage": "Group C opening match",
-      "last_synced_at": "2026-11-30T20:10:21.537Z",
-      "last_verified_at": "2026-11-30T20:10:21.537Z"
+      "last_synced_at": "2026-11-30T20:14:24.124Z",
+      "last_verified_at": "2026-11-30T20:14:24.124Z"
     },
     {
       "match_id": "cs2-match-2400716",
@@ -375,8 +375,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9436",
       "event_tier": "B",
       "stage": "Group D opening match",
-      "last_synced_at": "2026-11-30T20:10:21.847Z",
-      "last_verified_at": "2026-11-30T20:10:21.847Z"
+      "last_synced_at": "2026-11-30T20:14:24.448Z",
+      "last_verified_at": "2026-11-30T20:14:24.448Z"
     },
     {
       "match_id": "cs2-match-2400717",
@@ -395,8 +395,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9436",
       "event_tier": "B",
       "stage": "Group D opening match",
-      "last_synced_at": "2026-11-30T20:10:22.368Z",
-      "last_verified_at": "2026-11-30T20:10:22.368Z"
+      "last_synced_at": "2026-11-30T20:14:24.836Z",
+      "last_verified_at": "2026-11-30T20:14:24.836Z"
     },
     {
       "match_id": "cs2-match-2400728",
@@ -415,8 +415,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9486",
       "event_tier": "A",
       "stage": "Grand final",
-      "last_synced_at": "2026-11-30T20:10:22.662Z",
-      "last_verified_at": "2026-11-30T20:10:22.662Z"
+      "last_synced_at": "2026-11-30T20:14:25.104Z",
+      "last_verified_at": "2026-11-30T20:14:25.104Z"
     }
   ]
 };
