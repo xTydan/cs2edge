@@ -268,7 +268,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Collect Cito map-pool comparisons for upcoming CS2 matches.")
     parser.add_argument("--input", default="matches-data.js", help="Upcoming matches JSON or matches-data.js")
     parser.add_argument("--output", default="data/map-pool-comparisons.json")
-    parser.add_argument("--max-matchups", type=int, default=5, help="Hard cap on API calls; default 5.")
+    parser.add_argument("--max-matchups", type=int, default=2, help="Hard cap on API calls; default 2.")
     parser.add_argument("--pause", type=float, default=1.0, help="Seconds between API calls.")
     parser.add_argument("--timeout", type=int, default=25)
     parser.add_argument("--pretty", action="store_true")
