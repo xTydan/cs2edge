@@ -301,14 +301,18 @@
       (visual ? '<section class="panel workspace-panel">' + visual + '</section>' : '') +
       '<section class="panel workspace-panel">' +
       sectionHeader(selected ? selected.name + " · team samples" : "Map detail", "Unique team records from the current provider lookback window. Sample size is shown beside every rate.") +
-      (records.length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>TEAM</th><th>MAPS</th><th>RECORD</th><th>WIN RATE</th><th>AVG ROUND DIFF</th><th>CT WIN RATE</th><th>T WIN RATE</th><th>PISTOL WIN RATE</th><th>PICK RATE</th><th>BAN RATE</th><th></th></tr></thead><tbody>' +
+      (records.length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>TEAM</th><th>MAPS</th><th>SAMPLE QUALITY</th><th>RECORD</th><th>WIN RATE</th><th>AVG ROUND DIFF</th><th>CT WIN RATE</th><th>T WIN RATE</th><th>PISTOL WIN RATE</th><th>PICK RATE</th><th>BAN RATE</th><th>LAST PLAYED</th><th></th></tr></thead><tbody>' +
       records.map(row => {
         const teamMap = (teamStatsById[row.team_id]?.maps || []).find(item => String(item.map || "").toLowerCase() === String(row.map || "").toLowerCase()) || {};
-        return '<tr><td><strong>' + esc(row.team_name) + '</strong><small>vs ' + esc(row.opponent_name || "multiple teams") + '</small></td><td>' + row.played + '</td><td>' + row.wins + '-' + row.losses + '</td><td><strong>' + fmtPct(row.win_rate_pct) + '</strong></td><td>' + signed(row.avg_round_diff) + '</td><td>' + fmtPct(teamMap.ct_win_percent) + '</td><td>' + fmtPct(teamMap.t_win_percent) + '</td><td>' + fmtPct(teamMap.pistol_win_percent) + '</td><td>' + fmtPct(row.pick_rate_pct) + '<small>n=' + row.veto_sample_matches + '</small></td><td>' + fmtPct(row.ban_rate_pct) + '<small>n=' + row.veto_sample_matches + '</small></td><td>' + matchupButton(row.match_id, "View") + '</td></tr>';
+        const vetoAvailable = Number.isInteger(row.veto_sample_matches) && row.veto_sample_matches > 0;
+        const pickRate = vetoAvailable && Number.isFinite(row.pick_rate_pct) ? fmtPct(row.pick_rate_pct) : "—";
+        const banRate = vetoAvailable && Number.isFinite(row.ban_rate_pct) ? fmtPct(row.ban_rate_pct) : "—";
+        const lastPlayed = row.freshness_days === null ? "Date unavailable" : row.freshness_days + "d ago";
+        return '<tr><td><strong>' + esc(row.team_name) + '</strong><small>vs ' + esc(row.opponent_name || "multiple teams") + '</small></td><td>' + row.played + '</td><td>' + esc(row.sample_quality) + '</td><td>' + row.wins + '-' + row.losses + '</td><td><strong>' + fmtPct(row.win_rate_pct) + '</strong></td><td>' + signed(row.avg_round_diff) + '</td><td>' + fmtPct(teamMap.ct_win_percent) + '</td><td>' + fmtPct(teamMap.t_win_percent) + '</td><td>' + fmtPct(teamMap.pistol_win_percent) + '</td><td>' + pickRate + '<small>' + (vetoAvailable ? 'n=' + row.veto_sample_matches : 'no sample') + '</small></td><td>' + banRate + '<small>' + (vetoAvailable ? 'n=' + row.veto_sample_matches : 'no sample') + '</small></td><td>' + esc(lastPlayed) + '<small>' + esc(row.freshness_status) + '</small></td><td>' + matchupButton(row.match_id, "View") + '</td></tr>';
       }).join("") +
       '</tbody></table></div>' : noData("No played-map samples", "The selected map has no recorded map results in the collected comparison set.")) +
       '</section>' +
-      '<div class="workspace-note">Map-level win rates are weighted by recorded maps played. Teams are deduplicated across matchup comparisons. This is a partial collected sample, not the complete global map pool. Map icons are Valve game assets served via the CS2 Map Icons repository; rights remain with Valve.</div>' +
+      '<div class="workspace-note">Sample quality is a volume label only: insufficient (&lt;5), limited (5–9), developing (10–19), strong (20+). It does not measure opponent quality or statistical certainty. Veto rates are hidden when the provider supplies no veto sample. Last-played freshness is measured against the dataset collection timestamp; unknown dates are never treated as recent. This remains a partial collected sample, not the complete global map pool. Map icons are Valve game assets served via the CS2 Map Icons repository; rights remain with Valve.</div>' +
       sourceLine();
   }
 
