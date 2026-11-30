@@ -24,7 +24,7 @@ jobs:
       - name: Run map-pool collector unit tests
         run: |
           python -m pip install requests
-          python -m unittest collector.tests.test_map_pool_collector
+          python -m unittest collector.tests.test_map_pool_collector collector.tests.test_opponent_history_collector
 
       - name: Validate static site files
         run: |
@@ -37,17 +37,20 @@ jobs:
           test -f workspace-ui.js
           test -f workspace.css
           test -f data/map-pool-comparisons.js
+          test -f data/opponent-history.js
           test -f data/rankings-world.js
           test -f data/rankings-world-history.js
           test -f detail-consistency.css
           grep -q 'detail-consistency.css' index.html
           grep -q 'data/team-stats.js' index.html
+          grep -q 'data/opponent-history.js' index.html
           grep -q 'workspace-data.js' index.html
           grep -q 'workspace-ui.js' index.html
           grep -q 'workspace.css' index.html
           grep -q 'rankings-world.js' index.html
           grep -q 'rankings-world-history.js' index.html
           if [ -f data/team-stats.js ]; then node --check data/team-stats.js; fi
+          node --check data/opponent-history.js
           node --check data/rankings-world.js
           node --check data/rankings-world-history.js
           node --check app.js
