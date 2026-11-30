@@ -141,21 +141,28 @@
     return slug ? MAP_ASSET_BASE + slug + ".png" : "";
   }
 
+  function mapScreenshotUrl(mapName) {
+    const slug = MAP_ASSET_SLUGS[mapName];
+    return slug ? MAP_ASSET_BASE + "thumbs/" + slug + "_1_png.png" : "";
+  }
+
   function renderMaps() {
     const host = $("#mapsWorkspace");
     if (!host) return;
     const selected = data.maps.find(map => map.name === state.selectedMap) || data.maps[0] || null;
     if (selected) state.selectedMap = selected.name;
     const cards = data.maps.map(map => {
+      const screenshotUrl = mapScreenshotUrl(map.name);
       const iconUrl = mapIconUrl(map.name);
+      const artUrl = screenshotUrl || iconUrl;
       return '<button class="workspace-map-card ' + (selected && selected.name === map.name ? "selected" : "") + '" data-map-select="' + esc(map.name) + '">' +
-        (iconUrl ? '<span class="workspace-map-art"><img src="' + iconUrl + '" alt="" loading="lazy"></span>' : '<span class="workspace-map-art workspace-map-art-fallback" aria-hidden="true">CS2</span>') +
+        (artUrl ? '<span class="workspace-map-art"><img src="' + artUrl + '" alt="' + esc(map.name) + ' in-game map view" loading="lazy"></span>' : '<span class="workspace-map-art workspace-map-art-fallback" aria-hidden="true">CS2</span>') +
         '<span class="workspace-map-card-name">' + esc(map.name) + '</span><strong>' + fmtPct(map.win_rate_pct) + '</strong><small>' + map.maps_played + ' maps · ' + map.teams_with_data + ' teams</small></button>';
     }).join("");
     const records = selected ? selected.records.filter(row => row.played > 0) : [];
-    const selectedIcon = selected ? mapIconUrl(selected.name) : "";
+    const selectedArt = selected ? (mapScreenshotUrl(selected.name) || mapIconUrl(selected.name)) : "";
     const visual = selected ? '<div class="workspace-map-feature">' +
-      (selectedIcon ? '<div class="workspace-map-feature-art"><img src="' + selectedIcon + '" alt="' + esc(selected.name) + ' Counter-Strike 2 map icon"></div>' : '') +
+      (selectedArt ? '<div class="workspace-map-feature-art"><img src="' + selectedArt + '" alt="' + esc(selected.name) + ' Counter-Strike 2 in-game map view"></div>' : '') +
       '<div class="workspace-map-feature-copy"><span class="workspace-tag">MAP REFERENCE</span><h3>' + esc(selected.name) + '</h3>' +
       '<p>Provider sample coverage: ' + selected.maps_played + ' maps across ' + selected.teams_with_data + ' teams. This is a partial sample, not a global map ranking.</p>' +
       '<a href="https://github.com/MurkyYT/cs2-map-icons" target="_blank" rel="noopener noreferrer">Map asset source and attribution ↗</a></div></div>' : "";
