@@ -44,9 +44,12 @@
     const maps = matches.flatMap(row => Array.isArray(row.maps) ? row.maps : []);
     const mapWins = maps.filter(row => row.result === "W").length;
     const mapLosses = maps.filter(row => row.result === "L").length;
+    const datedMatches = competitiveMatches.filter(row => row.played_at && !Number.isNaN(Date.parse(row.played_at))).length;
+    const uniqueOpponents = new Set(competitiveMatches.map(row => row.opponent_id).filter(Boolean)).size;
+    const rankedOpponents = competitiveMatches.filter(row => Number.isFinite(Number(row.opponent_world_ranking)) && Number(row.opponent_world_ranking) > 0).length;
     return {
       matches, matchCount: matches.length, competitiveCount: competitiveMatches.length, forfeits, wins, losses, maps: maps.length,
-      mapWins, mapLosses,
+      mapWins, mapLosses, datedMatches, uniqueOpponents, rankedOpponents,
       form: competitiveMatches.slice(0, 5).map(row => row.team_result)
     };
   }
@@ -154,14 +157,14 @@
       '<section class="panel workspace-panel">' +
       sectionHeader("Opponent history & common opposition", "Completed match records from the separate 90-day Cito history collector. Form is ordered newest first; no opponent-strength adjustment is applied.") +
       (opponentHistoryCoverage().length ? '<div class="workspace-coverage-list">' +
-        opponentHistoryCoverage().map(team => '<div><span><strong>' + esc(team.name) + '</strong> · ' + team.stats.matchCount + ' records · ' + team.stats.competitiveCount + ' played · ' + team.stats.forfeits + ' forfeits excluded · last five ' + (team.stats.form.join(" ") || "—") + '</span><b>' + team.stats.wins + '–' + team.stats.losses + ' · maps ' + team.stats.mapWins + '–' + team.stats.mapLosses + '</b></div>').join("") +
+        opponentHistoryCoverage().map(team => '<div><span><strong>' + esc(team.name) + '</strong> · ' + team.stats.matchCount + ' records · ' + team.stats.competitiveCount + ' played · ' + team.stats.uniqueOpponents + ' unique opponents · dates ' + team.stats.datedMatches + '/' + team.stats.competitiveCount + ' · rank fields ' + team.stats.rankedOpponents + '/' + team.stats.competitiveCount + ' · ' + team.stats.forfeits + ' forfeits excluded · last five ' + (team.stats.form.join(" ") || "—") + '</span><b>' + team.stats.wins + '–' + team.stats.losses + ' · maps ' + team.stats.mapWins + '–' + team.stats.mapLosses + '</b></div>').join("") +
         '<div><span>Shared opponents across collected teams</span><b>' + sharedOpponentRows().length + '</b></div>' +
         '</div>' +
         (sharedOpponentRows().length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>COMMON OPPONENT</th>' + opponentHistoryCoverage().map(team => '<th>' + esc(team.name.toUpperCase()) + '</th>').join("") + '</tr></thead><tbody>' +
           sharedOpponentRows().map(row => '<tr><td><strong>' + esc(row.opponent) + '</strong></td>' + row.appearances.map(item => '<td>' + esc(opponentRecordText(opponentRecord(item.matches))) + '</td>').join("") + '</tr>').join("") +
           '</tbody></table></div>' : '') :
         noData("Opponent history not collected", "Run the manual, quota-capped opponent-history workflow when API quota is available.")) +
-      '<div class="workspace-note">Coverage is partial and limited to teams selected by the collector. Match counts, map counts and recent form are source records, not a strength rating. Ranking fields in historical records are not treated as time-correct historical rankings.</div>' +
+      '<div class="workspace-note">Coverage is partial and limited to teams selected by the collector. Unique-opponent counts show breadth, date coverage flags missing timestamps, and ranking-field coverage shows how often the provider supplied a ranking value; none proves opponent quality. Match counts, map counts and recent form are source records, not a strength rating. Ranking fields in historical records are not treated as time-correct historical rankings.</div>' +
       '</section>' + sourceLine();
   }
 
