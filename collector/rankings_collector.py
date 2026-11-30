@@ -196,8 +196,8 @@ def main() -> int:
     output_path.parent.mkdir(parents=True, exist_ok=True)
     history_path.parent.mkdir(parents=True, exist_ok=True)
     pretty = 2 if args.pretty else None
-    output_path.write_text(json.dumps(snapshot, ensure_ascii=False, indent=pretty) + "\\n", encoding="utf-8")
-    history_path.write_text(json.dumps(history, ensure_ascii=False, indent=pretty) + "\\n", encoding="utf-8")
+    output_path.write_text(json.dumps(snapshot, ensure_ascii=False, indent=pretty) + "\n", encoding="utf-8")
+    history_path.write_text(json.dumps(history, ensure_ascii=False, indent=pretty) + "\n", encoding="utf-8")
     LOG.info(
         "Saved %s of %s world-ranked teams (ranking date %s); history has %s snapshots.",
         snapshot["returned_teams"], snapshot["total_teams"], snapshot["ranking_date"], history["snapshot_count"]
