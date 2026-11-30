@@ -1,6 +1,10 @@
 name: Collect CS2 opponent match history
 
 on:
+  push:
+    paths:
+      - "matches-data.js"
+      - ".github/workflows/opponent-history-collection.yml"
   schedule:
     - cron: "45 3 * * *"
     - cron: "45 15 * * *"
