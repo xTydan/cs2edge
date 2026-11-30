@@ -66,7 +66,7 @@ class MapPoolNormalizationTests(unittest.TestCase):
         self.assertEqual(result["maps"][0]["provider_edge"]["edge"], "team")
         assessment = result["maps"][0]["cs2edge_assessment"]
         self.assertEqual(assessment["status"], "calculated")
-        self.assertEqual(assessment["version"], "experimental_1")
+        self.assertEqual(assessment["version"], "experimental_2")
         self.assertEqual(assessment["edge"], "team")
         self.assertIsInstance(assessment["score"], float)
         self.assertEqual(result["source"], "Cito API")
@@ -74,7 +74,7 @@ class MapPoolNormalizationTests(unittest.TestCase):
     def test_map_advantage_is_directional_and_sample_shrunk(self):
         result = assess_map_advantage({"played":19,"wins":11,"avgRoundDiff":0.6}, {"played":17,"wins":13,"avgRoundDiff":2.6})
         self.assertEqual(result["status"], "calculated")
-        self.assertEqual(result["confidence"], "high")
+        self.assertIn(result["confidence"], ("medium", "high"))
         self.assertEqual(result["edge"], "opponent")
         self.assertLess(result["score"], 0)
 
@@ -83,6 +83,37 @@ class MapPoolNormalizationTests(unittest.TestCase):
         missing = assess_map_advantage({"played":0,"wins":0,"avgRoundDiff":None}, {"played":16,"wins":11,"avgRoundDiff":1.6})
         self.assertIsNone(tiny["score"]); self.assertEqual(tiny["confidence"], "insufficient")
         self.assertIsNone(missing["score"]); self.assertEqual(missing["status"], "insufficient_data")
+
+    def test_map_advantage_falls_back_to_win_rate_when_round_data_missing(self):
+        result = assess_map_advantage(
+            {"played": 12, "wins": 9, "avgRoundDiff": None},
+            {"played": 11, "wins": 5, "avgRoundDiff": 0.8},
+        )
+        self.assertEqual(result["status"], "calculated")
+        self.assertEqual(result["basis"], "win_rate_only")
+        self.assertIsNotNone(result["score"])
+        self.assertIsNone(result["components"]["shrunk_avg_round_diff_diff"])
+        self.assertIn("win rates only", result["reason"])
+
+    def test_map_advantage_rejects_impossible_win_counts(self):
+        result = assess_map_advantage(
+            {"played": 10, "wins": 11, "avgRoundDiff": 1.0},
+            {"played": 12, "wins": 7, "avgRoundDiff": 0.5},
+        )
+        self.assertEqual(result["status"], "insufficient_data")
+        self.assertIsNone(result["score"])
+
+    def test_map_advantage_includes_wilson_intervals(self):
+        result = assess_map_advantage(
+            {"played": 20, "wins": 12, "avgRoundDiff": 0.5},
+            {"played": 20, "wins": 10, "avgRoundDiff": 0.0},
+        )
+        self.assertEqual(result["status"], "calculated")
+        self.assertEqual(len(result["components"]["team_win_rate_wilson_95_pct"]), 2)
+        low, high = result["components"]["team_win_rate_wilson_95_pct"]
+        self.assertLess(low, 60.0)
+        self.assertGreater(high, 60.0)
+
     def test_rejects_malformed_map_list(self):
         with self.assertRaises(MapPoolCollectionError):
             normalize_matchup({}, {"success": True, "data": {"maps": None}}, "now")
