@@ -19,6 +19,7 @@ assert.equal(result.dateCoveragePct, 50);
 assert.ok(Math.abs(result.weightedWinRate - (2 / 3 * 100)) < 1e-9);
 assert.ok(Math.abs(result.effectiveSample - 1.8) < 1e-9);
 assert.equal(result.freshness, "fresh");
+assert.deepEqual(result.recentForm, ["W", "L"]);
 assert.equal(result.mapWins, 1);
 assert.equal(result.mapLosses, 1);
 assert.equal(result.scoredMaps, 2);
