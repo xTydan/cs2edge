@@ -129,18 +129,42 @@
       sourceLine();
   }
 
+  const MAP_ASSET_SLUGS = {
+    Ancient:"de_ancient", Anubis:"de_anubis", Cache:"de_cache",
+    Dust2:"de_dust2", Inferno:"de_inferno", Mirage:"de_mirage",
+    Nuke:"de_nuke", Overpass:"de_overpass", Train:"de_train", Vertigo:"de_vertigo"
+  };
+  const MAP_ASSET_BASE = "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/main/images/";
+
+  function mapIconUrl(mapName) {
+    const slug = MAP_ASSET_SLUGS[mapName];
+    return slug ? MAP_ASSET_BASE + slug + ".png" : "";
+  }
+
   function renderMaps() {
     const host = $("#mapsWorkspace");
     if (!host) return;
     const selected = data.maps.find(map => map.name === state.selectedMap) || data.maps[0] || null;
     if (selected) state.selectedMap = selected.name;
-    const cards = data.maps.map(map =>
-      '<button class="workspace-map-card ' + (selected && selected.name === map.name ? "selected" : "") + '" data-map-select="' + esc(map.name) + '">' +
-      '<span>' + esc(map.name) + '</span><strong>' + fmtPct(map.win_rate_pct) + '</strong><small>' + map.maps_played + ' maps · ' + map.teams_with_data + ' teams</small></button>'
-    ).join("");
+    const cards = data.maps.map(map => {
+      const iconUrl = mapIconUrl(map.name);
+      return '<button class="workspace-map-card ' + (selected && selected.name === map.name ? "selected" : "") + '" data-map-select="' + esc(map.name) + '">' +
+        (iconUrl ? '<span class="workspace-map-art"><img src="' + iconUrl + '" alt="" loading="lazy"></span>' : '<span class="workspace-map-art workspace-map-art-fallback" aria-hidden="true">CS2</span>') +
+        '<span class="workspace-map-card-name">' + esc(map.name) + '</span><strong>' + fmtPct(map.win_rate_pct) + '</strong><small>' + map.maps_played + ' maps · ' + map.teams_with_data + ' teams</small></button>';
+    }).join("");
     const records = selected ? selected.records.filter(row => row.played > 0) : [];
+    const selectedIcon = selected ? mapIconUrl(selected.name) : "";
+    const visual = selected ? '<div class="workspace-map-feature">' +
+      (selectedIcon ? '<div class="workspace-map-feature-art"><img src="' + selectedIcon + '" alt="' + esc(selected.name) + ' Counter-Strike 2 map icon"></div>' : '') +
+      '<div class="workspace-map-feature-copy"><span class="workspace-tag">MAP REFERENCE</span><h3>' + esc(selected.name) + '</h3>' +
+      '<p>Provider sample coverage: ' + selected.maps_played + ' maps across ' + selected.teams_with_data + ' teams. This is a partial sample, not a global map ranking.</p>' +
+      '<a href="https://github.com/MurkyYT/cs2-map-icons" target="_blank" rel="noopener noreferrer">Map asset source and attribution ↗</a></div></div>' : "";
     host.innerHTML =
+      '<section class="panel workspace-panel workspace-map-library">' +
+      sectionHeader("Map reference library", "Select a map to inspect its collected team records. Map artwork is sourced from CS2 game assets; statistics remain from the connected provider.") +
       '<div class="workspace-map-grid">' + (cards || noData("No map samples", "No map-pool comparisons have been collected.")) + '</div>' +
+      '</section>' +
+      (visual ? '<section class="panel workspace-panel">' + visual + '</section>' : '') +
       '<section class="panel workspace-panel">' +
       sectionHeader(selected ? selected.name + " · team samples" : "Map detail", "Unique team records from the current provider lookback window. Sample size is shown beside every rate.") +
       (records.length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>TEAM</th><th>MAPS</th><th>RECORD</th><th>WIN RATE</th><th>AVG ROUND DIFF</th><th>CT WIN RATE</th><th>T WIN RATE</th><th>PISTOL WIN RATE</th><th>PICK RATE</th><th>BAN RATE</th><th></th></tr></thead><tbody>' +
@@ -150,7 +174,7 @@
       }).join("") +
       '</tbody></table></div>' : noData("No played-map samples", "The selected map has no recorded map results in the collected comparison set.")) +
       '</section>' +
-      '<div class="workspace-note">Map-level win rates are weighted by recorded maps played. Teams are deduplicated across matchup comparisons. This is a partial collected sample, not the complete global map pool.</div>' +
+      '<div class="workspace-note">Map-level win rates are weighted by recorded maps played. Teams are deduplicated across matchup comparisons. This is a partial collected sample, not the complete global map pool. Map icons are Valve game assets served via the CS2 Map Icons repository; rights remain with Valve.</div>' +
       sourceLine();
   }
 
