@@ -78,7 +78,10 @@
   function opponentRecord(matches) {
     const competitive = matches.filter(isCompetitiveHistoryMatch);
     const maps = competitive.flatMap(row => Array.isArray(row.maps) ? row.maps : []);
-    const scoredMaps = maps.filter(row => Number.isFinite(Number(row.rounds_for)) && Number.isFinite(Number(row.rounds_against)));
+    const scoredMaps = maps.filter(row =>
+      row.rounds_for !== null && row.rounds_for !== undefined && row.rounds_for !== "" &&
+      row.rounds_against !== null && row.rounds_against !== undefined && row.rounds_against !== "" &&
+      Number.isFinite(Number(row.rounds_for)) && Number.isFinite(Number(row.rounds_against)));
     const dates = competitive.map(row => Date.parse(row.played_at)).filter(Number.isFinite);
     const mapWins = maps.filter(row => row.result === "W").length;
     const mapLosses = maps.filter(row => row.result === "L").length;
