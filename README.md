@@ -73,3 +73,27 @@ Set `CITO_API_KEY` in the environment before running. The default cap is five ma
 The collector preserves nulls for missing fields, records retrieval time and the 90-day comparison window, rejects malformed responses, and stops on rate-limit/quota errors. It does not create an advantage score or prediction. Five offline regression tests cover missing values, source-field normalization, malformed responses, JS fixture parsing and API-call caps.
 
 Cito's endpoint reference: `GET /api/v1/cs2/teams/{teamId}/map-pool/vs/{opponentId}`. Availability, sample sizes and pool status are supplied by the provider and can vary by team and match coverage.
+
+
+## Team profiles and world rankings
+
+Two additional quota-capped Cito collectors now enrich the main workspace.
+
+### Team map, side and economy statistics
+
+- Endpoint: `GET /api/v1/cs2/teams/{teamIdOrSlug}/map-stats`.
+- Collects the current Active Duty map rows plus aggregate CT/T, pistol, eco, force-buy and full-buy statistics.
+- The collector runs once per day and requests one team per scheduled run. It fills teams with no saved record first, then refreshes the oldest saved record.
+- Existing team records are preserved between runs in `data/team-stats.json`; the browser payload is `data/team-stats.js`.
+- Manual workflow runs support a larger batch (1–50 teams), so check the remaining Cito quota before increasing the batch.
+
+### Cito world ranking snapshots
+
+- Endpoint: `GET /api/v1/cs2/rankings/world?limit=100`.
+- Collects the top 100 rows from the latest Cito world ranking and records the provider's ranking date, points, movement and region.
+- Runs once per day (one API request) and retains dated snapshots in `data/rankings-world-history.json`.
+- The UI labels this as a Cito world ranking, not Valve VRS. The first 100 rows are shown; the API currently reports the full ranking size separately.
+
+The scheduled fixture feed uses approximately 12 requests per day (every two hours). The two new daily collectors add approximately 2 requests per day, or about 420 requests in a 30-day month before manual runs. Map-pool comparisons remain manual-only. This leaves headroom under the documented 500-request monthly Free allowance, but manual runs also consume quota and the actual account balance should be checked before running large batches.
+
+All these datasets are source measurements. They are kept separate from the experimental CS2EDGE map advantage index and are not match win probabilities.
