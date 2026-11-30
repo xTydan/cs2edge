@@ -287,9 +287,40 @@ def load_matches(path: Path) -> list[dict[str, Any]]:
     return [item for item in matches if isinstance(item, dict)]
 
 
-def collect(matches: list[dict[str, Any]], client: CitoClient, max_matchups: int, pause_seconds: float) -> dict[str, Any]:
+def load_existing_matchups(path: Path | None) -> list[dict[str, Any]]:
+    """Load previously published comparisons so manual runs enrich rather than replace them."""
+    if path is None or not path.exists():
+        return []
+    raw = path.read_text(encoding="utf-8")
+    if path.suffix.lower() == ".js":
+        match = re.search(
+            r"window\\.CS2EDGE_MAP_POOL_DATA\\s*=\\s*(\\{.*\\})\\s*;?\\s*$",
+            raw,
+            re.DOTALL,
+        )
+        if not match:
+            raise MapPoolCollectionError("Could not find window.CS2EDGE_MAP_POOL_DATA object in existing JS file.")
+        raw = match.group(1)
+    try:
+        payload = json.loads(raw)
+    except json.JSONDecodeError as exc:
+        raise MapPoolCollectionError(f"Existing map-pool data is not valid JSON/JS: {exc}") from exc
+    matchups = payload.get("matchups") if isinstance(payload, dict) else None
+    if not isinstance(matchups, list):
+        raise MapPoolCollectionError("Existing map-pool payload does not contain a matchups array.")
+    return [item for item in matchups if isinstance(item, dict)]
+
+
+def collect(matches: list[dict[str, Any]], client: CitoClient, max_matchups: int, pause_seconds: float, existing_matchups: list[dict[str, Any]] | None = None) -> dict[str, Any]:
     collected_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
     output: list[dict[str, Any]] = []
+    existing = list(existing_matchups or [])
+    existing_ids = {
+        str(item.get("match_id")).strip()
+        for item in existing
+        if item.get("match_id") is not None and str(item.get("match_id")).strip()
+    }
+    seen_match_ids: set[str] = set()
     seen_pairs: set[tuple[str, str]] = set()
     eligible = 0
     attempted = 0
@@ -299,9 +330,14 @@ def collect(matches: list[dict[str, Any]], client: CitoClient, max_matchups: int
         team_b_id = _text(match.get("team_b_id") or match.get("team2Id"))
         if not team_a_id or not team_b_id or team_a_id == team_b_id:
             continue
+        match_id = _text(match.get("match_id") or match.get("id"))
         pair = tuple(sorted((team_a_id, team_b_id)))
-        if pair in seen_pairs:
+        if match_id and (match_id in existing_ids or match_id in seen_match_ids):
             continue
+        if not match_id and pair in seen_pairs:
+            continue
+        if match_id:
+            seen_match_ids.add(match_id)
         seen_pairs.add(pair)
         eligible += 1
         if attempted >= max_matchups:
@@ -328,7 +364,9 @@ def collect(matches: list[dict[str, Any]], client: CitoClient, max_matchups: int
         "requested_matchups": min(eligible, max_matchups),
         "attempted_matchups": attempted,
         "eligible_matchups": eligible,
-        "collected_matchups": len(output),
+        "newly_collected_matchups": len(output),
+        "existing_matchups": len(existing),
+        "collected_matchups": len(existing) + len(output),
         "notes": [
             "Map-pool comparisons are source data, not CS2EDGE predictions.",
             "Provider edge fields remain separate from the experimental CS2EDGE map advantage index.",
@@ -337,7 +375,7 @@ def collect(matches: list[dict[str, Any]], client: CitoClient, max_matchups: int
             "Missing statistics remain null; unavailable data is never converted to zero.",
             "The comparison window is 90 days and is restricted to the current Active Duty pool.",
         ],
-        "matchups": output,
+        "matchups": existing + output,
     }
 
 
@@ -345,6 +383,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Collect Cito map-pool comparisons for upcoming CS2 matches.")
     parser.add_argument("--input", default="matches-data.js", help="Upcoming matches JSON or matches-data.js")
     parser.add_argument("--output", default="data/map-pool-comparisons.json")
+    parser.add_argument("--existing", default=None, help="Previously published map-pool JSON or JS payload to preserve and deduplicate.")
     parser.add_argument("--max-matchups", type=int, default=2, help="Hard cap on API calls; default 2.")
     parser.add_argument("--pause", type=float, default=1.0, help="Seconds between API calls.")
     parser.add_argument("--timeout", type=int, default=25)
@@ -361,8 +400,9 @@ def main() -> int:
 
     try:
         matches = load_matches(Path(args.input))
+        existing = load_existing_matchups(Path(args.existing) if args.existing else None)
         client = CitoClient(os.environ.get("CITO_API_KEY", ""), timeout=args.timeout)
-        payload = collect(matches, client, args.max_matchups, args.pause)
+        payload = collect(matches, client, args.max_matchups, args.pause, existing)
     except (OSError, MapPoolCollectionError) as exc:
         LOG.error("%s", exc)
         return 2
