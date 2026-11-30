@@ -17,7 +17,12 @@
   }
   function latestRecord(previous, candidate) {
     if (!previous) return candidate;
-    return dateValue(candidate.retrieved_at) > dateValue(previous.retrieved_at) ? candidate : previous;
+    const latest = dateValue(candidate.retrieved_at) > dateValue(previous.retrieved_at) ? candidate : previous;
+    const earlier = latest === candidate ? previous : candidate;
+    // Keep a known last-played date when a newer provider snapshot omits that optional field.
+    return latest.last_played_at || !earlier.last_played_at
+      ? latest
+      : { ...latest, last_played_at: earlier.last_played_at };
   }
 
   function buildWorkspaceData(payload) {
