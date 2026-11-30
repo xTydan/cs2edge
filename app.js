@@ -117,7 +117,7 @@ function overviewStatGroups(){
   const form=[['Last 5 matches',id=>recentTeamForm(id,5)],['Last 10 matches',id=>recentTeamForm(id,10)],['Last 20 matches',id=>recentTeamForm(id,20)],['Opponent strength',()=>'Not validated · historical ranking dates unavailable']];
   const rounds=[['CT round win rate',id=>roundProfileValue(id,'ct_win_percent')],['T round win rate',id=>roundProfileValue(id,'t_win_percent')],['Pistol round win',id=>roundProfileValue(id,'pistol_win_percent')],['Opening duel success',()=>'Data unavailable · no connected source']];
   const context=[['Roster stability',()=>'Not supplied by current data source'],['LAN / online',()=>'Not supplied by current data source'],['Veto status',()=>'Not supplied by current data source'],['Format',()=>currentMatch.format||'Data unavailable']];
-  const render=(title,rows)=>'<article class="stat-group"><h4>'+title+'</h4>'+rows.map(([label,getter])=>'<div class="stat-line"><span>'+label+'</span><b>'+teamStatPair(getter)+'</b></div>').join('')+'</article>';
+  const render=(title,rows)=>'<article class="stat-group"><h4>'+title+'</h4>'+rows.map(([label,getter])=>'<div class="stat-line"><span>'+label+'</span><b>'+(label==='Format'?escapeStat(getter(null)):teamStatPair(getter))+'</b></div>').join('')+'</article>';
   return '<div class="stat-groups">'+render('Team form',form)+render('Round profile',rounds)+render('Match context',context)+'</div>';
 }
 function overviewContent(){return `
