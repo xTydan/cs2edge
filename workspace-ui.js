@@ -37,15 +37,17 @@
   function historyStats(teamId) {
     const record = opponentHistoryById[teamId];
     const matches = record && Array.isArray(record.matches) ? record.matches : [];
-    const wins = matches.filter(row => row.team_result === "W").length;
-    const losses = matches.filter(row => row.team_result === "L").length;
+    const competitiveMatches = matches.filter(row => !row.is_forfeit && row.result_type !== "forfeit" && (row.team_result === "W" || row.team_result === "L"));
+    const forfeits = matches.filter(row => row.is_forfeit || row.result_type === "forfeit").length;
+    const wins = competitiveMatches.filter(row => row.team_result === "W").length;
+    const losses = competitiveMatches.filter(row => row.team_result === "L").length;
     const maps = matches.flatMap(row => Array.isArray(row.maps) ? row.maps : []);
     const mapWins = maps.filter(row => row.result === "W").length;
     const mapLosses = maps.filter(row => row.result === "L").length;
     return {
-      matches, matchCount: matches.length, wins, losses, maps: maps.length,
+      matches, matchCount: matches.length, competitiveCount: competitiveMatches.length, forfeits, wins, losses, maps: maps.length,
       mapWins, mapLosses,
-      form: matches.slice(0, 5).map(row => row.team_result).filter(result => result === "W" || result === "L")
+      form: competitiveMatches.slice(0, 5).map(row => row.team_result)
     };
   }
   function opponentHistoryCoverage() {
@@ -65,6 +67,23 @@
       }));
       return { id, opponent: appearances[0].matches[0]?.opponent_name || id, appearances };
     }).sort((a, b) => a.opponent.localeCompare(b.opponent));
+  }
+  function opponentRecord(matches) {
+    const competitive = matches.filter(row => !row.is_forfeit && row.result_type !== "forfeit" && (row.team_result === "W" || row.team_result === "L"));
+    const maps = competitive.flatMap(row => Array.isArray(row.maps) ? row.maps : []);
+    return {
+      matches: competitive.length,
+      wins: competitive.filter(row => row.team_result === "W").length,
+      losses: competitive.filter(row => row.team_result === "L").length,
+      mapWins: maps.filter(row => row.result === "W").length,
+      mapLosses: maps.filter(row => row.result === "L").length,
+      forfeits: matches.filter(row => row.is_forfeit || row.result_type === "forfeit").length
+    };
+  }
+  function opponentRecordText(record) {
+    return record.matches + " matches · " + record.wins + "–" + record.losses +
+      " · maps " + record.mapWins + "–" + record.mapLosses +
+      (record.forfeits ? " · " + record.forfeits + " FF excluded" : "");
   }
 
   function metric(label, value, note) {
@@ -135,10 +154,12 @@
       '<section class="panel workspace-panel">' +
       sectionHeader("Opponent history & common opposition", "Completed match records from the separate 90-day Cito history collector. Form is ordered newest first; no opponent-strength adjustment is applied.") +
       (opponentHistoryCoverage().length ? '<div class="workspace-coverage-list">' +
-        opponentHistoryCoverage().map(team => '<div><span><strong>' + esc(team.name) + '</strong> · ' + team.stats.matchCount + ' matches · last five ' + (team.stats.form.join(" ") || "—") + '</span><b>' + team.stats.wins + '–' + team.stats.losses + ' · maps ' + team.stats.mapWins + '–' + team.stats.mapLosses + '</b></div>').join("") +
+        opponentHistoryCoverage().map(team => '<div><span><strong>' + esc(team.name) + '</strong> · ' + team.stats.matchCount + ' records · ' + team.stats.competitiveCount + ' played · ' + team.stats.forfeits + ' forfeits excluded · last five ' + (team.stats.form.join(" ") || "—") + '</span><b>' + team.stats.wins + '–' + team.stats.losses + ' · maps ' + team.stats.mapWins + '–' + team.stats.mapLosses + '</b></div>').join("") +
         '<div><span>Shared opponents across collected teams</span><b>' + sharedOpponentRows().length + '</b></div>' +
         '</div>' +
-        (sharedOpponentRows().length ? '<div class="workspace-note"><strong>Common opponents:</strong> ' + sharedOpponentRows().map(row => esc(row.opponent)).join(", ") + '</div>' : '') :
+        (sharedOpponentRows().length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>COMMON OPPONENT</th>' + opponentHistoryCoverage().map(team => '<th>' + esc(team.name.toUpperCase()) + '</th>').join("") + '</tr></thead><tbody>' +
+          sharedOpponentRows().map(row => '<tr><td><strong>' + esc(row.opponent) + '</strong></td>' + row.appearances.map(item => '<td>' + esc(opponentRecordText(opponentRecord(item.matches))) + '</td>').join("") + '</tr>').join("") +
+          '</tbody></table></div>' : '') :
         noData("Opponent history not collected", "Run the manual, quota-capped opponent-history workflow when API quota is available.")) +
       '<div class="workspace-note">Coverage is partial and limited to teams selected by the collector. Match counts, map counts and recent form are source records, not a strength rating. Ranking fields in historical records are not treated as time-correct historical rankings.</div>' +
       '</section>' + sourceLine();
@@ -165,7 +186,7 @@
         const profile = teamStatsById[team.id] || {};
         const economy = profile.side_economy || {};
         const world = worldRankById.get(team.id);
-        return '<tr><td><strong>' + esc(team.name) + '</strong><small>' + esc(team.id) + '</small></td><td>' + (world ? '<strong>#' + world.rank + '</strong>' : '—') + '</td><td>' + team.maps_played + '</td><td><strong>' + fmtPct(team.win_rate_pct) + '</strong></td><td>' + fmtPct(economy.ct_win_percent) + '</td><td>' + fmtPct(economy.t_win_percent) + '</td><td>' + fmtPct(economy.pistol_win_percent) + '</td><td>' + signed(team.avg_round_diff) + '</td><td>' + (historyStats(team.id).matchCount ? historyStats(team.id).matchCount + " matches · " + historyStats(team.id).wins + "–" + historyStats(team.id).losses + " · maps " + historyStats(team.id).mapWins + "–" + historyStats(team.id).mapLosses : "—") + '</td><td>' + matchupButton(team.match_ids[0], "View") + '</td></tr>';
+        return '<tr><td><strong>' + esc(team.name) + '</strong><small>' + esc(team.id) + '</small></td><td>' + (world ? '<strong>#' + world.rank + '</strong>' : '—') + '</td><td>' + team.maps_played + '</td><td><strong>' + fmtPct(team.win_rate_pct) + '</strong></td><td>' + fmtPct(economy.ct_win_percent) + '</td><td>' + fmtPct(economy.t_win_percent) + '</td><td>' + fmtPct(economy.pistol_win_percent) + '</td><td>' + signed(team.avg_round_diff) + '</td><td>' + (historyStats(team.id).matchCount ? historyStats(team.id).competitiveCount + " played · " + historyStats(team.id).wins + "–" + historyStats(team.id).losses + " · maps " + historyStats(team.id).mapWins + "–" + historyStats(team.id).mapLosses + (historyStats(team.id).forfeits ? " · " + historyStats(team.id).forfeits + " FF excl." : "") : "—") + '</td><td>' + matchupButton(team.match_ids[0], "View") + '</td></tr>';
       }).join("") +
       '</tbody></table></div>' : noData("No matching teams", "Try another team name or clear the search.")) +
       '</section>' +
