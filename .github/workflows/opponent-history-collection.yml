@@ -1,10 +1,12 @@
 name: Collect CS2 opponent match history
 
 on:
+  schedule:
+    - cron: "45 3 * * *"
   workflow_dispatch:
     inputs:
       max_teams:
-        description: Maximum team history requests (1–2)
+        description: Maximum team history requests (1–2; scheduled collection uses 2 per day)
         required: true
         default: "2"
         type: string
@@ -38,6 +40,13 @@ jobs:
         run: python -m pip install -r collector/requirements.txt
       - name: Run collector tests
         run: python -m unittest discover -s collector/tests -v
+      - name: Set quota-safe collection batch
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "MAX_TEAMS=${{ inputs.max_teams }}" >> "$GITHUB_ENV"
+          else
+            echo "MAX_TEAMS=2" >> "$GITHUB_ENV"
+          fi
       - name: Collect opponent match history
         env:
           CITO_API_KEY: ${{ secrets.CITO_API_KEY }}
@@ -45,7 +54,7 @@ jobs:
           python collector/opponent_history_collector.py
           --input matches-data.js
           --output data/opponent-history.json
-          --max-teams "${{ inputs.max_teams }}"
+          --max-teams "$MAX_TEAMS"
           --pretty
       - name: Publish browser data
         run: |
