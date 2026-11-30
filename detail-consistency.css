@@ -212,3 +212,33 @@
   #view-match-detail .cs2-metric > strong { font-size: 18px; }
   #view-match-detail .map-table:not(.map-pool-table) { min-width: 560px; }
 }
+
+
+/* Match analysis: visual map identifiers inside the map-by-map comparison. */
+#view-match-detail .map-pool-table .match-map-cell {
+  display:flex;
+  align-items:center;
+  gap:9px;
+  min-width:150px;
+}
+#view-match-detail .map-pool-table .match-map-cell img {
+  display:block;
+  flex:0 0 76px;
+  width:76px;
+  height:46px;
+  object-fit:cover;
+  border:1px solid #e1eaf5;
+  border-radius:6px;
+  background:#edf3fa;
+}
+#view-match-detail .map-pool-table .match-map-cell .map-badge {
+  flex:0 0 auto;
+}
+@media (max-width:760px) {
+  #view-match-detail .map-pool-table .match-map-cell { min-width:140px; gap:7px; }
+  #view-match-detail .map-pool-table .match-map-cell img {
+    flex-basis:64px;
+    width:64px;
+    height:40px;
+  }
+}
