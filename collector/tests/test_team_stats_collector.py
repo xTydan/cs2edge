@@ -40,7 +40,7 @@ class FakeClient:
                 "maps": [{
                     "mapNameCanonical": "Mirage", "played": 10, "wins": 7,
                     "losses": 3, "winPercent": 70, "roundDifferential": 20,
-                    "pickPercent": 25, "poolStatus": "in_pool", "inPool": True,
+                    "pickPercent": 25, "ctRounds": 50, "ctWins": 30, "ctWinPercent": 60.0, "tRounds": 40, "tWins": 20, "tWinPercent": 50.0, "pistolRounds": 10, "pistolWins": 6, "pistolWinPercent": 60.0, "poolStatus": "in_pool", "inPool": True,
                 }],
             },
         }
@@ -54,6 +54,8 @@ class TeamStatsCollectorTests(unittest.TestCase):
         self.assertEqual(result["side_economy"]["pistol_win_percent"], 60.0)
         self.assertIsNone(result["side_economy"]["eco_win_percent"])
         self.assertEqual(result["maps"][0]["win_percent"], 70.0)
+        self.assertEqual(result["maps"][0]["ct_win_percent"], 60.0)
+        self.assertEqual(result["maps"][0]["pistol_win_percent"], 60.0)
         self.assertTrue(result["data_available"])
 
     def test_team_targets_are_deduplicated(self):
