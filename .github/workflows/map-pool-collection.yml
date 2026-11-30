@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       max_matchups:
-        description: Maximum matchup API requests (1–50)
+        description: Maximum matchup API requests (1–2)
         required: true
         default: "2"
         type: string
