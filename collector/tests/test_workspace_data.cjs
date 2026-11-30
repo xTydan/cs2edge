@@ -13,7 +13,7 @@ const sample = {
       match_id: "m1", team_a_id: "a", team_b_id: "b", team_a: "Alpha", team_b: "Bravo",
       retrieved_at: "2026-11-29T10:00:00Z",
       maps: [
-        { map: "Mirage", team: { played: 12, wins: 8, losses: 4, win_rate_pct: 66.7, round_diff: 12, avg_round_diff: 1, pick_rate_pct: 20, ban_rate_pct: 10, veto_sample_matches: 10 }, opponent: { played: 8, wins: 4, losses: 4, win_rate_pct: 50, round_diff: -2, avg_round_diff: -0.25, veto_sample_matches: 9 }, cs2edge_assessment: { status: "calculated", score: 12, edge: "team", confidence: "medium" } },
+        { map: "Mirage", team: { played: 12, wins: 8, losses: 4, win_rate_pct: 66.7, round_diff: 12, avg_round_diff: 1, pick_rate_pct: 20, ban_rate_pct: 10, veto_sample_matches: 10, last_played_at: "2026-11-20T12:00:00Z" }, opponent: { played: 8, wins: 4, losses: 4, win_rate_pct: 50, round_diff: -2, avg_round_diff: -0.25, veto_sample_matches: 9, last_played_at: "2026-11-29T12:00:00Z" }, cs2edge_assessment: { status: "calculated", score: 12, edge: "team", confidence: "medium" } },
         { map: "Nuke", team: { played: 3, wins: 1, losses: 2, win_rate_pct: 33.3, round_diff: -4 }, opponent: { played: 1, wins: 0, losses: 1, win_rate_pct: 0, round_diff: -2 }, cs2edge_assessment: { status: "insufficient_sample", score: null } }
       ]
     },
@@ -38,8 +38,10 @@ assert.equal(alpha.map_records, 2);
 assert.equal(alpha.win_rate_pct, 60);
 assert.equal(alpha.maps.find(row => row.map === "Mirage").sample_quality, "developing");
 assert.equal(alpha.maps.find(row => row.map === "Mirage").veto_coverage, "usable");
-assert.equal(alpha.maps.find(row => row.map === "Mirage").freshness_status, "unknown");
+assert.equal(alpha.maps.find(row => row.map === "Mirage").freshness_status, "recent");
+assert.equal(alpha.maps.find(row => row.map === "Mirage").freshness_days, 9);
 assert.equal(alpha.maps.find(row => row.map === "Nuke").sample_quality, "insufficient");
+assert.equal(alpha.maps.find(row => row.map === "Nuke").veto_coverage, "unavailable");
 assert.equal(data.maps.find(map => map.name === "Mirage").teams_with_data, 3);
 assert.equal(data.map_signals.length, 2);
 assert.equal(data.ranked_teams.length, 1);
