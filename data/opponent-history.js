@@ -1,0 +1,1 @@
+window.CS2EDGE_OPPONENT_HISTORY = {"schema_version":1,"project":"CS2EDGE","data_status":"opponent_match_history","source":"Cito API","lookback_days":90,"collected_teams":0,"teams":{},"notes":["No opponent history has been collected yet.","No opponent-adjusted score is generated from this empty dataset."]};
