@@ -334,7 +334,7 @@ def collect(matches: list[dict[str, Any]], client: CitoClient, max_matchups: int
         pair = tuple(sorted((team_a_id, team_b_id)))
         if match_id and (match_id in existing_ids or match_id in seen_match_ids):
             continue
-        if not match_id and pair in seen_pairs:
+        if pair in seen_pairs:
             continue
         if match_id:
             seen_match_ids.add(match_id)
