@@ -40,6 +40,17 @@
     };
   }
 
+  const MAP_ART_SLUGS = {
+    Ancient:"de_ancient", Anubis:"de_anubis", Cache:"de_cache",
+    Dust2:"de_dust2", Inferno:"de_inferno", Mirage:"de_mirage",
+    Nuke:"de_nuke", Overpass:"de_overpass", Train:"de_train", Vertigo:"de_vertigo"
+  };
+  const MAP_ART_BASE = "https://raw.githubusercontent.com/MurkyYT/cs2-map-icons/main/images/thumbs/";
+  function mapArtwork(mapName) {
+    const slug = MAP_ART_SLUGS[String(mapName || "")];
+    return slug ? MAP_ART_BASE + slug + "_1_png.png" : "";
+  }
+
   function edgeLabel(edge, teamA, teamB) {
     if (edge === "team") return teamA;
     if (edge === "opponent") return teamB;
@@ -133,7 +144,10 @@
         : "Win-rate difference unavailable";
       const roundDiff = numeric(provider.avg_round_diff_diff)
         ? "Round diff: " + (Number(provider.avg_round_diff_diff) > 0 ? "+" : "") + Number(provider.avg_round_diff_diff).toFixed(1) + " rds/map" : "";
-      return '<tr><td><span class="map-badge">' + esc(row.map || "—") + '</span><small class="map-pool-sample">' + esc((a.sample || "unknown") + " / " + (b.sample || "unknown")) + ' sample</small></td>' +
+      const art = mapArtwork(row.map);
+      return '<tr><td><div class="match-map-cell">' +
+        (art ? '<img src="' + art + '" alt="' + esc(row.map || "CS2 map") + ' map artwork" loading="lazy" onerror="this.hidden=true">' : '') +
+        '<span class="map-badge">' + esc(row.map || "—") + '</span></div><small class="map-pool-sample">' + esc((a.sample || "unknown") + " / " + (b.sample || "unknown")) + ' sample</small></td>' +
         '<td><strong>' + pct(a.win_rate_pct) + '</strong><small class="map-pool-sample">' + val(a.wins) + '-' + val(a.losses) + ' · ' + val(a.played) + ' maps</small></td>' +
         '<td><strong>' + pct(b.win_rate_pct) + '</strong><small class="map-pool-sample">' + val(b.wins) + '-' + val(b.losses) + ' · ' + val(b.played) + ' maps</small></td>' +
         '<td>' + signed(a.avg_round_diff) + ' / ' + signed(b.avg_round_diff) + '</td>' +
