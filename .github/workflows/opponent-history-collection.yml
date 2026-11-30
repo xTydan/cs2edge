@@ -53,7 +53,7 @@ jobs:
           import json
           from pathlib import Path
           payload = json.loads(Path("data/opponent-history.json").read_text(encoding="utf-8"))
-          js = "window.CS2EDGE_OPPONENT_HISTORY = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\\n"
+          js = "window.CS2EDGE_OPPONENT_HISTORY = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n"
           Path("data/opponent-history.js").write_text(js, encoding="utf-8")
           PY
           node --check data/opponent-history.js
