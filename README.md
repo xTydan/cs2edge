@@ -26,7 +26,7 @@ python collector/hltv_collector.py --output matches-preview.json --pretty
 
 ### Cito API fixture feed
 
-The scheduled GitHub Actions workflow uses Cito's upcoming-matches endpoint. It currently has a public, read-only demo-key fallback from Cito's official Quickstart, so the first fixture-feed test does not require registration. The demo key allows 50 requests per day per IP; this workflow polls every two hours (12 scheduled calls per day under normal operation). Manual runs also consume that allowance.
+The scheduled GitHub Actions workflow uses Cito's upcoming-matches endpoint. It currently has a public, read-only demo-key fallback from Cito's official Quickstart, so the first fixture-feed test does not require registration. The demo key allows 50 requests per day per IP; this workflow polls every four hours (6 scheduled calls per day under normal operation). Manual runs also consume that allowance.
 
 For a more stable quota, create a free Cito account (500 requests per month, no payment card) and add your own key:
 1. Open **Settings → Secrets and variables → Actions → New repository secret** in this repository.
@@ -83,7 +83,7 @@ Two additional quota-capped Cito collectors now enrich the main workspace.
 
 - Endpoint: `GET /api/v1/cs2/teams/{teamIdOrSlug}/map-stats`.
 - Collects the current Active Duty map rows plus aggregate CT/T, pistol, eco, force-buy and full-buy statistics.
-- The collector runs once per day and requests one team per scheduled run. It fills teams with no saved record first, then refreshes the oldest saved record.
+- The collector runs once per day and requests two teams per scheduled run. New teams found in the current upcoming-fixture feed are prioritized before refreshing older saved records.
 - Existing team records are preserved between runs in `data/team-stats.json`; the browser payload is `data/team-stats.js`.
 - Manual workflow runs support a larger batch (1–50 teams), so check the remaining Cito quota before increasing the batch.
 
@@ -94,13 +94,13 @@ Two additional quota-capped Cito collectors now enrich the main workspace.
 - Runs once per day (one API request) and retains dated snapshots in `data/rankings-world-history.json`.
 - The UI labels this as a Cito world ranking, not Valve VRS. The first 100 rows are shown; the API currently reports the full ranking size separately.
 
-The scheduled fixture feed uses approximately 12 requests per day (every two hours). The two new daily collectors add approximately 2 requests per day, or about 420 requests in a 30-day month before manual runs. Map-pool comparisons remain manual-only. This leaves headroom under the documented 500-request monthly Free allowance, but manual runs also consume quota and the actual account balance should be checked before running large batches.
+The scheduled fixture feed uses approximately 6 requests per day (every four hours). Team map stats collect up to two teams per day, opponent history collects up to two teams per day, and world rankings use one request per day. That is approximately 11 requests per day, or 341 requests in a 31-day month before manual runs. Map-pool comparisons remain manual-only. This leaves a meaningful buffer under the documented 500-request monthly Free allowance, but manual runs and provider-side accounting also consume quota; check the actual account balance before large batches.
 
 All these datasets are source measurements. They are kept separate from the experimental CS2EDGE map advantage index and are not match win probabilities.
 
 
 ## Opponent match-history foundation (manual, quota-capped)
 
-The manual workflow `.github/workflows/opponent-history-collection.yml` collects up to two teams per run from Cito's documented team-matches endpoint. Requests use an explicit rolling 90-day date range and preserve completed match records, opponent IDs, map outcomes and any provider-supplied world-ranking fields. Existing team records are retained and the oldest or never-collected teams are prioritized.
+The scheduled workflow `.github/workflows/opponent-history-collection.yml` collects up to two teams per day from Cito's documented team-matches endpoint; manual runs remain available. Requests use an explicit rolling 90-day date range and preserve completed match records, opponent IDs, map outcomes and any provider-supplied world-ranking fields. Existing team records are retained and never-collected teams are prioritized before the oldest saved records.
 
 This is a data-foundation step only. Provider world-ranking fields are retained for inspection but are not assumed to be historical as-of rankings. Forfeited and unplayed maps are excluded from map performance rows. No opponent-adjusted score is generated until ranking timestamps / historical ranking semantics and sufficient match coverage are verified. The collector does not make API requests during website builds; run its manual workflow only when the Cito quota allows it.
