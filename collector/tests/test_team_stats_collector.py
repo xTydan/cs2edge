@@ -71,6 +71,23 @@ class TeamStatsCollectorTests(unittest.TestCase):
         self.assertEqual(result["attempted_teams"], 2)
         self.assertEqual(result["collected_teams"], 2)
 
+    def test_preserves_existing_teams_and_collects_missing_first(self):
+        targets = [
+            {"team_id": "a", "team_name": "Alpha"},
+            {"team_id": "b", "team_name": "Bravo"},
+        ]
+        existing = {
+            "teams": {
+                "a": {"team_id": "a", "team_name": "Alpha", "retrieved_at": "2026-11-01T00:00:00Z"}
+            }
+        }
+        client = FakeClient()
+        result = collect(targets, client, max_teams=1, pause_seconds=0, existing_payload=existing)
+        self.assertEqual(client.calls, ["b"])
+        self.assertEqual(set(result["teams"]), {"a", "b"})
+        self.assertEqual(result["updated_teams"], 1)
+        self.assertEqual(result["collected_teams"], 2)
+
     def test_loads_matches_data_js(self):
         payload = {"matches": [{"team_a_id": "a", "team_b_id": "b"}]}
         with tempfile.TemporaryDirectory() as tmp:
