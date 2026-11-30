@@ -48,6 +48,8 @@
     const mapLosses = maps.filter(map => map && map.result === "L").length;
     const roundsFor = scoredMaps.reduce((sum, map) => sum + Number(map.rounds_for), 0);
     const roundsAgainst = scoredMaps.reduce((sum, map) => sum + Number(map.rounds_against), 0);
+    dated.sort((a, b) => Date.parse(b.played_at) - Date.parse(a.played_at));
+    const recentForm = dated.slice(0, 5).map(match => match.team_result);
     const effectiveSample = weightSquares > 0 ? (weightTotal * weightTotal) / weightSquares : null;
     const ageDays = latest === null ? null : Math.max(0, (asOf - latest) / dayMs);
 
@@ -62,6 +64,7 @@
       effectiveSample,
       halfLifeDays: halfLife,
       latestPlayed: latest === null ? null : new Date(latest).toISOString(),
+      recentForm,
       ageDays,
       freshness: ageDays === null ? "unknown" : ageDays <= 14 ? "fresh" : ageDays <= 30 ? "aging" : "stale",
       mapWins,
