@@ -3,7 +3,7 @@
   const api = window.CS2EDGE_WORKSPACE;
   if (!api || typeof api.buildWorkspaceData !== "function") return;
 
-  const state = { teamQuery: "", selectedMap: null };
+  const state = { teamQuery: "", rankQuery: "", selectedMap: null };
   const $ = (selector, root = document) => root.querySelector(selector);
   const esc = value => String(value ?? "—").replace(/[&<>"']/g, ch => ({
     "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
@@ -23,6 +23,11 @@
   };
   const source = window.CS2EDGE_MAP_POOL_DATA || {};
   const data = api.buildWorkspaceData(source);
+  const teamStatsPayload = window.CS2EDGE_TEAM_STATS_DATA || {};
+  const teamStatsById = teamStatsPayload.teams && typeof teamStatsPayload.teams === "object" ? teamStatsPayload.teams : {};
+  const worldRanking = window.CS2EDGE_WORLD_RANKING_DATA || {};
+  const worldRankRows = Array.isArray(worldRanking.teams) ? worldRanking.teams : [];
+  const worldRankById = new Map(worldRankRows.map(row => [row.team_id, row]));
   const matchups = Array.isArray(source.matchups) ? source.matchups : [];
   const teamById = new Map(data.teams.map(team => [team.id, team]));
   const rankById = new Map(data.ranked_teams.map(team => [team.id, team.rank]));
@@ -96,16 +101,28 @@
     if (!host) return;
     const query = state.teamQuery.trim().toLowerCase();
     const rows = data.teams.filter(team => (team.name + " " + team.id).toLowerCase().includes(query));
+    const enrichedCount = data.teams.filter(team => teamStatsById[team.id]?.data_available).length;
     host.innerHTML =
+      '<div class="workspace-metric-grid">' +
+      metric("Teams in matchup data", data.team_count, "Distinct teams from collected comparisons") +
+      metric("Team profiles enriched", enrichedCount, "Cito team map-stats records collected so far") +
+      metric("World-ranked teams", data.teams.filter(team => worldRankById.has(team.id)).length, "Matched by provider team ID") +
+      metric("Team stats refreshed", teamStatsPayload.collected_at ? fmtDate(teamStatsPayload.collected_at) : "Pending", "Latest collection batch") +
+      '</div>' +
       '<div class="workspace-toolbar"><label class="workspace-search"><span>⌕</span><input id="workspaceTeamSearch" type="search" value="' + esc(state.teamQuery) + '" placeholder="Search collected teams" /></label><span class="workspace-muted">' + rows.length + ' of ' + data.team_count + ' teams</span></div>' +
       '<section class="panel workspace-panel">' +
-      sectionHeader("Collected team profiles", "Profiles are assembled from unique team × map records; duplicate appearances across matchups are not double-counted.") +
-      (rows.length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>TEAM</th><th>MAPS PLAYED</th><th>MAP WIN RATE</th><th>AVG ROUND DIFF / MAP</th><th>MAPS WITH ≥5 GAMES</th><th>COLLECTED MATCHUPS</th><th></th></tr></thead><tbody>' +
-      rows.map(team => '<tr><td><strong>' + esc(team.name) + '</strong><small>' + esc(team.id) + '</small></td><td>' + team.maps_played + '</td><td><strong>' + fmtPct(team.win_rate_pct) + '</strong></td><td>' + signed(team.avg_round_diff) + '</td><td>' + team.rated_maps + ' / ' + team.map_records + '</td><td>' + team.matchup_count + '</td><td>' + matchupButton(team.match_ids[0], "View") + '</td></tr>').join("") +
+      sectionHeader("Collected team profiles", "Map samples are deduplicated by team and map. CT/T and economy columns come from the separate Cito team-stats endpoint and remain blank until collected.") +
+      (rows.length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>TEAM</th><th>WORLD RANK</th><th>MAPS PLAYED</th><th>MAP WIN RATE</th><th>CT WIN RATE</th><th>T WIN RATE</th><th>PISTOL WIN RATE</th><th>AVG ROUND DIFF / MAP</th><th></th></tr></thead><tbody>' +
+      rows.map(team => {
+        const profile = teamStatsById[team.id] || {};
+        const economy = profile.side_economy || {};
+        const world = worldRankById.get(team.id);
+        return '<tr><td><strong>' + esc(team.name) + '</strong><small>' + esc(team.id) + '</small></td><td>' + (world ? '<strong>#' + world.rank + '</strong>' : '—') + '</td><td>' + team.maps_played + '</td><td><strong>' + fmtPct(team.win_rate_pct) + '</strong></td><td>' + fmtPct(economy.ct_win_percent) + '</td><td>' + fmtPct(economy.t_win_percent) + '</td><td>' + fmtPct(economy.pistol_win_percent) + '</td><td>' + signed(team.avg_round_diff) + '</td><td>' + matchupButton(team.match_ids[0], "View") + '</td></tr>';
+      }).join("") +
       '</tbody></table></div>' : noData("No matching teams", "Try another team name or clear the search.")) +
       '</section>' +
-      '<section class="panel workspace-panel">' + sectionHeader("Team profile detail", "Choose a team in the table to inspect its matchup. Map-level records are available in the match analysis view.") +
-      '<div class="workspace-note">This directory currently covers only teams present in collected matchup comparisons. It is not a complete CS2 team directory and does not imply a global team ranking.</div></section>' +
+      '<section class="panel workspace-panel">' + sectionHeader("Team profile data coverage", "Each team profile keeps its own retrieval timestamp and source availability.") +
+      '<div class="workspace-note">The team directory currently contains teams from collected upcoming-match comparisons, not every CS2 organisation. CT/T, pistol and economy fields are populated progressively by the daily, quota-capped collector. Player roster and player ratings are separate datasets and are not inferred from team map statistics.</div></section>' +
       sourceLine();
   }
 
@@ -123,8 +140,11 @@
       '<div class="workspace-map-grid">' + (cards || noData("No map samples", "No map-pool comparisons have been collected.")) + '</div>' +
       '<section class="panel workspace-panel">' +
       sectionHeader(selected ? selected.name + " · team samples" : "Map detail", "Unique team records from the current provider lookback window. Sample size is shown beside every rate.") +
-      (records.length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>TEAM</th><th>MAPS</th><th>RECORD</th><th>WIN RATE</th><th>AVG ROUND DIFF</th><th>PICK RATE</th><th>BAN RATE</th><th></th></tr></thead><tbody>' +
-      records.map(row => '<tr><td><strong>' + esc(row.team_name) + '</strong><small>vs ' + esc(row.opponent_name || "multiple teams") + '</small></td><td>' + row.played + '</td><td>' + row.wins + '-' + row.losses + '</td><td><strong>' + fmtPct(row.win_rate_pct) + '</strong></td><td>' + signed(row.avg_round_diff) + '</td><td>' + fmtPct(row.pick_rate_pct) + '<small>n=' + row.veto_sample_matches + '</small></td><td>' + fmtPct(row.ban_rate_pct) + '<small>n=' + row.veto_sample_matches + '</small></td><td>' + matchupButton(row.match_id, "View") + '</td></tr>').join("") +
+      (records.length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>TEAM</th><th>MAPS</th><th>RECORD</th><th>WIN RATE</th><th>AVG ROUND DIFF</th><th>CT WIN RATE</th><th>T WIN RATE</th><th>PISTOL WIN RATE</th><th>PICK RATE</th><th>BAN RATE</th><th></th></tr></thead><tbody>' +
+      records.map(row => {
+        const teamMap = (teamStatsById[row.team_id]?.maps || []).find(item => String(item.map || "").toLowerCase() === String(row.map || "").toLowerCase()) || {};
+        return '<tr><td><strong>' + esc(row.team_name) + '</strong><small>vs ' + esc(row.opponent_name || "multiple teams") + '</small></td><td>' + row.played + '</td><td>' + row.wins + '-' + row.losses + '</td><td><strong>' + fmtPct(row.win_rate_pct) + '</strong></td><td>' + signed(row.avg_round_diff) + '</td><td>' + fmtPct(teamMap.ct_win_percent) + '</td><td>' + fmtPct(teamMap.t_win_percent) + '</td><td>' + fmtPct(teamMap.pistol_win_percent) + '</td><td>' + fmtPct(row.pick_rate_pct) + '<small>n=' + row.veto_sample_matches + '</small></td><td>' + fmtPct(row.ban_rate_pct) + '<small>n=' + row.veto_sample_matches + '</small></td><td>' + matchupButton(row.match_id, "View") + '</td></tr>';
+      }).join("") +
       '</tbody></table></div>' : noData("No played-map samples", "The selected map has no recorded map results in the collected comparison set.")) +
       '</section>' +
       '<div class="workspace-note">Map-level win rates are weighted by recorded maps played. Teams are deduplicated across matchup comparisons. This is a partial collected sample, not the complete global map pool.</div>' +
@@ -135,23 +155,40 @@
     const host = $("#rankingsWorkspace");
     if (!host) return;
     const ranked = data.ranked_teams;
+    const query = state.rankQuery.trim().toLowerCase();
+    const sourceRows = worldRankRows.filter(row => (row.team_name + " " + row.team_id + " " + (row.region || "")).toLowerCase().includes(query));
+    const linkedTeams = data.teams.filter(team => worldRankById.has(team.id)).length;
     host.innerHTML =
       '<div class="workspace-metric-grid">' +
-      metric("Provisionally ranked", ranked.length, "Minimum 10 recorded maps per team") +
-      metric("Teams below sample threshold", data.unranked_teams.length, "Shown separately, not silently excluded") +
-      metric("Lookback window", data.lookback_days ? data.lookback_days + " days" : "—", "Provider map-pool comparison") +
-      metric("Ranking type", "Map form", "Not global team strength or official ranking") +
+      metric("World ranking date", worldRanking.ranking_date || "Not collected", "Cito source publication date") +
+      metric("Teams in current snapshot", worldRanking.returned_teams || 0, "Top " + (worldRanking.requested_limit || 100) + " rows collected") +
+      metric("Total source teams", worldRanking.total_teams || "—", "Provider-reported ranking size") +
+      metric("Matchup teams found", linkedTeams, "Current collected matchup teams matched by team ID") +
       '</div>' +
       '<section class="panel workspace-panel">' +
-      sectionHeader("CS2EDGE map-pool table", "Sorted by 90-day weighted map win rate. This descriptive table is not an Elo rating or a match prediction.", '<span class="workspace-tag">PROVISIONAL · MIN 10 MAPS</span>') +
-      (ranked.length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>RANK</th><th>TEAM</th><th>MAPS</th><th>W-L</th><th>WIN RATE</th><th>AVG ROUND DIFF / MAP</th><th>MAPS WITH ≥5 GAMES</th><th></th></tr></thead><tbody>' +
-      ranked.map(team => '<tr><td><span class="workspace-rank">' + team.rank + '</span></td><td><strong>' + esc(team.name) + '</strong></td><td>' + team.maps_played + '</td><td>' + team.wins + '-' + team.losses + '</td><td><strong>' + fmtPct(team.win_rate_pct) + '</strong></td><td>' + signed(team.avg_round_diff) + '</td><td>' + team.rated_maps + '</td><td>' + matchupButton(team.match_ids[0], "View") + '</td></tr>').join("") +
-      '</tbody></table></div>' : noData("Not enough collected data to rank teams", "No team has reached the 10-map minimum in the current comparison set.")) +
+      sectionHeader("Cito world team ranking", "Source ranking from Cito. It is kept separate from CS2EDGE's experimental map-pool table and is not labelled as Valve VRS.", '<span class="workspace-tag">SOURCE RANKING</span>') +
+      '<div class="workspace-toolbar"><label class="workspace-search"><span>⌕</span><input id="worldRankingSearch" type="search" value="' + esc(state.rankQuery) + '" placeholder="Search world ranking" /></label><span class="workspace-muted">' + sourceRows.length + ' of ' + worldRankRows.length + ' returned teams</span></div>' +
+      (sourceRows.length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>RANK</th><th>TEAM</th><th>POINTS</th><th>CHANGE</th><th>REGION</th><th>RANKING DATE</th><th></th></tr></thead><tbody>' +
+      sourceRows.map(row => {
+        const localTeam = teamById.get(row.team_id);
+        const change = row.change === null || row.change === undefined ? "—" : (row.change > 0 ? "+" : "") + row.change;
+        return '<tr><td><span class="workspace-rank">' + row.rank + '</span></td><td><strong>' + esc(row.team_name) + '</strong><small>' + esc(row.team_tag || row.team_id) + '</small></td><td>' + (row.points === null ? "—" : Number(row.points).toLocaleString()) + '</td><td>' + esc(change) + '</td><td>' + esc(row.region) + '</td><td>' + esc(row.ranking_date || worldRanking.ranking_date) + '</td><td>' + (localTeam ? matchupButton(localTeam.match_ids[0], "View") : '<span class="workspace-muted">—</span>') + '</td></tr>';
+      }).join("") +
+      '</tbody></table></div>' : noData(worldRankRows.length ? "No teams match this search" : "World ranking not collected yet", "The daily rankings collector saves up to 100 source rows and keeps dated snapshots for future historical comparisons.")) +
+      '<div class="workspace-note">Source: Cito API world ranking. Snapshot retrieved ' + esc(fmtDate(worldRanking.retrieved_at)) + '. This page currently stores the first 100 rows; pagination beyond the top 100 is not yet collected. Historical ranking snapshots are retained separately.</div>' +
       '</section>' +
-      '<section class="panel workspace-panel">' + sectionHeader("Below minimum sample", "These teams are visible for transparency but are not assigned a rank.") +
+      '<div class="workspace-two-col">' +
+      '<section class="panel workspace-panel">' +
+      sectionHeader("CS2EDGE map-pool table", "Descriptive ranking from unique 90-day team × map samples. This is not an Elo rating or a match prediction.", '<span class="workspace-tag">EXPERIMENTAL</span>') +
+      (ranked.length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>RANK</th><th>TEAM</th><th>MAPS</th><th>W-L</th><th>WIN RATE</th><th>AVG RD / MAP</th></tr></thead><tbody>' +
+      ranked.map(team => '<tr><td><span class="workspace-rank">' + team.rank + '</span></td><td><strong>' + esc(team.name) + '</strong></td><td>' + team.maps_played + '</td><td>' + team.wins + '-' + team.losses + '</td><td><strong>' + fmtPct(team.win_rate_pct) + '</strong></td><td>' + signed(team.avg_round_diff) + '</td></tr>').join("") +
+      '</tbody></table></div>' : noData("Not enough collected map samples", "No team has reached the 10-map minimum in the current comparison set.")) +
+      '</section>' +
+      '<section class="panel workspace-panel">' +
+      sectionHeader("Below map sample minimum", "Visible for transparency; no provisional map rank assigned.") +
       (data.unranked_teams.length ? '<div class="workspace-chip-list">' + data.unranked_teams.map(team => '<span>' + esc(team.name) + ' · ' + team.maps_played + ' maps</span>').join("") + '</div>' : '<p class="workspace-muted">None</p>') +
-      '</section>' +
-      '<div class="workspace-note">Ranking methodology: aggregate unique map wins and losses over the provider&#39;s 90-day window, then sort by weighted win rate, average round differential and sample size. It does not account for opponent strength, roster quality, LAN status or match importance.</div>' +
+      '<div class="workspace-note">Map-pool ordering uses weighted map win rate, then average round differential and sample size. It does not account for opponent strength, roster quality, LAN status or match importance.</div>' +
+      '</section></div>' +
       sourceLine();
   }
 
@@ -200,7 +237,7 @@
     }
   });
   document.addEventListener("input", event => {
-    if (event.target && event.target.id === "workspaceTeamSearch") {
+    if (event.target && event.target.id === "worldRankingSearch") {\n      state.rankQuery = event.target.value;\n      const cursor = event.target.selectionStart;\n      renderRankings();\n      const next = $("#worldRankingSearch");\n      if (next) { next.focus(); next.setSelectionRange(cursor, cursor); }\n      return;\n    }\n    if (event.target && event.target.id === "workspaceTeamSearch") {
       state.teamQuery = event.target.value;
       const cursor = event.target.selectionStart;
       renderTeams();
