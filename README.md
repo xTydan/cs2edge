@@ -97,3 +97,10 @@ Two additional quota-capped Cito collectors now enrich the main workspace.
 The scheduled fixture feed uses approximately 12 requests per day (every two hours). The two new daily collectors add approximately 2 requests per day, or about 420 requests in a 30-day month before manual runs. Map-pool comparisons remain manual-only. This leaves headroom under the documented 500-request monthly Free allowance, but manual runs also consume quota and the actual account balance should be checked before running large batches.
 
 All these datasets are source measurements. They are kept separate from the experimental CS2EDGE map advantage index and are not match win probabilities.
+
+
+## Opponent match-history foundation (manual, quota-capped)
+
+The manual workflow `.github/workflows/opponent-history-collection.yml` collects up to two teams per run from Cito's documented team-matches endpoint. Requests use an explicit rolling 90-day date range and preserve completed match records, opponent IDs, map outcomes and any provider-supplied world-ranking fields. Existing team records are retained and the oldest or never-collected teams are prioritized.
+
+This is a data-foundation step only. Provider world-ranking fields are retained for inspection but are not assumed to be historical as-of rankings. Forfeited and unplayed maps are excluded from map performance rows. No opponent-adjusted score is generated until ranking timestamps / historical ranking semantics and sufficient match coverage are verified. The collector does not make API requests during website builds; run its manual workflow only when the Cito quota allows it.
