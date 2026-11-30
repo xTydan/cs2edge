@@ -34,6 +34,7 @@
   const opponentHistoryPayload = window.CS2EDGE_OPPONENT_HISTORY || {};
   const opponentHistoryById = opponentHistoryPayload.teams && typeof opponentHistoryPayload.teams === "object"
     ? opponentHistoryPayload.teams : {};
+  const opponentAnalysis = window.CS2EDGE_OPPONENT_ANALYSIS || null;
   function isCompetitiveHistoryMatch(row) {
     return Boolean(row && !row.is_forfeit && row.result_type !== "forfeit" &&
       (row.team_result === "W" || row.team_result === "L"));
@@ -99,13 +100,19 @@
       forfeits: matches.filter(row => row.is_forfeit || row.result_type === "forfeit").length
     };
   }
-  function opponentRecordText(record) {
-    return record.matches + " matches · " + record.wins + "–" + record.losses +
+  function opponentRecordText(record, matches) {
+    const base = record.matches + " matches · " + record.wins + "–" + record.losses +
       " · maps " + record.mapWins + "–" + record.mapLosses +
       (record.mapWinRate === null ? "" : " (" + record.mapWinRate.toFixed(0) + "%)") +
       " · rounds " + (record.roundDiff === null ? "—" : (record.roundDiff > 0 ? "+" : "") + record.roundDiff) +
       " · last " + (record.latestPlayed ? fmtDate(record.latestPlayed) : "date n/a") +
       (record.forfeits ? " · " + record.forfeits + " FF excluded" : "");
+    if (!opponentAnalysis || typeof opponentAnalysis.summarize !== "function") return base;
+    const recent = opponentAnalysis.summarize(matches, opponentHistoryPayload.collected_at, 30);
+    const weighted = recent.weightedWinRate === null ? "n/a" : recent.weightedWinRate.toFixed(0) + "%";
+    const effective = recent.effectiveSample === null ? "—" : recent.effectiveSample.toFixed(1);
+    return base + " · 30d half-life " + weighted + " (eff. n " + effective + ") · dated " +
+      recent.datedMatches + "/" + recent.matches + " · " + recent.freshness;
   }
 
   function metric(label, value, note) {
@@ -174,16 +181,16 @@
       '<ul class="workspace-boundaries"><li>Map win rate, round differential and veto frequencies are source measurements.</li><li>The experimental index shrinks small samples but does not adjust for opponent strength.</li><li>Roster changes, player statistics, round events and official match vetoes are not in this dataset.</li><li>Missing values remain unavailable; they are not treated as zero.</li></ul></section>' +
       '</div>' +
       '<section class="panel workspace-panel">' +
-      sectionHeader("Opponent history & common opposition", "Completed match records from the separate 90-day Cito history collector. Form is ordered newest first; no opponent-strength adjustment is applied.") +
+      sectionHeader("Opponent history & common opposition", "Shared-opponent results include a 30-day half-life recency-weighted win rate, effective sample size and date coverage. This describes each collected team’s results against that opponent; it is not the opponent’s own strength rating.") +
       (opponentHistoryCoverage().length ? '<div class="workspace-coverage-list">' +
         opponentHistoryCoverage().map(team => '<div><span><strong>' + esc(team.name) + '</strong> · ' + team.stats.matchCount + ' records · ' + team.stats.competitiveCount + ' played · ' + team.stats.uniqueOpponents + ' unique opponents · dates ' + team.stats.datedMatches + '/' + team.stats.competitiveCount + ' · rank fields ' + team.stats.rankedOpponents + '/' + team.stats.competitiveCount + ' · ' + team.stats.forfeits + ' forfeits excluded · last five ' + (team.stats.form.join(" ") || "—") + '</span><b>' + team.stats.wins + '–' + team.stats.losses + ' · maps ' + team.stats.mapWins + '–' + team.stats.mapLosses + '</b></div>').join("") +
         '<div><span>Shared opponents across collected teams</span><b>' + sharedOpponentRows().length + '</b></div>' +
         '</div>' +
         (sharedOpponentRows().length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>COMMON OPPONENT</th>' + opponentHistoryCoverage().map(team => '<th>' + esc(team.name.toUpperCase()) + '</th>').join("") + '</tr></thead><tbody>' +
-          sharedOpponentRows().map(row => '<tr><td><strong>' + esc(row.opponent) + '</strong></td>' + row.appearances.map(item => '<td>' + esc(opponentRecordText(opponentRecord(item.matches))) + '</td>').join("") + '</tr>').join("") +
+          sharedOpponentRows().map(row => '<tr><td><strong>' + esc(row.opponent) + '</strong></td>' + row.appearances.map(item => '<td>' + esc(opponentRecordText(opponentRecord(item.matches), item.matches)) + '</td>').join("") + '</tr>').join("") +
           '</tbody></table></div>' : '') :
         noData("Opponent history not collected", "Run the manual, quota-capped opponent-history workflow when API quota is available.")) +
-      '<div class="workspace-note">Coverage is partial and limited to teams selected by the collector. Unique-opponent counts show breadth, date coverage flags missing timestamps, and ranking-field coverage shows how often the provider supplied a ranking value; none proves opponent quality. Match counts, map counts and recent form are source records, not a strength rating. Ranking fields in historical records are not treated as time-correct historical rankings.</div>' +
+      '<div class="workspace-note">Coverage is partial and limited to teams selected by the collector. Unique-opponent counts show breadth, date coverage flags missing timestamps, and ranking-field coverage shows how often the provider supplied a ranking value; none proves opponent quality. Match counts, map counts and recent form are source records, not a strength rating. The 30-day half-life value weights only dated matches at or before the dataset collection timestamp; effective sample size reflects the resulting weights, not additional matches. Ranking fields in historical records are not treated as time-correct historical rankings.</div>' +
       '</section>' + sourceLine();
   }
 

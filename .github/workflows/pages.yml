@@ -34,6 +34,7 @@ jobs:
           test -f app.js
           test -f map-pool-ui.js
           test -f workspace-data.js
+          test -f opponent-analysis.js
           test -f workspace-ui.js
           test -f workspace.css
           test -f data/map-pool-comparisons.js
@@ -45,6 +46,7 @@ jobs:
           grep -q 'data/team-stats.js' index.html
           grep -q 'data/opponent-history.js' index.html
           grep -q 'workspace-data.js' index.html
+          grep -q 'opponent-analysis.js' index.html
           grep -q 'workspace-ui.js' index.html
           grep -q 'workspace.css' index.html
           grep -q 'rankings-world.js' index.html
@@ -55,8 +57,10 @@ jobs:
           node --check data/rankings-world-history.js
           node --check app.js
           node --check workspace-data.js
+          node --check opponent-analysis.js
           node --check workspace-ui.js
           node collector/tests/test_workspace_data.cjs
+          node collector/tests/test_opponent_analysis.cjs
           node --check map-pool-ui.js
           node --check data/map-pool-comparisons.js
 
