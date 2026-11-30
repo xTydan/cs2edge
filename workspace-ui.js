@@ -100,6 +100,14 @@
       forfeits: matches.filter(row => row.is_forfeit || row.result_type === "forfeit").length
     };
   }
+  function sharedOpponentComparison() {
+    if (!opponentAnalysis || typeof opponentAnalysis.compareSharedOpponents !== "function") return null;
+    return opponentAnalysis.compareSharedOpponents(
+      opponentHistoryById,
+      opponentHistoryPayload.collected_at,
+      30
+    );
+  }
   function opponentRecordText(record) {
     return record.matches + " matches · " + record.wins + "–" + record.losses +
       " · maps " + record.mapWins + "–" + record.mapLosses +
@@ -183,6 +191,24 @@
       '<section class="panel workspace-panel">' + sectionHeader("Data boundaries", "What the current collection does and does not establish") +
       '<ul class="workspace-boundaries"><li>Map win rate, round differential and veto frequencies are source measurements.</li><li>The experimental index shrinks small samples but does not adjust for opponent strength.</li><li>Roster changes, player statistics, round events and official match vetoes are not in this dataset.</li><li>Missing values remain unavailable; they are not treated as zero.</li></ul></section>' +
       '</div>' +
+      (function () {
+        const comparison = sharedOpponentComparison();
+        if (!comparison || comparison.teams.length < 2 || !comparison.commonOpponentCount) return "";
+        const left = comparison.teams[0];
+        const right = comparison.teams[1];
+        const difference = comparison.weightedWinRateDifference;
+        const differenceText = difference === null ? "Not enough dated results on both sides" :
+          (difference > 0 ? "+" : "") + difference.toFixed(1) + " pp · " + left.name + " perspective";
+        return '<section class="panel workspace-panel">' +
+          sectionHeader("Shared-opposition comparison", "Both teams are compared only on competitive matches against opponents present in both collected histories. The same 30-day half-life is applied to dated results.") +
+          '<div class="workspace-metric-grid">' +
+          metric(left.name + " · shared opponents", left.summary.wins + "–" + left.summary.losses, left.summary.matches + " matches · " + left.summary.datedMatches + " dated") +
+          metric(right.name + " · shared opponents", right.summary.wins + "–" + right.summary.losses, right.summary.matches + " matches · " + right.summary.datedMatches + " dated") +
+          metric(left.name + " · weighted win rate", fmtPct(left.summary.weightedWinRate), "30-day half-life · effective n " + fmtNum(left.summary.effectiveSample)) +
+          metric(right.name + " · weighted win rate", fmtPct(right.summary.weightedWinRate), "30-day half-life · effective n " + fmtNum(right.summary.effectiveSample)) +
+          '</div><div class="workspace-note">Common opponents: ' + comparison.commonOpponentCount + '. Weighted-rate difference: ' + esc(differenceText) + '. This is a descriptive comparison of the two teams’ results against the same opponent set, not an opponent-strength adjustment or a match prediction. Date coverage: ' +
+          left.summary.datedMatches + '/' + left.summary.matches + ' vs ' + right.summary.datedMatches + '/' + right.summary.matches + '.</div></section>';
+      })() +
       '<section class="panel workspace-panel">' +
       sectionHeader("Opponent history & common opposition", "Shared-opponent results include a 30-day half-life recency-weighted win rate, effective sample size and date coverage. This describes each collected team’s results against that opponent; it is not the opponent’s own strength rating.") +
       (opponentHistoryCoverage().length ? '<div class="workspace-coverage-list">' +
