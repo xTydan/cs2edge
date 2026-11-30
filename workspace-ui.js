@@ -31,6 +31,41 @@
   const matchups = Array.isArray(source.matchups) ? source.matchups : [];
   const teamById = new Map(data.teams.map(team => [team.id, team]));
   const rankById = new Map(data.ranked_teams.map(team => [team.id, team.rank]));
+  const opponentHistoryPayload = window.CS2EDGE_OPPONENT_HISTORY || {};
+  const opponentHistoryById = opponentHistoryPayload.teams && typeof opponentHistoryPayload.teams === "object"
+    ? opponentHistoryPayload.teams : {};
+  function historyStats(teamId) {
+    const record = opponentHistoryById[teamId];
+    const matches = record && Array.isArray(record.matches) ? record.matches : [];
+    const wins = matches.filter(row => row.team_result === "W").length;
+    const losses = matches.filter(row => row.team_result === "L").length;
+    const maps = matches.flatMap(row => Array.isArray(row.maps) ? row.maps : []);
+    const mapWins = maps.filter(row => row.result === "W").length;
+    const mapLosses = maps.filter(row => row.result === "L").length;
+    return {
+      matches, matchCount: matches.length, wins, losses, maps: maps.length,
+      mapWins, mapLosses,
+      form: matches.slice(0, 5).map(row => row.team_result).filter(result => result === "W" || result === "L")
+    };
+  }
+  function opponentHistoryCoverage() {
+    return Object.entries(opponentHistoryById).map(([id, record]) => ({
+      id, name: record.team_name || id, stats: historyStats(id)
+    })).filter(row => row.stats.matchCount > 0);
+  }
+  function sharedOpponentRows() {
+    const teams = opponentHistoryCoverage();
+    if (teams.length < 2) return [];
+    const opponentSets = teams.map(team => new Set(team.stats.matches.map(match => match.opponent_id).filter(Boolean)));
+    const commonIds = [...opponentSets[0]].filter(id => opponentSets.every(set => set.has(id)));
+    return commonIds.map(id => {
+      const appearances = teams.map(team => ({
+        name: team.name,
+        matches: team.stats.matches.filter(match => match.opponent_id === id)
+      }));
+      return { id, opponent: appearances[0].matches[0]?.opponent_name || id, appearances };
+    }).sort((a, b) => a.opponent.localeCompare(b.opponent));
+  }
 
   function metric(label, value, note) {
     return '<article class="workspace-metric"><span>' + esc(label) + '</span><strong>' + esc(value) + '</strong><small>' + esc(note || "") + '</small></article>';
@@ -96,7 +131,17 @@
       '</div></section>' +
       '<section class="panel workspace-panel">' + sectionHeader("Data boundaries", "What the current collection does and does not establish") +
       '<ul class="workspace-boundaries"><li>Map win rate, round differential and veto frequencies are source measurements.</li><li>The experimental index shrinks small samples but does not adjust for opponent strength.</li><li>Roster changes, player statistics, round events and official match vetoes are not in this dataset.</li><li>Missing values remain unavailable; they are not treated as zero.</li></ul></section>' +
-      '</div>' + sourceLine();
+      '</div>' +
+      '<section class="panel workspace-panel">' +
+      sectionHeader("Opponent history & common opposition", "Completed match records from the separate 90-day Cito history collector. Form is ordered newest first; no opponent-strength adjustment is applied.") +
+      (opponentHistoryCoverage().length ? '<div class="workspace-coverage-list">' +
+        opponentHistoryCoverage().map(team => '<div><span><strong>' + esc(team.name) + '</strong> · ' + team.stats.matchCount + ' matches · last five ' + (team.stats.form.join(" ") || "—") + '</span><b>' + team.stats.wins + '–' + team.stats.losses + ' · maps ' + team.stats.mapWins + '–' + team.stats.mapLosses + '</b></div>').join("") +
+        '<div><span>Shared opponents across collected teams</span><b>' + sharedOpponentRows().length + '</b></div>' +
+        '</div>' +
+        (sharedOpponentRows().length ? '<div class="workspace-note"><strong>Common opponents:</strong> ' + sharedOpponentRows().map(row => esc(row.opponent)).join(", ") + '</div>' : '') :
+        noData("Opponent history not collected", "Run the manual, quota-capped opponent-history workflow when API quota is available.")) +
+      '<div class="workspace-note">Coverage is partial and limited to teams selected by the collector. Match counts, map counts and recent form are source records, not a strength rating. Ranking fields in historical records are not treated as time-correct historical rankings.</div>' +
+      '</section>' + sourceLine();
   }
 
   function renderTeams() {
@@ -115,17 +160,17 @@
       '<div class="workspace-toolbar"><label class="workspace-search"><span>⌕</span><input id="workspaceTeamSearch" type="search" value="' + esc(state.teamQuery) + '" placeholder="Search collected teams" /></label><span class="workspace-muted">' + rows.length + ' of ' + data.team_count + ' teams</span></div>' +
       '<section class="panel workspace-panel">' +
       sectionHeader("Collected team profiles", "Map samples are deduplicated by team and map. CT/T and economy columns come from the separate Cito team-stats endpoint and remain blank until collected.") +
-      (rows.length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>TEAM</th><th>WORLD RANK</th><th>MAPS PLAYED</th><th>MAP WIN RATE</th><th>CT WIN RATE</th><th>T WIN RATE</th><th>PISTOL WIN RATE</th><th>AVG ROUND DIFF / MAP</th><th></th></tr></thead><tbody>' +
+      (rows.length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>TEAM</th><th>WORLD RANK</th><th>MAPS PLAYED</th><th>MAP WIN RATE</th><th>CT WIN RATE</th><th>T WIN RATE</th><th>PISTOL WIN RATE</th><th>AVG ROUND DIFF / MAP</th><th>HISTORY</th><th></th></tr></thead><tbody>' +
       rows.map(team => {
         const profile = teamStatsById[team.id] || {};
         const economy = profile.side_economy || {};
         const world = worldRankById.get(team.id);
-        return '<tr><td><strong>' + esc(team.name) + '</strong><small>' + esc(team.id) + '</small></td><td>' + (world ? '<strong>#' + world.rank + '</strong>' : '—') + '</td><td>' + team.maps_played + '</td><td><strong>' + fmtPct(team.win_rate_pct) + '</strong></td><td>' + fmtPct(economy.ct_win_percent) + '</td><td>' + fmtPct(economy.t_win_percent) + '</td><td>' + fmtPct(economy.pistol_win_percent) + '</td><td>' + signed(team.avg_round_diff) + '</td><td>' + matchupButton(team.match_ids[0], "View") + '</td></tr>';
+        return '<tr><td><strong>' + esc(team.name) + '</strong><small>' + esc(team.id) + '</small></td><td>' + (world ? '<strong>#' + world.rank + '</strong>' : '—') + '</td><td>' + team.maps_played + '</td><td><strong>' + fmtPct(team.win_rate_pct) + '</strong></td><td>' + fmtPct(economy.ct_win_percent) + '</td><td>' + fmtPct(economy.t_win_percent) + '</td><td>' + fmtPct(economy.pistol_win_percent) + '</td><td>' + signed(team.avg_round_diff) + '</td><td>' + (historyStats(team.id).matchCount ? historyStats(team.id).matchCount + " matches · " + historyStats(team.id).wins + "–" + historyStats(team.id).losses + " · maps " + historyStats(team.id).mapWins + "–" + historyStats(team.id).mapLosses : "—") + '</td><td>' + matchupButton(team.match_ids[0], "View") + '</td></tr>';
       }).join("") +
       '</tbody></table></div>' : noData("No matching teams", "Try another team name or clear the search.")) +
       '</section>' +
       '<section class="panel workspace-panel">' + sectionHeader("Team profile data coverage", "Each team profile keeps its own retrieval timestamp and source availability.") +
-      '<div class="workspace-note">The team directory currently contains teams from collected upcoming-match comparisons, not every CS2 organisation. CT/T, pistol and economy fields are populated progressively by the daily, quota-capped collector. Player roster and player ratings are separate datasets and are not inferred from team map statistics.</div></section>' +
+      '<div class="workspace-note">The team directory currently contains teams from collected upcoming-match comparisons, not every CS2 organisation. Opponent history is a separate partial 90-day dataset and is shown only where team IDs match exactly. CT/T, pistol and economy fields are populated progressively by the daily, quota-capped collector. Player roster and player ratings are separate datasets and are not inferred from team map statistics.</div></section>' +
       sourceLine();
   }
 
