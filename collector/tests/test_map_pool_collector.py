@@ -10,6 +10,7 @@ from collector.map_pool_collector import (
     assess_map_advantage,
     collect,
     load_matches,
+    load_existing_matchups,
     normalize_map_row,
     normalize_matchup,
 )
@@ -126,6 +127,27 @@ class MapPoolNormalizationTests(unittest.TestCase):
             path = Path(tmp) / "matches-data.js"
             path.write_text("window.CS2EDGE_DATA = " + json.dumps(payload) + ";", encoding="utf-8")
             self.assertEqual(load_matches(path), payload["matches"])
+
+    def test_loads_existing_published_js_payload(self):
+        payload = {"matchups": [{"match_id": "m1", "team_a_id": "a", "team_b_id": "b"}]}
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "map-pool-comparisons.js"
+            path.write_text("window.CS2EDGE_MAP_POOL_DATA = " + json.dumps(payload) + ";", encoding="utf-8")
+            self.assertEqual(load_existing_matchups(path), payload["matchups"])
+
+    def test_existing_matchups_are_preserved_and_not_requested_again(self):
+        matches = [
+            {"match_id": "m1", "team_a_id": "a", "team_b_id": "b", "team_a": "A", "team_b": "B"},
+            {"match_id": "m2", "team_a_id": "c", "team_b_id": "d", "team_a": "C", "team_b": "D"},
+        ]
+        previous = [{"match_id": "m1", "team_a_id": "a", "team_b_id": "b", "team_a": "A", "team_b": "B", "maps": []}]
+        client = FakeCitoClient()
+        result = collect(matches, client, max_matchups=1, pause_seconds=0, existing_matchups=previous)
+        self.assertEqual(client.calls, [("c", "d")])
+        self.assertEqual(result["existing_matchups"], 1)
+        self.assertEqual(result["newly_collected_matchups"], 1)
+        self.assertEqual(result["collected_matchups"], 2)
+        self.assertEqual([item["match_id"] for item in result["matchups"]], ["m1", "m2"])
 
     def test_api_call_cap_and_pair_deduplication(self):
         matches = [
