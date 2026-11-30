@@ -3,7 +3,7 @@ window.CS2EDGE_DATA = {
   "project": "CS2EDGE",
   "source": "Cito API",
   "source_endpoint": "/api/v1/cs2/matches/upcoming",
-  "collected_at": "2026-11-30T00:01:16+00:00",
+  "collected_at": "2026-11-30T00:01:48+00:00",
   "match_count": 32,
   "data_status": "fixture_discovery_only",
   "source_meta": {
