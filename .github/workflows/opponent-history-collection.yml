@@ -3,6 +3,7 @@ name: Collect CS2 opponent match history
 on:
   schedule:
     - cron: "45 3 * * *"
+    - cron: "45 15 * * *"
   workflow_dispatch:
     inputs:
       max_teams:
