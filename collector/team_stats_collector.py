@@ -178,17 +178,35 @@ class CitoClient:
         return payload
 
 
-def collect(targets: list[dict[str, str]], client: CitoClient, max_teams: int, pause_seconds: float) -> dict[str, Any]:
+def collect(
+    targets: list[dict[str, str]],
+    client: CitoClient,
+    max_teams: int,
+    pause_seconds: float,
+    existing_payload: dict[str, Any] | None = None,
+) -> dict[str, Any]:
     retrieved_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    selected = targets[:max_teams]
-    output: dict[str, Any] = {}
+    existing_teams = existing_payload.get("teams", {}) if isinstance(existing_payload, dict) else {}
+    if not isinstance(existing_teams, dict):
+        existing_teams = {}
+
+    def collection_priority(target: dict[str, str]) -> tuple[int, str]:
+        record = existing_teams.get(target["team_id"])
+        if not isinstance(record, dict):
+            return (0, "")
+        return (1, text(record.get("retrieved_at")) or "")
+
+    # Fill teams never collected first, then refresh the oldest saved team records.
+    ordered_targets = sorted(targets, key=collection_priority)
+    selected = ordered_targets[:max_teams]
+    updated: dict[str, Any] = {}
     attempted = 0
     for target in selected:
         attempted += 1
         try:
             payload = client.get_team_map_stats(target["team_id"])
             normalized = normalize_team_stats(target, payload, retrieved_at)
-            output[target["team_id"]] = normalized
+            updated[target["team_id"]] = normalized
             LOG.info("Collected team map stats: %s", normalized["team_name"])
         except TeamStatsCollectionError as exc:
             LOG.error("Team %s skipped: %s", target["team_name"], exc)
@@ -196,6 +214,9 @@ def collect(targets: list[dict[str, str]], client: CitoClient, max_teams: int, p
                 raise
         if pause_seconds > 0 and attempted < len(selected):
             time.sleep(pause_seconds)
+
+    merged_teams = dict(existing_teams)
+    merged_teams.update(updated)
     return {
         "schema_version": 1,
         "project": "CS2EDGE",
@@ -205,15 +226,16 @@ def collect(targets: list[dict[str, str]], client: CitoClient, max_teams: int, p
         "lookback_days": 90,
         "requested_teams": len(selected),
         "attempted_teams": attempted,
-        "collected_teams": len(output),
+        "updated_teams": len(updated),
+        "collected_teams": len(merged_teams),
         "notes": [
             "Side and economy values are team aggregates from the Cito lookback window, not match-specific predictions.",
             "Percentages are provider percentages; unavailable fields remain null.",
             "Map rows are restricted to the current Active Duty pool.",
+            "Team records are retained between runs; the collector fills never-collected teams first and refreshes the oldest records next.",
         ],
-        "teams": output,
+        "teams": merged_teams,
     }
-
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Collect Cito CS2 team map, side and economy stats.")
@@ -231,15 +253,24 @@ def main() -> int:
     try:
         matches = load_matches(Path(args.input))
         targets = collect_team_targets(matches)
+        output_path = Path(args.output)
+        existing_payload: dict[str, Any] = {}
+        if output_path.exists():
+            try:
+                loaded = json.loads(output_path.read_text(encoding="utf-8"))
+            except json.JSONDecodeError as exc:
+                raise TeamStatsCollectionError(f"Existing team stats file is invalid JSON: {exc}") from exc
+            if not isinstance(loaded, dict) or not isinstance(loaded.get("teams", {}), dict):
+                raise TeamStatsCollectionError("Existing team stats file has an invalid schema; refusing to overwrite it.")
+            existing_payload = loaded
         client = CitoClient(os.environ.get("CITO_API_KEY", ""), timeout=args.timeout)
-        payload = collect(targets, client, args.max_teams, args.pause)
+        payload = collect(targets, client, args.max_teams, args.pause, existing_payload)
     except (OSError, TeamStatsCollectionError) as exc:
         LOG.error("%s", exc)
         return 2
-    output_path = Path(args.output)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2 if args.pretty else None) + "\n", encoding="utf-8")
-    LOG.info("Saved %s/%s team records to %s", payload["collected_teams"], payload["requested_teams"], output_path)
+    LOG.info("Saved %s team records (%s updated this run) to %s", payload["collected_teams"], payload.get("updated_teams", 0), output_path)
     return 0
 
 
