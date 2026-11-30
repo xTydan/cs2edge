@@ -34,10 +34,14 @@
   const opponentHistoryPayload = window.CS2EDGE_OPPONENT_HISTORY || {};
   const opponentHistoryById = opponentHistoryPayload.teams && typeof opponentHistoryPayload.teams === "object"
     ? opponentHistoryPayload.teams : {};
+  function isCompetitiveHistoryMatch(row) {
+    return Boolean(row && !row.is_forfeit && row.result_type !== "forfeit" &&
+      (row.team_result === "W" || row.team_result === "L"));
+  }
   function historyStats(teamId) {
     const record = opponentHistoryById[teamId];
     const matches = record && Array.isArray(record.matches) ? record.matches : [];
-    const competitiveMatches = matches.filter(row => !row.is_forfeit && row.result_type !== "forfeit" && (row.team_result === "W" || row.team_result === "L"));
+    const competitiveMatches = matches.filter(isCompetitiveHistoryMatch);
     const forfeits = matches.filter(row => row.is_forfeit || row.result_type === "forfeit").length;
     const wins = competitiveMatches.filter(row => row.team_result === "W").length;
     const losses = competitiveMatches.filter(row => row.team_result === "L").length;
@@ -61,7 +65,7 @@
   function sharedOpponentRows() {
     const teams = opponentHistoryCoverage();
     if (teams.length < 2) return [];
-    const opponentSets = teams.map(team => new Set(team.stats.matches.map(match => match.opponent_id).filter(Boolean)));
+    const opponentSets = teams.map(team => new Set(team.stats.matches.filter(isCompetitiveHistoryMatch).map(match => match.opponent_id).filter(Boolean)));
     const commonIds = [...opponentSets[0]].filter(id => opponentSets.every(set => set.has(id)));
     return commonIds.map(id => {
       const appearances = teams.map(team => ({
@@ -72,20 +76,32 @@
     }).sort((a, b) => a.opponent.localeCompare(b.opponent));
   }
   function opponentRecord(matches) {
-    const competitive = matches.filter(row => !row.is_forfeit && row.result_type !== "forfeit" && (row.team_result === "W" || row.team_result === "L"));
+    const competitive = matches.filter(isCompetitiveHistoryMatch);
     const maps = competitive.flatMap(row => Array.isArray(row.maps) ? row.maps : []);
+    const scoredMaps = maps.filter(row => Number.isFinite(Number(row.rounds_for)) && Number.isFinite(Number(row.rounds_against)));
+    const dates = competitive.map(row => Date.parse(row.played_at)).filter(Number.isFinite);
+    const mapWins = maps.filter(row => row.result === "W").length;
+    const mapLosses = maps.filter(row => row.result === "L").length;
+    const roundsFor = scoredMaps.reduce((sum, row) => sum + Number(row.rounds_for), 0);
+    const roundsAgainst = scoredMaps.reduce((sum, row) => sum + Number(row.rounds_against), 0);
     return {
       matches: competitive.length,
       wins: competitive.filter(row => row.team_result === "W").length,
       losses: competitive.filter(row => row.team_result === "L").length,
-      mapWins: maps.filter(row => row.result === "W").length,
-      mapLosses: maps.filter(row => row.result === "L").length,
+      mapWins, mapLosses,
+      mapWinRate: mapWins + mapLosses ? mapWins / (mapWins + mapLosses) * 100 : null,
+      scoredMaps: scoredMaps.length,
+      roundsFor, roundsAgainst, roundDiff: scoredMaps.length ? roundsFor - roundsAgainst : null,
+      latestPlayed: dates.length ? new Date(Math.max(...dates)).toISOString() : null,
       forfeits: matches.filter(row => row.is_forfeit || row.result_type === "forfeit").length
     };
   }
   function opponentRecordText(record) {
     return record.matches + " matches · " + record.wins + "–" + record.losses +
       " · maps " + record.mapWins + "–" + record.mapLosses +
+      (record.mapWinRate === null ? "" : " (" + record.mapWinRate.toFixed(0) + "%)") +
+      " · rounds " + (record.roundDiff === null ? "—" : (record.roundDiff > 0 ? "+" : "") + record.roundDiff) +
+      " · last " + (record.latestPlayed ? fmtDate(record.latestPlayed) : "date n/a") +
       (record.forfeits ? " · " + record.forfeits + " FF excluded" : "");
   }
 
