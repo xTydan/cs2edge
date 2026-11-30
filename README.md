@@ -65,12 +65,12 @@ Run locally:
 ```bash
 python -m pip install -r collector/requirements.txt
 python -m unittest discover -s collector/tests -v
-python collector/map_pool_collector.py --input matches-data.js --output data/map-pool-comparisons.json --max-matchups 5 --pretty
+python collector/map_pool_collector.py --input matches-data.js --output data/map-pool-comparisons.json --max-matchups 2 --pretty
 ```
 
 Set `CITO_API_KEY` in the environment before running. The default cap is five matchup requests; the CLI refuses values above 50. The GitHub Actions workflow `Collect CS2 map-pool comparisons` is manual-only. It uploads the JSON result as a 14-day artifact, publishes a browser-readable `data/map-pool-comparisons.js` file to the repository, and deploys the updated GitHub Pages site in the same run. It is intentionally not scheduled: the existing free Cito quota is shared with fixture discovery, and automatic enrichment of every scheduled matchup could exhaust it quickly. Run it manually with a small cap until the account's actual remaining quota is confirmed.
 
-The collector preserves nulls for missing fields, records retrieval time and the 90-day comparison window, rejects malformed responses, and stops on rate-limit/quota errors. It does not create an advantage score or prediction. Five offline regression tests cover missing values, source-field normalization, malformed responses, JS fixture parsing and API-call caps.
+The collector preserves nulls for missing fields, records retrieval time and the 90-day comparison window, rejects malformed responses, and stops on rate-limit/quota errors. Its temporary hard cap is two matchup requests per run (default two). The experimental Map Advantage Index v2 is calculated offline from the collected source measurements; it remains descriptive, not opponent-adjusted and not a match prediction.
 
 Cito's endpoint reference: `GET /api/v1/cs2/teams/{teamId}/map-pool/vs/{opponentId}`. Availability, sample sizes and pool status are supplied by the provider and can vary by team and match coverage.
 
