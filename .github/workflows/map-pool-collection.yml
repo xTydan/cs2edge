@@ -6,7 +6,7 @@ on:
       max_matchups:
         description: Maximum matchup API requests (1–50)
         required: true
-        default: "5"
+        default: "2"
         type: string
 
 concurrency:
