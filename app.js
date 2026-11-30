@@ -39,6 +39,8 @@ const importedFixtures = hasImportedFixturePayload ? window.CS2EDGE_DATA.matches
     startsAt,
     a: item.team_a || 'TBA',
     b: item.team_b || 'TBA',
+    teamAId: item.team_a_id || null,
+    teamBId: item.team_b_id || null,
     event: eventName,
     format: item.best_of ? 'BO' + item.best_of : 'TBA',
     group: /major/i.test(eventName) ? 'major' : 'other',
@@ -98,6 +100,26 @@ function openMatch(id){
   $$('.detail-tab').forEach(b=>b.classList.toggle('active',b.dataset.tab==='overview'));
   renderDetailTab('overview');switchView('match-detail');
 }
+function escapeStat(value){return String(value ?? '').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));}
+function statPercent(value){return value!==null&&value!==undefined&&value!==''&&Number.isFinite(Number(value))?Number(value).toFixed(1)+'%':'Data unavailable';}
+function statTeamRecord(teamId){const record=teamId&&window.CS2EDGE_TEAM_STATS_DATA?.teams?.[teamId];return record&&record.data_available?record:null;}
+function statHistoryRecord(teamId){const record=teamId&&window.CS2EDGE_OPPONENT_HISTORY?.teams?.[teamId];return record&&Array.isArray(record.matches)?record:null;}
+function recentTeamForm(teamId,count){
+  const record=statHistoryRecord(teamId);if(!record)return 'Data unavailable';
+  const played=record.matches.filter(m=>!m.is_forfeit&&m.result_type!=='forfeit'&&(m.team_result==='W'||m.team_result==='L')).sort((a,b)=>Date.parse(b.played_at||0)-Date.parse(a.played_at||0)).slice(0,count);
+  if(!played.length)return 'Data unavailable';
+  const wins=played.filter(m=>m.team_result==='W').length,losses=played.length-wins;
+  return wins+'W–'+losses+'L · '+(wins/played.length*100).toFixed(0)+'% ('+played.length+'/'+count+')';
+}
+function teamStatPair(getter){return '<span class="stat-team-value">'+escapeStat(currentMatch.a)+': '+escapeStat(getter(currentMatch.teamAId))+'</span><span class="stat-team-value">'+escapeStat(currentMatch.b)+': '+escapeStat(getter(currentMatch.teamBId))+'</span>';}
+function roundProfileValue(teamId,key){const record=statTeamRecord(teamId);return record?statPercent(record.side_economy?.[key]):'Data unavailable';}
+function overviewStatGroups(){
+  const form=[['Last 5 matches',id=>recentTeamForm(id,5)],['Last 10 matches',id=>recentTeamForm(id,10)],['Last 20 matches',id=>recentTeamForm(id,20)],['Opponent strength',()=>'Not validated · historical ranking dates unavailable']];
+  const rounds=[['CT round win rate',id=>roundProfileValue(id,'ct_win_percent')],['T round win rate',id=>roundProfileValue(id,'t_win_percent')],['Pistol round win',id=>roundProfileValue(id,'pistol_win_percent')],['Opening duel success',()=>'Data unavailable · no connected source']];
+  const context=[['Roster stability',()=>'Not supplied by current data source'],['LAN / online',()=>'Not supplied by current data source'],['Veto status',()=>'Not supplied by current data source'],['Format',()=>currentMatch.format||'Data unavailable']];
+  const render=(title,rows)=>'<article class="stat-group"><h4>'+title+'</h4>'+rows.map(([label,getter])=>'<div class="stat-line"><span>'+label+'</span><b>'+teamStatPair(getter)+'</b></div>').join('')+'</article>';
+  return '<div class="stat-groups">'+render('Team form',form)+render('Round profile',rounds)+render('Match context',context)+'</div>';
+}
 function overviewContent(){return `
   <div class="detail-top-grid">
     <article class="detail-card"><h3>Match outlook</h3><p class="card-sub">Model output will appear after validation</p><div class="team-compare"><div><strong>${currentMatch.a}</strong><div class="big-placeholder">—</div><small>Win probability</small></div><div><strong>${currentMatch.b}</strong><div class="big-placeholder">—</div><small>Win probability</small></div></div></article>
@@ -105,7 +127,7 @@ function overviewContent(){return `
     <article class="detail-card"><h3>Data coverage</h3><p class="card-sub">Source completeness for this fixture</p><div class="big-placeholder">—</div><div class="placeholder-caption">Coverage audit not connected</div></article>
   </div>
   <article class="detail-card"><h3>Map pool comparison</h3><p class="card-sub">Map win rates and sample sizes will be shown separately for both teams.</p><table class="map-table"><thead><tr><th>MAP</th><th>${currentMatch.a.toUpperCase()}</th><th>${currentMatch.b.toUpperCase()}</th><th>MODEL EDGE</th></tr></thead><tbody>${mapNames.map(m=>`<tr><td><span class="map-badge">${m}</span></td><td>— <span class="placeholder-caption">· sample pending</span></td><td>— <span class="placeholder-caption">· sample pending</span></td><td>—</td></tr>`).join('')}</tbody></table></article>
-  <div class="stat-groups"><article class="stat-group"><h4>Team form</h4>${['Last 5 matches','Last 10 matches','Last 20 matches','Opponent strength'].map(x=>`<div class="stat-line"><span>${x}</span><b>—</b></div>`).join('')}</article><article class="stat-group"><h4>Round profile</h4>${['CT round win rate','T round win rate','Pistol round win','Opening duel success'].map(x=>`<div class="stat-line"><span>${x}</span><b>—</b></div>`).join('')}</article><article class="stat-group"><h4>Match context</h4>${['Roster stability','LAN / online','Veto status','Format'].map((x,i)=>`<div class="stat-line"><span>${x}</span><b>${i===3?currentMatch.format:'—'}</b></div>`).join('')}</article></div>`}
+  ${overviewStatGroups()}`}
 function mapsContent(){return `<article class="detail-card"><h3>Map-by-map performance</h3><p class="card-sub">The engine will compare map strength after adjusting for opponent level, recency and sample size.</p><table class="map-table"><thead><tr><th>MAP</th><th>${currentMatch.a}</th><th>${currentMatch.b}</th><th>CT / T SPLIT</th><th>EDGE</th></tr></thead><tbody>${mapNames.map(m=>`<tr><td><span class="map-badge">${m}</span></td><td>—</td><td>—</td><td>—</td><td>Pending</td></tr>`).join('')}</tbody></table></article><div class="stat-groups"><article class="stat-group"><h4>Map sample</h4>${['Maps played','Win rate','Recent map form'].map(x=>`<div class="stat-line"><span>${x}</span><b>—</b></div>`).join('')}</article><article class="stat-group"><h4>Round quality</h4>${['CT conversion','T conversion','Pistol rounds'].map(x=>`<div class="stat-line"><span>${x}</span><b>—</b></div>`).join('')}</article><article class="stat-group"><h4>Map context</h4>${['Pick frequency','Ban frequency','Decider frequency'].map(x=>`<div class="stat-line"><span>${x}</span><b>—</b></div>`).join('')}</article></div>`}
 function teamsContent(){return `<div class="stat-groups">${[{h:'Team strength',xs:['Overall rating','Map-specific Elo','Recent form','Strength of schedule']},{h:'Round analytics',xs:['CT / T performance','Pistol round success','Opening duels','Clutch conversion']},{h:'Player contribution',xs:['Average rating','ADR / KAST','Trade impact','Roster continuity']},{h:'Utility profile',xs:['HE damage','Flash assists','Utility damage / round','Smoke / molotov usage']},{h:'Economy',xs:['Full-buy conversion','Force-buy conversion','Eco conversion','Save frequency']},{h:'Context',xs:['LAN / online split','Rest days','Tournament stage','Roster changes']}].map(g=>`<article class="stat-group"><h4>${g.h}</h4>${g.xs.map(x=>`<div class="stat-line"><span>${x}</span><b>—</b></div>`).join('')}</article>`).join('')}</div>`}
 function vetoContent(){return `<div class="detail-top-grid"><article class="detail-card"><h3>Veto prediction</h3><p class="card-sub">Expected bans and picks based on team history</p><div class="big-placeholder">—</div><div class="placeholder-caption">Veto model not connected</div></article><article class="detail-card"><h3>Map probability</h3><p class="card-sub">Probability each map appears in the series</p><div class="empty-chart"></div></article><article class="detail-card"><h3>Official veto</h3><p class="card-sub">Updated when the map veto is published</p><div class="big-placeholder">—</div><div class="placeholder-caption">Awaiting official veto</div></article></div>`}
