@@ -68,7 +68,8 @@ assert.equal(shared.teams[0].summary.matches, 2);
 assert.equal(shared.teams[1].summary.matches, 2);
 assert.equal(shared.teams[0].summary.wins, 1);
 assert.equal(shared.teams[1].summary.wins, 1);
-assert.ok(Math.abs(shared.weightedWinRateDifference) < 1e-9);
+const oneDayWeight = Math.pow(2, -1 / 30);
+assert.ok(Math.abs(shared.weightedWinRateDifference - ((1 - oneDayWeight) / (1 + oneDayWeight) * 100)) < 1e-9);
 
 const noShared = compareSharedOpponents({
   alpha: { matches: [{ opponent_id: "a", team_result: "W", result_type: "played" }] },
