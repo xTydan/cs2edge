@@ -111,3 +111,84 @@
 
 .data-status.is-connected { color:#347c62; }
 .data-status.is-connected i { background:#2aa477; box-shadow:0 0 0 3px rgba(42,164,119,.12); }
+
+
+/* CS2 map reference artwork */
+.workspace-map-library { overflow:hidden; }
+.workspace-map-card {
+  position:relative;
+  gap:8px;
+  padding:10px;
+  overflow:hidden;
+  transition:border-color .16s ease, transform .16s ease, box-shadow .16s ease;
+}
+.workspace-map-card:hover { transform:translateY(-2px); }
+.workspace-map-card .workspace-map-art {
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  overflow:hidden;
+  border-radius:7px;
+  background:linear-gradient(135deg,#e9f1fb,#dbe7f6);
+}
+.workspace-map-card .workspace-map-art img {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.workspace-map-card .workspace-map-art-fallback {
+  display:grid;
+  place-items:center;
+  color:#6f88a8;
+  font:800 19px Manrope,sans-serif;
+}
+.workspace-map-card .workspace-map-card-name {
+  color:#365574;
+  font:800 12px/1.3 Manrope,sans-serif;
+}
+.workspace-map-card > strong { font-size:18px; }
+.workspace-map-card > small { font-size:9px; }
+.workspace-map-feature {
+  display:flex;
+  align-items:center;
+  gap:22px;
+  min-width:0;
+}
+.workspace-map-feature-art {
+  width:min(34%,230px);
+  flex:0 0 min(34%,230px);
+  overflow:hidden;
+  border-radius:11px;
+  background:#e9f1fb;
+  border:1px solid #e0e9f4;
+}
+.workspace-map-feature-art img {
+  display:block;
+  width:100%;
+  aspect-ratio:1/1;
+  object-fit:contain;
+}
+.workspace-map-feature-copy { min-width:0; }
+.workspace-map-feature-copy h3 {
+  margin:9px 0 6px;
+  color:#203e63;
+  font:800 23px/1.2 Manrope,sans-serif;
+}
+.workspace-map-feature-copy p {
+  margin:0 0 9px;
+  color:#71839b;
+  font:500 11px/1.6 'DM Sans',sans-serif;
+}
+.workspace-map-feature-copy a {
+  color:#2878cf;
+  font:700 10px/1.4 'DM Sans',sans-serif;
+  text-decoration:none;
+}
+.workspace-map-feature-copy a:hover { text-decoration:underline; }
+@media (max-width:560px) {
+  .workspace-map-card { padding:8px; }
+  .workspace-map-feature { align-items:flex-start; gap:13px; }
+  .workspace-map-feature-art { width:38%; flex-basis:38%; }
+  .workspace-map-feature-copy h3 { font-size:19px; }
+}
