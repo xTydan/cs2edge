@@ -90,6 +90,9 @@
       '<div><span>Signals with |index| ≥ 8</span><b>' + strong + '</b></div>' +
       '<div><span>High / medium / low confidence</span><b>' + confidence.high + ' / ' + confidence.medium + ' / ' + confidence.low + '</b></div>' +
       '<div><span>Map records with at least 5 maps</span><b>' + data.rated_map_records + '</b></div>' +
+      '<div><span>World ranking rows loaded</span><b>' + worldRankRows.length + ' / ' + (worldRanking.total_teams || "—") + '</b></div>' +
+      '<div><span>Matchup teams with world rank</span><b>' + data.teams.filter(team => worldRankById.has(team.id)).length + ' / ' + data.team_count + '</b></div>' +
+      '<div><span>Team side/economy profiles</span><b>' + data.teams.filter(team => teamStatsById[team.id]?.data_available).length + ' / ' + data.team_count + '</b></div>' +
       '</div></section>' +
       '<section class="panel workspace-panel">' + sectionHeader("Data boundaries", "What the current collection does and does not establish") +
       '<ul class="workspace-boundaries"><li>Map win rate, round differential and veto frequencies are source measurements.</li><li>The experimental index shrinks small samples but does not adjust for opponent strength.</li><li>Roster changes, player statistics, round events and official match vetoes are not in this dataset.</li><li>Missing values remain unavailable; they are not treated as zero.</li></ul></section>' +
