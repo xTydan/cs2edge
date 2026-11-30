@@ -1,5 +1,5 @@
 const assert = require("node:assert/strict");
-const { summarize } = require("../../opponent-analysis.js");
+const { summarize, compareSharedOpponents } = require("../../opponent-analysis.js");
 
 const asOf = "2026-11-30T00:00:00.000Z";
 const sample = [
