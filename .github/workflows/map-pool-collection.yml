@@ -44,6 +44,7 @@ jobs:
         run: >-
           python collector/map_pool_collector.py
           --input matches-data.js
+          --existing data/map-pool-comparisons.js
           --output data/map-pool-comparisons.json
           --max-matchups "${{ inputs.max_matchups }}"
           --pretty
