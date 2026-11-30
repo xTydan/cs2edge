@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       max_teams:
-        description: Maximum team API requests (1–50; scheduled collection uses 1 per day)
+        description: Maximum team API requests (1–50; scheduled collection uses 2 per day)
         required: true
         default: "10"
         type: string
@@ -45,7 +45,7 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "MAX_TEAMS=${{ inputs.max_teams }}" >> "$GITHUB_ENV"
           else
-            echo "MAX_TEAMS=1" >> "$GITHUB_ENV"
+            echo "MAX_TEAMS=2" >> "$GITHUB_ENV"
           fi
       - name: Collect team side and economy stats
         env:
