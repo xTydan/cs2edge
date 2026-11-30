@@ -94,13 +94,13 @@ Two additional quota-capped Cito collectors now enrich the main workspace.
 - Runs once per day (one API request) and retains dated snapshots in `data/rankings-world-history.json`.
 - The UI labels this as a Cito world ranking, not Valve VRS. The first 100 rows are shown; the API currently reports the full ranking size separately.
 
-The scheduled fixture feed uses approximately 6 requests per day (every four hours). Team map stats collect up to two teams per day, opponent history collects up to two teams per day, and world rankings use one request per day. That is approximately 11 requests per day, or 341 requests in a 31-day month before manual runs. Map-pool comparisons remain manual-only. This leaves a meaningful buffer under the documented 500-request monthly Free allowance, but manual runs and provider-side accounting also consume quota; check the actual account balance before large batches.
+The scheduled fixture feed uses approximately 6 requests per day (every four hours). Team map stats collect up to two teams per day, opponent history collects up to two teams per day, and world rankings use one request per day. That is approximately 13 requests per day, or 403 requests in a 31-day month before manual runs. Map-pool comparisons remain manual-only. This leaves a meaningful buffer under the documented 500-request monthly Free allowance, but manual runs and provider-side accounting also consume quota; check the actual account balance before large batches.
 
 All these datasets are source measurements. They are kept separate from the experimental CS2EDGE map advantage index and are not match win probabilities.
 
 
 ## Opponent match-history foundation (manual, quota-capped)
 
-The scheduled workflow `.github/workflows/opponent-history-collection.yml` collects up to two teams per day from Cito's documented team-matches endpoint; manual runs remain available. Requests use an explicit rolling 90-day date range and preserve completed match records, opponent IDs, map outcomes and any provider-supplied world-ranking fields. Existing team records are retained and never-collected teams are prioritized before the oldest saved records.
+The scheduled workflow `.github/workflows/opponent-history-collection.yml` runs twice per day and collects up to two teams per run (up to four teams daily) from Cito's documented team-matches endpoint; manual runs remain available. Requests use an explicit rolling 90-day date range and preserve completed match records, opponent IDs, map outcomes and any provider-supplied world-ranking fields. Existing team records are retained and never-collected teams are prioritized before the oldest saved records.
 
 This is a data-foundation step only. Provider world-ranking fields are retained for inspection but are not assumed to be historical as-of rankings. Forfeited and unplayed maps are excluded from map performance rows. No opponent-adjusted score is generated until ranking timestamps / historical ranking semantics and sufficient match coverage are verified. The collector does not make API requests during website builds; run its manual workflow only when the Cito quota allows it.
