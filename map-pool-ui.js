@@ -135,6 +135,11 @@
       const provider = row.provider_edge || {}, model = row.cs2edge_assessment || {};
       const source = edgeLabel(provider.edge, teamA, teamB), modelEdge = edgeLabel(model.edge, teamA, teamB);
       const score = numeric(model.score) ? (Number(model.score) > 0 ? "+" : "") + Number(model.score).toFixed(1) : "—";
+      const ciA = model.components?.team_win_rate_wilson_95_pct;
+      const ciB = model.components?.opponent_win_rate_wilson_95_pct;
+      const intervalLabel = Array.isArray(ciA) && ciA.length === 2 && Array.isArray(ciB) && ciB.length === 2
+        ? "95% win-rate intervals: " + teamA + " " + ciA[0] + "–" + ciA[1] + "% / " + teamB + " " + ciB[0] + "–" + ciB[1] + "%"
+        : "";
       const h2h = h.played ? val(h.team_wins) + "-" + val(h.opponent_wins) + " (" + h.played + ")" : "No H2H";
       const providerBasis = provider.basis === "win_rate" ? "Win-rate comparison" :
         provider.basis === "insufficient_sample" ? "Insufficient sample" :
@@ -153,14 +158,14 @@
         '<td>' + signed(a.avg_round_diff) + ' / ' + signed(b.avg_round_diff) + '</td>' +
         '<td><small>Pick ' + pct(a.pick_rate_pct) + ' / ' + pct(b.pick_rate_pct) + '<br>Ban ' + pct(a.ban_rate_pct) + ' / ' + pct(b.ban_rate_pct) + '</small></td>' +
         '<td>' + h2h + '</td><td><span class="map-edge-label ' + esc(provider.edge || "unknown") + '">' + esc(source) + '</span><small class="map-pool-sample">' + esc(providerBasis) + '<br>' + esc(winDiff) + (roundDiff ? '<br>' + esc(roundDiff) : '') + '</small></td>' +
-        '<td><span class="map-score ' + esc(model.edge || "unknown") + '">' + score + '</span><small class="map-pool-sample">' + esc(modelEdge) + ' · ' + esc(model.confidence || "insufficient") + ' confidence</small></td></tr>';
+        '<td><span class="map-score ' + esc(model.edge || "unknown") + '">' + score + '</span><small class="map-pool-sample">' + esc(modelEdge) + ' · ' + esc(model.confidence || "insufficient") + ' confidence' + (intervalLabel ? '<br>' + esc(intervalLabel) : '') + '</small></td></tr>';
     }).join("");
 
     const retrieved = match.retrieved_at ? new Date(match.retrieved_at).toLocaleString() : "—";
     const header = (label, tip) => '<th data-tooltip="' + esc(tip) + '" tabindex="0" aria-label="' + esc(tip) + '">' + label + ' <span class="table-help" aria-hidden="true">ⓘ</span></th>';
     card.innerHTML =
       '<h3>Map-by-map performance</h3><p class="card-sub">Cito source measurements are separate from the experimental CS2EDGE index.</p>' +
-      '<div class="map-index-note"><strong>Experimental Map Advantage Index v1</strong><span>70% sample-shrunk map win-rate difference + 30% sample-shrunk average round-differential difference. Minimum 5 maps per team. Descriptive only: not opponent-adjusted and not a match prediction. Veto and H2H are context, not score inputs.</span></div>' +
+      '<div class="map-index-note"><strong>Experimental Map Advantage Index v2</strong><span>Uses 70% sample-shrunk win-rate difference + 30% sample-shrunk round-differential difference when both are available; otherwise it falls back to win rates only. Requires at least 5 maps per team. Wilson 95% intervals inform confidence. Descriptive only: not opponent-adjusted and not a match prediction. Veto and H2H are context, not score inputs.</span></div>' +
       '<div class="table-wrap"><table class="map-table map-pool-table"><thead><tr>' +
       header("MAP / SAMPLE", "Map name and the provider sample-size label for each team's results on that map.") +
       header(teamA, "Team A: map win rate, record and number of maps played in the Cito lookback window.") +
