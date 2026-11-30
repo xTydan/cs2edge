@@ -1,10 +1,17 @@
 name: Collect CS2 team stats
 
 on:
+  schedule:
+    - cron: "15 3 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "collector/team_stats_collector.py"
+      - ".github/workflows/team-stats-collection.yml"
   workflow_dispatch:
     inputs:
       max_teams:
-        description: Maximum team API requests (1–50; default covers 5 matches)
+        description: Maximum team API requests (1–50; scheduled collection uses 1 per day)
         required: true
         default: "10"
         type: string
@@ -33,6 +40,13 @@ jobs:
         run: python -m pip install -r collector/requirements.txt
       - name: Run collector tests
         run: python -m unittest discover -s collector/tests -v
+      - name: Set quota-safe collection batch
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "MAX_TEAMS=${{ inputs.max_teams }}" >> "$GITHUB_ENV"
+          else
+            echo "MAX_TEAMS=1" >> "$GITHUB_ENV"
+          fi
       - name: Collect team side and economy stats
         env:
           CITO_API_KEY: ${{ secrets.CITO_API_KEY }}
@@ -40,7 +54,7 @@ jobs:
           python collector/team_stats_collector.py
           --input matches-data.js
           --output data/team-stats.json
-          --max-teams "${{ inputs.max_teams }}"
+          --max-teams "$MAX_TEAMS"
           --pretty
       - name: Publish team stats for GitHub Pages
         run: |
@@ -54,7 +68,7 @@ jobs:
           node --check data/team-stats.js
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/team-stats.js
+          git add data/team-stats.js data/team-stats.json
           if ! git diff --cached --quiet; then
             git commit -m "Update Cito team side and economy data"
             git pull --rebase origin main
