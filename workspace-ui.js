@@ -45,7 +45,7 @@
     const forfeits = matches.filter(row => row.is_forfeit || row.result_type === "forfeit").length;
     const wins = competitiveMatches.filter(row => row.team_result === "W").length;
     const losses = competitiveMatches.filter(row => row.team_result === "L").length;
-    const maps = matches.flatMap(row => Array.isArray(row.maps) ? row.maps : []);
+    const maps = competitiveMatches.flatMap(row => Array.isArray(row.maps) ? row.maps : []);
     const mapWins = maps.filter(row => row.result === "W").length;
     const mapLosses = maps.filter(row => row.result === "L").length;
     const datedMatches = competitiveMatches.filter(row => row.played_at && !Number.isNaN(Date.parse(row.played_at))).length;
