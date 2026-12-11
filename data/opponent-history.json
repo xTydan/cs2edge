@@ -3,12 +3,12 @@
   "project": "CS2EDGE",
   "data_status": "opponent_match_history",
   "source": "Cito API",
-  "collected_at": "2026-12-11T07:49:24+00:00",
+  "collected_at": "2026-12-11T20:05:10+00:00",
   "lookback_days": 90,
   "requested_teams": 2,
   "attempted_teams": 2,
   "updated_teams": 2,
-  "collected_teams": 12,
+  "collected_teams": 14,
   "notes": [
     "Stores completed match and played-map outcomes with opponent IDs for future opponent-strength research.",
     "Forfeited and unplayed maps are excluded from map performance rows.",
@@ -15261,6 +15261,2067 @@
               "rounds_for": 13,
               "rounds_against": 3,
               "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        }
+      ],
+      "data_available": true,
+      "unavailable_reason": null
+    },
+    "cs2-team-9565": {
+      "team_id": "cs2-team-9565",
+      "team_name": "Vitality",
+      "source": "Cito API",
+      "source_endpoint": "/api/v1/cs2/teams/{teamId}/matches",
+      "retrieved_at": "2026-12-11T20:05:10+00:00",
+      "window_from": "2026-09-12",
+      "window_to": "2026-12-11",
+      "match_count": 26,
+      "matches": [
+        {
+          "match_id": "cs2-match-2400791",
+          "played_at": "2026-12-11T09:00:00.000Z",
+          "event": "PGL Major Singapore 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-10621",
+          "opponent_name": "1win",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 13,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2400791-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-10621"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400791-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-10621"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400780",
+          "played_at": "2026-12-05T05:59:03.662Z",
+          "event": "PGL Major Singapore 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-4411",
+          "opponent_name": "Ninjas in Pyjamas",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 17,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400780-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400780-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-9565"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400774",
+          "played_at": "2026-12-04T07:09:16.955Z",
+          "event": "PGL Major Singapore 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-4608",
+          "opponent_name": "Natus Vincere",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 8,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400774-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400774-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-4608"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2400774-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 12,
+              "winner_team_id": "cs2-team-9565"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400769",
+          "played_at": "2026-12-03T10:44:59.575Z",
+          "event": "PGL Major Singapore 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-6665",
+          "opponent_name": "Astralis",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 22,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2400769-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400769-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-9565"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400760",
+          "played_at": "2026-12-02T09:30:00.000Z",
+          "event": "PGL Major Singapore 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-5995",
+          "opponent_name": "G2",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 12,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2400760-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400760-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-5995"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400760-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-5995"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400204",
+          "played_at": "2026-11-13T08:00:00.000Z",
+          "event": "BLAST Rivals 2026 Season 2",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-4494",
+          "opponent_name": "MOUZ",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 2,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2400204-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-4494"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2400204-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 14,
+              "rounds_against": 16,
+              "winner_team_id": "cs2-team-4494"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400201",
+          "played_at": "2026-11-12T04:00:00.000Z",
+          "event": "BLAST Rivals 2026 Season 2",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-8297",
+          "opponent_name": "FURIA",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 1,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400201-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400201-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-8297"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2400201-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 0,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-8297"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399852",
+          "played_at": "2026-11-11T04:15:00.000Z",
+          "event": "BLAST Rivals 2026 Season 2",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-11283",
+          "opponent_name": "Falcons",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 5,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2399852-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399852-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-9565"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399758",
+          "played_at": "2026-10-31T08:00:00.000Z",
+          "event": "PGL Masters Bucharest 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-4494",
+          "opponent_name": "MOUZ",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 2,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399758-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-4494"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399758-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-4494"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399756",
+          "played_at": "2026-10-30T12:00:00.000Z",
+          "event": "PGL Masters Bucharest 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-7969",
+          "opponent_name": "Nemiga",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 11,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2399756-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-7969"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399756-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-7969"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399753",
+          "played_at": "2026-10-29T10:15:00.000Z",
+          "event": "PGL Masters Bucharest 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-4608",
+          "opponent_name": "Natus Vincere",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 8,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2399753-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 5,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-4608"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2399753-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399753-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-9565"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399747",
+          "played_at": "2026-10-27T17:50:00.000Z",
+          "event": "PGL Masters Bucharest 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-4608",
+          "opponent_name": "Natus Vincere",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 8,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399747-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 2,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399747-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-9565"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399737",
+          "played_at": "2026-10-26T10:20:00.000Z",
+          "event": "PGL Masters Bucharest 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-13286",
+          "opponent_name": "FUT",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 9,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2399737-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399737-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13286"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2399737-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13286"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399729",
+          "played_at": "2026-10-25T09:40:00.000Z",
+          "event": "PGL Masters Bucharest 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-6248",
+          "opponent_name": "The MongolZ",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 10,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399729-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2399729-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 3,
+              "winner_team_id": "cs2-team-9565"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399723",
+          "played_at": "2026-10-24T14:00:00.000Z",
+          "event": "PGL Masters Bucharest 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-9996",
+          "opponent_name": "9z",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 19,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2399723-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2399723-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-9565"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398757",
+          "played_at": "2026-10-11T15:00:00.000Z",
+          "event": "ESL Pro League Season 24",
+          "best_of": 5,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-4494",
+          "opponent_name": "MOUZ",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 2,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2398757-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398757-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398757-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 12,
+              "winner_team_id": "cs2-team-9565"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398754",
+          "played_at": "2026-10-10T13:45:00.000Z",
+          "event": "ESL Pro League Season 24",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-11861",
+          "opponent_name": "Aurora",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 6,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398754-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11861"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2398754-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398754-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-9565"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398751",
+          "played_at": "2026-10-09T11:25:00.000Z",
+          "event": "ESL Pro League Season 24",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-12467",
+          "opponent_name": "PARIVISION",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 14,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398751-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 2,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398751-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-9565"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398739",
+          "played_at": "2026-10-05T16:30:00.000Z",
+          "event": "ESL Pro League Season 24",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-11283",
+          "opponent_name": "Falcons",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 5,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398739-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11283"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398739-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398739-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-9565"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398731",
+          "played_at": "2026-10-04T16:30:00.000Z",
+          "event": "ESL Pro League Season 24",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-4608",
+          "opponent_name": "Natus Vincere",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 8,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398731-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2398731-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 5,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-4608"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398731-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-9565"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398719",
+          "played_at": "2026-10-03T11:30:00.000Z",
+          "event": "ESL Pro League Season 24",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-10621",
+          "opponent_name": "1win",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 13,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398719-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 1,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2398719-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-9565"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398108",
+          "played_at": "2026-09-20T15:00:00.000Z",
+          "event": "StarLadder StarSeries Fall 2026",
+          "best_of": 5,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-11861",
+          "opponent_name": "Aurora",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 6,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398108-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398108-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11861"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398108-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2398108-map-4",
+              "map_number": 4,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-9565"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398107",
+          "played_at": "2026-09-20T12:00:00.000Z",
+          "event": "StarLadder StarSeries Fall 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-8297",
+          "opponent_name": "FURIA",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 1,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2398107-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398107-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-9565"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398105",
+          "played_at": "2026-09-19T15:25:00.000Z",
+          "event": "StarLadder StarSeries Fall 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-11861",
+          "opponent_name": "Aurora",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 6,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398105-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11861"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398105-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2398105-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11861"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398102",
+          "played_at": "2026-09-18T18:35:00.000Z",
+          "event": "StarLadder StarSeries Fall 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-8297",
+          "opponent_name": "FURIA",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 1,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398102-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398102-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-9565"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398089",
+          "played_at": "2026-09-17T13:05:00.000Z",
+          "event": "StarLadder StarSeries Fall 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-9565",
+          "team_name": "Vitality",
+          "opponent_id": "cs2-team-13592",
+          "opponent_name": "magic",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 4,
+          "opponent_world_ranking": 31,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398089-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-9565"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398089-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-9565"
+            }
+          ]
+        }
+      ],
+      "data_available": true,
+      "unavailable_reason": null
+    },
+    "cs2-team-12267": {
+      "team_id": "cs2-team-12267",
+      "team_name": "UNiTY",
+      "source": "Cito API",
+      "source_endpoint": "/api/v1/cs2/teams/{teamId}/matches",
+      "retrieved_at": "2026-12-11T20:05:10+00:00",
+      "window_from": "2026-09-12",
+      "window_to": "2026-12-11",
+      "match_count": 25,
+      "matches": [
+        {
+          "match_id": "cs2-match-2400860",
+          "played_at": "2026-12-11T11:57:30.568Z",
+          "event": "CCT 2026 Europe Series 16",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-13173",
+          "opponent_name": "Phantom",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 61,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2400860-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400860-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 15,
+              "rounds_against": 19,
+              "winner_team_id": "cs2-team-13173"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400860-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400700",
+          "played_at": "2026-12-07T17:00:00.000Z",
+          "event": "CCT 2026 Europe Series 15",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-13027",
+          "opponent_name": "Nuclear TigeRES",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 59,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400700-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400700-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 1,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400700-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400699",
+          "played_at": "2026-12-07T13:58:32.364Z",
+          "event": "CCT 2026 Europe Series 15",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-13683",
+          "opponent_name": "WBT",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 86,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400699-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400699-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400697",
+          "played_at": "2026-12-06T18:49:29.981Z",
+          "event": "CCT 2026 Europe Series 15",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-10823",
+          "opponent_name": "INFINITE",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 82,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400697-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-10823"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2400697-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 12,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400697-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400688",
+          "played_at": "2026-12-04T15:00:00.000Z",
+          "event": "CCT 2026 Europe Series 15",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-7900",
+          "opponent_name": "Spirit Academy",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 85,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400688-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 2,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-7900"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2400688-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400688-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400544",
+          "played_at": "2026-11-22T12:00:00.000Z",
+          "event": "Tipsport MČR 2026 Finals",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-14150",
+          "opponent_name": "Monkeys",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400544-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 1,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400544-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 22,
+              "rounds_against": 20,
+              "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400441",
+          "played_at": "2026-11-18T13:55:00.000Z",
+          "event": "Stake Ranked Episode 6",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-9928",
+          "opponent_name": "GamerLegion",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 29,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2400441-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400441-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 1,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-9928"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400441-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 6,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-9928"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400285",
+          "played_at": "2026-11-17T15:20:00.000Z",
+          "event": "Stake Ranked Episode 6",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-4411",
+          "opponent_name": "Ninjas in Pyjamas",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 17,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400285-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 5,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-4411"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2400285-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-4411"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399119",
+          "played_at": "2026-10-26T18:00:00.000Z",
+          "event": "NODWIN Clutch Series 13",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-13027",
+          "opponent_name": "Nuclear TigeRES",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 59,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2399119-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2399119-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399119-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 16,
+              "rounds_against": 19,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399112",
+          "played_at": "2026-10-25T09:00:00.000Z",
+          "event": "NODWIN Clutch Series 13",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-13518",
+          "opponent_name": "Acend",
+          "team_result": "W",
+          "result_type": "partial_forfeit",
+          "is_forfeit": true,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 95,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2399112-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13518"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399112-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399784",
+          "played_at": "2026-10-22T14:00:00.000Z",
+          "event": "Stake Ranked Episode 6 Closed Qualifier",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-12916",
+          "opponent_name": "Betclic",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 55,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2399784-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2399784-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 6,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-12916"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399784-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399780",
+          "played_at": "2026-10-21T09:00:00.000Z",
+          "event": "Stake Ranked Episode 6 Closed Qualifier",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-13679",
+          "opponent_name": "FOKUS",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 66,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2399780-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2399780-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13679"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399780-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399775",
+          "played_at": "2026-10-19T19:10:00.000Z",
+          "event": "Stake Ranked Episode 6 Closed Qualifier",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-10278",
+          "opponent_name": "9INE",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 118,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2399775-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2399775-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 3,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-10278"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2399775-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 12,
+              "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399094",
+          "played_at": "2026-10-18T17:00:00.000Z",
+          "event": "NODWIN Clutch Series 13",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-13759",
+          "opponent_name": "mellren",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 124,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2399094-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399094-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399085",
+          "played_at": "2026-10-16T14:00:00.000Z",
+          "event": "NODWIN Clutch Series 13",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-13573",
+          "opponent_name": "ex-Zero Tenacity",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2399085-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2399085-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399082",
+          "played_at": "2026-10-15T17:00:00.000Z",
+          "event": "NODWIN Clutch Series 13",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-13808",
+          "opponent_name": "Walczaki",
+          "team_result": "W",
+          "result_type": "forfeit",
+          "is_forfeit": true,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 170,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": []
+        },
+        {
+          "match_id": "cs2-match-2398893",
+          "played_at": "2026-10-04T17:30:00.000Z",
+          "event": "FOX Legacy Season 1",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-14007",
+          "opponent_name": "NT",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 120,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398893-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2398893-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398892",
+          "played_at": "2026-10-04T10:15:00.000Z",
+          "event": "FOX Legacy Season 1",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-14007",
+          "opponent_name": "NT",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 120,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398892-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2398892-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-14007"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2398892-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398891",
+          "played_at": "2026-10-03T14:15:00.000Z",
+          "event": "FOX Legacy Season 1",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-10823",
+          "opponent_name": "INFINITE",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 82,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398891-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398891-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398887",
+          "played_at": "2026-10-02T13:45:00.000Z",
+          "event": "FOX Legacy Season 1",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-6810",
+          "opponent_name": "aimclub",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 125,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398887-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2398887-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2397993",
+          "played_at": "2026-09-22T08:00:00.000Z",
+          "event": "Exort Fiesta Series 2",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-11719",
+          "opponent_name": "Illyrians",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 90,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2397993-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 1,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2397993-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11719"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2397993-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11719"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2397989",
+          "played_at": "2026-09-21T08:00:00.000Z",
+          "event": "Exort Fiesta Series 2",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-11446",
+          "opponent_name": "Leo",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 101,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2397989-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 14,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2397989-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2397974",
+          "played_at": "2026-09-15T08:00:00.000Z",
+          "event": "Exort Fiesta Series 2",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-13766",
+          "opponent_name": "Phantom Academy",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": 137,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2397974-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2397974-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2397967",
+          "played_at": "2026-09-13T17:00:00.000Z",
+          "event": "Exort Fiesta Series 2",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-13573",
+          "opponent_name": "ex-Zero Tenacity",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2397967-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2397967-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 6,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13573"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2397967-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2397959",
+          "played_at": "2026-09-12T17:00:00.000Z",
+          "event": "Exort Fiesta Series 2",
+          "best_of": 3,
+          "team_id": "cs2-team-12267",
+          "team_name": "UNiTY",
+          "opponent_id": "cs2-team-4869",
+          "opponent_name": "ENCE",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 67,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2397959-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2397959-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-12267"
             }
           ]
         }
