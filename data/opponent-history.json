@@ -3,12 +3,12 @@
   "project": "CS2EDGE",
   "data_status": "opponent_match_history",
   "source": "Cito API",
-  "collected_at": "2026-12-10T18:53:57+00:00",
+  "collected_at": "2026-12-11T07:49:24+00:00",
   "lookback_days": 90,
   "requested_teams": 2,
   "attempted_teams": 2,
   "updated_teams": 2,
-  "collected_teams": 10,
+  "collected_teams": 12,
   "notes": [
     "Stores completed match and played-map outcomes with opponent IDs for future opponent-strength research.",
     "Forfeited and unplayed maps are excluded from map performance rows.",
@@ -11828,6 +11828,3439 @@
               "rounds_for": 2,
               "rounds_against": 13,
               "winner_team_id": "cs2-team-13679"
+            }
+          ]
+        }
+      ],
+      "data_available": true,
+      "unavailable_reason": null
+    },
+    "cs2-team-13027": {
+      "team_id": "cs2-team-13027",
+      "team_name": "Nuclear TigeRES",
+      "source": "Cito API",
+      "source_endpoint": "/api/v1/cs2/teams/{teamId}/matches",
+      "retrieved_at": "2026-12-11T07:49:24+00:00",
+      "window_from": "2026-09-12",
+      "window_to": "2026-12-11",
+      "match_count": 40,
+      "matches": [
+        {
+          "match_id": "cs2-match-2400700",
+          "played_at": "2026-12-07T17:00:00.000Z",
+          "event": "CCT 2026 Europe Series 15",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-12267",
+          "opponent_name": "UNiTY",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 67,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400700-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400700-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 1,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400700-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400698",
+          "played_at": "2026-12-07T11:00:00.000Z",
+          "event": "CCT 2026 Europe Series 15",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-14103",
+          "opponent_name": "XMETA",
+          "team_result": "W",
+          "result_type": "partial_forfeit",
+          "is_forfeit": true,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 121,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400698-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 3,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400696",
+          "played_at": "2026-12-06T16:33:59.126Z",
+          "event": "CCT 2026 Europe Series 15",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13297",
+          "opponent_name": "33",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 71,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400696-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400696-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400692",
+          "played_at": "2026-12-05T15:45:00.000Z",
+          "event": "CCT 2026 Europe Series 15",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13945",
+          "opponent_name": "MAYBE",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 88,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400692-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 4,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13945"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400692-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 2,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400692-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400370",
+          "played_at": "2026-11-22T15:05:00.000Z",
+          "event": "NODWIN Clutch Series 14",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-12916",
+          "opponent_name": "Betclic",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 55,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400370-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 13,
+              "rounds_against": 16,
+              "winner_team_id": "cs2-team-12916"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2400370-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-12916"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400364",
+          "played_at": "2026-11-21T09:00:00.000Z",
+          "event": "NODWIN Clutch Series 14",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-14147",
+          "opponent_name": "Hype Tech",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 72,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400364-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400364-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400504",
+          "played_at": "2026-11-12T19:50:00.000Z",
+          "event": "PGL Cluj-Napoca 2027 Open Qualifier 2",
+          "best_of": 1,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-10567",
+          "opponent_name": "SAW",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 49,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400504-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 4,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-10567"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400026",
+          "played_at": "2026-10-31T12:25:00.000Z",
+          "event": "CIS Esports League CyberClash Season 2 Finals",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13054",
+          "opponent_name": "PCIFIC",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 80,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400026-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13054"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400026-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 13,
+              "rounds_against": 16,
+              "winner_team_id": "cs2-team-13054"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400025",
+          "played_at": "2026-10-30T19:00:00.000Z",
+          "event": "CIS Esports League CyberClash Season 2 Finals",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-14030",
+          "opponent_name": "PRIVATE",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 46,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400025-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 14,
+              "rounds_against": 16,
+              "winner_team_id": "cs2-team-14030"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400025-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-14030"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400020",
+          "played_at": "2026-10-29T07:00:00.000Z",
+          "event": "CIS Esports League CyberClash Season 2 Finals",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13012",
+          "opponent_name": "HYPERSPIRIT",
+          "team_result": "W",
+          "result_type": "forfeit",
+          "is_forfeit": true,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": []
+        },
+        {
+          "match_id": "cs2-match-2399121",
+          "played_at": "2026-10-27T12:00:00.000Z",
+          "event": "NODWIN Clutch Series 13",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13679",
+          "opponent_name": "FOKUS",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 66,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399121-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13679"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2399121-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2399121-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13679"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399119",
+          "played_at": "2026-10-26T18:00:00.000Z",
+          "event": "NODWIN Clutch Series 13",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-12267",
+          "opponent_name": "UNiTY",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 67,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2399119-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-12267"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2399119-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399119-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 19,
+              "rounds_against": 16,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399338",
+          "played_at": "2026-10-24T17:00:00.000Z",
+          "event": "CCT 2026 Europe Series 11",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13573",
+          "opponent_name": "ex-Zero Tenacity",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399338-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2399338-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 3,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13573"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399338-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13573"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399110",
+          "played_at": "2026-10-24T14:00:00.000Z",
+          "event": "NODWIN Clutch Series 13",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-12857",
+          "opponent_name": "FORZE Reload",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 68,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399110-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2399110-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399332",
+          "played_at": "2026-10-23T11:00:00.000Z",
+          "event": "CCT 2026 Europe Series 11",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-11719",
+          "opponent_name": "Illyrians",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 90,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399332-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2399332-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 3,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399665",
+          "played_at": "2026-10-19T14:00:00.000Z",
+          "event": "PGL Bucharest 2027 Closed Qualifier",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13355",
+          "opponent_name": "Nemesis",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 58,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2399665-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13355"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399665-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 2,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399665-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 3,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13355"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399663",
+          "played_at": "2026-10-18T17:05:00.000Z",
+          "event": "PGL Bucharest 2027 Closed Qualifier",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13901",
+          "opponent_name": "ex-RUSTEC",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 113,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399663-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2399663-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399769",
+          "played_at": "2026-10-17T11:30:00.000Z",
+          "event": "CIS Esports League CyberClash Season 2",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13924",
+          "opponent_name": "Black Phoenix",
+          "team_result": "W",
+          "result_type": "forfeit",
+          "is_forfeit": true,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 64,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": []
+        },
+        {
+          "match_id": "cs2-match-2399658",
+          "played_at": "2026-10-17T08:00:00.000Z",
+          "event": "PGL Bucharest 2027 Closed Qualifier",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-11251",
+          "opponent_name": "Eternal Fire",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 20,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2399658-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399658-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399655",
+          "played_at": "2026-10-16T11:45:00.000Z",
+          "event": "PGL Bucharest 2027 Closed Qualifier",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13355",
+          "opponent_name": "Nemesis",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 58,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2399655-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399655-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 4,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13355"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399655-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 1,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13355"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399563",
+          "played_at": "2026-10-14T20:45:00.000Z",
+          "event": "PGL Bucharest 2027 Open Qualifier 2",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13679",
+          "opponent_name": "FOKUS",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 66,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2399563-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 3,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399563-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 5,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13679"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399563-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399561",
+          "played_at": "2026-10-14T17:00:00.000Z",
+          "event": "PGL Bucharest 2027 Open Qualifier 2",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13908",
+          "opponent_name": "Butterfly",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 78,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399561-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399561-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399557",
+          "played_at": "2026-10-14T14:15:00.000Z",
+          "event": "PGL Bucharest 2027 Open Qualifier 2",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13173",
+          "opponent_name": "Phantom",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 61,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2399557-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 1,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2399557-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 6,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13173"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399557-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399564",
+          "played_at": "2026-10-14T10:30:00.000Z",
+          "event": "CIS Esports League CyberClash Season 2",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13279",
+          "opponent_name": "LPH",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 202,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399564-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2399564-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399549",
+          "played_at": "2026-10-13T17:15:00.000Z",
+          "event": "PGL Bucharest 2027 Open Qualifier 2",
+          "best_of": 1,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-10503",
+          "opponent_name": "OG",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 96,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2399549-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399455",
+          "played_at": "2026-10-12T21:20:00.000Z",
+          "event": "PGL Bucharest 2027 Open Qualifier 1",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13901",
+          "opponent_name": "ex-RUSTEC",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 113,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2399455-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 13,
+              "rounds_against": 16,
+              "winner_team_id": "cs2-team-13901"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399455-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2399455-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 1,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13901"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399453",
+          "played_at": "2026-10-12T17:05:00.000Z",
+          "event": "PGL Bucharest 2027 Open Qualifier 1",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-12604",
+          "opponent_name": "Johnny Speeds",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 104,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2399453-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2399453-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399449",
+          "played_at": "2026-10-12T14:00:00.000Z",
+          "event": "PGL Bucharest 2027 Open Qualifier 1",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-8947",
+          "opponent_name": "XI",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 171,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2399449-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2399449-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 0,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399441",
+          "played_at": "2026-10-11T16:50:00.000Z",
+          "event": "PGL Bucharest 2027 Open Qualifier 1",
+          "best_of": 1,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13776",
+          "opponent_name": "Just Players",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2399441-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398986",
+          "played_at": "2026-10-09T18:30:00.000Z",
+          "event": "1win Private Club Season 2 Closed Qualifier",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-14030",
+          "opponent_name": "PRIVATE",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 46,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398986-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 6,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-14030"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398986-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 3,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-14030"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398982",
+          "played_at": "2026-10-08T07:38:03.000Z",
+          "event": "1win Private Club Season 2 Closed Qualifier",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13973",
+          "opponent_name": "Color",
+          "team_result": "W",
+          "result_type": "forfeit",
+          "is_forfeit": true,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": []
+        },
+        {
+          "match_id": "cs2-match-2398796",
+          "played_at": "2026-10-02T13:40:00.000Z",
+          "event": "WINLINE MPKBK CIS LAN Season 8",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13355",
+          "opponent_name": "Nemesis",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 58,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398796-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398796-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13355"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2398796-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13355"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398794",
+          "played_at": "2026-10-01T19:20:00.000Z",
+          "event": "WINLINE MPKBK CIS LAN Season 8",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-12380",
+          "opponent_name": "CYBERSHOKE",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398794-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 14,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398794-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398783",
+          "played_at": "2026-09-30T08:00:00.000Z",
+          "event": "WINLINE MPKBK CIS LAN Season 8",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-14030",
+          "opponent_name": "PRIVATE",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 46,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398783-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 14,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398783-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398781",
+          "played_at": "2026-09-30T06:00:00.000Z",
+          "event": "WINLINE MPKBK CIS LAN Season 8",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-14067",
+          "opponent_name": "Magnum",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398781-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 1,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398781-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 2,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398680",
+          "played_at": "2026-09-26T15:25:00.000Z",
+          "event": "Stake Ranked Episode 5 Closed Qualifier",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-11251",
+          "opponent_name": "Eternal Fire",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": 20,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398680-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398680-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11251"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2398680-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11251"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398676",
+          "played_at": "2026-09-25T12:15:00.000Z",
+          "event": "Stake Ranked Episode 5 Closed Qualifier",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13573",
+          "opponent_name": "ex-Zero Tenacity",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398676-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13573"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398676-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 14,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2398676-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 14,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398124",
+          "played_at": "2026-09-14T00:15:00.000Z",
+          "event": "WINLINE MPKBK CIS LAN Season 7",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-12380",
+          "opponent_name": "CYBERSHOKE",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398124-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 6,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-12380"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398124-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2398124-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-12380"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398123",
+          "played_at": "2026-09-13T20:30:00.000Z",
+          "event": "WINLINE MPKBK CIS LAN Season 7",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-14027",
+          "opponent_name": "DOORDOM",
+          "team_result": "W",
+          "result_type": "forfeit",
+          "is_forfeit": true,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": []
+        },
+        {
+          "match_id": "cs2-match-2398120",
+          "played_at": "2026-09-13T16:30:00.000Z",
+          "event": "WINLINE MPKBK CIS LAN Season 7",
+          "best_of": 3,
+          "team_id": "cs2-team-13027",
+          "team_name": "Nuclear TigeRES",
+          "opponent_id": "cs2-team-13989",
+          "opponent_name": "UPGRADE",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 59,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398120-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2398120-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13989"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398120-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13989"
+            }
+          ]
+        }
+      ],
+      "data_available": true,
+      "unavailable_reason": null
+    },
+    "cs2-team-13908": {
+      "team_id": "cs2-team-13908",
+      "team_name": "Butterfly",
+      "source": "Cito API",
+      "source_endpoint": "/api/v1/cs2/teams/{teamId}/matches",
+      "retrieved_at": "2026-12-11T07:49:24+00:00",
+      "window_from": "2026-09-12",
+      "window_to": "2026-12-11",
+      "match_count": 50,
+      "matches": [
+        {
+          "match_id": "cs2-match-2400854",
+          "played_at": "2026-12-09T18:30:00.000Z",
+          "event": "CCT 2026 Europe Series 16",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-11446",
+          "opponent_name": "Leo",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 101,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400854-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 19,
+              "rounds_against": 17,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400854-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400851",
+          "played_at": "2026-12-08T18:00:00.000Z",
+          "event": "CCT 2026 Europe Series 16",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13714",
+          "opponent_name": "DONSTU",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 114,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2400851-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400851-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13714"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400851-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13714"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400845",
+          "played_at": "2026-12-06T18:00:00.000Z",
+          "event": "CCT 2026 Europe Series 16",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13901",
+          "opponent_name": "ex-RUSTEC",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 113,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400845-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13901"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400845-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400845-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13901"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400836",
+          "played_at": "2026-12-04T14:59:51.473Z",
+          "event": "CCT 2026 Europe Series 16",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-14124",
+          "opponent_name": "Lunacy",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 89,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400836-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400836-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400685",
+          "played_at": "2026-12-03T18:00:00.000Z",
+          "event": "CCT 2026 Europe Series 15",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13877",
+          "opponent_name": "Noir Verse",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 107,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400685-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 6,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13877"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400685-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 12,
+              "rounds_against": 16,
+              "winner_team_id": "cs2-team-13877"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400829",
+          "played_at": "2026-12-02T18:00:00.000Z",
+          "event": "CCT 2026 Europe Series 16",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-11176",
+          "opponent_name": "MOUZ NXT",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 126,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400829-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 13,
+              "rounds_against": 16,
+              "winner_team_id": "cs2-team-11176"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400829-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400829-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 14,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400680",
+          "played_at": "2026-12-02T12:00:00.000Z",
+          "event": "CCT 2026 Europe Series 15",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-14103",
+          "opponent_name": "XMETA",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 121,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2400680-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400680-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-14103"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2400680-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 12,
+              "rounds_against": 16,
+              "winner_team_id": "cs2-team-14103"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400671",
+          "played_at": "2026-11-29T12:08:45.219Z",
+          "event": "CCT 2026 Europe Series 15",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-11699",
+          "opponent_name": "BAKS",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 74,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400671-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2400671-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11699"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400671-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400664",
+          "played_at": "2026-11-27T18:00:00.000Z",
+          "event": "CCT 2026 Europe Series 15",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13945",
+          "opponent_name": "MAYBE",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 88,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2400664-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400664-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400654",
+          "played_at": "2026-11-25T12:14:40.504Z",
+          "event": "CCT 2026 Europe Series 15",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-14124",
+          "opponent_name": "Lunacy",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 89,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400654-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400654-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-14124"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400654-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-14124"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400280",
+          "played_at": "2026-11-22T17:30:00.000Z",
+          "event": "CCT 2026 Europe Series 14",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13924",
+          "opponent_name": "Black Phoenix",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 64,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400280-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 1,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13924"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400280-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13924"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400278",
+          "played_at": "2026-11-22T11:00:00.000Z",
+          "event": "CCT 2026 Europe Series 14",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13901",
+          "opponent_name": "ex-RUSTEC",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 113,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400278-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400278-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400277",
+          "played_at": "2026-11-21T18:15:00.000Z",
+          "event": "CCT 2026 Europe Series 14",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-11699",
+          "opponent_name": "BAKS",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 74,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400277-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2400277-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 2,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400272",
+          "played_at": "2026-11-20T15:16:40.801Z",
+          "event": "CCT 2026 Europe Series 14",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-12194",
+          "opponent_name": "Rune Eaters",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 191,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400272-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-12194"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400272-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400272-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400361",
+          "played_at": "2026-11-20T12:07:32.875Z",
+          "event": "NODWIN Clutch Series 14",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13104",
+          "opponent_name": "Iberian Soul",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2400361-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 4,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13104"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400361-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400361-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13104"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400618",
+          "played_at": "2026-11-20T11:46:54.000Z",
+          "event": "GLuck Yungstar 2026 Wildcard",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-14030",
+          "opponent_name": "PRIVATE",
+          "team_result": "L",
+          "result_type": "forfeit",
+          "is_forfeit": true,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 46,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": []
+        },
+        {
+          "match_id": "cs2-match-2400616",
+          "played_at": "2026-11-20T06:30:00.000Z",
+          "event": "GLuck Yungstar 2026 Wildcard",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13924",
+          "opponent_name": "Black Phoenix",
+          "team_result": "L",
+          "result_type": "forfeit",
+          "is_forfeit": true,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 64,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": []
+        },
+        {
+          "match_id": "cs2-match-2400351",
+          "played_at": "2026-11-16T09:08:54.504Z",
+          "event": "NODWIN Clutch Series 14",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13901",
+          "opponent_name": "ex-RUSTEC",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 113,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400351-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13901"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400351-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400351-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400256",
+          "played_at": "2026-11-15T18:50:00.000Z",
+          "event": "CCT 2026 Europe Series 14",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-14147",
+          "opponent_name": "Hype Tech",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 72,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400256-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400256-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 12,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400349",
+          "played_at": "2026-11-15T15:00:00.000Z",
+          "event": "NODWIN Clutch Series 14",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-11699",
+          "opponent_name": "BAKS",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 74,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2400349-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11699"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400349-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11699"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400154",
+          "played_at": "2026-11-13T12:25:00.000Z",
+          "event": "CCT 2026 Europe Series 13",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-14030",
+          "opponent_name": "PRIVATE",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 46,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400154-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-14030"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400154-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400154-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-14030"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400245",
+          "played_at": "2026-11-13T09:00:00.000Z",
+          "event": "CCT 2026 Europe Series 14",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-11446",
+          "opponent_name": "Leo",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 101,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400245-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400245-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400514",
+          "played_at": "2026-11-12T20:40:00.000Z",
+          "event": "PGL Cluj-Napoca 2027 Open Qualifier 2",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13297",
+          "opponent_name": "33",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 71,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400514-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 17,
+              "rounds_against": 19,
+              "winner_team_id": "cs2-team-13297"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400514-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 19,
+              "rounds_against": 16,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400514-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13297"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400509",
+          "played_at": "2026-11-12T19:50:00.000Z",
+          "event": "PGL Cluj-Napoca 2027 Open Qualifier 2",
+          "best_of": 1,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-12857",
+          "opponent_name": "FORZE Reload",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 68,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400509-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400336",
+          "played_at": "2026-11-12T12:00:00.000Z",
+          "event": "NODWIN Clutch Series 14",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-12857",
+          "opponent_name": "FORZE Reload",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 68,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400336-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2400336-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400331",
+          "played_at": "2026-11-11T09:00:00.000Z",
+          "event": "NODWIN Clutch Series 14",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-14142",
+          "opponent_name": "LUNTIKI",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 73,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400331-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2400331-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400235",
+          "played_at": "2026-11-10T15:00:00.000Z",
+          "event": "CCT 2026 Europe Series 14",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-11110",
+          "opponent_name": "Honvéd",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 150,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400235-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2400235-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11110"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2400235-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400142",
+          "played_at": "2026-11-09T15:00:00.000Z",
+          "event": "CCT 2026 Europe Series 13",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-7187",
+          "opponent_name": "Nexus",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 48,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400142-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400142-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 3,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-7187"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400142-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400132",
+          "played_at": "2026-11-07T09:00:00.000Z",
+          "event": "CCT 2026 Europe Series 13",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13945",
+          "opponent_name": "MAYBE",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 88,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400132-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2400132-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400127",
+          "played_at": "2026-11-05T18:00:00.000Z",
+          "event": "CCT 2026 Europe Series 13",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-11018",
+          "opponent_name": "megoshort",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 147,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400127-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11018"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400127-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400127-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399529",
+          "played_at": "2026-10-31T18:00:00.000Z",
+          "event": "CCT 2026 Europe Series 12",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13518",
+          "opponent_name": "Acend",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 95,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399529-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13518"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399529-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2399529-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13518"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399518",
+          "played_at": "2026-10-29T09:00:00.000Z",
+          "event": "CCT 2026 Europe Series 12",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-12857",
+          "opponent_name": "FORZE Reload",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 68,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399518-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2399518-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 14,
+              "rounds_against": 16,
+              "winner_team_id": "cs2-team-12857"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399518-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399328",
+          "played_at": "2026-10-22T11:25:00.000Z",
+          "event": "CCT 2026 Europe Series 11",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-12609",
+          "opponent_name": "Lavked",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 160,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399328-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399328-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-12609"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2399328-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 6,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-12609"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399104",
+          "played_at": "2026-10-21T14:10:00.000Z",
+          "event": "NODWIN Clutch Series 13",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13619",
+          "opponent_name": "BET-M",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399104-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13619"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399104-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13619"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399091",
+          "played_at": "2026-10-18T08:00:00.000Z",
+          "event": "NODWIN Clutch Series 13",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13901",
+          "opponent_name": "ex-RUSTEC",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 113,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399091-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 13,
+              "rounds_against": 16,
+              "winner_team_id": "cs2-team-13901"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399091-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2399091-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": null,
+              "rounds_against": null,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399088",
+          "played_at": "2026-10-17T11:00:00.000Z",
+          "event": "NODWIN Clutch Series 13",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-11609",
+          "opponent_name": "GenOne",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 158,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399088-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 1,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11609"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399088-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 5,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11609"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399081",
+          "played_at": "2026-10-15T14:10:00.000Z",
+          "event": "NODWIN Clutch Series 13",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-12960",
+          "opponent_name": "Fire Flux",
+          "team_result": "L",
+          "result_type": "partial_forfeit",
+          "is_forfeit": true,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 178,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399081-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399081-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 5,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-12960"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399561",
+          "played_at": "2026-10-14T17:00:00.000Z",
+          "event": "PGL Bucharest 2027 Open Qualifier 2",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13027",
+          "opponent_name": "Nuclear TigeRES",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 59,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399561-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13027"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399561-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13027"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399558",
+          "played_at": "2026-10-14T14:15:00.000Z",
+          "event": "PGL Bucharest 2027 Open Qualifier 2",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13989",
+          "opponent_name": "UPGRADE",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2399558-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 3,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399558-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399551",
+          "played_at": "2026-10-13T18:00:00.000Z",
+          "event": "PGL Bucharest 2027 Open Qualifier 2",
+          "best_of": 1,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-11609",
+          "opponent_name": "GenOne",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 158,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399551-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398397",
+          "played_at": "2026-10-06T14:15:00.000Z",
+          "event": "CCT 2026 Europe Series 10",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13901",
+          "opponent_name": "ex-RUSTEC",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 113,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398397-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398397-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13901"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398397-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13901"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398391",
+          "played_at": "2026-10-04T14:00:00.000Z",
+          "event": "CCT 2026 Europe Series 10",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-11018",
+          "opponent_name": "megoshort",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 147,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398391-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398391-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398384",
+          "played_at": "2026-10-02T14:00:00.000Z",
+          "event": "CCT 2026 Europe Series 10",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13573",
+          "opponent_name": "ex-Zero Tenacity",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398384-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13573"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398384-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 2,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13573"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398380",
+          "played_at": "2026-10-01T14:00:00.000Z",
+          "event": "CCT 2026 Europe Series 10",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13877",
+          "opponent_name": "Noir Verse",
+          "team_result": "L",
+          "result_type": "partial_forfeit",
+          "is_forfeit": true,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 107,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398380-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2398380-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 5,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13877"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398373",
+          "played_at": "2026-09-29T18:10:00.000Z",
+          "event": "CCT 2026 Europe Series 10",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13766",
+          "opponent_name": "Phantom Academy",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 137,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2398373-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 2,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398373-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2397851",
+          "played_at": "2026-09-26T14:25:00.000Z",
+          "event": "CCT 2026 Europe Series 9",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13104",
+          "opponent_name": "Iberian Soul",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2397851-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2397851-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13104"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2397851-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13104"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2397846",
+          "played_at": "2026-09-25T11:00:00.000Z",
+          "event": "CCT 2026 Europe Series 9",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-11312",
+          "opponent_name": "QUAZAR",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 84,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Cache",
+              "map_id": "cs2-match-2397846-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11312"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2397846-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2397846-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-13908"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398129",
+          "played_at": "2026-09-14T12:25:00.000Z",
+          "event": "WINLINE MPKBK CIS LAN Season 7",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13619",
+          "opponent_name": "BET-M",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398129-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13619"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2398129-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13619"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398127",
+          "played_at": "2026-09-14T08:40:00.000Z",
+          "event": "WINLINE MPKBK CIS LAN Season 7",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-13355",
+          "opponent_name": "Nemesis",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": 58,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398127-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398127-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13355"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2398127-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13355"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398126",
+          "played_at": "2026-09-14T07:00:00.000Z",
+          "event": "WINLINE MPKBK CIS LAN Season 7",
+          "best_of": 3,
+          "team_id": "cs2-team-13908",
+          "team_name": "Butterfly",
+          "opponent_id": "cs2-team-14026",
+          "opponent_name": "HyperSpace",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 78,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398126-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 3,
+              "winner_team_id": "cs2-team-13908"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2398126-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 3,
+              "winner_team_id": "cs2-team-13908"
             }
           ]
         }
