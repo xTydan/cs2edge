@@ -3,12 +3,12 @@
   "project": "CS2EDGE",
   "data_status": "opponent_match_history",
   "source": "Cito API",
-  "collected_at": "2026-12-11T20:05:10+00:00",
+  "collected_at": "2026-12-12T07:51:56+00:00",
   "lookback_days": 90,
   "requested_teams": 2,
   "attempted_teams": 2,
   "updated_teams": 2,
-  "collected_teams": 14,
+  "collected_teams": 16,
   "notes": [
     "Stores completed match and played-map outcomes with opponent IDs for future opponent-strength research.",
     "Forfeited and unplayed maps are excluded from map performance rows.",
@@ -17322,6 +17322,142 @@
               "rounds_for": 13,
               "rounds_against": 9,
               "winner_team_id": "cs2-team-12267"
+            }
+          ]
+        }
+      ],
+      "data_available": true,
+      "unavailable_reason": null
+    },
+    "cs2-team-14167": {
+      "team_id": "cs2-team-14167",
+      "team_name": "Almost Nuts",
+      "source": "Cito API",
+      "source_endpoint": "/api/v1/cs2/teams/{teamId}/matches",
+      "retrieved_at": "2026-12-12T07:51:56+00:00",
+      "window_from": "2026-09-13",
+      "window_to": "2026-12-12",
+      "match_count": 2,
+      "matches": [
+        {
+          "match_id": "cs2-match-2401073",
+          "played_at": "2026-12-12T02:00:00.000Z",
+          "event": "ESEA Advanced Season 59 North America",
+          "best_of": 3,
+          "team_id": "cs2-team-14167",
+          "team_name": "Almost Nuts",
+          "opponent_id": "cs2-team-14176",
+          "opponent_name": "Hairy Scary Bandits",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": null,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2401073-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-14176"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2401073-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-14176"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400913",
+          "played_at": "2026-12-01T02:00:00.000Z",
+          "event": "ESEA Advanced Season 59 North America",
+          "best_of": 3,
+          "team_id": "cs2-team-14167",
+          "team_name": "Almost Nuts",
+          "opponent_id": "cs2-team-13124",
+          "opponent_name": "Marsborne",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": null,
+          "opponent_world_ranking": 129,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2400913-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 5,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13124"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400913-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 5,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13124"
+            }
+          ]
+        }
+      ],
+      "data_available": true,
+      "unavailable_reason": null
+    },
+    "cs2-team-14176": {
+      "team_id": "cs2-team-14176",
+      "team_name": "Hairy Scary Bandits",
+      "source": "Cito API",
+      "source_endpoint": "/api/v1/cs2/teams/{teamId}/matches",
+      "retrieved_at": "2026-12-12T07:51:56+00:00",
+      "window_from": "2026-09-13",
+      "window_to": "2026-12-12",
+      "match_count": 1,
+      "matches": [
+        {
+          "match_id": "cs2-match-2401073",
+          "played_at": "2026-12-12T02:00:00.000Z",
+          "event": "ESEA Advanced Season 59 North America",
+          "best_of": 3,
+          "team_id": "cs2-team-14176",
+          "team_name": "Hairy Scary Bandits",
+          "opponent_id": "cs2-team-14167",
+          "opponent_name": "Almost Nuts",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": null,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2401073-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-14176"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2401073-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-14176"
             }
           ]
         }
