@@ -3,12 +3,12 @@
   "project": "CS2EDGE",
   "data_status": "opponent_match_history",
   "source": "Cito API",
-  "collected_at": "2026-12-12T07:51:56+00:00",
+  "collected_at": "2026-12-12T18:54:28+00:00",
   "lookback_days": 90,
   "requested_teams": 2,
   "attempted_teams": 2,
   "updated_teams": 2,
-  "collected_teams": 16,
+  "collected_teams": 18,
   "notes": [
     "Stores completed match and played-map outcomes with opponent IDs for future opponent-strength research.",
     "Forfeited and unplayed maps are excluded from map performance rows.",
@@ -17458,6 +17458,2193 @@
               "rounds_for": 13,
               "rounds_against": 9,
               "winner_team_id": "cs2-team-14176"
+            }
+          ]
+        }
+      ],
+      "data_available": true,
+      "unavailable_reason": null
+    },
+    "cs2-team-11955": {
+      "team_id": "cs2-team-11955",
+      "team_name": "LAG",
+      "source": "Cito API",
+      "source_endpoint": "/api/v1/cs2/teams/{teamId}/matches",
+      "retrieved_at": "2026-12-12T18:54:28+00:00",
+      "window_from": "2026-09-13",
+      "window_to": "2026-12-12",
+      "match_count": 35,
+      "matches": [
+        {
+          "match_id": "cs2-match-2401074",
+          "played_at": "2026-12-12T02:00:00.000Z",
+          "event": "ESEA Advanced Season 59 North America",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-11795",
+          "opponent_name": "Villainous",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 208,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2401074-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2401074-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2401013",
+          "played_at": "2026-12-11T02:00:00.000Z",
+          "event": "ESL Challenger League Season 52 North America Cup 4",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-13499",
+          "opponent_name": "Voca",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 97,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2401013-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 6,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13499"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2401013-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 3,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2401013-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 15,
+              "rounds_against": 19,
+              "winner_team_id": "cs2-team-13499"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2401010",
+          "played_at": "2026-12-09T02:00:00.000Z",
+          "event": "ESL Challenger League Season 52 North America Cup 4",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-13499",
+          "opponent_name": "Voca",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 97,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2401010-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13499"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2401010-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 14,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2401010-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2401005",
+          "played_at": "2026-12-07T02:00:00.000Z",
+          "event": "ESL Challenger League Season 52 North America Cup 4",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-6914",
+          "opponent_name": "Without a Roof",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 181,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2401005-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2401005-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-6914"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2401005-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400994",
+          "played_at": "2026-12-05T02:00:00.000Z",
+          "event": "ESL Challenger League Season 52 North America Cup 4",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-12554",
+          "opponent_name": "regain",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 142,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2400994-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400994-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400988",
+          "played_at": "2026-12-04T01:57:08.934Z",
+          "event": "ESL Challenger League Season 52 North America Cup 4",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-12973",
+          "opponent_name": "NuTorious",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 182,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400988-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-12973"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400988-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400988-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2401068",
+          "played_at": "2026-12-03T02:00:00.000Z",
+          "event": "CROSSFIRE Season 7",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-11336",
+          "opponent_name": "DETONATE",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 132,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2401068-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11336"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2401068-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11336"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400910",
+          "played_at": "2026-12-02T01:00:00.000Z",
+          "event": "CROSSFIRE Season 7",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-13729",
+          "opponent_name": "EMPIRE",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 176,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400910-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400910-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400912",
+          "played_at": "2026-12-01T02:00:00.000Z",
+          "event": "ESEA Advanced Season 59 North America",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-13729",
+          "opponent_name": "EMPIRE",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 176,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400912-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13729"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400912-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400912-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13729"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400749",
+          "played_at": "2026-11-22T20:00:00.000Z",
+          "event": "CROSSFIRE Season 7",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-7726",
+          "opponent_name": "Swole Patrol",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400749-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 5,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-7726"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400749-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-7726"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400729",
+          "played_at": "2026-11-19T23:00:00.000Z",
+          "event": "CROSSFIRE Season 7",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-11795",
+          "opponent_name": "Villainous",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 208,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400729-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11795"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400729-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400729-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400539",
+          "played_at": "2026-11-15T23:15:00.000Z",
+          "event": "Austin LAN 2026",
+          "best_of": 5,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-13499",
+          "opponent_name": "Voca",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 97,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400539-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13499"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400539-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13499"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400539-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 5,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13499"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400536",
+          "played_at": "2026-11-15T16:10:29.220Z",
+          "event": "Austin LAN 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-11336",
+          "opponent_name": "DETONATE",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 132,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400536-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11336"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400536-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400536-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400533",
+          "played_at": "2026-11-15T02:20:00.000Z",
+          "event": "Austin LAN 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-14149",
+          "opponent_name": "Arnie's Acolytes",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400533-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 16,
+              "rounds_against": 12,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400533-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 3,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400046",
+          "played_at": "2026-11-01T21:20:00.000Z",
+          "event": "NSTLGA Texas Open 2026",
+          "best_of": 5,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-12973",
+          "opponent_name": "NuTorious",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 182,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400046-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400046-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 0,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400046-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-12973"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400046-map-4",
+              "map_number": 4,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400043",
+          "played_at": "2026-10-31T22:30:00.000Z",
+          "event": "NSTLGA Texas Open 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-11678",
+          "opponent_name": "Sutti's Money Crew",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2400043-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 3,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400043-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399801",
+          "played_at": "2026-10-19T01:15:00.000Z",
+          "event": "NSTLGA Emerald Cup 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-13729",
+          "opponent_name": "EMPIRE",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 176,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399801-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399801-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399798",
+          "played_at": "2026-10-18T22:00:00.000Z",
+          "event": "NSTLGA Emerald Cup 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-11336",
+          "opponent_name": "DETONATE",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 132,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2399798-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 22,
+              "rounds_against": 19,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399798-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399794",
+          "played_at": "2026-10-18T17:10:00.000Z",
+          "event": "NSTLGA Emerald Cup 2026",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-12554",
+          "opponent_name": "regain",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 142,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2399794-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399794-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398329",
+          "played_at": "2026-10-05T00:00:00.000Z",
+          "event": "CROSSFIRE Season 6",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-6914",
+          "opponent_name": "Without a Roof",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 181,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398329-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-6914"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2398329-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398329-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-6914"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398327",
+          "played_at": "2026-10-03T00:00:00.000Z",
+          "event": "CROSSFIRE Season 6",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-12554",
+          "opponent_name": "regain",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 142,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398327-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398327-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398549",
+          "played_at": "2026-09-30T01:00:00.000Z",
+          "event": "ESL Challenger League Season 52 North America Cup 2",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-13124",
+          "opponent_name": "Marsborne",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 129,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398549-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398549-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13124"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398549-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13124"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398325",
+          "played_at": "2026-09-29T01:00:00.000Z",
+          "event": "CROSSFIRE Season 6",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-11795",
+          "opponent_name": "Villainous",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 208,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398325-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11795"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2398325-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398325-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398546",
+          "played_at": "2026-09-28T01:00:00.000Z",
+          "event": "ESL Challenger League Season 52 North America Cup 2",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-12554",
+          "opponent_name": "regain",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 142,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398546-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398546-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398715",
+          "played_at": "2026-09-27T00:30:00.000Z",
+          "event": "ESEA Season 58 North America Finals",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-13375",
+          "opponent_name": "SportsBetExpert",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398715-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 17,
+              "rounds_against": 19,
+              "winner_team_id": "cs2-team-13375"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398715-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 6,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13375"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398540",
+          "played_at": "2026-09-26T01:00:00.000Z",
+          "event": "ESL Challenger League Season 52 North America Cup 2",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-13855",
+          "opponent_name": "Overtake Sector",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 167,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398540-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 2,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398540-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 3,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398713",
+          "played_at": "2026-09-26T00:25:00.000Z",
+          "event": "ESEA Season 58 North America Finals",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-14019",
+          "opponent_name": "Babag",
+          "team_result": "W",
+          "result_type": "forfeit",
+          "is_forfeit": true,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": []
+        },
+        {
+          "match_id": "cs2-match-2398322",
+          "played_at": "2026-09-24T22:00:00.000Z",
+          "event": "CROSSFIRE Season 6",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-11336",
+          "opponent_name": "DETONATE",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 132,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398322-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2398322-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 25,
+              "rounds_against": 23,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398528",
+          "played_at": "2026-09-24T01:00:00.000Z",
+          "event": "ESL Challenger League Season 52 North America Cup 2",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-11336",
+          "opponent_name": "DETONATE",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 132,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398528-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398528-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398318",
+          "played_at": "2026-09-23T04:25:00.000Z",
+          "event": "CROSSFIRE Season 6",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-13994",
+          "opponent_name": "KODEX",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 205,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2398318-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2398318-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398520",
+          "played_at": "2026-09-23T01:00:00.000Z",
+          "event": "ESL Challenger League Season 52 North America Cup 2",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-12164",
+          "opponent_name": "Zomblers",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398520-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398520-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-12164"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398520-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398311",
+          "played_at": "2026-09-20T00:00:00.000Z",
+          "event": "CROSSFIRE Season 6",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-13665",
+          "opponent_name": "FarmVille",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 220,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398311-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398311-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2397932",
+          "played_at": "2026-09-19T00:30:00.000Z",
+          "event": "ESEA Advanced Season 58 North America",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-13884",
+          "opponent_name": "Olympus",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 228,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2397932-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13884"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2397932-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2397932-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2397931",
+          "played_at": "2026-09-18T00:30:00.000Z",
+          "event": "ESEA Advanced Season 58 North America",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-13375",
+          "opponent_name": "SportsBetExpert",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2397931-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13375"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2397931-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13375"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2397505",
+          "played_at": "2026-09-13T19:20:00.000Z",
+          "event": "NSTLGA League Season 2",
+          "best_of": 3,
+          "team_id": "cs2-team-11955",
+          "team_name": "LAG",
+          "opponent_id": "cs2-team-6914",
+          "opponent_name": "Without a Roof",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 103,
+          "opponent_world_ranking": 181,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2397505-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-6914"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2397505-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 3,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2397505-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-6914"
+            }
+          ]
+        }
+      ],
+      "data_available": true,
+      "unavailable_reason": null
+    },
+    "cs2-team-11795": {
+      "team_id": "cs2-team-11795",
+      "team_name": "Villainous",
+      "source": "Cito API",
+      "source_endpoint": "/api/v1/cs2/teams/{teamId}/matches",
+      "retrieved_at": "2026-12-12T18:54:28+00:00",
+      "window_from": "2026-09-13",
+      "window_to": "2026-12-12",
+      "match_count": 19,
+      "matches": [
+        {
+          "match_id": "cs2-match-2401074",
+          "played_at": "2026-12-12T02:00:00.000Z",
+          "event": "ESEA Advanced Season 59 North America",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-11955",
+          "opponent_name": "LAG",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": 103,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2401074-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 6,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2401074-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2401001",
+          "played_at": "2026-12-06T02:00:00.000Z",
+          "event": "ESL Challenger League Season 52 North America Cup 4",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-12554",
+          "opponent_name": "regain",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": 142,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2401001-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 13,
+              "rounds_against": 16,
+              "winner_team_id": "cs2-team-12554"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2401001-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 15,
+              "rounds_against": 19,
+              "winner_team_id": "cs2-team-12554"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400997",
+          "played_at": "2026-12-05T02:00:00.000Z",
+          "event": "ESL Challenger League Season 52 North America Cup 4",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-13665",
+          "opponent_name": "FarmVille",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": 220,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400997-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-11795"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400997-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13665"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2400997-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-11795"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400986",
+          "played_at": "2026-12-04T02:00:00.000Z",
+          "event": "ESL Challenger League Season 52 North America Cup 4",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-13855",
+          "opponent_name": "Overtake Sector",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": 167,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400986-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-11795"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2400986-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 9,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13855"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2400986-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 13,
+              "rounds_against": 16,
+              "winner_team_id": "cs2-team-13855"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400873",
+          "played_at": "2026-11-26T01:59:45.830Z",
+          "event": "CROSSFIRE Season 7",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-13988",
+          "opponent_name": "Elusive",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": 163,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400873-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-11795"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400873-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13988"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400873-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 6,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13988"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400752",
+          "played_at": "2026-11-24T02:00:00.000Z",
+          "event": "CROSSFIRE Season 7",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-12971",
+          "opponent_name": "Wanted Goons",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": 232,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400752-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-11795"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400752-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-11795"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400729",
+          "played_at": "2026-11-19T23:00:00.000Z",
+          "event": "CROSSFIRE Season 7",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-11955",
+          "opponent_name": "LAG",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": 103,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400729-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-11795"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2400729-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 6,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2400729-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2400376",
+          "played_at": "2026-11-07T20:30:00.000Z",
+          "event": "CCT 2026 Challengers North America Series 1",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-14134",
+          "opponent_name": "Feistein",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2400376-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-14134"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2400376-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 17,
+              "rounds_against": 19,
+              "winner_team_id": "cs2-team-14134"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399221",
+          "played_at": "2026-10-10T01:00:00.000Z",
+          "event": "ESL Challenger League Season 52 North America Cup 3",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-12554",
+          "opponent_name": "regain",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": 142,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2399221-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-12554"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399221-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-12554"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399217",
+          "played_at": "2026-10-09T01:00:00.000Z",
+          "event": "ESL Challenger League Season 52 North America Cup 3",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-13425",
+          "opponent_name": "Reign Above",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2399217-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13425"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2399217-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 11,
+              "winner_team_id": "cs2-team-11795"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399217-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-11795"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2399207",
+          "played_at": "2026-10-08T00:59:35.905Z",
+          "event": "ESL Challenger League Season 52 North America Cup 3",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-13665",
+          "opponent_name": "FarmVille",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": 220,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2399207-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13665"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2399207-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-11795"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2399207-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13665"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398325",
+          "played_at": "2026-09-29T01:00:00.000Z",
+          "event": "CROSSFIRE Season 6",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-11955",
+          "opponent_name": "LAG",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": 103,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398325-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-11795"
+            },
+            {
+              "map": "Ancient",
+              "map_id": "cs2-match-2398325-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 8,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11955"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398325-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11955"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398543",
+          "played_at": "2026-09-26T01:00:00.000Z",
+          "event": "ESL Challenger League Season 52 North America Cup 2",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-11336",
+          "opponent_name": "DETONATE",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": 132,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2398543-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 6,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11336"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398543-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 10,
+              "winner_team_id": "cs2-team-11795"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398543-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 7,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-11336"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398538",
+          "played_at": "2026-09-25T01:00:00.000Z",
+          "event": "ESL Challenger League Season 52 North America Cup 2",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-12973",
+          "opponent_name": "NuTorious",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": 182,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398538-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 8,
+              "winner_team_id": "cs2-team-11795"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398538-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 4,
+              "winner_team_id": "cs2-team-11795"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398321",
+          "played_at": "2026-09-24T22:00:00.000Z",
+          "event": "CROSSFIRE Season 6",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-12164",
+          "opponent_name": "Zomblers",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2398321-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 1,
+              "winner_team_id": "cs2-team-11795"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398321-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 1,
+              "winner_team_id": "cs2-team-11795"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398529",
+          "played_at": "2026-09-24T01:00:00.000Z",
+          "event": "ESL Challenger League Season 52 North America Cup 2",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-13855",
+          "opponent_name": "Overtake Sector",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": 167,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398529-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 5,
+              "winner_team_id": "cs2-team-11795"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398529-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13855"
+            },
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398529-map-3",
+              "map_number": 3,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13855"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398522",
+          "played_at": "2026-09-23T01:00:00.000Z",
+          "event": "ESL Challenger League Season 52 North America Cup 2",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-13990",
+          "opponent_name": "New Legends",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": null,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Dust2",
+              "map_id": "cs2-match-2398522-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-11795"
+            },
+            {
+              "map": "Inferno",
+              "map_id": "cs2-match-2398522-map-2",
+              "map_number": 2,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 6,
+              "winner_team_id": "cs2-team-11795"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398302",
+          "played_at": "2026-09-20T01:00:00.000Z",
+          "event": "CROSSFIRE Season 6",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-13855",
+          "opponent_name": "Overtake Sector",
+          "team_result": "L",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": 167,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398302-map-1",
+              "map_number": 1,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13855"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398302-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 10,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-13855"
+            }
+          ]
+        },
+        {
+          "match_id": "cs2-match-2398282",
+          "played_at": "2026-09-17T01:05:00.000Z",
+          "event": "CROSSFIRE Season 6",
+          "best_of": 3,
+          "team_id": "cs2-team-11795",
+          "team_name": "Villainous",
+          "opponent_id": "cs2-team-12971",
+          "opponent_name": "Wanted Goons",
+          "team_result": "W",
+          "result_type": "played",
+          "is_forfeit": false,
+          "team_world_ranking": 208,
+          "opponent_world_ranking": 232,
+          "ranking_note": "Provider ranking fields retained as supplied; historical as-of semantics are not assumed.",
+          "maps": [
+            {
+              "map": "Nuke",
+              "map_id": "cs2-match-2398282-map-1",
+              "map_number": 1,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 9,
+              "winner_team_id": "cs2-team-11795"
+            },
+            {
+              "map": "Anubis",
+              "map_id": "cs2-match-2398282-map-2",
+              "map_number": 2,
+              "result": "L",
+              "rounds_for": 11,
+              "rounds_against": 13,
+              "winner_team_id": "cs2-team-12971"
+            },
+            {
+              "map": "Mirage",
+              "map_id": "cs2-match-2398282-map-3",
+              "map_number": 3,
+              "result": "W",
+              "rounds_for": 13,
+              "rounds_against": 7,
+              "winner_team_id": "cs2-team-11795"
             }
           ]
         }
