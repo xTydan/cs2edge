@@ -3,11 +3,11 @@ window.CS2EDGE_DATA = {
   "project": "CS2EDGE",
   "source": "Cito API",
   "source_endpoint": "/api/v1/cs2/matches/upcoming",
-  "collected_at": "2026-12-12T01:31:57+00:00",
+  "collected_at": "2026-12-12T19:40:22+00:00",
   "match_count": 100,
   "data_status": "fixture_discovery_only",
   "source_meta": {
-    "total": 150,
+    "total": 139,
     "page": 1,
     "has_next": true
   },
@@ -19,266 +19,6 @@ window.CS2EDGE_DATA = {
   ],
   "matches": [
     {
-      "match_id": "cs2-match-2401073",
-      "source": "cito_api",
-      "source_match_id": "cs2-match-2401073",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-12T02:00:00.000Z",
-      "best_of": 3,
-      "status": "upcoming",
-      "team_a": "Almost Nuts",
-      "team_b": "Hairy Scary Bandits",
-      "team_a_id": "cs2-team-14167",
-      "team_b_id": "cs2-team-14176",
-      "event": "ESEA Advanced Season 59 North America",
-      "event_id": "cs2-event-9513",
-      "event_tier": "C",
-      "stage": "Lower bracket round 4",
-      "last_synced_at": "2026-12-12T01:16:30.723Z",
-      "last_verified_at": "2026-12-12T01:16:30.723Z"
-    },
-    {
-      "match_id": "cs2-match-2401074",
-      "source": "cito_api",
-      "source_match_id": "cs2-match-2401074",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-12T02:00:00.000Z",
-      "best_of": 3,
-      "status": "upcoming",
-      "team_a": "LAG",
-      "team_b": "Villainous",
-      "team_a_id": "cs2-team-11955",
-      "team_b_id": "cs2-team-11795",
-      "event": "ESEA Advanced Season 59 North America",
-      "event_id": "cs2-event-9513",
-      "event_tier": "C",
-      "stage": "Lower bracket round 4",
-      "last_synced_at": "2026-12-12T01:16:33.165Z",
-      "last_verified_at": "2026-12-12T01:16:33.165Z"
-    },
-    {
-      "match_id": "cs2-match-2401075",
-      "source": "cito_api",
-      "source_match_id": "cs2-match-2401075",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-12T02:00:00.000Z",
-      "best_of": 3,
-      "status": "upcoming",
-      "team_a": "Overtake Sector",
-      "team_b": "NuTorious",
-      "team_a_id": "cs2-team-13855",
-      "team_b_id": "cs2-team-12973",
-      "event": "ESEA Advanced Season 59 North America",
-      "event_id": "cs2-event-9513",
-      "event_tier": "C",
-      "stage": "Lower bracket round 4",
-      "last_synced_at": "2026-12-12T01:16:35.172Z",
-      "last_verified_at": "2026-12-12T01:16:35.172Z"
-    },
-    {
-      "match_id": "cs2-match-2401076",
-      "source": "cito_api",
-      "source_match_id": "cs2-match-2401076",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-12T02:00:00.000Z",
-      "best_of": 3,
-      "status": "upcoming",
-      "team_a": "Olympus",
-      "team_b": "New Legends",
-      "team_a_id": "cs2-team-13884",
-      "team_b_id": "cs2-team-13990",
-      "event": "ESEA Advanced Season 59 North America",
-      "event_id": "cs2-event-9513",
-      "event_tier": "C",
-      "stage": "Lower bracket round 4",
-      "last_synced_at": "2026-12-12T01:16:36.719Z",
-      "last_verified_at": "2026-12-12T01:16:36.719Z"
-    },
-    {
-      "match_id": "cs2-match-2400863",
-      "source": "cito_api",
-      "source_match_id": "cs2-match-2400863",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-12T09:00:00.000Z",
-      "best_of": 3,
-      "status": "upcoming",
-      "team_a": "Nuclear TigeRES",
-      "team_b": "Acend",
-      "team_a_id": "cs2-team-13027",
-      "team_b_id": "cs2-team-13518",
-      "event": "CCT 2026 Europe Series 16",
-      "event_id": "cs2-event-9498",
-      "event_tier": "B",
-      "stage": "Quarter-final",
-      "last_synced_at": "2026-12-12T01:16:40.937Z",
-      "last_verified_at": "2026-12-12T01:16:40.937Z"
-    },
-    {
-      "match_id": "cs2-match-2401094",
-      "source": "cito_api",
-      "source_match_id": "cs2-match-2401094",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-12T09:00:00.000Z",
-      "best_of": 3,
-      "status": "upcoming",
-      "team_a": "Spirit Academy Green",
-      "team_b": "NAVI Junior",
-      "team_a_id": "cs2-team-14001",
-      "team_b_id": "cs2-team-10371",
-      "event": "European Pro League Series 11",
-      "event_id": "cs2-event-9523",
-      "event_tier": "B",
-      "stage": "Group D elimination match",
-      "last_synced_at": "2026-12-12T01:16:42.726Z",
-      "last_verified_at": "2026-12-12T01:16:42.726Z"
-    },
-    {
-      "match_id": "cs2-match-2400793",
-      "source": "cito_api",
-      "source_match_id": "cs2-match-2400793",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-12T09:00:00.000Z",
-      "best_of": 3,
-      "status": "upcoming",
-      "team_a": "G2",
-      "team_b": "Natus Vincere",
-      "team_a_id": "cs2-team-5995",
-      "team_b_id": "cs2-team-4608",
-      "event": "PGL Major Singapore 2026",
-      "event_id": "cs2-event-8302",
-      "event_tier": "S",
-      "stage": "Semi-final",
-      "last_synced_at": "2026-12-12T01:16:39.036Z",
-      "last_verified_at": "2026-12-12T01:16:39.036Z"
-    },
-    {
-      "match_id": "cs2-match-2401093",
-      "source": "cito_api",
-      "source_match_id": "cs2-match-2401093",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-12T11:30:00.000Z",
-      "best_of": 3,
-      "status": "upcoming",
-      "team_a": "G2 Ares",
-      "team_b": "Prestige",
-      "team_a_id": "cs2-team-12889",
-      "team_b_id": "cs2-team-13159",
-      "event": "European Pro League Series 11",
-      "event_id": "cs2-event-9523",
-      "event_tier": "B",
-      "stage": "Group D winners' match",
-      "last_synced_at": "2026-12-12T01:16:45.550Z",
-      "last_verified_at": "2026-12-12T01:16:45.550Z"
-    },
-    {
-      "match_id": "cs2-match-2400864",
-      "source": "cito_api",
-      "source_match_id": "cs2-match-2400864",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-12T12:00:00.000Z",
-      "best_of": 3,
-      "status": "upcoming",
-      "team_a": "Envy",
-      "team_b": "UNiTY",
-      "team_a_id": "cs2-team-5991",
-      "team_b_id": "cs2-team-12267",
-      "event": "CCT 2026 Europe Series 16",
-      "event_id": "cs2-event-9498",
-      "event_tier": "B",
-      "stage": "Quarter-final",
-      "last_synced_at": "2026-12-12T01:16:49.790Z",
-      "last_verified_at": "2026-12-12T01:16:49.790Z"
-    },
-    {
-      "match_id": "cs2-match-2400794",
-      "source": "cito_api",
-      "source_match_id": "cs2-match-2400794",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-12T12:00:00.000Z",
-      "best_of": 3,
-      "status": "upcoming",
-      "team_a": "1win",
-      "team_b": "FURIA",
-      "team_a_id": "cs2-team-10621",
-      "team_b_id": "cs2-team-8297",
-      "event": "PGL Major Singapore 2026",
-      "event_id": "cs2-event-8302",
-      "event_tier": "S",
-      "stage": "Semi-final",
-      "last_synced_at": "2026-12-12T01:16:47.779Z",
-      "last_verified_at": "2026-12-12T01:16:47.779Z"
-    },
-    {
-      "match_id": "cs2-match-2400728",
-      "source": "cito_api",
-      "source_match_id": "cs2-match-2400728",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-12T14:00:00.000Z",
-      "best_of": 5,
-      "status": "upcoming",
-      "team_a": "Legendary100",
-      "team_b": "Ryvex",
-      "team_a_id": "cs2-team-14140",
-      "team_b_id": "cs2-team-13974",
-      "event": "UKIC Masters Winter 2026 Finals",
-      "event_id": "cs2-event-9486",
-      "event_tier": "C",
-      "stage": "Grand final",
-      "last_synced_at": "2026-12-12T01:16:52.222Z",
-      "last_verified_at": "2026-12-12T01:16:52.222Z"
-    },
-    {
-      "match_id": "cs2-match-2400865",
-      "source": "cito_api",
-      "source_match_id": "cs2-match-2400865",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-12T15:00:00.000Z",
-      "best_of": 3,
-      "status": "upcoming",
-      "team_a": "Betclic",
-      "team_b": "ex-RUSTEC",
-      "team_a_id": "cs2-team-12916",
-      "team_b_id": "cs2-team-13901",
-      "event": "CCT 2026 Europe Series 16",
-      "event_id": "cs2-event-9498",
-      "event_tier": "B",
-      "stage": "Quarter-final",
-      "last_synced_at": "2026-12-12T01:16:54.074Z",
-      "last_verified_at": "2026-12-12T01:16:54.074Z"
-    },
-    {
-      "match_id": "cs2-match-2400866",
-      "source": "cito_api",
-      "source_match_id": "cs2-match-2400866",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-12T18:00:00.000Z",
-      "best_of": 3,
-      "status": "upcoming",
-      "team_a": "INFINITE",
-      "team_b": "Metizport",
-      "team_a_id": "cs2-team-10823",
-      "team_b_id": "cs2-team-11641",
-      "event": "CCT 2026 Europe Series 16",
-      "event_id": "cs2-event-9498",
-      "event_tier": "B",
-      "stage": "Quarter-final",
-      "last_synced_at": "2026-12-12T01:16:55.988Z",
-      "last_verified_at": "2026-12-12T01:16:55.988Z"
-    },
-    {
       "match_id": "cs2-match-2400795",
       "source": "cito_api",
       "source_match_id": "cs2-match-2400795",
@@ -287,16 +27,16 @@ window.CS2EDGE_DATA = {
       "starts_at_utc": "2026-12-13T06:30:00.000Z",
       "best_of": 3,
       "status": "upcoming",
-      "team_a": null,
-      "team_b": null,
-      "team_a_id": null,
-      "team_b_id": null,
+      "team_a": "G2",
+      "team_b": "1win",
+      "team_a_id": "cs2-team-5995",
+      "team_b_id": "cs2-team-10621",
       "event": "PGL Major Singapore 2026",
       "event_id": "cs2-event-8302",
       "event_tier": "S",
-      "stage": "3rd Place Decider Match",
-      "last_synced_at": "2026-12-10T01:58:38.739Z",
-      "last_verified_at": "2026-12-10T01:58:38.739Z"
+      "stage": "3rd place decider",
+      "last_synced_at": "2026-12-12T19:15:37.564Z",
+      "last_verified_at": "2026-12-12T19:15:37.564Z"
     },
     {
       "match_id": "cs2-match-2401095",
@@ -327,16 +67,36 @@ window.CS2EDGE_DATA = {
       "starts_at_utc": "2026-12-13T10:00:00.000Z",
       "best_of": 5,
       "status": "upcoming",
-      "team_a": null,
-      "team_b": null,
-      "team_a_id": null,
-      "team_b_id": null,
+      "team_a": "Natus Vincere",
+      "team_b": "FURIA",
+      "team_a_id": "cs2-team-4608",
+      "team_b_id": "cs2-team-8297",
       "event": "PGL Major Singapore 2026",
       "event_id": "cs2-event-8302",
       "event_tier": "S",
       "stage": "Grand final",
-      "last_synced_at": "2026-12-10T01:58:38.739Z",
-      "last_verified_at": "2026-12-10T01:58:38.739Z"
+      "last_synced_at": "2026-12-12T19:15:40.400Z",
+      "last_verified_at": "2026-12-12T19:15:40.400Z"
+    },
+    {
+      "match_id": "cs2-match-2400868",
+      "source": "cito_api",
+      "source_match_id": "cs2-match-2400868",
+      "hltv_match_id": null,
+      "hltv_url": null,
+      "starts_at_utc": "2026-12-13T11:00:00.000Z",
+      "best_of": 3,
+      "status": "upcoming",
+      "team_a": "Nuclear TigeRES",
+      "team_b": "ex-RUSTEC",
+      "team_a_id": "cs2-team-13027",
+      "team_b_id": "cs2-team-13901",
+      "event": "CCT 2026 Europe Series 16",
+      "event_id": "cs2-event-9498",
+      "event_tier": "B",
+      "stage": "Semi-final",
+      "last_synced_at": "2026-12-12T19:15:42.520Z",
+      "last_verified_at": "2026-12-12T19:15:42.520Z"
     },
     {
       "match_id": "cs2-match-2401096",
@@ -347,16 +107,36 @@ window.CS2EDGE_DATA = {
       "starts_at_utc": "2026-12-13T11:30:00.000Z",
       "best_of": 3,
       "status": "upcoming",
-      "team_a": null,
-      "team_b": null,
-      "team_a_id": null,
-      "team_b_id": null,
+      "team_a": "NAVI Junior",
+      "team_b": "Prestige",
+      "team_a_id": "cs2-team-10371",
+      "team_b_id": "cs2-team-13159",
       "event": "European Pro League Series 11",
       "event_id": "cs2-event-9523",
       "event_tier": "B",
-      "stage": "Decider match",
-      "last_synced_at": "2026-12-10T01:58:38.739Z",
-      "last_verified_at": "2026-12-10T01:58:38.739Z"
+      "stage": "Group D decider match",
+      "last_synced_at": "2026-12-12T19:15:44.353Z",
+      "last_verified_at": "2026-12-12T19:15:44.353Z"
+    },
+    {
+      "match_id": "cs2-match-2400867",
+      "source": "cito_api",
+      "source_match_id": "cs2-match-2400867",
+      "hltv_match_id": null,
+      "hltv_url": null,
+      "starts_at_utc": "2026-12-13T14:00:00.000Z",
+      "best_of": 3,
+      "status": "upcoming",
+      "team_a": "Envy",
+      "team_b": null,
+      "team_a_id": "cs2-team-5991",
+      "team_b_id": null,
+      "event": "CCT 2026 Europe Series 16",
+      "event_id": "cs2-event-9498",
+      "event_tier": "B",
+      "stage": "Semi-final",
+      "last_synced_at": "2026-12-12T19:15:46.170Z",
+      "last_verified_at": "2026-12-12T19:15:46.170Z"
     },
     {
       "match_id": "cs2-match-2400869",
@@ -395,8 +175,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9512",
       "event_tier": "C",
       "stage": "Lower bracket semi-final",
-      "last_synced_at": "2026-12-12T01:16:57.804Z",
-      "last_verified_at": "2026-12-12T01:16:57.804Z"
+      "last_synced_at": "2026-12-12T19:15:47.826Z",
+      "last_verified_at": "2026-12-12T19:15:47.826Z"
     },
     {
       "match_id": "cs2-match-2401279",
@@ -415,8 +195,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9512",
       "event_tier": "C",
       "stage": "Lower bracket semi-final",
-      "last_synced_at": "2026-12-12T01:16:59.917Z",
-      "last_verified_at": "2026-12-12T01:16:59.917Z"
+      "last_synced_at": "2026-12-12T19:15:49.616Z",
+      "last_verified_at": "2026-12-12T19:15:49.616Z"
     },
     {
       "match_id": "cs2-match-2401275",
@@ -435,8 +215,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9485",
       "event_tier": "C",
       "stage": "Grand final",
-      "last_synced_at": "2026-12-12T01:17:02.036Z",
-      "last_verified_at": "2026-12-12T01:17:02.036Z"
+      "last_synced_at": "2026-12-12T19:15:51.744Z",
+      "last_verified_at": "2026-12-12T19:15:51.744Z"
     },
     {
       "match_id": "cs2-match-2401097",
@@ -455,8 +235,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9523",
       "event_tier": "B",
       "stage": "Group A decider match",
-      "last_synced_at": "2026-12-12T01:17:04.728Z",
-      "last_verified_at": "2026-12-12T01:17:04.728Z"
+      "last_synced_at": "2026-12-12T19:15:54.150Z",
+      "last_verified_at": "2026-12-12T19:15:54.150Z"
     },
     {
       "match_id": "cs2-match-2401244",
@@ -475,8 +255,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9538",
       "event_tier": "C",
       "stage": "Group A opening match",
-      "last_synced_at": "2026-12-12T01:17:07.407Z",
-      "last_verified_at": "2026-12-12T01:17:07.407Z"
+      "last_synced_at": "2026-12-12T19:15:56.354Z",
+      "last_verified_at": "2026-12-12T19:15:56.354Z"
     },
     {
       "match_id": "cs2-match-2401245",
@@ -495,8 +275,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9538",
       "event_tier": "C",
       "stage": "Group A opening match",
-      "last_synced_at": "2026-12-12T01:17:09.615Z",
-      "last_verified_at": "2026-12-12T01:17:09.615Z"
+      "last_synced_at": "2026-12-12T19:15:58.579Z",
+      "last_verified_at": "2026-12-12T19:15:58.579Z"
     },
     {
       "match_id": "cs2-match-2401248",
@@ -555,8 +335,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9488",
       "event_tier": "B",
       "stage": "Group D",
-      "last_synced_at": "2026-12-12T01:17:11.900Z",
-      "last_verified_at": "2026-12-12T01:17:11.900Z"
+      "last_synced_at": "2026-12-12T19:16:00.255Z",
+      "last_verified_at": "2026-12-12T19:16:00.255Z"
     },
     {
       "match_id": "cs2-match-2401100",
@@ -595,8 +375,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9488",
       "event_tier": "B",
       "stage": "Group H",
-      "last_synced_at": "2026-12-12T01:17:14.009Z",
-      "last_verified_at": "2026-12-12T01:17:14.009Z"
+      "last_synced_at": "2026-12-12T19:16:02.420Z",
+      "last_verified_at": "2026-12-12T19:16:02.420Z"
     },
     {
       "match_id": "cs2-match-2401163",
@@ -615,8 +395,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9488",
       "event_tier": "B",
       "stage": "Group D",
-      "last_synced_at": "2026-12-12T01:17:16.297Z",
-      "last_verified_at": "2026-12-12T01:17:16.297Z"
+      "last_synced_at": "2026-12-12T19:16:04.607Z",
+      "last_verified_at": "2026-12-12T19:16:04.607Z"
     },
     {
       "match_id": "cs2-match-2401164",
@@ -635,8 +415,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9488",
       "event_tier": "B",
       "stage": "Group H",
-      "last_synced_at": "2026-12-12T01:17:18.516Z",
-      "last_verified_at": "2026-12-12T01:17:18.516Z"
+      "last_synced_at": "2026-12-12T19:16:06.747Z",
+      "last_verified_at": "2026-12-12T19:16:06.747Z"
     },
     {
       "match_id": "cs2-match-2401250",
@@ -675,8 +455,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9488",
       "event_tier": "B",
       "stage": "Group D",
-      "last_synced_at": "2026-12-12T01:17:21.088Z",
-      "last_verified_at": "2026-12-12T01:17:21.088Z"
+      "last_synced_at": "2026-12-12T19:16:08.637Z",
+      "last_verified_at": "2026-12-12T19:16:08.637Z"
     },
     {
       "match_id": "cs2-match-2401166",
@@ -695,8 +475,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9488",
       "event_tier": "B",
       "stage": "Group H",
-      "last_synced_at": "2026-12-12T01:17:22.991Z",
-      "last_verified_at": "2026-12-12T01:17:22.991Z"
+      "last_synced_at": "2026-12-12T19:16:11.420Z",
+      "last_verified_at": "2026-12-12T19:16:11.420Z"
     },
     {
       "match_id": "cs2-match-2401252",
@@ -755,8 +535,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group A",
-      "last_synced_at": "2026-12-12T01:17:24.922Z",
-      "last_verified_at": "2026-12-12T01:17:24.922Z"
+      "last_synced_at": "2026-12-12T19:16:13.678Z",
+      "last_verified_at": "2026-12-12T19:16:13.678Z"
     },
     {
       "match_id": "cs2-match-2401206",
@@ -775,8 +555,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group A",
-      "last_synced_at": "2026-12-12T01:17:26.977Z",
-      "last_verified_at": "2026-12-12T01:17:26.977Z"
+      "last_synced_at": "2026-12-12T19:16:16.229Z",
+      "last_verified_at": "2026-12-12T19:16:16.229Z"
     },
     {
       "match_id": "cs2-match-2401207",
@@ -795,8 +575,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group A",
-      "last_synced_at": "2026-12-12T01:17:28.664Z",
-      "last_verified_at": "2026-12-12T01:17:28.664Z"
+      "last_synced_at": "2026-12-12T19:16:18.827Z",
+      "last_verified_at": "2026-12-12T19:16:18.827Z"
     },
     {
       "match_id": "cs2-match-2401208",
@@ -815,8 +595,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group A",
-      "last_synced_at": "2026-12-12T01:17:30.421Z",
-      "last_verified_at": "2026-12-12T01:17:30.421Z"
+      "last_synced_at": "2026-12-12T19:16:20.709Z",
+      "last_verified_at": "2026-12-12T19:16:20.709Z"
     },
     {
       "match_id": "cs2-match-2401209",
@@ -835,8 +615,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group A",
-      "last_synced_at": "2026-12-12T01:17:32.590Z",
-      "last_verified_at": "2026-12-12T01:17:32.590Z"
+      "last_synced_at": "2026-12-12T19:16:22.987Z",
+      "last_verified_at": "2026-12-12T19:16:22.987Z"
     },
     {
       "match_id": "cs2-match-2401210",
@@ -855,8 +635,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group A",
-      "last_synced_at": "2026-12-12T01:15:32.823Z",
-      "last_verified_at": "2026-12-12T01:15:32.823Z"
+      "last_synced_at": "2026-12-12T19:16:25.066Z",
+      "last_verified_at": "2026-12-12T19:16:25.066Z"
     },
     {
       "match_id": "cs2-match-2401102",
@@ -895,8 +675,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group A",
-      "last_synced_at": "2026-12-12T01:15:33.176Z",
-      "last_verified_at": "2026-12-12T01:15:33.176Z"
+      "last_synced_at": "2026-12-12T19:16:27.374Z",
+      "last_verified_at": "2026-12-12T19:16:27.374Z"
     },
     {
       "match_id": "cs2-match-2401212",
@@ -915,8 +695,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group A",
-      "last_synced_at": "2026-12-12T01:15:33.527Z",
-      "last_verified_at": "2026-12-12T01:15:33.527Z"
+      "last_synced_at": "2026-12-12T19:16:29.084Z",
+      "last_verified_at": "2026-12-12T19:16:29.084Z"
     },
     {
       "match_id": "cs2-match-2401213",
@@ -935,8 +715,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group A",
-      "last_synced_at": "2026-12-12T01:15:33.903Z",
-      "last_verified_at": "2026-12-12T01:15:33.903Z"
+      "last_synced_at": "2026-12-12T19:16:32.624Z",
+      "last_verified_at": "2026-12-12T19:16:32.624Z"
     },
     {
       "match_id": "cs2-match-2401167",
@@ -955,8 +735,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9488",
       "event_tier": "B",
       "stage": "Group A",
-      "last_synced_at": "2026-12-12T01:15:34.282Z",
-      "last_verified_at": "2026-12-12T01:15:34.282Z"
+      "last_synced_at": "2026-12-12T19:16:35.146Z",
+      "last_verified_at": "2026-12-12T19:16:35.146Z"
     },
     {
       "match_id": "cs2-match-2401168",
@@ -975,8 +755,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9488",
       "event_tier": "B",
       "stage": "Group B",
-      "last_synced_at": "2026-12-12T01:15:34.676Z",
-      "last_verified_at": "2026-12-12T01:15:34.676Z"
+      "last_synced_at": "2026-12-12T19:16:37.210Z",
+      "last_verified_at": "2026-12-12T19:16:37.210Z"
     },
     {
       "match_id": "cs2-match-2401169",
@@ -995,8 +775,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9488",
       "event_tier": "B",
       "stage": "Group C",
-      "last_synced_at": "2026-12-12T01:15:35.077Z",
-      "last_verified_at": "2026-12-12T01:15:35.077Z"
+      "last_synced_at": "2026-12-12T19:14:21.081Z",
+      "last_verified_at": "2026-12-12T19:14:21.081Z"
     },
     {
       "match_id": "cs2-match-2401214",
@@ -1015,8 +795,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group A",
-      "last_synced_at": "2026-12-12T01:15:35.416Z",
-      "last_verified_at": "2026-12-12T01:15:35.416Z"
+      "last_synced_at": "2026-12-12T19:14:21.406Z",
+      "last_verified_at": "2026-12-12T19:14:21.406Z"
     },
     {
       "match_id": "cs2-match-2401215",
@@ -1035,8 +815,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group A",
-      "last_synced_at": "2026-12-12T01:15:35.825Z",
-      "last_verified_at": "2026-12-12T01:15:35.825Z"
+      "last_synced_at": "2026-12-12T19:14:21.812Z",
+      "last_verified_at": "2026-12-12T19:14:21.812Z"
     },
     {
       "match_id": "cs2-match-2401216",
@@ -1055,8 +835,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group A",
-      "last_synced_at": "2026-12-12T01:15:36.147Z",
-      "last_verified_at": "2026-12-12T01:15:36.147Z"
+      "last_synced_at": "2026-12-12T19:14:22.163Z",
+      "last_verified_at": "2026-12-12T19:14:22.163Z"
     },
     {
       "match_id": "cs2-match-2401217",
@@ -1075,8 +855,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group A",
-      "last_synced_at": "2026-12-12T01:15:36.512Z",
-      "last_verified_at": "2026-12-12T01:15:36.512Z"
+      "last_synced_at": "2026-12-12T19:14:22.597Z",
+      "last_verified_at": "2026-12-12T19:14:22.597Z"
     },
     {
       "match_id": "cs2-match-2401218",
@@ -1095,8 +875,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group A",
-      "last_synced_at": "2026-12-12T01:15:36.839Z",
-      "last_verified_at": "2026-12-12T01:15:36.839Z"
+      "last_synced_at": "2026-12-12T19:14:22.918Z",
+      "last_verified_at": "2026-12-12T19:14:22.918Z"
     },
     {
       "match_id": "cs2-match-2401219",
@@ -1115,8 +895,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group A",
-      "last_synced_at": "2026-12-12T01:15:37.186Z",
-      "last_verified_at": "2026-12-12T01:15:37.186Z"
+      "last_synced_at": "2026-12-12T19:14:23.305Z",
+      "last_verified_at": "2026-12-12T19:14:23.305Z"
     },
     {
       "match_id": "cs2-match-2401171",
@@ -1135,8 +915,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9488",
       "event_tier": "B",
       "stage": "Group E",
-      "last_synced_at": "2026-12-12T01:15:37.597Z",
-      "last_verified_at": "2026-12-12T01:15:37.597Z"
+      "last_synced_at": "2026-12-12T19:14:23.662Z",
+      "last_verified_at": "2026-12-12T19:14:23.662Z"
     },
     {
       "match_id": "cs2-match-2401172",
@@ -1155,8 +935,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9488",
       "event_tier": "B",
       "stage": "Group F",
-      "last_synced_at": "2026-12-12T01:15:37.962Z",
-      "last_verified_at": "2026-12-12T01:15:37.962Z"
+      "last_synced_at": "2026-12-12T19:14:24.011Z",
+      "last_verified_at": "2026-12-12T19:14:24.011Z"
     },
     {
       "match_id": "cs2-match-2401173",
@@ -1175,8 +955,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9488",
       "event_tier": "B",
       "stage": "Group G",
-      "last_synced_at": "2026-12-12T01:15:38.328Z",
-      "last_verified_at": "2026-12-12T01:15:38.328Z"
+      "last_synced_at": "2026-12-12T19:14:24.562Z",
+      "last_verified_at": "2026-12-12T19:14:24.562Z"
     },
     {
       "match_id": "cs2-match-2401246",
@@ -1195,8 +975,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9538",
       "event_tier": "C",
       "stage": "Group B opening match",
-      "last_synced_at": "2026-12-12T01:15:39.384Z",
-      "last_verified_at": "2026-12-12T01:15:39.384Z"
+      "last_synced_at": "2026-12-12T19:14:26.004Z",
+      "last_verified_at": "2026-12-12T19:14:26.004Z"
     },
     {
       "match_id": "cs2-match-2401247",
@@ -1215,8 +995,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9538",
       "event_tier": "C",
       "stage": "Group B opening match",
-      "last_synced_at": "2026-12-12T01:15:39.788Z",
-      "last_verified_at": "2026-12-12T01:15:39.788Z"
+      "last_synced_at": "2026-12-12T19:14:26.355Z",
+      "last_verified_at": "2026-12-12T19:14:26.355Z"
     },
     {
       "match_id": "cs2-match-2401220",
@@ -1235,8 +1015,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group B",
-      "last_synced_at": "2026-12-12T01:15:38.683Z",
-      "last_verified_at": "2026-12-12T01:15:38.683Z"
+      "last_synced_at": "2026-12-12T19:14:24.931Z",
+      "last_verified_at": "2026-12-12T19:14:24.931Z"
     },
     {
       "match_id": "cs2-match-2401221",
@@ -1255,8 +1035,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group B",
-      "last_synced_at": "2026-12-12T01:15:39.036Z",
-      "last_verified_at": "2026-12-12T01:15:39.036Z"
+      "last_synced_at": "2026-12-12T19:14:25.601Z",
+      "last_verified_at": "2026-12-12T19:14:25.601Z"
     },
     {
       "match_id": "cs2-match-2401222",
@@ -1275,8 +1055,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group B",
-      "last_synced_at": "2026-12-12T01:15:40.180Z",
-      "last_verified_at": "2026-12-12T01:15:40.180Z"
+      "last_synced_at": "2026-12-12T19:14:26.700Z",
+      "last_verified_at": "2026-12-12T19:14:26.700Z"
     },
     {
       "match_id": "cs2-match-2401223",
@@ -1295,8 +1075,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group B",
-      "last_synced_at": "2026-12-12T01:15:40.518Z",
-      "last_verified_at": "2026-12-12T01:15:40.518Z"
+      "last_synced_at": "2026-12-12T19:14:27.045Z",
+      "last_verified_at": "2026-12-12T19:14:27.045Z"
     },
     {
       "match_id": "cs2-match-2401224",
@@ -1315,8 +1095,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group B",
-      "last_synced_at": "2026-12-12T01:15:40.868Z",
-      "last_verified_at": "2026-12-12T01:15:40.868Z"
+      "last_synced_at": "2026-12-12T19:14:27.384Z",
+      "last_verified_at": "2026-12-12T19:14:27.384Z"
     },
     {
       "match_id": "cs2-match-2401225",
@@ -1335,8 +1115,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group B",
-      "last_synced_at": "2026-12-12T01:15:41.294Z",
-      "last_verified_at": "2026-12-12T01:15:41.294Z"
+      "last_synced_at": "2026-12-12T19:14:27.740Z",
+      "last_verified_at": "2026-12-12T19:14:27.740Z"
     },
     {
       "match_id": "cs2-match-2401249",
@@ -1455,8 +1235,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group B",
-      "last_synced_at": "2026-12-12T01:15:41.649Z",
-      "last_verified_at": "2026-12-12T01:15:41.649Z"
+      "last_synced_at": "2026-12-12T19:14:28.071Z",
+      "last_verified_at": "2026-12-12T19:14:28.071Z"
     },
     {
       "match_id": "cs2-match-2401227",
@@ -1475,8 +1255,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group B",
-      "last_synced_at": "2026-12-12T01:15:42.002Z",
-      "last_verified_at": "2026-12-12T01:15:42.002Z"
+      "last_synced_at": "2026-12-12T19:14:28.459Z",
+      "last_verified_at": "2026-12-12T19:14:28.459Z"
     },
     {
       "match_id": "cs2-match-2401228",
@@ -1495,8 +1275,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group B",
-      "last_synced_at": "2026-12-12T01:15:42.374Z",
-      "last_verified_at": "2026-12-12T01:15:42.374Z"
+      "last_synced_at": "2026-12-12T19:14:28.873Z",
+      "last_verified_at": "2026-12-12T19:14:28.873Z"
     },
     {
       "match_id": "cs2-match-2401229",
@@ -1515,8 +1295,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Group B",
-      "last_synced_at": "2026-12-12T01:15:42.838Z",
-      "last_verified_at": "2026-12-12T01:15:42.838Z"
+      "last_synced_at": "2026-12-12T19:14:29.247Z",
+      "last_verified_at": "2026-12-12T19:14:29.247Z"
     },
     {
       "match_id": "cs2-match-2401103",
@@ -1555,8 +1335,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Upper bracket quarter-final",
-      "last_synced_at": "2026-12-12T01:15:43.099Z",
-      "last_verified_at": "2026-12-12T01:15:43.099Z"
+      "last_synced_at": "2026-12-12T19:14:29.623Z",
+      "last_verified_at": "2026-12-12T19:14:29.623Z"
     },
     {
       "match_id": "cs2-match-2401231",
@@ -1575,8 +1355,8 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Upper bracket quarter-final",
-      "last_synced_at": "2026-12-12T01:15:43.435Z",
-      "last_verified_at": "2026-12-12T01:15:43.435Z"
+      "last_synced_at": "2026-12-12T19:14:29.970Z",
+      "last_verified_at": "2026-12-12T19:14:29.970Z"
     },
     {
       "match_id": "cs2-match-2401104",
@@ -2015,6 +1795,226 @@ window.CS2EDGE_DATA = {
       "event_id": "cs2-event-9481",
       "event_tier": "C",
       "stage": "Lower round 1",
+      "last_synced_at": "2026-12-10T12:44:52.261Z",
+      "last_verified_at": "2026-12-10T12:44:52.261Z"
+    },
+    {
+      "match_id": "cs2-match-2401106",
+      "source": "cito_api",
+      "source_match_id": "cs2-match-2401106",
+      "hltv_match_id": null,
+      "hltv_url": null,
+      "starts_at_utc": "2026-12-18T11:30:00.000Z",
+      "best_of": 3,
+      "status": "upcoming",
+      "team_a": null,
+      "team_b": null,
+      "team_a_id": null,
+      "team_b_id": null,
+      "event": "European Pro League Series 11",
+      "event_id": "cs2-event-9523",
+      "event_tier": "B",
+      "stage": "Round of 16",
+      "last_synced_at": "2026-12-10T01:58:38.739Z",
+      "last_verified_at": "2026-12-10T01:58:38.739Z"
+    },
+    {
+      "match_id": "cs2-match-2401191",
+      "source": "cito_api",
+      "source_match_id": "cs2-match-2401191",
+      "hltv_match_id": null,
+      "hltv_url": null,
+      "starts_at_utc": "2026-12-18T12:00:00.000Z",
+      "best_of": 3,
+      "status": "upcoming",
+      "team_a": null,
+      "team_b": null,
+      "team_a_id": null,
+      "team_b_id": null,
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": "cs2-event-9488",
+      "event_tier": "B",
+      "stage": "Lower round 2",
+      "last_synced_at": "2026-12-11T08:13:47.280Z",
+      "last_verified_at": "2026-12-11T08:13:47.280Z"
+    },
+    {
+      "match_id": "cs2-match-2401192",
+      "source": "cito_api",
+      "source_match_id": "cs2-match-2401192",
+      "hltv_match_id": null,
+      "hltv_url": null,
+      "starts_at_utc": "2026-12-18T12:00:00.000Z",
+      "best_of": 3,
+      "status": "upcoming",
+      "team_a": null,
+      "team_b": null,
+      "team_a_id": null,
+      "team_b_id": null,
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": "cs2-event-9488",
+      "event_tier": "B",
+      "stage": "Lower round 2",
+      "last_synced_at": "2026-12-11T08:13:47.280Z",
+      "last_verified_at": "2026-12-11T08:13:47.280Z"
+    },
+    {
+      "match_id": "cs2-match-2401193",
+      "source": "cito_api",
+      "source_match_id": "cs2-match-2401193",
+      "hltv_match_id": null,
+      "hltv_url": null,
+      "starts_at_utc": "2026-12-18T12:00:00.000Z",
+      "best_of": 3,
+      "status": "upcoming",
+      "team_a": null,
+      "team_b": null,
+      "team_a_id": null,
+      "team_b_id": null,
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": "cs2-event-9488",
+      "event_tier": "B",
+      "stage": "Lower round 2",
+      "last_synced_at": "2026-12-11T08:13:47.280Z",
+      "last_verified_at": "2026-12-11T08:13:47.280Z"
+    },
+    {
+      "match_id": "cs2-match-2401194",
+      "source": "cito_api",
+      "source_match_id": "cs2-match-2401194",
+      "hltv_match_id": null,
+      "hltv_url": null,
+      "starts_at_utc": "2026-12-18T12:00:00.000Z",
+      "best_of": 3,
+      "status": "upcoming",
+      "team_a": null,
+      "team_b": null,
+      "team_a_id": null,
+      "team_b_id": null,
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": "cs2-event-9488",
+      "event_tier": "B",
+      "stage": "Lower round 2",
+      "last_synced_at": "2026-12-11T08:13:47.280Z",
+      "last_verified_at": "2026-12-11T08:13:47.280Z"
+    },
+    {
+      "match_id": "cs2-match-2401238",
+      "source": "cito_api",
+      "source_match_id": "cs2-match-2401238",
+      "hltv_match_id": null,
+      "hltv_url": null,
+      "starts_at_utc": "2026-12-18T15:00:00.000Z",
+      "best_of": 3,
+      "status": "upcoming",
+      "team_a": null,
+      "team_b": null,
+      "team_a_id": null,
+      "team_b_id": null,
+      "event": "Roman Imperium Cup X",
+      "event_id": "cs2-event-9481",
+      "event_tier": "C",
+      "stage": "Lower semi-finals",
+      "last_synced_at": "2026-12-10T12:44:52.261Z",
+      "last_verified_at": "2026-12-10T12:44:52.261Z"
+    },
+    {
+      "match_id": "cs2-match-2401239",
+      "source": "cito_api",
+      "source_match_id": "cs2-match-2401239",
+      "hltv_match_id": null,
+      "hltv_url": null,
+      "starts_at_utc": "2026-12-18T15:00:00.000Z",
+      "best_of": 3,
+      "status": "upcoming",
+      "team_a": null,
+      "team_b": null,
+      "team_a_id": null,
+      "team_b_id": null,
+      "event": "Roman Imperium Cup X",
+      "event_id": "cs2-event-9481",
+      "event_tier": "C",
+      "stage": "Lower semi-finals",
+      "last_synced_at": "2026-12-10T12:44:52.261Z",
+      "last_verified_at": "2026-12-10T12:44:52.261Z"
+    },
+    {
+      "match_id": "cs2-match-2401195",
+      "source": "cito_api",
+      "source_match_id": "cs2-match-2401195",
+      "hltv_match_id": null,
+      "hltv_url": null,
+      "starts_at_utc": "2026-12-18T15:30:00.000Z",
+      "best_of": 3,
+      "status": "upcoming",
+      "team_a": null,
+      "team_b": null,
+      "team_a_id": null,
+      "team_b_id": null,
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": "cs2-event-9488",
+      "event_tier": "B",
+      "stage": "Upper semi-finals",
+      "last_synced_at": "2026-12-11T08:13:47.280Z",
+      "last_verified_at": "2026-12-11T08:13:47.280Z"
+    },
+    {
+      "match_id": "cs2-match-2401196",
+      "source": "cito_api",
+      "source_match_id": "cs2-match-2401196",
+      "hltv_match_id": null,
+      "hltv_url": null,
+      "starts_at_utc": "2026-12-18T15:30:00.000Z",
+      "best_of": 3,
+      "status": "upcoming",
+      "team_a": null,
+      "team_b": null,
+      "team_a_id": null,
+      "team_b_id": null,
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": "cs2-event-9488",
+      "event_tier": "B",
+      "stage": "Upper semi-finals",
+      "last_synced_at": "2026-12-11T08:13:47.280Z",
+      "last_verified_at": "2026-12-11T08:13:47.280Z"
+    },
+    {
+      "match_id": "cs2-match-2401254",
+      "source": "cito_api",
+      "source_match_id": "cs2-match-2401254",
+      "hltv_match_id": null,
+      "hltv_url": null,
+      "starts_at_utc": "2026-12-18T16:00:00.000Z",
+      "best_of": 3,
+      "status": "upcoming",
+      "team_a": null,
+      "team_b": null,
+      "team_a_id": null,
+      "team_b_id": null,
+      "event": "AR3NA Epicbet Open Season 2",
+      "event_id": "cs2-event-9538",
+      "event_tier": "C",
+      "stage": "Quarter-finals",
+      "last_synced_at": "2026-12-10T23:44:41.727Z",
+      "last_verified_at": "2026-12-10T23:44:41.727Z"
+    },
+    {
+      "match_id": "cs2-match-2401240",
+      "source": "cito_api",
+      "source_match_id": "cs2-match-2401240",
+      "hltv_match_id": null,
+      "hltv_url": null,
+      "starts_at_utc": "2026-12-18T18:00:00.000Z",
+      "best_of": 3,
+      "status": "upcoming",
+      "team_a": null,
+      "team_b": null,
+      "team_a_id": null,
+      "team_b_id": null,
+      "event": "Roman Imperium Cup X",
+      "event_id": "cs2-event-9481",
+      "event_tier": "C",
+      "stage": "Upper final",
       "last_synced_at": "2026-12-10T12:44:52.261Z",
       "last_verified_at": "2026-12-10T12:44:52.261Z"
     }
