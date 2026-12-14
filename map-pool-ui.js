@@ -62,9 +62,9 @@
     const cards = document.querySelectorAll("#detailContent .detail-top-grid .detail-card");
     if (!cards.length) return;
     if (!match) {
-      cards[0].innerHTML = '<h3>Match outlook</h3><p class="card-sub">No Cito comparison is available for this fixture yet.</p><div class="overview-insight-value">Data pending</div><div class="overview-insight-note">No series probability is generated without a validated model.</div>';
+      cards[0].innerHTML = '<h3>Match outlook</h3><p class="card-sub">No legacy Cito comparison is available for this fixture yet.</p><div class="overview-insight-value">Data pending</div><div class="overview-insight-note">No series probability is generated without a validated model.</div>';
       cards[1].innerHTML = '<h3>Map advantage</h3><p class="card-sub">Experimental map-level comparison</p><div class="overview-insight-value">—</div><div class="overview-insight-note">No matchup map data available.</div>';
-      cards[2].innerHTML = '<h3>Data coverage</h3><p class="card-sub">Completeness of the Cito map-pool feed</p><div class="overview-insight-value">—</div><div class="overview-insight-note">No source records available for this fixture.</div>';
+      cards[2].innerHTML = '<h3>Data coverage</h3><p class="card-sub">Completeness of the legacy Cito map-pool feed</p><div class="overview-insight-value">—</div><div class="overview-insight-note">No source records available for this fixture.</div>';
       return;
     }
     const rows = Array.isArray(match.maps) ? match.maps : [];
@@ -80,9 +80,9 @@
     const outlookHeadline = leadingTeam ? leadingTeam + " leads the source map comparison" : "No clear source-side leader";
     const outlookDetail = decided
       ? counts.team + " map edge(s) for " + teamA + ", " + counts.opponent + " for " + teamB + ", " + counts.even + " rated even; " + counts.insufficient + " without a source edge."
-      : "Cito has not supplied enough comparable map samples to identify a source-side edge.";
+      : "legacy Cito has not supplied enough comparable map samples to identify a source-side edge.";
     cards[0].innerHTML =
-      '<h3>Match outlook</h3><p class="card-sub">Cito map-pool snapshot · not a series prediction</p>' +
+      '<h3>Match outlook</h3><p class="card-sub">legacy Cito map-pool snapshot · not a series prediction</p>' +
       '<div class="overview-insight-value overview-insight-text">' + outlookHeadline + '</div>' +
       '<div class="overview-insight-note">' + outlookDetail + '</div>' +
       '<div class="overview-insight-foot">Series win probabilities are intentionally not shown: the match model is not validated.</div>';
@@ -113,7 +113,7 @@
       Number(row.team.played) >= 5 && Number(row.opponent.played) >= 5).length;
     const coverage = poolSize ? Math.round((complete / poolSize) * 100) : null;
     cards[2].innerHTML =
-      '<h3>Data coverage</h3><p class="card-sub">Cito map-pool record completeness</p>' +
+      '<h3>Data coverage</h3><p class="card-sub">legacy Cito map-pool record completeness</p>' +
       '<div class="overview-insight-value">' + (coverage === null ? "—" : coverage + "%") + '</div>' +
       '<div class="overview-insight-note">' + complete + ' of ' + poolSize + ' map records contain results for both teams; ' + usable + ' map(s) meet the minimum five-map sample on both sides.</div>' +
       '<div class="overview-insight-foot">Coverage measures returned source fields, not prediction accuracy or lineup completeness.</div>';
@@ -126,7 +126,7 @@
     );
     if (!card) return;
     if (!match) {
-      card.innerHTML = '<h3>Map-by-map performance</h3><p class="card-sub">No Cito map-pool comparison has been collected for this fixture yet.</p>';
+      card.innerHTML = '<h3>Map-by-map performance</h3><p class="card-sub">No legacy Cito map-pool comparison has been collected for this fixture yet.</p>';
       return;
     }
     const teamA = esc(match.team_a || "Team A"), teamB = esc(match.team_b || "Team B");
@@ -164,19 +164,19 @@
     const retrieved = match.retrieved_at ? new Date(match.retrieved_at).toLocaleString() : "—";
     const header = (label, tip) => '<th data-tooltip="' + esc(tip) + '" tabindex="0" aria-label="' + esc(tip) + '">' + label + ' <span class="table-help" aria-hidden="true">ⓘ</span></th>';
     card.innerHTML =
-      '<h3>Map-by-map performance</h3><p class="card-sub">Cito source measurements are separate from the experimental CS2EDGE index.</p>' +
+      '<h3>Map-by-map performance</h3><p class="card-sub">legacy Cito source measurements are separate from the experimental CS2EDGE index.</p>' +
       '<div class="map-index-note"><strong>Experimental Map Advantage Index v2</strong><span>Uses 70% sample-shrunk win-rate difference + 30% sample-shrunk round-differential difference when both are available; otherwise it falls back to win rates only. Requires at least 5 maps per team. Wilson 95% intervals inform confidence. Descriptive only: not opponent-adjusted and not a match prediction. Veto and H2H are context, not score inputs.</span></div>' +
       '<div class="table-wrap"><table class="map-table map-pool-table"><thead><tr>' +
       header("MAP / SAMPLE", "Map name and the provider sample-size label for each team's results on that map.") +
-      header(teamA, "Team A: map win rate, record and number of maps played in the Cito lookback window.") +
-      header(teamB, "Team B: map win rate, record and number of maps played in the Cito lookback window.") +
+      header(teamA, "Team A: map win rate, record and number of maps played in the legacy Cito lookback window.") +
+      header(teamB, "Team B: map win rate, record and number of maps played in the legacy Cito lookback window.") +
       header("AVG ROUND DIFF A/B", "Average rounds won minus rounds lost per map, shown for Team A / Team B. Positive is better; negative is worse.") +
       header("PICK / BAN A/B", "Percentage of recorded vetoes in which each team picked or banned this map. Historical tendencies, not a prediction of the next veto.") +
       header("H2H A-B", "Head-to-head map record: Team A wins – Team B wins, followed by the number of meetings.") +
-      header("CITO SOURCE EDGE", "Cito's own comparison label based on its source measurements. It is not a CS2EDGE prediction.") +
+      header("LEGACY CITO SOURCE EDGE", "legacy Cito's own comparison label based on its source measurements. It is not a CS2EDGE prediction.") +
       header("CS2EDGE INDEX", "Experimental descriptive index combining sample-shrunk map win rate and average round differential. It is not a match-win probability.") +
       '</tr></thead><tbody>' + rows + '</tbody></table></div>' +
-      '<div class="map-pool-footnote">Source: Cito API · ' + esc(match.window?.days || pool.lookback_days || "—") +
+      '<div class="map-pool-footnote">Source: legacy Cito API · ' + esc(match.window?.days || pool.lookback_days || "—") +
       '-day window · retrieved ' + esc(retrieved) + ' · team match samples: ' + esc(match.sample?.teamMatches ?? "—") +
       ' / ' + esc(match.sample?.opponentMatches ?? "—") + '. Missing values remain unavailable; small samples are not treated as strong evidence.</div>';
     // Render outside the horizontally scrolling table so the explanation is never clipped.
@@ -243,7 +243,7 @@
     const host = document.querySelector("#detailContent .stat-groups");
     if (!host) return;
     if (!match) {
-      host.innerHTML = dataNotice("Cito map-pool data has not been collected for this matchup.");
+      host.innerHTML = dataNotice("legacy Cito map-pool data has not been collected for this matchup.");
       return;
     }
     const rows = match.maps || [];
@@ -269,7 +269,7 @@
       metric("Pistol win rate A / B", pct(sideA.pistol_win_percent) + " / " + pct(sideB.pistol_win_percent), "Pistol rounds: " + val(sideA.pistol_rounds) + " / " + val(sideB.pistol_rounds)) +
       '</article>' +
       '<article class="stat-group"><h4>Map context</h4>' +
-      metric("Current pool maps", poolRows.length, "As identified by Cito") +
+      metric("Current pool maps", poolRows.length, "As identified by legacy Cito") +
       metric("Head-to-head maps", rows.filter(row => Number(row.head_to_head?.played || 0) > 0).length, "Maps with at least one recorded meeting") +
       metric("Veto sample", (match.sample?.teamMatchesWithVeto ?? "—") + " / " + (match.sample?.opponentMatchesWithVeto ?? "—"), "Team A / Team B matches with veto data") +
       '</article>';
@@ -279,13 +279,13 @@
     const host = document.querySelector("#detailContent");
     if (!host) return;
     if (!match) {
-      host.innerHTML = '<article class="detail-card"><h3>Team statistics</h3>' + dataNotice("No Cito map-pool comparison is available for this matchup yet.") + '</article>';
+      host.innerHTML = '<article class="detail-card"><h3>Team statistics</h3>' + dataNotice("No legacy Cito map-pool comparison is available for this matchup yet.") + '</article>';
       return;
     }
     const rows = match.maps || [], a = teamSummary(rows, "team"), b = teamSummary(rows, "opponent");
     const sourceA = teamStatsById[match.team_a_id] || null, sourceB = teamStatsById[match.team_b_id] || null;
     const economyA = sourceA?.side_economy || {}, economyB = sourceB?.side_economy || {};
-    const teamCards = (name, s) => '<article class="detail-card"><h3>' + esc(name) + '</h3><p class="card-sub">Cito map-pool aggregate · last ' + esc(match.window?.days || 90) + ' days</p><div class="cs2-metric-grid">' +
+    const teamCards = (name, s) => '<article class="detail-card"><h3>' + esc(name) + '</h3><p class="card-sub">legacy Cito map-pool aggregate · last ' + esc(match.window?.days || 90) + ' days</p><div class="cs2-metric-grid">' +
       metric("Map results", s.played, s.wins + " wins · " + s.losses + " losses") +
       metric("Weighted map win rate", pct(s.winRate), "Across returned map records") +
       metric("Avg round differential", signed(s.avgRoundDiff), "Weighted by maps played") +
@@ -297,7 +297,7 @@
     }).join("");
     host.innerHTML =
       '<div class="detail-top-grid">' + teamCards(match.team_a,a) + teamCards(match.team_b,b) +
-      '<article class="detail-card"><h3>Round & economy profile</h3><p class="card-sub">Cito team aggregates · last 90 days · Team A / Team B</p><div class="cs2-metric-grid">' +
+      '<article class="detail-card"><h3>Round & economy profile</h3><p class="card-sub">legacy Cito team aggregates · last 90 days · Team A / Team B</p><div class="cs2-metric-grid">' +
       metric("CT win rate A / B", pct(economyA.ct_win_percent) + " / " + pct(economyB.ct_win_percent), "CT rounds: " + val(economyA.ct_rounds) + " / " + val(economyB.ct_rounds)) +
       metric("T win rate A / B", pct(economyA.t_win_percent) + " / " + pct(economyB.t_win_percent), "T rounds: " + val(economyA.t_rounds) + " / " + val(economyB.t_rounds)) +
       metric("Pistol win rate A / B", pct(economyA.pistol_win_percent) + " / " + pct(economyB.pistol_win_percent), "Pistol rounds: " + val(economyA.pistol_rounds) + " / " + val(economyB.pistol_rounds)) +
@@ -314,7 +314,7 @@
       metric("Player / utility detail", "Unavailable", "Only team-level CT/T and economy aggregates are collected") +
       '</div></article></div>' +
       '<article class="detail-card"><h3>Map-level team profile</h3><p class="card-sub">Source measurements, not a model rating. Missing fields remain unavailable.</p><div class="table-wrap"><table class="map-table map-pool-table"><thead><tr><th>MAP</th><th>' + esc(match.team_a) + ' PLAYED</th><th>RECORD</th><th>WIN RATE</th><th>AVG RD</th><th>SAMPLE</th><th>' + esc(match.team_b) + ' PLAYED</th><th>RECORD</th><th>WIN RATE</th><th>AVG RD</th></tr></thead><tbody>' + tableRows + '</tbody></table></div>' +
-      '<div class="map-pool-footnote">Aggregates cover only the maps returned by Cito for this matchup and lookback window. They are not a full team rating, player rating, or future win probability.</div></article>';
+      '<div class="map-pool-footnote">Aggregates cover only the maps returned by legacy Cito for this matchup and lookback window. They are not a full team rating, player rating, or future win probability.</div></article>';
   }
 
   function renderVeto(match) {
@@ -351,7 +351,7 @@
       block(match.team_a + " · ban tendencies",aBan,"team","ban_rate_pct") +
       block(match.team_b + " · pick tendencies",bPick,"opponent","pick_rate_pct") +
       block(match.team_b + " · ban tendencies",bBan,"opponent","ban_rate_pct") + '</div>' +
-      dataNotice("Frequencies describe past vetoes over the Cito lookback window. They do not model pick/ban order, opponent interaction, map availability or the next official veto.");
+      dataNotice("Frequencies describe past vetoes over the legacy Cito lookback window. They do not model pick/ban order, opponent interaction, map availability or the next official veto.");
   }
 
   function renderHeadToHead(match) {
@@ -372,7 +372,7 @@
     }).join("");
     host.innerHTML =
       '<div class="detail-top-grid"><article class="detail-card"><h3>Series history</h3><p class="card-sub">Direct meetings in the provider lookback window</p><div class="cs2-metric-grid">' +
-      metric("Recorded H2H matches", total ?? "—", "Cito aggregate") +
+      metric("Recorded H2H matches", total ?? "—", "legacy Cito aggregate") +
       metric(match.team_a + " map wins", winsA, "Across map-level H2H rows") +
       metric(match.team_b + " map wins", winsB, "Across map-level H2H rows") +
       '</div></article><article class="detail-card"><h3>Roster relevance</h3><p class="card-sub">Current lineups are not part of this dataset</p>' +
@@ -380,7 +380,7 @@
       metric("Meeting dates & scores", "Unavailable", "This endpoint provides aggregate counts only") +
       '</article></div>' +
       '<article class="detail-card"><h3>Head-to-head by map</h3><p class="card-sub">Team A wins – Team B wins; meetings counted per map</p><div class="table-wrap"><table class="map-table"><thead><tr><th>MAP</th><th>MEETINGS</th><th>MAP WINS A-B</th><th>SAMPLE</th></tr></thead><tbody>' + table + '</tbody></table></div></article>' +
-      dataNotice(meetings.length ? "H2H counts are aggregate source data. Individual match dates, series scores and roster context are not available in this feed." : "Cito reports no direct map meetings in the returned lookback window. This does not prove the teams have never played.");
+      dataNotice(meetings.length ? "H2H counts are aggregate source data. Individual match dates, series scores and roster context are not available in this feed." : "legacy Cito reports no direct map meetings in the returned lookback window. This does not prove the teams have never played.");
   }
 
   window.renderDetailTab = function (tab) {
