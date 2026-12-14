@@ -35,7 +35,7 @@
       <header class="topbar">
         <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
         <div class="breadcrumb"><span>CS2EDGE</span><b>/</b><strong id="topbarSection">Dashboard</strong></div>
-        <div class="top-actions"><span class="data-status"><i></i> Data connection pending</span><button class="icon-button" title="Notifications" aria-label="Notifications">♧</button><button class="profile-button" title="Profile">JD</button></div>
+        <div class="top-actions"><span class="data-status"><i></i> Fixture feed awaiting API token</span><button class="icon-button" title="Notifications" aria-label="Notifications">♧</button><button class="profile-button" title="Profile">JD</button></div>
       </header>
 
       <section class="view active" id="view-dashboard">
@@ -48,13 +48,13 @@
           <div class="hero-art" aria-hidden="true"><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="art-card"><span>MAP EDGE</span><b>Mirage</b><small>Team comparison</small><div class="art-bars"><i></i><i></i></div></div><div class="art-orb"></div></div>
         </div>
         <div class="metric-grid">
-          <article class="metric-card"><div class="metric-top"><span>Matches scheduled</span><span class="metric-icon blue">◷</span></div><strong id="matchesScheduledCount">09</strong><small id="matchesDataNote">Reference fixtures · live data not connected</small></article>
+          <article class="metric-card"><div class="metric-top"><span>Matches scheduled</span><span class="metric-icon blue">◷</span></div><strong id="matchesScheduledCount">09</strong><small id="matchesDataNote">PandaScore free fixtures · not configured</small></article>
           <article class="metric-card"><div class="metric-top"><span>Matchups with map data</span><span class="metric-icon violet">⌁</span></div><strong id="dashboardAnalyzedCount">—</strong><small id="dashboardAnalyzedNote">Waiting for collected comparisons</small></article>
           <article class="metric-card"><div class="metric-top"><span>Map edge signals</span><span class="metric-icon orange">◇</span></div><strong id="dashboardEdgeCount">—</strong><small id="dashboardEdgeNote">Experimental map-level index, not a match prediction</small></article>
           <article class="metric-card"><div class="metric-top"><span>Map-pool coverage</span><span class="metric-icon green">▤</span></div><strong id="dashboardCoverageCount">—</strong><small id="dashboardCoverageNote">Collected comparisons / eligible matchups</small></article>
         </div>
         <div class="content-grid dashboard-grid">
-          <section class="panel matches-panel"><div class="panel-heading"><div><h3 id="matchesPanelTitle">Reference matches</h3><p id="matchesPanelSubtitle">Fixtures transcribed from the supplied HLTV screenshot</p></div><button class="text-button" data-goto="matches">View all →</button></div><div class="match-list" id="dashboardMatches"></div></section>
+          <section class="panel matches-panel"><div class="panel-heading"><div><h3 id="matchesPanelTitle">Upcoming matches</h3><p id="matchesPanelSubtitle">Waiting for a configured free data provider</p></div><button class="text-button" data-goto="matches">View all →</button></div><div class="match-list" id="dashboardMatches"></div></section>
           <section class="panel focus-panel"><div class="panel-heading"><div><h3>What the engine looks for</h3><p>Priority signals for map mismatch</p></div><span class="soft-tag">CORE MODEL</span></div><div class="focus-list">
             <div class="focus-item"><span class="focus-number">01</span><div><strong>Map-specific strength</strong><p>Results adjusted for sample size and opponent quality.</p></div></div>
             <div class="focus-item"><span class="focus-number">02</span><div><strong>Side performance</strong><p>CT/T splits, pistol rounds and round conversion.</p></div></div>
@@ -70,7 +70,7 @@
         <section class="panel"><div class="toolbar"><div class="filter-pills" id="matchFilters"><button class="filter-pill active" data-filter="all">All matches <span>9</span></button><button class="filter-pill" data-filter="major">Major</button><button class="filter-pill" data-filter="other">Other events</button></div><label class="search-box"><span>⌕</span><input id="matchSearch" type="search" placeholder="Search teams or tournaments" /></label></div>
           <div class="table-wrap"><table class="match-table"><thead><tr><th>TIME</th><th>MATCH</th><th>TOURNAMENT</th><th>FORMAT</th><th>DATA</th><th></th></tr></thead><tbody id="matchesTable"></tbody></table></div>
         </section>
-        <div class="source-note"><b>Data note</b><span id="matchesSourceNote">Fixtures are transcribed from the supplied HLTV screenshot. Live ingestion is not connected.</span></div>
+        <div class="source-note"><b>Data note</b><span id="matchesSourceNote">No live fixture data is loaded. Configure PANDASCORE_TOKEN to enable the free fixtures feed.</span></div>
       </section>
 
       <section class="view" id="view-match-detail">
