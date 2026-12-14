@@ -1,106 +1,86 @@
 # CS2EDGE
 
-CS2EDGE is a responsive, English-language prototype for a Counter-Strike 2 map-advantage and match-intelligence platform.
+CS2EDGE is a static Counter-Strike 2 match-research workspace. Its data pipeline is being migrated away from Cito to free, provider-specific sources.
 
 ## Website
 
 https://xtydan.github.io/cs2edge/
 
-## Current stage: fixture discovery + map-pool ingestion
+## Active source: PandaScore free Fixtures plan
 
-The repository contains two fixture collectors.
+The active scheduled collector is `.github/workflows/pandascore-fixtures.yml`.
 
-### HLTV HTML parser
+It uses PandaScore's documented CS2 endpoints:
 
-- Parses match links and basic fixture fields from a saved or fetched HLTV matches page.
-- Uses ordinary HTTP requests only.
-- It does not bypass HTTP 403/429 responses or browser challenges.
-- In the first GitHub-hosted test, HLTV returned HTTP 403. The job stopped without writing an empty or fabricated schedule.
+- `GET https://api.pandascore.co/csgo/matches/running`
+- `GET https://api.pandascore.co/csgo/matches/upcoming`
 
-Run locally:
+The collector stores fixture metadata, teams, tournament context, match format, status and any basic score fields returned by the provider. It does not invent team IDs, match IDs, dates, scores or HLTV links. PandaScore identifiers are namespaced and must not be mixed with IDs from other providers.
+
+### Enable the free feed
+
+PandaScore requires an API token for every request. Its Fixtures plan is free, includes 1,000 requests/hour and does not require a payment card.
+
+1. Create a free account at https://app.pandascore.co/.
+2. Copy the API token from your dashboard.
+3. In this GitHub repository, open **Settings → Secrets and variables → Actions → New repository secret**.
+4. Set the secret name to `PANDASCORE_TOKEN` and paste the token as its value.
+5. Run **Actions → CS2EDGE free fixture collection (PandaScore) → Run workflow**, or wait for the scheduled run (every four hours).
+
+The token is never stored in the repository or exposed to the browser. Without the secret, tests still run and fixture collection is skipped with a clear warning. The site does not fall back to fabricated demo matches.
+
+Local run:
 
 ```bash
 python -m pip install -r collector/requirements.txt
-python collector/hltv_collector.py --output matches-preview.json --pretty
+python -m unittest collector.tests.test_pandascore_collector -v
+PANDASCORE_TOKEN=your_token python collector/pandascore_collector.py --output matches-data.js --pretty
 ```
 
-### Cito API fixture feed
+On Windows PowerShell, set the token for the current session with:
 
-The scheduled GitHub Actions workflow uses Cito's upcoming-matches endpoint. It currently has a public, read-only demo-key fallback from Cito's official Quickstart, so the first fixture-feed test does not require registration. The demo key allows 50 requests per day per IP; this workflow polls every four hours (6 scheduled calls per day under normal operation). Manual runs also consume that allowance.
+```powershell
+$env:PANDASCORE_TOKEN="your_token"
+python collector/pandascore_collector.py --output matches-data.js --pretty
+```
 
-For a more stable quota, create a free Cito account (500 requests per month, no payment card) and add your own key:
-1. Open **Settings → Secrets and variables → Actions → New repository secret** in this repository.
-2. Name the secret `CITO_API_KEY` and paste your key as its value.
-3. Your key automatically overrides the public demo key on the next run.
+## Important free-plan boundary
 
-The collector requests up to 100 upcoming matches in one page and logs a warning if the provider reports additional pages. Check your account's quota before increasing the schedule.
+PandaScore's free plan covers schedules, match context and basic results. Detailed post-match player/team statistics and historical computed statistics are not included; those belong to its paid Historical plan. CS2EDGE therefore does not present the free feed as a replacement for detailed map, player, round, economy or veto statistics.
 
-Cito’s current terms permit analytics and research tools for individual bettors, including statistics, models and odds comparison, provided the product is not operated by or for a sportsbook, bookmaker or wagering operator. They prohibit sportsbook/bookmaker operations, redistributing Cito data as a standalone feed/API, and reselling data. The API is an independent aggregator, not an official or rights-cleared feed. Check the current terms and your intended use before commercial launch.
+The previous Cito datasets remain in the repository as **legacy snapshots** so that existing analytical pages do not lose their stored historical context. They are no longer refreshed automatically. The Cito-dependent scheduled workflows have been retired, and no new Cito requests are made by the active pipeline.
 
-The Cito CS2 API is documented as beta. Its match identifiers are kept separate from future HLTV IDs. HLTV links are not guessed or generated. The adapter writes a small application payload (`matches-data.js`) for the website UI; it does not expose a separate JSON feed or retain the provider response.
+Legacy data files:
+- `data/map-pool-comparisons.js`
+- `data/team-stats.js`
+- `data/opponent-history.js`
+- `data/rankings-world.js`
+- `data/rankings-world-history.js`
 
-## Automated collection
+Their original collection timestamps and source attribution remain attached. Do not treat old snapshots as current data or combine their IDs with PandaScore IDs.
 
-The workflow:
-- Runs parser tests.
-- Collects fixtures from Cito only when `CITO_API_KEY` is configured.
-- Commits the minimal `matches-data.js` application payload only when it changes.
-- Skips fixture collection cleanly when no key is configured.
+## Additional source strategy
 
-## Current limitations
+- **FACEIT Data API** can supplement the project with FACEIT-specific player, team, championship and match statistics. It requires a separate API key and only describes FACEIT activity; it is not a substitute for professional LAN tournament coverage.
+- **Liquipedia** can be evaluated only through its approved data API and only if the project qualifies for access. Its terms require caching and source attribution; automated retrieval of generated HTML pages is not permitted.
+- **HLTV** is not used as an automated scraping source. The previous GitHub-hosted HTML request returned HTTP 403, and the site's terms restrict automated extraction/data mining. No challenge bypass or fabricated HLTV match link is used.
 
-This stage collects upcoming fixture metadata only. It does **not** yet collect detailed HLTV match statistics, map history, player map stats, round events, utility, veto or odds. These will be separate modules after source matching and data coverage are verified.
+## Data quality rules
 
-GitHub Pages serves the static frontend only. GitHub Actions is an initial scheduled collector. A separate backend/database will eventually be needed for deeper history, richer data ingestion, authenticated users and model inference.
+- Every dataset must retain its provider name, provider ID, retrieval timestamp and coverage window where applicable.
+- Provider identifiers are namespaced; matching teams across providers requires a separate verified mapping.
+- Missing fields remain null / unavailable, never zero or guessed.
+- Fixture coverage, historical match results and detailed statistical coverage are distinct capabilities.
+- Source measurements are not CS2EDGE predictions. No win probability is displayed until a model has been validated with historical backtesting.
+- Scheduled jobs are quota-aware and do not call providers from the static website at page load.
 
-Never store API keys or secrets in this public repository.
-
-
-### Map-pool comparison collector (manual, quota-capped)
-
-A separate collector requests Cito's documented team-vs-team map-pool endpoint for upcoming fixtures. It captures the current Active Duty pool, each team's map record, sample size, round differential, veto tendencies and the provider's own edge fields. These are stored as **source measurements**, not CS2EDGE predictions.
-
-Run locally:
+## Tests
 
 ```bash
 python -m pip install -r collector/requirements.txt
 python -m unittest discover -s collector/tests -v
-python collector/map_pool_collector.py --input matches-data.js --output data/map-pool-comparisons.json --max-matchups 2 --pretty
+node --check matches-data.js
+node --check app.js
 ```
 
-Set `CITO_API_KEY` in the environment before running. The collector has a hard cap of two matchup requests per run (default two); requests above this limit are rejected. The GitHub Actions workflow `Collect CS2 map-pool comparisons` is manual-only. It uploads the JSON result as a 14-day artifact, publishes a browser-readable `data/map-pool-comparisons.js` file to the repository, and deploys the updated GitHub Pages site in the same run. It is intentionally not scheduled: the existing free Cito quota is shared with fixture discovery, and automatic enrichment of every scheduled matchup could exhaust it quickly. Run it manually with a small cap until the account's actual remaining quota is confirmed.
-
-The collector preserves nulls for missing fields, records retrieval time and the 90-day comparison window, rejects malformed responses, and stops on rate-limit/quota errors. Its temporary hard cap is two matchup requests per run (default two). The experimental Map Advantage Index v2 is calculated offline from the collected source measurements; it remains descriptive, not opponent-adjusted and not a match prediction.
-
-Cito's endpoint reference: `GET /api/v1/cs2/teams/{teamId}/map-pool/vs/{opponentId}`. Availability, sample sizes and pool status are supplied by the provider and can vary by team and match coverage.
-
-
-## Team profiles and world rankings
-
-Two additional quota-capped Cito collectors now enrich the main workspace.
-
-### Team map, side and economy statistics
-
-- Endpoint: `GET /api/v1/cs2/teams/{teamIdOrSlug}/map-stats`.
-- Collects the current Active Duty map rows plus aggregate CT/T, pistol, eco, force-buy and full-buy statistics.
-- The collector runs once per day and requests two teams per scheduled run. New teams found in the current upcoming-fixture feed are prioritized before refreshing older saved records.
-- Existing team records are preserved between runs in `data/team-stats.json`; the browser payload is `data/team-stats.js`.
-- Manual workflow runs support a larger batch (1–50 teams), so check the remaining Cito quota before increasing the batch.
-
-### Cito world ranking snapshots
-
-- Endpoint: `GET /api/v1/cs2/rankings/world?limit=100`.
-- Collects the top 100 rows from the latest Cito world ranking and records the provider's ranking date, points, movement and region.
-- Runs once per day (one API request) and retains dated snapshots in `data/rankings-world-history.json`.
-- The UI labels this as a Cito world ranking, not Valve VRS. The first 100 rows are shown; the API currently reports the full ranking size separately.
-
-The scheduled fixture feed uses approximately 6 requests per day (every four hours). Team map stats collect up to two teams per day, opponent history collects up to four teams per day (two requests in each of two daily runs), and world rankings use one request per day. That is approximately 13 requests per day, or 403 requests in a 31-day month before manual runs. Map-pool comparisons remain manual-only. This leaves a meaningful buffer under the documented 500-request monthly Free allowance, but manual runs and provider-side accounting also consume quota; check the actual account balance before large batches.
-
-All these datasets are source measurements. They are kept separate from the experimental CS2EDGE map advantage index and are not match win probabilities.
-
-
-## Opponent match-history foundation (scheduled, quota-capped)
-
-The scheduled workflow `.github/workflows/opponent-history-collection.yml` runs twice per day and collects up to two teams per run (up to four teams daily) from Cito's documented team-matches endpoint; manual runs remain available. Requests use an explicit rolling 90-day date range and preserve completed match records, opponent IDs, map outcomes and any provider-supplied world-ranking fields. Existing team records are retained and never-collected teams are prioritized before the oldest saved records.
-
-This is a data-foundation step only. Provider world-ranking fields are retained for inspection but are not assumed to be historical as-of rankings. Forfeited and unplayed maps are excluded from map performance rows. No opponent-adjusted score is generated until ranking timestamps / historical ranking semantics and sufficient match coverage are verified. The collector does not make API requests during website builds. Its scheduled runs use a two-team cap; manual runs are optional and should be used only after checking the remaining Cito quota.
+GitHub Pages serves the static frontend. GitHub Actions performs scheduled ingestion and commits only the small browser-readable payload. API tokens must remain in GitHub Actions secrets and must never be committed.
