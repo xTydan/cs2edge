@@ -56,4 +56,7 @@ jobs:
             git commit -m "Refresh hourly HLTV fixture snapshot"
             git pull --rebase origin main
             git push
+      - name: Wait at least 60 seconds before another queued request
+        if: always()
+        run: sleep 60
           fi
