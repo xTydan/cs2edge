@@ -1,6 +1,12 @@
 name: Normalize owner-supplied HLTV exports
 
 on:
+  pull_request:
+    paths:
+      - "collector/hltv_importer.py"
+      - "collector/tests/test_hltv_importer.py"
+      - "workspace-ui.js"
+      - ".github/workflows/hltv-csv-import.yml"
   push:
     branches: [main]
     paths:
