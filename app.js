@@ -63,7 +63,9 @@ function renderDashboard(){
   if (sourceNote) sourceNote.textContent = hasImportedFixturePayload ? 'Source: ' + (window.CS2EDGE_DATA.source || 'unknown') + '. Free-plan coverage is fixtures, match context and basic results; detailed post-match statistics are not included.' : 'No live fixture data is loaded. Configure PANDASCORE_TOKEN in GitHub Actions to enable the free fixtures feed.';
   const dateLabel = $('#dashboardDate');
   if (dateLabel) dateLabel.textContent = 'MATCH SCANNER · ' + new Date().toLocaleDateString(undefined,{day:'2-digit',month:'long',year:'numeric'}).toUpperCase();
-  const status = $('.data-status');\n  if (status) status.textContent = fixtures.length ? (window.CS2EDGE_DATA.source || 'Data provider') + ' feed connected' : 'Fixture feed awaiting API token';\n  const allCount = $('[data-filter="all"] span');
+  const status = $('.data-status');
+  if (status) status.textContent = fixtures.length ? (window.CS2EDGE_DATA.source || 'Data provider') + ' feed connected' : 'Fixture feed awaiting API token';
+  const allCount = $('[data-filter="all"] span');
   if (allCount) allCount.textContent = String(fixtures.length);
 }
 function renderMatches(){
