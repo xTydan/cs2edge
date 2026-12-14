@@ -50,6 +50,10 @@ class HltvImporterTests(unittest.TestCase):
             self.assertEqual(payload["teams"][0]["world_ranking"], 4)
             self.assertEqual(payload["teams"][0]["map_winrates"]["Mirage"], 65.5)
             self.assertEqual(payload["players"][0]["overall"]["rating"], "1.12")
+            self.assertEqual(payload["teams"][0]["team_key"], "hltv-name-alpha")
+            self.assertEqual(payload["players"][0]["ct-side"]["firepower"]["overall"], "80")
+            self.assertEqual(payload["matches"][0]["maps"][0]["map"], "Nuke")
+            self.assertIn("field_coverage", payload)
             self.assertEqual(payload["data_status"], "imported_snapshot")
 
     def test_empty_input_produces_empty_payload_without_fabrication(self):
