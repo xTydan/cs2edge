@@ -28,7 +28,7 @@ jobs:
       - name: Install collector dependencies
         run: python -m pip install -r collector/requirements.txt
       - name: Run offline parser tests
-        run: python -m unittest collector.test_hltv_collector -v
+        run: PYTHONPATH=collector python -m unittest test_hltv_collector -v
       - name: Collect public fixture page
         run: python collector/hltv_collector.py --output data/hltv-fixtures.json --pretty
       - name: Build browser-readable snapshot
@@ -38,7 +38,7 @@ jobs:
           from pathlib import Path
           source = Path("data/hltv-fixtures.json")
           payload = json.loads(source.read_text(encoding="utf-8"))
-          output = "window.CS2EDGE_HLTV_FIXTURES = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\\n"
+          output = "window.CS2EDGE_HLTV_FIXTURES = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n"
           Path("data/hltv-fixtures.js").write_text(output, encoding="utf-8")
           PY
       - name: Validate generated files
