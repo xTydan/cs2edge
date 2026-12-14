@@ -1,0 +1,25 @@
+{
+  "name": "cs2edge",
+  "version": "1.0.0",
+  "description": "CS2EDGE is a static Counter-Strike 2 match-research workspace",
+  "type": "module",
+  "scripts": {
+    "test": "node --check matches-data.js && node --check app.js",
+    "lint": "echo 'No linter configured'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xTydan/cs2edge.git"
+  },
+  "keywords": [
+    "cs2",
+    "counter-strike",
+    "esports",
+    "analytics"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}

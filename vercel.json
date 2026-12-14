@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run test",
+  "outputDirectory": ".",
+  "analytics": {
+    "enable": true
+  }
+}
