@@ -87,7 +87,7 @@ def normalize_match(row: dict[str, Any], retrieved_at: str) -> dict[str, Any] | 
     team_a, team_b = clean_scalar(row.get("team_1")), clean_scalar(row.get("team_2"))
     if not team_a or not team_b:
         return None
-    raw_maps = row.get("maps")
+    raw_maps = parse_cell(row.get("maps"))
     maps = raw_maps if isinstance(raw_maps, list) else []
     normalized_maps = []
     for item in maps:
