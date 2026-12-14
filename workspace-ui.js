@@ -232,6 +232,10 @@
     const query = state.teamQuery.trim().toLowerCase();
     const rows = data.teams.filter(team => (team.name + " " + team.id).toLowerCase().includes(query));
     const enrichedCount = data.teams.filter(team => teamStatsById[team.id]?.data_available).length;
+    const hltv = window.CS2EDGE_HLTV_DATA || {};
+    const hltvTeams = Array.isArray(hltv.teams) ? hltv.teams : [];
+    const hltvPlayers = Array.isArray(hltv.players) ? hltv.players : [];
+    const hltvTeamRows = hltvTeams.filter(team => (team.name + " " + (team.region || "")).toLowerCase().includes(query));
     host.innerHTML =
       '<div class="workspace-metric-grid">' +
       metric("Teams in matchup data", data.team_count, "Distinct teams from collected comparisons") +
@@ -253,6 +257,27 @@
       '</section>' +
       '<section class="panel workspace-panel">' + sectionHeader("Team profile data coverage", "Each team profile keeps its own retrieval timestamp and source availability.") +
       '<div class="workspace-note">The team directory currently contains teams from collected upcoming-match comparisons, not every CS2 organisation. Opponent history is a separate partial 90-day dataset and is shown only where team IDs match exactly. CT/T, pistol and economy fields are populated progressively by the daily, quota-capped collector. Player roster and player ratings are separate datasets and are not inferred from team map statistics.</div></section>' +
+      '<section class="panel workspace-panel">' +
+      sectionHeader("HLTV exported team and player database", "Owner-supplied HLTV export fields are displayed separately from provider-ID-linked matchup statistics. No identity matching is guessed.") +
+      '<div class="workspace-metric-grid">' +
+      metric("HLTV teams", hltvTeams.length, hltv.collected_at ? "Snapshot · " + fmtDate(hltv.collected_at) : "No imported snapshot") +
+      metric("HLTV players", hltvPlayers.length, "Player profile exports") +
+      metric("HLTV match records", Number(hltv.match_count || 0), "Recent match exports") +
+      metric("Source status", hltv.data_status || "not_imported", "HLTV export snapshot") +
+      '</div>' +
+      (hltvTeamRows.length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>TEAM</th><th>REGION</th><th>WORLD</th><th>VALVE</th><th>3M WIN RATE</th><th>WIN STREAK</th><th>AVG AGE</th><th>MAP WIN RATES</th><th>ROSTER LINKS</th></tr></thead><tbody>' +
+      hltvTeamRows.map(team => '<tr><td><strong>' + esc(team.name) + '</strong></td><td>' + esc(team.region || "—") + '</td><td>' + esc(team.world_ranking ?? "—") + '</td><td>' + esc(team.valve_ranking ?? "—") + '</td><td>' + fmtPct(team.winrate) + '</td><td>' + esc(team.current_winstreak ?? "—") + '</td><td>' + esc(team.average_player_age ?? "—") + '</td><td>' + esc(Object.entries(team.map_winrates || {}).filter(([,v]) => v !== null).map(([k,v]) => k + " " + v + "%").join(" · ") || "—") + '</td><td>' + (Array.isArray(team.player_urls) ? team.player_urls.length : 0) + ' player links</td></tr>').join("") +
+      '</tbody></table></div>' : noData("No HLTV team export loaded", "Import team_data.csv to populate this independent HLTV team directory.")) +
+      (hltvPlayers.length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>PLAYER</th><th>TEAM</th><th>COUNTRY</th><th>AGE</th><th>RATING</th><th>K/D</th><th>ADR</th><th>KAST</th><th>IMPACT</th><th>CT/T ROLE DATA</th></tr></thead><tbody>' +
+      hltvPlayers.filter(player => (player.name + " " + (player.team || "")).toLowerCase().includes(query)).slice(0,100).map(player => {
+        const overall = player.overall || {};
+        const ct = player["ct-side"] || {};
+        const t = player["t-side"] || {};
+        return '<tr><td><strong>' + esc(player.name) + '</strong></td><td>' + esc(player.team || "—") + '</td><td>' + esc(player.country || "—") + '</td><td>' + esc(player.age ?? "—") + '</td><td>' + esc(overall.rating ?? "—") + '</td><td>' + esc(overall.kd ?? "—") + '</td><td>' + esc(overall.adr ?? "—") + '</td><td>' + esc(overall.kast ?? "—") + '</td><td>' + esc(overall.impact ?? "—") + '</td><td>CT: ' + esc(ct.firepower?.overall ?? "—") + ' · T: ' + esc(t.firepower?.overall ?? "—") + '</td></tr>';
+      }).join("") +
+      '</tbody></table></div>' : noData("No HLTV player export loaded", "Import player_data.csv to display overall, opening, round, weapon and CT/T role statistics.")) +
+      '<div class="workspace-note">HLTV exports include map win rates, player overall/opening/round/weapon statistics and CT/T role breakdowns. Values are shown as exported. The upstream player script calculates a rolling three-month stats URL at run time; this snapshot is not a per-match player-stat feed. Only the first 100 player rows are shown here to keep the page responsive; the complete array remains in the data snapshot.</div>' +
+      '</section>' +
       sourceLine();
   }
 
@@ -277,6 +302,21 @@
     const host = $("#mapsWorkspace");
     if (!host) return;
     const selected = data.maps.find(map => map.name === state.selectedMap) || data.maps[0] || null;
+    const hltv = window.CS2EDGE_HLTV_DATA || {};
+    const hltvMatches = Array.isArray(hltv.matches) ? hltv.matches : [];
+    const hltvMapStats = new Map();
+    hltvMatches.forEach(match => (Array.isArray(match.maps) ? match.maps : []).forEach(map => {
+      if (!map || !map.map) return;
+      const key = String(map.map);
+      if (!hltvMapStats.has(key)) hltvMapStats.set(key, { name: key, played: 0, team1Wins: 0, team2Wins: 0, picks: 0, bans: 0, scores: [] });
+      const row = hltvMapStats.get(key);
+      row.played++;
+      if (map.winner === "team_1") row.team1Wins++;
+      if (map.winner === "team_2") row.team2Wins++;
+      if (map.picked_by === "team_1" || map.picked_by === "team_2") row.picks++;
+      if (map.score) row.scores.push(String(map.score));
+    }));
+    const hltvMapRows = Array.from(hltvMapStats.values()).sort((a,b) => b.played-a.played || a.name.localeCompare(b.name));
     if (selected) state.selectedMap = selected.name;
     const cards = data.maps.map(map => {
       const screenshotUrl = mapScreenshotUrl(map.name);
@@ -313,6 +353,16 @@
       '</tbody></table></div>' : noData("No played-map samples", "The selected map has no recorded map results in the collected comparison set.")) +
       '</section>' +
       '<div class="workspace-note">Sample quality is a volume label only: insufficient (&lt;5), limited (5–9), developing (10–19), strong (20+). It does not measure opponent quality or statistical certainty. Veto rates are hidden when the provider supplies no veto sample. Last-played freshness is measured against the dataset collection timestamp; unknown dates are never treated as recent. This remains a partial collected sample, not the complete global map pool. Map icons are Valve game assets served via the CS2 Map Icons repository; rights remain with Valve.</div>' +
+      (hltvMapRows.length ? '<section class="panel workspace-panel">' +
+      sectionHeader("HLTV match-map results", "Aggregated only from imported recent_match_data.csv map rows. Win counts include only rows with a recorded team_1/team_2 winner; no map strength is inferred from incomplete samples.") +
+      '<div class="workspace-metric-grid">' +
+      metric("HLTV matches imported", hltvMatches.length, "Recent result export") +
+      metric("Map results", hltvMapRows.reduce((sum,row) => sum + row.played, 0), "Rows with a map name") +
+      metric("Distinct maps", hltvMapRows.length, "Observed in imported matches") +
+      metric("Map outcomes recorded", hltvMapRows.reduce((sum,row) => sum + row.team1Wins + row.team2Wins, 0), "Winner explicitly present") +
+      '</div><div class="table-wrap"><table class="workspace-table"><thead><tr><th>MAP</th><th>PLAYED</th><th>TEAM 1 WINS</th><th>TEAM 2 WINS</th><th>WINNER KNOWN</th><th>MAP PICK KNOWN</th></tr></thead><tbody>' +
+      hltvMapRows.map(row => '<tr><td><strong>' + esc(row.name) + '</strong></td><td>' + row.played + '</td><td>' + row.team1Wins + '</td><td>' + row.team2Wins + '</td><td>' + (row.team1Wins + row.team2Wins) + '</td><td>' + row.picks + '</td></tr>').join("") +
+      '</tbody></table></div></section>' : '') +
       sourceLine();
   }
 

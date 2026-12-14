@@ -76,7 +76,7 @@ def slug(value: Any) -> str:
 
 def stable_match_id(row: dict[str, Any]) -> str:
     identity = {key: row.get(key) for key in (
-        "team_1", "team_2", "date", "hour", "event", "score_team_1", "score_team_2"
+        "team_1", "team_2", "date", "hour", "event", "score_team_1", "score_team_2", "match_url"
     )}
     encoded = json.dumps(identity, sort_keys=True, ensure_ascii=False, default=str)
     digest = hashlib.sha256(encoded.encode("utf-8")).hexdigest()[:20]
@@ -99,8 +99,8 @@ def normalize_match(row: dict[str, Any], retrieved_at: str) -> dict[str, Any] | 
                 "score": clean_scalar(item.get("score")),
             })
     return {
-        "match_id": stable_match_id(row), "source": "HLTV (CSV import)",
-        "source_match_id": None, "hltv_url": None,
+        "match_id": stable_match_id(row), "source": "HLTV (owner-supplied export)",
+        "source_match_id": clean_scalar(row.get("match_id")), "hltv_url": clean_scalar(row.get("match_url")) or clean_scalar(row.get("url")),
         "team_a": str(team_a), "team_b": str(team_b),
         "team_a_id": None, "team_b_id": None,
         "score_team_a": as_number(row.get("score_team_1")),
@@ -121,7 +121,7 @@ def normalize_team(row: dict[str, Any], retrieved_at: str) -> dict[str, Any] | N
     if not isinstance(player_urls, list):
         player_urls = []
     return {
-        "team_key": "hltv-name-" + slug(name), "source_team_id": None, "name": str(name),
+        "team_key": "hltv-name-" + slug(name), "source_team_id": clean_scalar(row.get("team_id")), "team_url": clean_scalar(row.get("team_url")) or clean_scalar(row.get("url")), "name": str(name),
         "region": clean_scalar(row.get("team_region")),
         "world_ranking": as_number(row.get("world_ranking")),
         "valve_ranking": as_number(row.get("valve_ranking")),
@@ -140,7 +140,7 @@ def normalize_player(row: dict[str, Any], retrieved_at: str) -> dict[str, Any] |
     if not name:
         return None
     result: dict[str, Any] = {
-        "player_key": "hltv-name-" + slug(name), "source_player_id": None,
+        "player_key": "hltv-name-" + slug(name), "source_player_id": clean_scalar(row.get("player_id")), "player_url": clean_scalar(row.get("player_url")) or clean_scalar(row.get("url")),
         "name": str(name), "country": clean_scalar(row.get("country")),
         "team": clean_scalar(row.get("team")), "age": as_number(row.get("age")),
         "retrieved_at": retrieved_at,
@@ -160,11 +160,16 @@ def build_payload(input_dir: Path, retrieved_at: str | None = None) -> dict[str,
     players = [item for row in read_csv(input_dir / "player_data.csv")
                if (item := normalize_player(row, retrieved_at)) is not None]
     return {
-        "schema_version": 1, "project": "CS2EDGE", "source": "HLTV CSV import",
+        "schema_version": 2, "project": "CS2EDGE", "source": "HLTV owner-supplied exports",
         "collected_at": retrieved_at, "data_status": "imported_snapshot",
         "match_count": len(matches), "team_count": len(teams), "player_count": len(players),
         "coverage": {"matches": "recent_match_data.csv", "teams": "team_data.csv",
                      "players": "player_data.csv"},
+        "field_coverage": {
+            "match_fields": ["teams", "scores", "winner", "date", "hour", "event", "mode", "maps", "map_picker", "map_winner", "map_score"],
+            "team_fields": ["region", "world_ranking", "valve_ranking", "average_player_age", "current_winstreak", "winrate_3_months", "map_winrates", "coach_url", "player_urls"],
+            "player_fields": ["country", "team", "age", "overall", "opening", "round", "weapon", "ct-side", "t-side"],
+        },
         "notes": [
             "This importer only normalizes CSV files supplied by the project owner; it does not contact HLTV.",
             "The upstream export omits stable HLTV IDs in some records. CS2EDGE does not invent provider IDs or cross-provider mappings.",
