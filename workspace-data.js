@@ -185,7 +185,7 @@
     const allRecords = teams.reduce((sum,team) => sum + team.map_records, 0);
     const totalMapsPlayed = teams.reduce((sum,team) => sum + team.maps_played, 0);
     return {
-      source: payload && payload.source || "Unknown source",
+      source: payload && payload.source ? (/cito/i.test(payload.source) ? "Legacy snapshot · " + payload.source : payload.source) : "Unknown source",
       collected_at: payload && payload.collected_at || null,
       lookback_days: count(payload && payload.lookback_days) || null,
       requested_matchups: count(payload && payload.requested_matchups),
