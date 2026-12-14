@@ -1,0 +1,499 @@
+"""CS2EDGE rating model: map-level Elo built from collected match results.
+
+Inputs (all optional, missing files are treated as empty):
+  data/results-pandascore.json   finished matches from PandaScore
+  data/results-hltv.json         finished matches parsed from the HLTV results page
+  data/hltv-data.js              owner-supplied HLTV CSV exports (matches only)
+  matches-data.js                PandaScore running/upcoming fixtures
+  data/hltv-fixtures.json        HLTV fixtures page
+  data/prediction-log.json       predictions stored by earlier runs
+  data/source-status.json        last attempt of each collector
+
+Outputs:
+  data/model.js                  window.CS2EDGE_MODEL for the static site
+  data/prediction-log.json       updated prediction log (kept in git)
+
+The model is chronological: every match is predicted with ratings from before
+that match, so the backtest never uses information from the future.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import logging
+import math
+import re
+import unicodedata
+from collections import defaultdict
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any, Iterable
+
+LOG = logging.getLogger("cs2edge.model")
+MODEL_VERSION = "elo-map-v1"
+BASE_RATING = 1500.0
+TIER_PRIOR = {"s": 1620.0, "a": 1560.0, "b": 1500.0, "c": 1450.0, "d": 1400.0}
+MIN_GAMES = 8            # both teams need this many rated matches for a prediction
+K_GRID = (12, 16, 24, 32, 40, 48)
+TUNE_SHARE = 0.7         # first 70% of eligible matches tune K, last 30% are the holdout
+INACTIVITY_DAYS = 60
+INACTIVITY_REGRESSION = 0.10
+TEAM_RESULTS_KEPT = 15
+DROP_WORDS = {"team", "esports", "esport", "gaming", "clan", "club", "gg", "e-sports"}
+ALIASES = {"navi": "natusvincere", "na'vi": "natusvincere", "vp": "virtuspro", "mouz": "mouz",
+           "mousesports": "mouz", "faze": "faze", "nip": "ninjasinpyjamas", "g2": "g2"}
+
+
+# ---------------------------------------------------------------- helpers
+def team_key(name: str | None) -> str | None:
+    if not name:
+        return None
+    text = unicodedata.normalize("NFKD", str(name)).encode("ascii", "ignore").decode().lower().strip()
+    if text in ALIASES:
+        return ALIASES[text]
+    words = [w for w in re.split(r"[^a-z0-9']+", text) if w]
+    kept = [w for w in words if w not in DROP_WORDS] or words
+    key = re.sub(r"[^a-z0-9]", "", "".join(kept))
+    return ALIASES.get(key, key) or None
+
+
+def parse_time(value: Any) -> datetime | None:
+    if not value:
+        return None
+    text = str(value).strip()
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", text):
+        text += "T12:00:00+00:00"
+    try:
+        parsed = datetime.fromisoformat(text.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return parsed if parsed.tzinfo else parsed.replace(tzinfo=timezone.utc)
+
+
+def iso(dt: datetime | None) -> str | None:
+    return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if dt else None
+
+
+def read_json(path: Path) -> Any:
+    if not path.exists():
+        return None
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except ValueError:
+        LOG.warning("Ignoring invalid JSON in %s", path)
+        return None
+
+
+def read_js_payload(path: Path) -> Any:
+    """Read `window.X = {...};` files written by the collectors."""
+    if not path.exists():
+        return None
+    text = path.read_text(encoding="utf-8")
+    start, end = text.find("{"), text.rfind("}")
+    if start < 0 or end < 0:
+        return None
+    try:
+        return json.loads(text[start:end + 1])
+    except ValueError:
+        LOG.warning("Ignoring unreadable payload in %s", path)
+        return None
+
+
+def p_map(rating_a: float, rating_b: float) -> float:
+    return 1.0 / (1.0 + 10 ** ((rating_b - rating_a) / 400.0))
+
+
+def p_series(p: float, best_of: int | None) -> float:
+    if best_of == 3:
+        return p * p * (3 - 2 * p)
+    if best_of == 5:
+        return p ** 3 * (10 - 15 * p + 6 * p * p)
+    return p
+
+
+def series_outcomes(p: float, best_of: int | None) -> dict[str, float]:
+    q = 1 - p
+    if best_of == 3:
+        return {"2-0": p * p, "2-1": 2 * p * p * q, "1-2": 2 * q * q * p, "0-2": q * q}
+    if best_of == 5:
+        return {"3-0": p ** 3, "3-1": 3 * p ** 3 * q, "3-2": 6 * p ** 3 * q * q,
+                "2-3": 6 * q ** 3 * p * p, "1-3": 3 * q ** 3 * p, "0-3": q ** 3}
+    return {}
+
+
+# ---------------------------------------------------------------- inputs
+def results_from_csv_import(payload: Any) -> list[dict[str, Any]]:
+    rows = []
+    for item in (payload or {}).get("matches", []) or []:
+        a, b = item.get("score_team_a"), item.get("score_team_b")
+        if not isinstance(a, (int, float)) or not isinstance(b, (int, float)) or a == b:
+            continue
+        played = parse_time(item.get("date"))
+        if not played:
+            continue
+        maps_known = max(a, b) <= 5
+        rows.append({
+            "id": item.get("match_id"), "source": "HLTV export", "played_at": iso(played),
+            "best_of": None, "team_a": item.get("team_a"), "team_b": item.get("team_b"),
+            "score_a": int(a) if maps_known else (1 if a > b else 0),
+            "score_b": int(b) if maps_known else (0 if a > b else 1),
+            "winner": "a" if a > b else "b", "event": item.get("event"), "tier": None,
+        })
+    return rows
+
+
+def combine_results(sources: Iterable[list[dict[str, Any]]]) -> list[dict[str, Any]]:
+    """Merge sources, dropping the same series reported by more than one provider."""
+    combined: list[dict[str, Any]] = []
+    index: dict[frozenset, list[dict[str, Any]]] = defaultdict(list)
+    for rows in sources:
+        for row in rows:
+            ka, kb = team_key(row.get("team_a")), team_key(row.get("team_b"))
+            played = parse_time(row.get("played_at"))
+            if not ka or not kb or ka == kb or not played or row.get("winner") not in ("a", "b"):
+                continue
+            winner_key = ka if row["winner"] == "a" else kb
+            pair = frozenset((ka, kb))
+            duplicate = None
+            for other in index[pair]:
+                if (other.get("source") != row.get("source") and other["_winner_key"] == winner_key
+                        and abs((other["_t"] - played).total_seconds()) <= 36 * 3600):
+                    duplicate = other
+                    break
+            if duplicate:
+                duplicate.setdefault("also_in", []).append(row.get("source"))
+                if not duplicate.get("best_of") and row.get("best_of"):
+                    duplicate["best_of"] = row["best_of"]
+                continue
+            record = {**row, "_ka": ka, "_kb": kb, "_t": played, "_winner_key": winner_key}
+            index[pair].append(record)
+            combined.append(record)
+    combined.sort(key=lambda r: (r["_t"], str(r.get("id"))))
+    return combined
+
+
+def fixtures_from_sources(pandascore: Any, hltv: Any, now: datetime) -> list[dict[str, Any]]:
+    fixtures: list[dict[str, Any]] = []
+    for item in (pandascore or {}).get("matches", []) or []:
+        if item.get("status") not in ("not_started", "running", "upcoming", None):
+            continue
+        fixtures.append({
+            "id": item.get("match_id"), "source": "PandaScore", "starts_at": item.get("starts_at_utc"),
+            "status": "live" if item.get("status") == "running" else "upcoming",
+            "team_a": item.get("team_a"), "team_b": item.get("team_b"),
+            "best_of": item.get("best_of"), "event": item.get("event"), "tier": item.get("event_tier"),
+            "score_a": item.get("team_a_score"), "score_b": item.get("team_b_score"), "hltv_url": None,
+        })
+    for item in (hltv or {}).get("matches", []) or []:
+        starts = item.get("starts_at_utc") or (f"{item['date']}T{item.get('time_display') or '12:00'}:00Z" if item.get("date") else None)
+        fixtures.append({
+            "id": f"hltv-{item.get('match_id')}", "source": "HLTV", "starts_at": starts, "status": "upcoming",
+            "team_a": item.get("team_a"), "team_b": item.get("team_b"), "best_of": item.get("best_of"),
+            "event": item.get("event"), "tier": None, "score_a": None, "score_b": None, "hltv_url": item.get("url"),
+        })
+
+    merged: list[dict[str, Any]] = []
+    for fixture in fixtures:
+        ka, kb = team_key(fixture["team_a"]), team_key(fixture["team_b"])
+        start = parse_time(fixture["starts_at"])
+        if start and start < now - timedelta(hours=8) and fixture["status"] != "live":
+            continue
+        duplicate = None
+        if ka and kb:
+            for other in merged:
+                if {other["_ka"], other["_kb"]} == {ka, kb}:
+                    other_start = parse_time(other["starts_at"])
+                    if not start or not other_start or abs((other_start - start).total_seconds()) <= 12 * 3600:
+                        duplicate = other
+                        break
+        if duplicate:
+            duplicate["hltv_url"] = duplicate.get("hltv_url") or fixture.get("hltv_url")
+            duplicate["best_of"] = duplicate.get("best_of") or fixture.get("best_of")
+            duplicate.setdefault("sources", [duplicate["source"]]).append(fixture["source"])
+            continue
+        merged.append({**fixture, "_ka": ka, "_kb": kb})
+    merged.sort(key=lambda f: (f["status"] != "live", f["starts_at"] or "9999"))
+    return merged
+
+
+# ---------------------------------------------------------------- model
+class EloModel:
+    def __init__(self, k: float):
+        self.k = k
+        self.rating: dict[str, float] = {}
+        self.games: dict[str, int] = defaultdict(int)
+        self.last_played: dict[str, datetime] = {}
+
+    def get(self, key: str, tier: str | None = None) -> float:
+        if key not in self.rating:
+            self.rating[key] = TIER_PRIOR.get((tier or "").lower(), BASE_RATING)
+        return self.rating[key]
+
+    def _decay(self, key: str, when: datetime) -> None:
+        last = self.last_played.get(key)
+        if last and (when - last).days >= INACTIVITY_DAYS:
+            periods = (when - last).days // INACTIVITY_DAYS
+            factor = (1 - INACTIVITY_REGRESSION) ** periods
+            self.rating[key] = BASE_RATING + (self.rating[key] - BASE_RATING) * factor
+
+    def predict(self, ka: str, kb: str, best_of: int | None, tier: str | None = None) -> tuple[float, float]:
+        pm = p_map(self.get(ka, tier), self.get(kb, tier))
+        return pm, p_series(pm, best_of)
+
+    def update(self, row: dict[str, Any]) -> None:
+        ka, kb, when, tier = row["_ka"], row["_kb"], row["_t"], row.get("tier")
+        self.get(ka, tier), self.get(kb, tier)
+        self._decay(ka, when), self._decay(kb, when)
+        pm, ps = self.predict(ka, kb, row.get("best_of"))
+        sa, sb = row.get("score_a"), row.get("score_b")
+        if isinstance(sa, int) and isinstance(sb, int) and sa + sb > 0 and (sa > sb) == (row["winner"] == "a"):
+            n = sa + sb
+            surprise = (sa - n * pm) / math.sqrt(n)
+        else:
+            surprise = (1.0 if row["winner"] == "a" else 0.0) - ps
+        for key, sign in ((ka, 1), (kb, -1)):
+            boost = 1 + max(0, MIN_GAMES - self.games[key]) / MIN_GAMES  # new teams move faster
+            self.rating[key] += sign * self.k * boost * surprise
+            self.games[key] += 1
+            self.last_played[key] = when
+
+
+def run_model(results: list[dict[str, Any]], k: float, record_from: int = 0):
+    """Replay results chronologically; return the model and pre-match predictions."""
+    model = EloModel(k)
+    evaluations = []
+    for i, row in enumerate(results):
+        ka, kb = row["_ka"], row["_kb"]
+        eligible = model.games[ka] >= MIN_GAMES and model.games[kb] >= MIN_GAMES
+        if eligible and i >= record_from:
+            _, ps = model.predict(ka, kb, row.get("best_of"), row.get("tier"))
+            evaluations.append({"i": i, "p": ps, "y": 1 if row["winner"] == "a" else 0, "row": row})
+        model.update(row)
+    return model, evaluations
+
+
+def metrics(evaluations: list[dict[str, Any]]) -> dict[str, Any]:
+    n = len(evaluations)
+    if not n:
+        return {"matches": 0}
+    eps = 1e-6
+    logloss = -sum(e["y"] * math.log(max(e["p"], eps)) + (1 - e["y"]) * math.log(max(1 - e["p"], eps)) for e in evaluations) / n
+    brier = sum((e["p"] - e["y"]) ** 2 for e in evaluations) / n
+    accuracy = sum((e["p"] >= 0.5) == (e["y"] == 1) for e in evaluations) / n
+    bins = []
+    for lo in range(50, 100, 10):
+        # fold both sides onto the favourite's perspective
+        group = [(max(e["p"], 1 - e["p"]), 1 if (e["p"] >= 0.5) == (e["y"] == 1) else 0)
+                 for e in evaluations if lo / 100 <= max(e["p"], 1 - e["p"]) < (lo + 10) / 100 or (lo == 90 and max(e["p"], 1 - e["p"]) >= 1)]
+        if group:
+            bins.append({"range": f"{lo}-{lo + 10}%", "matches": len(group),
+                         "predicted": round(sum(g[0] for g in group) / len(group), 4),
+                         "actual": round(sum(g[1] for g in group) / len(group), 4)})
+    return {"matches": n, "accuracy": round(accuracy, 4), "brier": round(brier, 4), "log_loss": round(logloss, 4),
+            "baseline_log_loss": round(math.log(2), 4), "calibration": bins}
+
+
+def tune(results: list[dict[str, Any]]) -> tuple[float, dict[str, Any], dict[str, Any], int]:
+    _, all_evals = run_model(results, 32.0)
+    if len(all_evals) < 50:
+        k = 32.0
+        _, evals = run_model(results, k)
+        return k, metrics(evals), {"note": "Too few eligible matches to tune K; default used."}, 0
+    split_index = all_evals[int(len(all_evals) * TUNE_SHARE)]["i"]
+    scores = {}
+    for k in K_GRID:
+        _, evals = run_model(results, k)
+        tune_part = [e for e in evals if e["i"] < split_index]
+        scores[k] = metrics(tune_part)["log_loss"]
+    best_k = float(min(scores, key=scores.get))
+    _, evals = run_model(results, best_k)
+    holdout = [e for e in evals if e["i"] >= split_index]
+    return best_k, metrics(holdout), {"grid_log_loss": {str(k): v for k, v in scores.items()}}, split_index
+
+
+# ---------------------------------------------------------------- prediction log
+def update_prediction_log(log: list[dict[str, Any]], fixtures: list[dict[str, Any]], results: list[dict[str, Any]],
+                          now: datetime) -> list[dict[str, Any]]:
+    by_id = {entry["id"]: entry for entry in log}
+    for fixture in fixtures:
+        pred = fixture.get("prediction")
+        start = parse_time(fixture.get("starts_at"))
+        if not pred or not start or start <= now or fixture["status"] == "live":
+            continue  # never record or change a prediction after the start time
+        entry = by_id.get(fixture["id"])
+        if entry and entry.get("status") != "pending":
+            continue
+        by_id[fixture["id"]] = {
+            "id": fixture["id"], "source": fixture["source"], "team_a": fixture["team_a"], "team_b": fixture["team_b"],
+            "starts_at": fixture["starts_at"], "best_of": fixture.get("best_of"), "event": fixture.get("event"),
+            "prob_a": pred["series_a"], "model_version": MODEL_VERSION, "predicted_at": iso(now),
+            "first_predicted_at": (entry or {}).get("first_predicted_at") or iso(now), "status": "pending",
+        }
+
+    results_by_id = {str(r.get("id")): r for r in results}
+    by_pair: dict[frozenset, list[dict[str, Any]]] = defaultdict(list)
+    for r in results:
+        by_pair[frozenset((r["_ka"], r["_kb"]))].append(r)
+    for entry in by_id.values():
+        if entry.get("status") != "pending":
+            continue
+        start = parse_time(entry.get("starts_at"))
+        if not start or start > now:
+            continue
+        result = results_by_id.get(entry["id"])
+        ka, kb = team_key(entry["team_a"]), team_key(entry["team_b"])
+        if not result and ka and kb:
+            candidates = [r for r in by_pair.get(frozenset((ka, kb)), []) if abs((r["_t"] - start).total_seconds()) <= 36 * 3600]
+            result = candidates[0] if candidates else None
+        if result:
+            winner_key = result["_winner_key"]
+            y = 1 if winner_key == ka else 0
+            p = entry["prob_a"]
+            entry.update({
+                "status": "settled", "winner": entry["team_a"] if y else entry["team_b"],
+                "correct": (p >= 0.5) == bool(y), "brier": round((p - y) ** 2, 4),
+                "score": f"{result.get('score_a')}-{result.get('score_b')}" if result["_ka"] == ka else f"{result.get('score_b')}-{result.get('score_a')}",
+                "settled_at": iso(now), "result_source": result.get("source"),
+            })
+        elif now - start > timedelta(days=7):
+            entry.update({"status": "void", "settled_at": iso(now), "note": "No result found within 7 days."})
+    entries = sorted(by_id.values(), key=lambda e: e.get("starts_at") or "", reverse=True)
+    return entries[:3000]
+
+
+def log_summary(entries: list[dict[str, Any]]) -> dict[str, Any]:
+    settled = [e for e in entries if e.get("status") == "settled"]
+    out = {"pending": sum(e.get("status") == "pending" for e in entries), "settled": len(settled),
+           "void": sum(e.get("status") == "void" for e in entries)}
+    if settled:
+        out["accuracy"] = round(sum(e["correct"] for e in settled) / len(settled), 4)
+        out["brier"] = round(sum(e["brier"] for e in settled) / len(settled), 4)
+    return out
+
+
+# ---------------------------------------------------------------- build
+def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list[dict[str, Any]]]:
+    now = now or datetime.now(timezone.utc)
+    ps_results = read_json(root / "data/results-pandascore.json") or {}
+    hltv_results = read_json(root / "data/results-hltv.json") or {}
+    csv_import = read_js_payload(root / "data/hltv-data.js") or {}
+    results = combine_results([
+        ps_results.get("matches", []) or [],
+        hltv_results.get("matches", []) or [],
+        results_from_csv_import(csv_import),
+    ])
+    results = [r for r in results if r["_t"] <= now]
+
+    k, backtest, tuning, split_index = tune(results)
+    model, _ = run_model(results, k)
+
+    # team records
+    names: dict[str, str] = {}
+    team_rows: dict[str, list] = defaultdict(list)
+    history: dict[str, list] = defaultdict(list)
+    replay = EloModel(k)
+    for row in results:
+        names[row["_ka"]], names[row["_kb"]] = row["team_a"], row["team_b"]
+        replay.update(row)
+        for key, opp, won, sf, sa in ((row["_ka"], row["team_b"], row["winner"] == "a", row.get("score_a"), row.get("score_b")),
+                                      (row["_kb"], row["team_a"], row["winner"] == "b", row.get("score_b"), row.get("score_a"))):
+            team_rows[key].append([iso(row["_t"])[:10], opp, "W" if won else "L",
+                                   f"{sf}-{sa}" if sf is not None and sa is not None else None,
+                                   row.get("event"), row.get("best_of")])
+            history[key].append((row["_t"], round(replay.rating[key], 1)))
+
+    fixtures = fixtures_from_sources(read_js_payload(root / "matches-data.js"),
+                                     read_json(root / "data/hltv-fixtures.json"), now)
+    by_pair: dict[frozenset, list[dict[str, Any]]] = defaultdict(list)
+    for row in results:
+        by_pair[frozenset((row["_ka"], row["_kb"]))].append(row)
+    fixture_keys = set()
+    for fixture in fixtures:
+        ka, kb = fixture["_ka"], fixture["_kb"]
+        fixture_keys.update(k_ for k_ in (ka, kb) if k_)
+        fixture["rating_a"] = round(model.rating[ka], 1) if ka in model.rating else None
+        fixture["rating_b"] = round(model.rating[kb], 1) if kb in model.rating else None
+        fixture["games_a"] = model.games.get(ka, 0) if ka else 0
+        fixture["games_b"] = model.games.get(kb, 0) if kb else 0
+        fixture["team_a_key"], fixture["team_b_key"] = ka, kb
+        meetings = by_pair.get(frozenset((ka, kb)), []) if ka and kb else []
+        fixture["h2h"] = [{
+            "date": iso(m["_t"])[:10], "event": m.get("event"), "best_of": m.get("best_of"),
+            "winner": fixture["team_a"] if m["_winner_key"] == ka else fixture["team_b"],
+            "score": (f"{m.get('score_a')}-{m.get('score_b')}" if m["_ka"] == ka else f"{m.get('score_b')}-{m.get('score_a')}")
+                     if m.get("score_a") is not None else None,
+        } for m in meetings[-10:][::-1]]
+        if ka and kb and fixture["games_a"] >= MIN_GAMES and fixture["games_b"] >= MIN_GAMES:
+            pm, ps = model.predict(ka, kb, fixture.get("best_of"))
+            fixture["prediction"] = {"map_a": round(pm, 4), "series_a": round(ps, 4),
+                                     "outcomes": {key: round(v, 4) for key, v in series_outcomes(pm, fixture.get("best_of")).items()}}
+        else:
+            fixture["prediction"] = None
+        del fixture["_ka"], fixture["_kb"]
+
+    old_log = read_json(root / "data/prediction-log.json") or {}
+    log_entries = update_prediction_log(old_log.get("entries", []) if isinstance(old_log, dict) else [], fixtures, results, now)
+
+    recent_cut = now - timedelta(days=180)
+    month_ago = now - timedelta(days=30)
+    teams = {}
+    for key, rows in team_rows.items():
+        recent = [r for r in rows if r[0] >= iso(recent_cut)[:10]]
+        if key not in fixture_keys and len(recent) < 5:
+            continue
+        hist = history[key]
+        before = [rating for t, rating in hist if t <= month_ago]
+        teams[key] = {
+            "name": names[key], "rating": round(model.rating[key], 1), "games": model.games[key],
+            "wins": sum(r[2] == "W" for r in rows), "losses": sum(r[2] == "L" for r in rows),
+            "last_played": rows[-1][0], "rating_30d_ago": before[-1] if before else None,
+            "recent": rows[-TEAM_RESULTS_KEPT:][::-1],
+            "trend": [rating for _, rating in hist[-20:]],
+        }
+
+    sources = read_json(root / "data/source-status.json") or {}
+    payload = {
+        "schema_version": 1, "project": "CS2EDGE", "model_version": MODEL_VERSION, "generated_at": iso(now),
+        "parameters": {"k": k, "min_games": MIN_GAMES, "tier_prior": TIER_PRIOR,
+                       "inactivity_days": INACTIVITY_DAYS, "inactivity_regression": INACTIVITY_REGRESSION},
+        "inputs": {
+            "pandascore_results": ps_results.get("match_count", 0), "pandascore_collected_at": ps_results.get("collected_at"),
+            "pandascore_backfill_complete": ps_results.get("backfill_complete"),
+            "hltv_results": hltv_results.get("match_count", 0), "hltv_collected_at": hltv_results.get("collected_at"),
+            "hltv_csv_matches": len(csv_import.get("matches", []) or []),
+            "combined_matches": len(results),
+            "first_match": iso(results[0]["_t"]) if results else None,
+            "last_match": iso(results[-1]["_t"]) if results else None,
+            "source_status": sources,
+        },
+        "backtest": {**backtest, "method": "Chronological replay; K tuned on the first 70% of eligible matches, metrics on the last 30%.",
+                     "tuning": tuning},
+        "prediction_log_summary": log_summary(log_entries),
+        "fixtures": fixtures,
+        "teams": teams,
+        "prediction_log": log_entries[:400],
+    }
+    return payload, log_entries
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Build CS2EDGE ratings and predictions.")
+    parser.add_argument("--root", type=Path, default=Path("."))
+    parser.add_argument("--output", type=Path, default=Path("data/model.js"))
+    parser.add_argument("--log", type=Path, default=Path("data/prediction-log.json"))
+    args = parser.parse_args()
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
+    payload, log_entries = build(args.root)
+    out = args.root / args.output
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text("window.CS2EDGE_MODEL = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
+    (args.root / args.log).write_text(json.dumps({"schema_version": 1, "model_version": MODEL_VERSION, "entries": log_entries},
+                                                 ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    LOG.info("Model %s: %s results, K=%s, %s fixtures (%s with prediction), %s teams, holdout %s",
+             MODEL_VERSION, payload["inputs"]["combined_matches"], payload["parameters"]["k"], len(payload["fixtures"]),
+             sum(1 for f in payload["fixtures"] if f["prediction"]), len(payload["teams"]), payload["backtest"])
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

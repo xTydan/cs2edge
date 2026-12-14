@@ -1,138 +1,298 @@
+/* CS2EDGE front end: renders fixtures, model predictions, ratings and the prediction log. */
+(function () {
+  'use strict';
+  const MODEL = window.CS2EDGE_MODEL || null;
+  const FIXTURE_FEED = window.CS2EDGE_DATA || null;
+  const $ = (s, root = document) => root.querySelector(s);
+  const $$ = (s, root = document) => [...root.querySelectorAll(s)];
+  const esc = v => String(v ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+  const pct = (v, d = 0) => (v === null || v === undefined || !Number.isFinite(Number(v))) ? '—' : (Number(v) * 100).toFixed(d) + '%';
+  const num = (v, d = 0) => (v === null || v === undefined || !Number.isFinite(Number(v))) ? '—' : Number(v).toFixed(d);
+  const MAPS = ['Ancient', 'Anubis', 'Dust2', 'Inferno', 'Mirage', 'Nuke', 'Overpass', 'Train'];
 
-const mapNames = ['Ancient','Anubis','Dust2','Inferno','Mirage','Nuke','Cache'];
-function formatDate(value, options) {
-  if (!value) return null;
-  const parsed = new Date(value);
-  if (Number.isNaN(parsed.getTime())) return null;
-  return parsed.toLocaleDateString(undefined, options);
-}
-function formatTime(value) {
-  if (!value) return '—';
-  const parsed = new Date(value);
-  if (Number.isNaN(parsed.getTime())) return '—';
-  return parsed.toLocaleTimeString(undefined, {hour:'2-digit',minute:'2-digit'});
-}
-const hasImportedFixturePayload = Boolean(
-  window.CS2EDGE_DATA &&
-  window.CS2EDGE_DATA.data_status === 'fixture_discovery_only' &&
-  Array.isArray(window.CS2EDGE_DATA.matches)
-);
-const importedFixtures = hasImportedFixturePayload ? window.CS2EDGE_DATA.matches.map(item => {
-  const startsAt = item.starts_at_utc || null;
-  const eventName = item.event || 'Event TBA';
-  return {
-    id: item.match_id,
-    time: formatTime(startsAt),
-    dateLabel: formatDate(startsAt, {day:'2-digit',month:'short'}) || 'Date TBA',
-    fullDateLabel: formatDate(startsAt, {day:'numeric',month:'long',year:'numeric'}) || 'Date to be confirmed',
-    startsAt,
-    a: item.team_a || 'TBA',
-    b: item.team_b || 'TBA',
-    teamAId: item.team_a_id || null,
-    teamBId: item.team_b_id || null,
-    event: eventName,
-    format: item.best_of ? 'BO' + item.best_of : 'TBA',
-    group: /major/i.test(eventName) ? 'major' : 'other',
-    tier: item.event_tier || 'Unranked',
-    source: item.source || 'data provider',
-    status: item.status || 'upcoming'
-  };
-}) : [];
-const fixtures = importedFixtures;
-let currentFilter='all';
-let currentMatch=fixtures[0];
-const $ = (s,root=document)=>root.querySelector(s);
-const $$ = (s,root=document)=>[...root.querySelectorAll(s)];
+  function parseDate(value) { if (!value) return null; const d = new Date(value); return Number.isNaN(d.getTime()) ? null : d; }
+  function fmtTime(value) { const d = parseDate(value); return d ? d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' }) : '—'; }
+  function fmtDay(value) { const d = parseDate(value); return d ? d.toLocaleDateString(undefined, { day: '2-digit', month: 'short' }) : 'Date TBA'; }
+  function fmtFull(value) { const d = parseDate(value); return d ? d.toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' }) + ' · ' + fmtTime(value) : 'Date to be confirmed'; }
+  function ago(value) {
+    const d = parseDate(value); if (!d) return 'never';
+    const min = Math.round((Date.now() - d.getTime()) / 60000);
+    if (min < 1) return 'just now'; if (min < 60) return min + ' min ago';
+    const h = Math.round(min / 60); if (h < 48) return h + ' h ago';
+    return Math.round(h / 24) + ' days ago';
+  }
 
-function fixtureRow(f){
-  return `<div class="match-row"><div class="match-time">${f.time}</div><div><div class="match-teams"><span class="team-name">${f.a}</span><span class="versus">vs</span><span class="team-name">${f.b}</span></div><div class="event-name">${f.event}</div></div><div class="match-format">${f.format}</div><button class="row-arrow" data-open-match="${f.id}" aria-label="Open ${f.a} vs ${f.b}">→</button></div>`;
-}
-function renderDashboard(){
-  $('#dashboardMatches').innerHTML = fixtures.length
-    ? fixtures.slice(0,5).map(f=>fixtureRow(f)).join('')
-    : '<div class="empty-list-note">No upcoming matches were returned by the connected data source.</div>';
-  const count = $('#matchesScheduledCount');
-  if (count) count.textContent = String(fixtures.length).padStart(2,'0');
-  const note = $('#matchesDataNote');
-  if (note) note.textContent = hasImportedFixturePayload ? (window.CS2EDGE_DATA.source || 'Connected provider') + ' · free fixture feed' : 'No fixture provider payload';
-  const panelTitle = $('#matchesPanelTitle');
-  if (panelTitle) panelTitle.textContent = 'Upcoming matches';
-  const panelSubtitle = $('#matchesPanelSubtitle');
-  if (panelSubtitle) panelSubtitle.textContent = hasImportedFixturePayload ? 'Live and upcoming fixtures supplied by ' + (window.CS2EDGE_DATA.source || 'the configured provider') : 'Waiting for a configured data provider';
-  const sourceNote = $('#matchesSourceNote');
-  if (sourceNote) sourceNote.textContent = hasImportedFixturePayload ? 'Source: ' + (window.CS2EDGE_DATA.source || 'unknown') + '. Free-plan coverage is fixtures, match context and basic results; detailed post-match statistics are not included.' : 'No live fixture data is loaded. Configure PANDASCORE_TOKEN in GitHub Actions to enable the free fixtures feed.';
-  const dateLabel = $('#dashboardDate');
-  if (dateLabel) dateLabel.textContent = 'MATCH SCANNER · ' + new Date().toLocaleDateString(undefined,{day:'2-digit',month:'long',year:'numeric'}).toUpperCase();
-  const status = $('.data-status');
-  if (status) status.textContent = fixtures.length ? (window.CS2EDGE_DATA.source || 'Data provider') + ' feed connected' : 'Fixture feed awaiting API token';
-  const allCount = $('[data-filter="all"] span');
-  if (allCount) allCount.textContent = String(fixtures.length);
-}
-function renderMatches(){
-  const term=($('#matchSearch')?.value||'').trim().toLowerCase();
-  const filtered=fixtures.filter(f=>(currentFilter==='all'||f.group===currentFilter)&&(`${f.a} ${f.b} ${f.event}`).toLowerCase().includes(term));
-  $('#matchesTable').innerHTML=filtered.map(f=>`<tr><td><strong>${f.time}</strong><br><span class="table-event">${f.dateLabel || '30 Nov'}</span></td><td><span class="table-match" data-open-match="${f.id}"><span class="team-pair">${f.a} <span class="versus">vs</span> ${f.b}</span></span></td><td><span class="table-event">${f.event}</span></td><td><span class="table-tag">${f.format}</span></td><td><span class="data-pending">Pending</span></td><td><button class="view-match" data-open-match="${f.id}">View →</button></td></tr>`).join('') || `<tr><td colspan="6" class="data-pending">No matches match your search.</td></tr>`;
-}
-function switchView(name){
-  $$('.view').forEach(v=>v.classList.remove('active'));
-  const target=$(`#view-${name}`); if(target) target.classList.add('active');
-  $$('.nav-item').forEach(b=>b.classList.toggle('active',b.dataset.view===name || (name==='match-detail'&&b.dataset.view==='matches')));
-  $('#topbarSection').textContent=name==='match-detail'?'Match analysis':name.charAt(0).toUpperCase()+name.slice(1);
-  window.scrollTo({top:0,behavior:'smooth'});
-  $('#sidebar').classList.remove('open');
-}
-function openMatch(id){
-  currentMatch=fixtures.find(f=>f.id===id)||fixtures[0];
-  if (!currentMatch) return;
-  $('#detailEvent').textContent=currentMatch.event.toUpperCase();
-  $('#detailTeamA').textContent=currentMatch.a;$('#detailTeamB').textContent=currentMatch.b;
-  $('#detailDate').textContent=`${currentMatch.fullDateLabel || '30 November 2026'} · ${currentMatch.time}`;
-  $('#detailFormat').textContent=currentMatch.format;$('#detailTier').textContent=currentMatch.tier;
-  $$('.detail-tab').forEach(b=>b.classList.toggle('active',b.dataset.tab==='overview'));
-  renderDetailTab('overview');switchView('match-detail');
-}
-function escapeStat(value){return String(value ?? '').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));}
-function statPercent(value){return value!==null&&value!==undefined&&value!==''&&Number.isFinite(Number(value))?Number(value).toFixed(1)+'%':'Data unavailable';}
-function statTeamRecord(teamId){const record=teamId&&window.CS2EDGE_TEAM_STATS_DATA?.teams?.[teamId];return record&&record.data_available?record:null;}
-function statHistoryRecord(teamId){const record=teamId&&window.CS2EDGE_OPPONENT_HISTORY?.teams?.[teamId];return record&&Array.isArray(record.matches)?record:null;}
-function recentTeamForm(teamId,count){
-  const record=statHistoryRecord(teamId);if(!record)return 'Data unavailable';
-  const played=record.matches.filter(m=>!m.is_forfeit&&m.result_type!=='forfeit'&&(m.team_result==='W'||m.team_result==='L')).sort((a,b)=>Date.parse(b.played_at||0)-Date.parse(a.played_at||0)).slice(0,count);
-  if(!played.length)return 'Data unavailable';
-  const wins=played.filter(m=>m.team_result==='W').length,losses=played.length-wins;
-  return wins+'W–'+losses+'L · '+(wins/played.length*100).toFixed(0)+'% ('+played.length+'/'+count+')';
-}
-function teamStatPair(getter){return '<span class="stat-team-value">'+escapeStat(currentMatch.a)+': '+escapeStat(getter(currentMatch.teamAId))+'</span><span class="stat-team-value">'+escapeStat(currentMatch.b)+': '+escapeStat(getter(currentMatch.teamBId))+'</span>';}
-function roundProfileValue(teamId,key){const record=statTeamRecord(teamId);return record?statPercent(record.side_economy?.[key]):'Data unavailable';}
-function overviewStatGroups(){
-  const form=[['Last 5 matches',id=>recentTeamForm(id,5)],['Last 10 matches',id=>recentTeamForm(id,10)],['Last 20 matches',id=>recentTeamForm(id,20)],['Opponent strength',()=>'Not validated · historical ranking dates unavailable']];
-  const rounds=[['CT round win rate',id=>roundProfileValue(id,'ct_win_percent')],['T round win rate',id=>roundProfileValue(id,'t_win_percent')],['Pistol round win',id=>roundProfileValue(id,'pistol_win_percent')],['Opening duel success',()=>'Data unavailable · no connected source']];
-  const context=[['Roster stability',()=>'Not supplied by current data source'],['LAN / online',()=>'Not supplied by current data source'],['Veto status',()=>'Not supplied by current data source'],['Format',()=>currentMatch.format||'Data unavailable']];
-  const render=(title,rows,note='')=>'<article class="stat-group"><h4>'+title+'</h4>'+rows.map(([label,getter])=>'<div class="stat-line"><span>'+label+'</span><b>'+(label==='Format'?escapeStat(getter(null)):teamStatPair(getter))+'</b></div>').join('')+(note?'<p class="card-sub">'+note+'</p>':'')+'</article>';
-  return '<div class="stat-groups">'+render('Team form',form,'Sample is shown as available matches / requested window. Smaller samples are not extrapolated.')+render('Round profile',rounds)+render('Match context',context)+'</div>';
-}
-function overviewContent(){return `
-  <div class="detail-top-grid">
-    <article class="detail-card"><h3>Match outlook</h3><p class="card-sub">Model output will appear after validation</p><div class="team-compare"><div><strong>${currentMatch.a}</strong><div class="big-placeholder">—</div><small>Win probability</small></div><div><strong>${currentMatch.b}</strong><div class="big-placeholder">—</div><small>Win probability</small></div></div></article>
-    <article class="detail-card"><h3>Map advantage</h3><p class="card-sub">Opponent-adjusted map strength</p><div class="big-placeholder">—</div><div class="placeholder-caption">No map mismatch score generated</div></article>
-    <article class="detail-card"><h3>Data coverage</h3><p class="card-sub">Source completeness for this fixture</p><div class="big-placeholder">—</div><div class="placeholder-caption">Coverage audit not connected</div></article>
-  </div>
-  <article class="detail-card"><h3>Map pool comparison</h3><p class="card-sub">Map win rates and sample sizes will be shown separately for both teams.</p><table class="map-table"><thead><tr><th>MAP</th><th>${currentMatch.a.toUpperCase()}</th><th>${currentMatch.b.toUpperCase()}</th><th>MODEL EDGE</th></tr></thead><tbody>${mapNames.map(m=>`<tr><td><span class="map-badge">${m}</span></td><td>— <span class="placeholder-caption">· sample pending</span></td><td>— <span class="placeholder-caption">· sample pending</span></td><td>—</td></tr>`).join('')}</tbody></table></article>
-  ${overviewStatGroups()}`}
-function mapsContent(){return `<article class="detail-card"><h3>Map-by-map performance</h3><p class="card-sub">The engine will compare map strength after adjusting for opponent level, recency and sample size.</p><table class="map-table"><thead><tr><th>MAP</th><th>${currentMatch.a}</th><th>${currentMatch.b}</th><th>CT / T SPLIT</th><th>EDGE</th></tr></thead><tbody>${mapNames.map(m=>`<tr><td><span class="map-badge">${m}</span></td><td>—</td><td>—</td><td>—</td><td>Pending</td></tr>`).join('')}</tbody></table></article><div class="stat-groups"><article class="stat-group"><h4>Map sample</h4>${['Maps played','Win rate','Recent map form'].map(x=>`<div class="stat-line"><span>${x}</span><b>—</b></div>`).join('')}</article><article class="stat-group"><h4>Round quality</h4>${['CT conversion','T conversion','Pistol rounds'].map(x=>`<div class="stat-line"><span>${x}</span><b>—</b></div>`).join('')}</article><article class="stat-group"><h4>Map context</h4>${['Pick frequency','Ban frequency','Decider frequency'].map(x=>`<div class="stat-line"><span>${x}</span><b>—</b></div>`).join('')}</article></div>`}
-function teamsContent(){return `<div class="stat-groups">${[{h:'Team strength',xs:['Overall rating','Map-specific Elo','Recent form','Strength of schedule']},{h:'Round analytics',xs:['CT / T performance','Pistol round success','Opening duels','Clutch conversion']},{h:'Player contribution',xs:['Average rating','ADR / KAST','Trade impact','Roster continuity']},{h:'Utility profile',xs:['HE damage','Flash assists','Utility damage / round','Smoke / molotov usage']},{h:'Economy',xs:['Full-buy conversion','Force-buy conversion','Eco conversion','Save frequency']},{h:'Context',xs:['LAN / online split','Rest days','Tournament stage','Roster changes']}].map(g=>`<article class="stat-group"><h4>${g.h}</h4>${g.xs.map(x=>`<div class="stat-line"><span>${x}</span><b>—</b></div>`).join('')}</article>`).join('')}</div>`}
-function vetoContent(){return `<div class="detail-top-grid"><article class="detail-card"><h3>Veto prediction</h3><p class="card-sub">Expected bans and picks based on team history</p><div class="big-placeholder">—</div><div class="placeholder-caption">Veto model not connected</div></article><article class="detail-card"><h3>Map probability</h3><p class="card-sub">Probability each map appears in the series</p><div class="empty-chart"></div></article><article class="detail-card"><h3>Official veto</h3><p class="card-sub">Updated when the map veto is published</p><div class="big-placeholder">—</div><div class="placeholder-caption">Awaiting official veto</div></article></div>`}
-function h2hContent(){return `<article class="detail-card"><h3>Head to head</h3><p class="card-sub">Historical meetings will be filtered by current roster relevance.</p><div class="team-compare"><div><strong>${currentMatch.a}</strong><div class="big-placeholder">—</div><small>Series wins</small></div><div><strong>${currentMatch.b}</strong><div class="big-placeholder">—</div><small>Series wins</small></div></div><table class="map-table"><thead><tr><th>DATE</th><th>EVENT</th><th>MAP</th><th>RESULT</th></tr></thead><tbody><tr><td colspan="4">Historical meetings will appear after data import.</td></tr></tbody></table></article>`}
-function renderDetailTab(tab){const content={overview:overviewContent,maps:mapsContent,teams:teamsContent,veto:vetoContent,h2h:h2hContent};$('#detailContent').innerHTML=(content[tab]||overviewContent)();}
-function renderMaps(){const names=['Ancient','Anubis','Dust2','Inferno','Mirage','Nuke','Cache'];$('#mapCatalog').innerHTML=names.map((m,i)=>`<article class="map-card"><strong>${m}</strong><span>Competitive map pool</span><small>${i===6?'Legacy / event dependent':'Map metrics pending import'}</small></article>`).join('')}
+  // Fixtures: model output when available, otherwise the raw PandaScore feed without predictions.
+  const fixtures = (MODEL && Array.isArray(MODEL.fixtures) ? MODEL.fixtures : (FIXTURE_FEED?.matches || []).map(m => ({
+    id: m.match_id, source: m.source, starts_at: m.starts_at_utc, status: m.status === 'running' ? 'live' : 'upcoming',
+    team_a: m.team_a, team_b: m.team_b, best_of: m.best_of, event: m.event, tier: m.event_tier, prediction: null, h2h: []
+  }))).map(f => ({ ...f, team_a: f.team_a || 'TBA', team_b: f.team_b || 'TBA' }));
+  const teams = MODEL?.teams || {};
+  const log = MODEL?.prediction_log || [];
+  let currentFilter = 'all';
+  let current = null;
 
-document.addEventListener('click',e=>{
-  const nav=e.target.closest('[data-view]');if(nav){switchView(nav.dataset.view);return;}
-  const goto=e.target.closest('[data-goto]');if(goto){switchView(goto.dataset.goto);return;}
-  const open=e.target.closest('[data-open-match]');if(open){openMatch(open.dataset.openMatch);return;}
-  const tab=e.target.closest('[data-tab]');if(tab){$$('.detail-tab').forEach(b=>b.classList.toggle('active',b===tab));renderDetailTab(tab.dataset.tab);return;}
-  const filter=e.target.closest('[data-filter]');if(filter){currentFilter=filter.dataset.filter;$$('.filter-pill').forEach(b=>b.classList.toggle('active',b===filter));renderMatches();return;}
-});
-$('#matchSearch').addEventListener('input',renderMatches);
-$('#mobileMenu').addEventListener('click',()=>$('#sidebar').classList.toggle('open'));
-renderDashboard();renderMatches();renderMaps();
+  function probBlock(f, compact) {
+    const p = f.prediction?.series_a;
+    if (p === undefined || p === null) {
+      return '<span class="prob-none">' + (compact ? 'Too few games' : 'Not enough rated matches for both teams') + '</span>';
+    }
+    const a = Math.round(p * 100), b = 100 - a;
+    return '<div class="prob"><div class="prob-labels"><span class="' + (a >= b ? 'is-fav' : '') + '">' + a + '%</span><span class="' + (b > a ? 'is-fav' : '') + '">' + b + '%</span></div>' +
+      '<div class="prob-bar"><i style="width:' + a + '%"></i><i style="width:' + b + '%"></i></div></div>';
+  }
+  function formChips(results, n = 5) {
+    if (!results || !results.length) return '<span class="workspace-muted">No results</span>';
+    return '<span class="form-chips">' + results.slice(0, n).map(r => '<i class="' + (r[2] === 'W' ? 'w' : 'l') + '" title="' + esc(r[0] + ' vs ' + r[1]) + '">' + r[2] + '</i>').join('') + '</span>';
+  }
+  function sparkline(values) {
+    if (!values || values.length < 2) return '';
+    const min = Math.min(...values), max = Math.max(...values), span = max - min || 1;
+    const pts = values.map((v, i) => (i / (values.length - 1) * 88 + 1).toFixed(1) + ',' + (22 - (v - min) / span * 20).toFixed(1)).join(' ');
+    return '<svg class="sparkline" viewBox="0 0 90 24" aria-hidden="true"><polyline points="' + pts + '"/></svg>';
+  }
+  function metric(label, value, note) {
+    return '<article class="workspace-metric"><span>' + esc(label) + '</span><strong>' + esc(value) + '</strong><small>' + esc(note) + '</small></article>';
+  }
+  function heading(title, text, tag) {
+    return '<div class="workspace-section-heading"><div><h2>' + esc(title) + '</h2>' + (text ? '<p>' + esc(text) + '</p>' : '') + '</div>' + (tag ? '<span class="workspace-tag">' + esc(tag) + '</span>' : '') + '</div>';
+  }
+  function empty(title, text) { return '<div class="workspace-empty"><strong>' + esc(title) + '</strong><p>' + esc(text) + '</p></div>'; }
+
+  // ---------------------------------------------------------------- dashboard
+  function fixtureRow(f) {
+    const time = f.status === 'live' ? '<span class="state-pill live">LIVE</span>' : esc(fmtTime(f.starts_at)) + '<br><span class="table-event">' + esc(fmtDay(f.starts_at)) + '</span>';
+    return '<div class="match-row has-prob"><div class="match-time">' + time + '</div><div><div class="match-teams"><span class="team-name">' + esc(f.team_a) +
+      '</span><span class="versus">vs</span><span class="team-name">' + esc(f.team_b) + '</span></div><div class="event-name">' + esc((f.event || 'Event TBA') + (f.best_of ? ' · BO' + f.best_of : '')) +
+      '</div></div><div>' + probBlock(f, true) + '</div><button class="row-arrow" data-open-match="' + esc(f.id) + '" aria-label="Open ' + esc(f.team_a + ' vs ' + f.team_b) + '">→</button></div>';
+  }
+  function renderDashboard() {
+    const predicted = fixtures.filter(f => f.prediction);
+    const list = fixtures.filter(f => f.prediction).slice(0, 6);
+    $('#dashboardMatches').innerHTML = (list.length ? list : fixtures.slice(0, 6)).map(fixtureRow).join('') ||
+      '<div class="empty-list-note">No upcoming matches were returned by the data sources.</div>';
+    $('#matchesScheduledCount').textContent = String(fixtures.length);
+    $('#dashboardAnalyzedCount').textContent = String(predicted.length);
+    const bt = MODEL?.backtest;
+    $('#dashboardEdgeCount').textContent = bt && bt.matches ? pct(bt.accuracy, 1) : '—';
+    $('#dashboardEdgeNote').textContent = bt && bt.matches ? 'Out-of-sample · ' + bt.matches + ' matches' : 'Waiting for enough results';
+    $('#dashboardCoverageCount').textContent = String(MODEL?.inputs?.combined_matches ?? 0);
+    $('#dashboardCoverageNote').textContent = MODEL?.inputs?.last_match ? 'Latest result ' + fmtDay(MODEL.inputs.last_match) : 'No results collected yet';
+    $('#matchesPanelSubtitle').textContent = list.length ? 'Next fixtures with model output' : 'Fixtures (no team has enough rated matches yet)';
+    $('#dashboardDate') && ($('#dashboardDate').textContent = 'MATCH SCANNER · ' + new Date().toLocaleDateString(undefined, { day: '2-digit', month: 'long', year: 'numeric' }).toUpperCase());
+    const status = $('.data-status');
+    if (status) {
+      status.classList.toggle('is-connected', Boolean(MODEL));
+      status.innerHTML = '<i></i> ' + esc(MODEL ? 'Model updated ' + ago(MODEL.generated_at) : (FIXTURE_FEED ? 'Fixtures only · model not built yet' : 'No data loaded'));
+    }
+    $('[data-filter="all"] span').textContent = String(fixtures.length);
+    const sources = new Set(fixtures.flatMap(f => f.sources || [f.source]).filter(Boolean));
+    $('#matchesDataNote').textContent = sources.size ? [...sources].join(' + ') + ' fixtures' : 'No fixture source';
+  }
+
+  // ---------------------------------------------------------------- matches
+  function renderMatches() {
+    const term = ($('#matchSearch')?.value || '').trim().toLowerCase();
+    const filtered = fixtures.filter(f => (currentFilter === 'all' || (currentFilter === 'predicted' && f.prediction) || (currentFilter === 'live' && f.status === 'live')) &&
+      (f.team_a + ' ' + f.team_b + ' ' + (f.event || '')).toLowerCase().includes(term));
+    $('#matchesTable').innerHTML = filtered.map(f => '<tr><td>' + (f.status === 'live' ? '<span class="state-pill live">LIVE</span>' : '<strong>' + esc(fmtTime(f.starts_at)) + '</strong>') +
+      '<br><span class="table-event">' + esc(fmtDay(f.starts_at)) + '</span></td><td><span class="table-match" data-open-match="' + esc(f.id) + '"><span class="team-pair">' + esc(f.team_a) +
+      ' <span class="versus">vs</span> ' + esc(f.team_b) + '</span></span></td><td><span class="table-event">' + esc(f.event || 'Event TBA') + '</span></td><td><span class="table-tag">' +
+      esc(f.best_of ? 'BO' + f.best_of : 'TBA') + '</span></td><td>' + probBlock(f, true) + '</td><td><button class="view-match" data-open-match="' + esc(f.id) + '">View →</button></td></tr>').join('') ||
+      '<tr><td colspan="6" class="data-pending">No matches match your filters.</td></tr>';
+    const inputs = MODEL?.inputs;
+    $('#matchesSourceNote').textContent = MODEL
+      ? 'Fixtures from PandaScore and HLTV, merged by team name and start time. Model built ' + ago(MODEL.generated_at) + ' from ' + (inputs?.combined_matches || 0) +
+        ' finished matches. Probabilities are experimental and only shown when both teams have at least ' + (MODEL.parameters?.min_games || 8) + ' rated matches.'
+      : 'Fixtures only. The prediction model has not been built yet.';
+  }
+
+  // ---------------------------------------------------------------- match detail
+  function openMatch(id) {
+    current = fixtures.find(f => String(f.id) === String(id)) || fixtures[0];
+    if (!current) return;
+    $('#detailEvent').textContent = (current.event || 'Event TBA').toUpperCase();
+    $('#detailTeamA').textContent = current.team_a; $('#detailTeamB').textContent = current.team_b;
+    $('#detailDate').textContent = current.status === 'live' ? 'Live now' : fmtFull(current.starts_at);
+    $('#detailFormat').textContent = current.best_of ? 'BO' + current.best_of : 'Format TBA';
+    $('#detailTier').textContent = current.tier ? 'Tier ' + String(current.tier).toUpperCase() : (current.sources || [current.source]).join(' + ');
+    const logged = log.find(e => String(e.id) === String(current.id));
+    $('#detailStatus').innerHTML = '<span class="status-dot"></span> ' + esc(current.status === 'live' ? 'Live · prediction locked'
+      : current.prediction ? (logged ? 'Prediction logged ' + ago(logged.predicted_at) : 'Prediction available') : 'Not enough data for a prediction');
+    $$('.detail-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === 'overview'));
+    renderDetailTab('overview');
+    switchView('match-detail');
+  }
+  function teamOf(key) { return key ? teams[key] : null; }
+  function overview() {
+    const f = current, p = f.prediction, ta = teamOf(f.team_a_key), tb = teamOf(f.team_b_key);
+    const side = (name, prob, rating, games, team) => '<div><strong>' + esc(name) + '</strong><div class="big-prob' + (prob !== null && prob < 0.5 ? ' is-under' : '') + '">' + (prob === null ? '—' : pct(prob)) +
+      '</div><small>Series win probability</small><small>Rating ' + num(rating) + ' · ' + (games || 0) + ' rated matches</small><small>' + formChips(team?.recent) + '</small></div>';
+    const outcomes = p && p.outcomes && Object.keys(p.outcomes).length
+      ? '<article class="detail-card"><h3>Series score</h3><p class="card-sub">Probability of each final score, from the map-level win chance of ' + pct(p.map_a) + ' for ' + esc(f.team_a) + '.</p><div class="outcome-grid">' +
+        Object.entries(p.outcomes).map(([k, v]) => '<div><b>' + pct(v) + '</b><span>' + esc(k) + '</span></div>').join('') + '</div></article>' : '';
+    const links = [f.hltv_url ? '<a class="workspace-link" href="' + esc(f.hltv_url) + '" target="_blank" rel="noopener">Match page on HLTV ↗</a>' : ''].join('');
+    return '<div class="detail-top-grid"><article class="detail-card" style="grid-column:1/-1"><h3>Match outlook</h3><p class="card-sub">' +
+      (p ? 'Experimental Elo model. Probabilities reflect results only, not rosters, maps or vetoes.' : 'At least one team has fewer than ' + (MODEL?.parameters?.min_games || 8) + ' rated matches, so no probability is shown.') +
+      '</p><div class="team-compare">' + side(f.team_a, p ? p.series_a : null, f.rating_a, f.games_a, ta) + side(f.team_b, p ? 1 - p.series_a : null, f.rating_b, f.games_b, tb) +
+      '</div>' + (p ? '<div style="margin-top:14px">' + probBlock(f) + '</div>' : '') + links + '</article></div>' + outcomes;
+  }
+  function resultsTable(rows, title) {
+    if (!rows || !rows.length) return '<article class="detail-card"><h3>' + esc(title) + '</h3>' + empty('No results', 'This team has no finished matches in the collected data.') + '</article>';
+    return '<article class="detail-card"><h3>' + esc(title) + '</h3><p class="card-sub">Most recent first</p><div class="table-scroll"><table class="map-table"><thead><tr><th>DATE</th><th>OPPONENT</th><th>RESULT</th><th>EVENT</th></tr></thead><tbody>' +
+      rows.map(r => '<tr><td>' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td><td class="' + (r[2] === 'W' ? 'result-w' : 'result-l') + '">' + esc(r[2] + (r[3] ? ' ' + r[3] : '')) + '</td><td>' + esc(r[4] || '—') + '</td></tr>').join('') +
+      '</tbody></table></div></article>';
+  }
+  function form() {
+    return resultsTable(teamOf(current.team_a_key)?.recent, current.team_a) + resultsTable(teamOf(current.team_b_key)?.recent, current.team_b);
+  }
+  function h2h() {
+    const rows = current.h2h || [];
+    const winsA = rows.filter(r => r.winner === current.team_a).length;
+    return '<article class="detail-card"><h3>Head to head</h3><p class="card-sub">Meetings found in the collected results (up to 10 most recent).</p><div class="team-compare"><div><strong>' + esc(current.team_a) +
+      '</strong><div class="big-prob">' + winsA + '</div><small>Series wins</small></div><div><strong>' + esc(current.team_b) + '</strong><div class="big-prob">' + (rows.length - winsA) + '</div><small>Series wins</small></div></div>' +
+      (rows.length ? '<table class="map-table" style="margin-top:14px"><thead><tr><th>DATE</th><th>EVENT</th><th>WINNER</th><th>SCORE</th></tr></thead><tbody>' + rows.map(r => '<tr><td>' + esc(r.date) + '</td><td>' + esc(r.event || '—') +
+        '</td><td>' + esc(r.winner) + '</td><td>' + esc(r.score || '—') + '</td></tr>').join('') + '</tbody></table>' : empty('No meetings', 'These teams have not played each other in the collected results.')) + '</article>';
+  }
+  function modelTab() {
+    const prm = MODEL?.parameters || {}, bt = MODEL?.backtest || {};
+    return '<article class="detail-card"><h3>How this number is produced</h3><ul class="workspace-boundaries">' +
+      '<li>Every finished map moves both teams\' ratings by K × (maps won − expected maps) / √maps. K = ' + esc(prm.k ?? '—') + ', chosen by backtest.</li>' +
+      '<li>The map win chance is 1 / (1 + 10^(−rating difference / 400)); it is converted into a BO' + esc(current.best_of || 'N') + ' series probability.</li>' +
+      '<li>New teams start at a rating based on their event tier and move faster during their first ' + esc(prm.min_games ?? 8) + ' matches.</li>' +
+      '<li>Teams inactive for ' + esc(prm.inactivity_days ?? 60) + ' days are pulled ' + pct(prm.inactivity_regression) + ' back towards the average.</li>' +
+      '<li>Out-of-sample backtest: ' + esc(bt.matches || 0) + ' matches, accuracy ' + pct(bt.accuracy, 1) + ', log loss ' + num(bt.log_loss, 3) + ' (coin flip ' + num(bt.baseline_log_loss, 3) + ').</li>' +
+      '<li>Not modelled: rosters and stand-ins, map pool and veto, LAN vs online, player form.</li></ul></article>';
+  }
+  function renderDetailTab(tab) {
+    const content = { overview, form, h2h, model: modelTab };
+    $('#detailContent').innerHTML = (content[tab] || overview)();
+  }
+
+  // ---------------------------------------------------------------- analytics
+  function renderAnalytics() {
+    const root = $('#analyticsWorkspace'); if (!root) return;
+    if (!MODEL) { root.innerHTML = '<section class="panel workspace-panel">' + empty('Model not built yet', 'The scheduled workflow builds data/model.js after the first collection run.') + '</section>'; return; }
+    const bt = MODEL.backtest || {}, inp = MODEL.inputs || {}, st = inp.source_status || {}, summary = MODEL.prediction_log_summary || {};
+    const calib = (bt.calibration || []).map(c => '<div class="calib-row"><span>' + esc(c.range) + '</span><div class="calib-track"><div class="act" style="width:' + (c.actual * 100).toFixed(1) + '%"></div><div class="pred" style="left:' +
+      (c.predicted * 100).toFixed(1) + '%"></div></div><span>' + pct(c.actual, 1) + ' won · ' + c.matches + ' matches</span></div>').join('');
+    const srcLine = (name, ok, when, detail) => '<div><span>' + esc(name) + '</span><b>' + esc((ok === false ? 'Failing · ' : ok ? 'OK · ' : '') + detail + (when ? ' · ' + ago(when) : '')) + '</b></div>';
+    root.innerHTML =
+      '<div class="workspace-metric-grid">' +
+      metric('Backtest accuracy', pct(bt.accuracy, 1), (bt.matches || 0) + ' out-of-sample matches') +
+      metric('Log loss', num(bt.log_loss, 3), 'Coin flip = ' + num(bt.baseline_log_loss, 3) + ' (lower is better)') +
+      metric('Brier score', num(bt.brier, 3), 'Coin flip = 0.250 (lower is better)') +
+      metric('Live predictions graded', String(summary.settled || 0), summary.settled ? 'Accuracy ' + pct(summary.accuracy, 1) : (summary.pending || 0) + ' waiting for results') +
+      '</div>' +
+      '<div class="workspace-two-col"><section class="panel workspace-panel">' + heading('Calibration', 'When the favourite is given X%, how often did it win? The dark line marks the average predicted probability, the bar the actual win rate.', 'HOLDOUT') +
+      (calib || empty('Not enough data', 'Calibration appears once enough matches have been predicted.')) + '</section>' +
+      '<section class="panel workspace-panel">' + heading('Data sources', 'Collected every 30 minutes by GitHub Actions.', 'PIPELINE') + '<div class="workspace-coverage-list">' +
+      srcLine('PandaScore results', st.pandascore_results?.ok, st.pandascore_results?.last_attempt_at || inp.pandascore_collected_at, (inp.pandascore_results || 0) + ' matches' + (inp.pandascore_backfill_complete === false ? ' · history still loading' : '')) +
+      srcLine('PandaScore fixtures', st.pandascore_fixtures?.ok, st.pandascore_fixtures?.last_attempt_at || FIXTURE_FEED?.collected_at, (FIXTURE_FEED?.match_count || 0) + ' fixtures') +
+      srcLine('HLTV results', st.results?.ok, st.results?.last_attempt_at, (inp.hltv_results || 0) + ' matches' + (st.results?.ok === false ? ' · ' + (st.results.message || '') : '')) +
+      srcLine('HLTV fixtures', st.fixtures?.ok, st.fixtures?.last_attempt_at, st.fixtures?.ok === false ? (st.fixtures.message || 'error') : ((st.fixtures?.count ?? 0) + ' fixtures')) +
+      srcLine('HLTV CSV export', null, null, (inp.hltv_csv_matches || 0) + ' matches') +
+      '<div><span>Results in the model</span><b>' + esc((inp.combined_matches || 0) + (inp.first_match ? ' · ' + fmtDay(inp.first_match) + ' – ' + fmtDay(inp.last_match) : '')) + '</b></div>' +
+      '</div></section></div>' +
+      '<section class="panel workspace-panel">' + heading('Method', bt.method || '', MODEL.model_version) + '<ul class="workspace-boundaries">' +
+      '<li>K factor ' + esc(MODEL.parameters?.k) + ' was the best of ' + esc(Object.keys(bt.tuning?.grid_log_loss || {}).join(', ') || 'the default') + ' on the tuning part.</li>' +
+      '<li>The same series reported by PandaScore and HLTV is counted once (same teams and winner within 36 hours).</li>' +
+      '<li>Team identity across sources is matched by normalised name (e.g. "Team Vitality" = "Vitality"); rare name clashes are possible.</li>' +
+      '<li>Forfeits and draws are excluded. Results older than 270 days are dropped.</li></ul></section>';
+  }
+
+  // ---------------------------------------------------------------- teams & rankings
+  const teamList = Object.entries(teams).map(([key, t]) => ({ key, ...t })).sort((a, b) => b.rating - a.rating);
+  function teamRow(t, i) {
+    const delta = t.rating_30d_ago === null || t.rating_30d_ago === undefined ? null : t.rating - t.rating_30d_ago;
+    return '<tr class="clickable-row" data-team="' + esc(t.key) + '"><td><span class="workspace-rank">' + (i + 1) + '</span></td><td><strong>' + esc(t.name) + '</strong><small>Last played ' + esc(t.last_played) + '</small></td><td><strong>' +
+      num(t.rating) + '</strong><small class="' + (delta > 0 ? 'delta-up' : delta < 0 ? 'delta-down' : '') + '">' + (delta === null ? 'new' : (delta > 0 ? '+' : '') + num(delta) + ' / 30 days') + '</small></td><td>' + esc(t.wins + '–' + t.losses) +
+      '<small>' + t.games + ' rated</small></td><td>' + formChips(t.recent) + '</td><td>' + sparkline(t.trend) + '</td></tr>';
+  }
+  function teamTable(list, id) {
+    return '<div class="table-scroll"><table class="workspace-table" id="' + id + '"><thead><tr><th>#</th><th>TEAM</th><th>RATING</th><th>RECORD</th><th>LAST 5</th><th>TREND</th></tr></thead><tbody>' +
+      list.map(teamRow).join('') + '</tbody></table></div>';
+  }
+  function renderTeams() {
+    const root = $('#teamsWorkspace'); if (!root) return;
+    if (!teamList.length) { root.innerHTML = '<section class="panel workspace-panel">' + empty('No teams yet', 'Teams appear after the first results are collected.') + '</section>'; return; }
+    root.innerHTML = '<section class="panel workspace-panel">' + heading('All teams', teamList.length + ' teams with recent results. Click a row for recent matches.', 'ELO') +
+      '<div class="workspace-toolbar" style="margin-bottom:12px"><label class="workspace-search"><span>⌕</span><input id="teamSearch" type="search" placeholder="Search teams"></label></div><div id="teamsTableWrap"></div><div id="teamDetail" class="team-detail"></div></section>';
+    const draw = () => {
+      const term = ($('#teamSearch').value || '').trim().toLowerCase();
+      $('#teamsTableWrap').innerHTML = teamTable(teamList.filter(t => t.name.toLowerCase().includes(term)).slice(0, 200), 'teamsTable');
+    };
+    $('#teamSearch').addEventListener('input', draw);
+    draw();
+  }
+  function renderRankings() {
+    const root = $('#rankingsWorkspace'); if (!root) return;
+    const minGames = MODEL?.parameters?.min_games || 8;
+    const cutoff = new Date(Date.now() - 60 * 864e5).toISOString().slice(0, 10);
+    const ranked = teamList.filter(t => t.games >= minGames && t.last_played >= cutoff).slice(0, 50);
+    root.innerHTML = '<section class="panel workspace-panel">' + heading('Top 50 by rating', 'Requires ' + minGames + '+ rated matches and a match in the last 60 days. Ratings mix all tiers, so a dominant lower-tier team can rank high until it meets stronger opponents.', 'ELO') +
+      (ranked.length ? teamTable(ranked, 'rankingsTable') : empty('No ranked teams yet', 'Rankings appear once teams have enough rated matches.')) + '<div id="rankDetail" class="team-detail"></div></section>';
+  }
+  function showTeam(key, target) {
+    const t = teams[key]; if (!t || !target) return;
+    target.innerHTML = '<div class="workspace-note"><strong>' + esc(t.name) + '</strong> · rating ' + num(t.rating) + ' · ' + esc(t.wins + '–' + t.losses) + '</div>' +
+      '<div class="table-scroll"><table class="workspace-table"><thead><tr><th>DATE</th><th>OPPONENT</th><th>RESULT</th><th>EVENT</th></tr></thead><tbody>' +
+      (t.recent || []).map(r => '<tr><td>' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td><td class="' + (r[2] === 'W' ? 'result-w' : 'result-l') + '">' + esc(r[2] + (r[3] ? ' ' + r[3] : '')) + '</td><td>' + esc(r[4] || '—') + '</td></tr>').join('') +
+      '</tbody></table></div>';
+    target.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  // ---------------------------------------------------------------- maps
+  function renderMaps() {
+    const root = $('#mapsWorkspace'); if (!root) return;
+    root.innerHTML = '<section class="panel workspace-panel">' + heading('Map pool', 'Map-level statistics need a source with per-map results. The free PandaScore plan and the HLTV results page do not provide them, so the model rates teams on maps won overall, not per map.', 'DATA GAP') +
+      '<div class="workspace-chip-list">' + MAPS.map(m => '<span>' + esc(m) + '</span>').join('') + '</div>' +
+      '<p class="workspace-note" style="margin-top:14px">Per-map win rates will appear here when HLTV CSV exports with map details are added to data/hltv/import/.</p></section>';
+  }
+
+  // ---------------------------------------------------------------- prediction history
+  function renderHistory() {
+    const root = $('#historyWorkspace'); if (!root) return;
+    const s = MODEL?.prediction_log_summary || {};
+    if (!log.length) {
+      root.innerHTML = '<section class="panel empty-panel"><div class="empty-icon">↺</div><h2>No predictions recorded yet</h2><p>Predictions are stored by the scheduled workflow before each match starts, then graded when the result is collected.</p></section>';
+      return;
+    }
+    const state = e => e.status === 'settled' ? (e.correct ? 'correct' : 'wrong') : e.status;
+    const label = { pending: 'Pending', correct: 'Correct', wrong: 'Wrong', void: 'No result' };
+    root.innerHTML = '<div class="workspace-metric-grid">' + metric('Graded', String(s.settled || 0), 'predictions with a result') + metric('Accuracy', pct(s.accuracy, 1), 'favourite won') +
+      metric('Brier score', num(s.brier, 3), 'lower is better, coin flip 0.250') + metric('Pending', String(s.pending || 0), 'waiting for start or result') + '</div>' +
+      '<section class="panel workspace-panel">' + heading('Prediction log', 'Probability as it stood when the match started. Values are never changed afterwards.', MODEL?.model_version) +
+      '<div class="table-scroll"><table class="workspace-table"><thead><tr><th>START</th><th>MATCH</th><th>PREDICTION</th><th>RESULT</th><th>STATUS</th></tr></thead><tbody>' +
+      log.map(e => '<tr><td><strong>' + esc(fmtDay(e.starts_at)) + '</strong><small>' + esc(fmtTime(e.starts_at)) + '</small></td><td><strong>' + esc(e.team_a + ' vs ' + e.team_b) + '</strong><small>' + esc((e.event || '') + (e.best_of ? ' · BO' + e.best_of : '')) +
+        '</small></td><td>' + probBlock({ prediction: { series_a: e.prob_a } }, true) + '</td><td>' + esc(e.status === 'settled' ? e.winner + (e.score && !e.score.includes('null') ? ' ' + e.score : '') : '—') +
+        '</td><td><span class="state-pill ' + state(e) + '">' + label[state(e)] + '</span></td></tr>').join('') + '</tbody></table></div></section>';
+  }
+
+  // ---------------------------------------------------------------- navigation
+  function switchView(name) {
+    $$('.view').forEach(v => v.classList.remove('active'));
+    const target = $('#view-' + name); if (target) target.classList.add('active');
+    $$('.nav-item').forEach(b => b.classList.toggle('active', b.dataset.view === name || (name === 'match-detail' && b.dataset.view === 'matches')));
+    $('#topbarSection').textContent = name === 'match-detail' ? 'Match analysis' : name.charAt(0).toUpperCase() + name.slice(1);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    $('#sidebar').classList.remove('open');
+  }
+  document.addEventListener('click', e => {
+    const nav = e.target.closest('[data-view]'); if (nav) { switchView(nav.dataset.view); return; }
+    const goto = e.target.closest('[data-goto]'); if (goto) { switchView(goto.dataset.goto); return; }
+    const first = e.target.closest('[data-open-first]');
+    if (first) { const f = fixtures.find(x => x.prediction) || fixtures[0]; if (f) openMatch(f.id); return; }
+    const open = e.target.closest('[data-open-match]'); if (open) { openMatch(open.dataset.openMatch); return; }
+    const tab = e.target.closest('[data-tab]');
+    if (tab) { $$('.detail-tab').forEach(b => b.classList.toggle('active', b === tab)); renderDetailTab(tab.dataset.tab); return; }
+    const filter = e.target.closest('[data-filter]');
+    if (filter) { currentFilter = filter.dataset.filter; $$('.filter-pill').forEach(b => b.classList.toggle('active', b === filter)); renderMatches(); return; }
+    const teamRowEl = e.target.closest('[data-team]');
+    if (teamRowEl) { showTeam(teamRowEl.dataset.team, teamRowEl.closest('#rankingsTable') ? $('#rankDetail') : $('#teamDetail')); }
+  });
+  $('#matchSearch').addEventListener('input', renderMatches);
+  $('#mobileMenu').addEventListener('click', () => $('#sidebar').classList.toggle('open'));
+
+  renderDashboard(); renderMatches(); renderAnalytics(); renderTeams(); renderMaps(); renderRankings(); renderHistory();
+})();

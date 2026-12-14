@@ -41,11 +41,9 @@ only be enabled through an authorized HLTV data-access method.
 - Match exports include teams, scores, winner, date, time, event, format and per-map picker/winner/score.
 - Team exports include region, world and Valve ranking, average player age, current win streak, recent win rate, map win rates, coach URL and player URLs.
 - Player exports retain overall, opening, round, weapon and CT/T role breakdowns (firepower, entrying, trading, opening, clutching, sniping and utility) as nested source values.
-- The Teams workspace displays imported HLTV team and player directories separately from Cito/PandaScore records; it does not guess cross-provider identity matches.
+- The Teams workspace displays imported HLTV team and player directories separately from PandaScore records; it does not guess cross-provider identity matches.
 - The upstream export omits stable provider IDs for some records; those fields
   remain null rather than being guessed.
-- Imported snapshots remain separate from PandaScore fixtures and legacy
-  analytical datasets.
+- Imported matches are included in the CS2EDGE rating model (data/model.js) on the next scheduled run.
 - data/hltv-data.js exposes window.CS2EDGE_HLTV_DATA.
-- The current frontend does not yet consume this payload in its visible pages;
-  this phase establishes a tested ingestion boundary before wiring individual views.
+- The page does not load this file directly; it is read by collector/model.py.

@@ -15,7 +15,7 @@ window.CS2EDGE_DATA = {
     "PandaScore free Fixtures plan supplies schedules, match context and basic results.",
     "Detailed post-match player/team statistics and historical computed statistics are not included in the free plan.",
     "Missing teams, scores, event fields and IDs remain null; CS2EDGE does not infer them.",
-    "PandaScore IDs are namespaced and are not interchangeable with Cito, FACEIT or HLTV identifiers."
+    "PandaScore IDs are namespaced and are not interchangeable with FACEIT or HLTV identifiers."
   ],
   "matches": [
     {

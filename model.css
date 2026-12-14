@@ -1,0 +1,45 @@
+/* Model output: probability bars, form chips, prediction states. */
+.prob { display:flex; flex-direction:column; gap:5px; min-width:120px; }
+.prob-labels { display:flex; justify-content:space-between; gap:8px; font:800 10px/1.2 Manrope,sans-serif; color:#29496e; font-variant-numeric:tabular-nums; }
+.prob-labels .is-fav { color:#1f6fd1; }
+.prob-bar { display:flex; height:6px; border-radius:6px; overflow:hidden; background:#eef2f7; }
+.prob-bar i { display:block; height:100%; background:#3f8ae9; }
+.prob-bar i + i { background:#f0aa59; }
+.prob-none { color:#a0aaba; font-size:10px; }
+.match-row.has-prob { grid-template-columns:49px minmax(0,1fr) 130px 28px; }
+.big-prob { display:flex; align-items:baseline; gap:6px; margin:6px 0 2px; font:800 34px/1.1 Manrope,sans-serif; color:#1b3d66; font-variant-numeric:tabular-nums; }
+.big-prob.is-under { color:#8ea0b6; }
+.outcome-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(70px,1fr)); gap:8px; }
+.outcome-grid div { padding:10px; border:1px solid #e8eef6; border-radius:9px; background:#fafcff; text-align:center; }
+.outcome-grid b { display:block; color:#24456c; font:800 15px Manrope,sans-serif; font-variant-numeric:tabular-nums; }
+.outcome-grid span { color:#8697ab; font:700 9px 'DM Sans',sans-serif; letter-spacing:.4px; }
+.form-chips { display:inline-flex; gap:3px; }
+.form-chips i { width:16px; height:16px; border-radius:4px; display:inline-grid; place-items:center; font:800 8px/1 'DM Sans',sans-serif; font-style:normal; color:#fff; }
+.form-chips i.w { background:#2aa477; }
+.form-chips i.l { background:#df6b6b; }
+.result-w { color:#25865d !important; font-weight:800 !important; }
+.result-l { color:#c55353 !important; font-weight:800 !important; }
+.state-pill { display:inline-block; padding:4px 8px; border-radius:6px; font:800 9px/1.2 'DM Sans',sans-serif; letter-spacing:.3px; }
+.state-pill.pending { background:#eef4fc; color:#41709f; }
+.state-pill.correct { background:#e6f6ee; color:#23845a; }
+.state-pill.wrong { background:#fdeeee; color:#bb4b4b; }
+.state-pill.void { background:#f1f3f6; color:#8190a3; }
+.state-pill.live { background:#fff1e3; color:#c4731f; }
+.calib-row { display:grid; grid-template-columns:70px minmax(0,1fr) 120px; gap:12px; align-items:center; padding:9px 0; border-top:1px solid #edf1f6; font:500 10px 'DM Sans',sans-serif; color:#71839a; }
+.calib-row:first-child { border-top:0; }
+.calib-track { position:relative; height:10px; border-radius:6px; background:#eef2f7; }
+.calib-track .pred { position:absolute; top:-3px; width:2px; height:16px; background:#203e63; }
+.calib-track .act { position:absolute; left:0; top:0; height:100%; border-radius:6px; background:#7fb0ef; }
+.sparkline { display:block; width:90px; height:24px; }
+.sparkline polyline { fill:none; stroke:#3f8ae9; stroke-width:1.6; }
+.delta-up { color:#25865d; font-weight:800; }
+.delta-down { color:#c55353; font-weight:800; }
+.team-detail { margin-top:14px; }
+.clickable-row { cursor:pointer; }
+.table-scroll { overflow-x:auto; }
+@media (max-width:760px) {
+  .match-row.has-prob { grid-template-columns:40px minmax(0,1fr) 92px 25px; }
+  .prob { min-width:0; }
+  .calib-row { grid-template-columns:56px minmax(0,1fr) 90px; gap:8px; }
+  .big-prob { font-size:28px; }
+}

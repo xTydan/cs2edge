@@ -6,8 +6,8 @@ import json
 import logging
 import re
 import sys
-from datetime import datetime, timezone
-from pathlib import PurePosixPath
+from datetime import datetime, timedelta, timezone
+from pathlib import Path, PurePosixPath
 from typing import Any
 from urllib.parse import urljoin, urlparse
 
@@ -16,6 +16,8 @@ from bs4 import BeautifulSoup, Tag
 
 BASE_URL = "https://www.hltv.org"
 MATCHES_URL = f"{BASE_URL}/matches"
+RESULTS_URL = f"{BASE_URL}/results"
+UNIX_ATTRS = ("data-zonedgrouping-entry-unix", "data-unix")
 MATCH_PATH_RE = re.compile(r"^/matches/(?P<id>\d+)(?:/|$)")
 DATE_RE = re.compile(r"\b(?P<date>20\d{2}-\d{2}-\d{2})\b")
 TIME_RE = re.compile(r"\b(?P<time>(?:[01]?\d|2[0-3]):[0-5]\d)\b")
@@ -145,6 +147,29 @@ def _team_names(link: Tag, container: Tag, slug: str) -> tuple[str | None, str |
     return None, None
 
 
+def _unix_utc(link: Tag, container: Tag) -> str | None:
+    """Read HLTV's timestamp attribute (milliseconds) when the page provides one."""
+    def convert(value: Any) -> str | None:
+        text = str(value or "").strip()
+        if not text.isdigit():
+            return None
+        seconds = int(text) / (1000 if len(text) > 11 else 1)
+        return datetime.fromtimestamp(seconds, tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    # Own attribute or a descendant of the link/container belongs to this match.
+    for tag in (link, container):
+        for attr in UNIX_ATTRS:
+            found = tag if tag.get(attr) else tag.find(attrs={attr: True})
+            if found and (value := convert(found.get(attr))):
+                return value
+    # Ancestors only count through their own attribute, never a sibling's.
+    for parent in [p for p in container.parents if isinstance(p, Tag)][:4]:
+        for attr in UNIX_ATTRS:
+            if (value := convert(parent.get(attr))):
+                return value
+    return None
+
+
 def _event_name(container: Tag, page_title: str) -> str | None:
     for ancestor in [container, *[p for p in container.parents if isinstance(p, Tag)][:4]]:
         event_links = ancestor.select('a[href*="/events/"]')
@@ -207,6 +232,7 @@ def parse_matches_html(html: str, source_url: str = MATCHES_URL) -> list[dict[st
             "event": event,
             "date": match_date,
             "time_display": time_match.group("time") if time_match else None,
+            "starts_at_utc": _unix_utc(link, container),
             "best_of": int(bo_match.group("best_of")) if bo_match else None,
             "source": "hltv",
             "source_status": "parsed",
@@ -227,7 +253,119 @@ def parse_matches_html(html: str, source_url: str = MATCHES_URL) -> list[dict[st
     return matches
 
 
+SCORE_RE = re.compile(r"^\s*(\d{1,2})\s*[-:]\s*(\d{1,2})\s*$")
+MAP_TEXT_RE = re.compile(r"^(bo[1-5]|def\.?|[a-z0-9]+)$", re.IGNORECASE)
+
+
+def parse_results_html(html: str, source_url: str = RESULTS_URL) -> list[dict[str, Any]]:
+    """Parse finished matches from the HLTV results page.
+
+    Expected structure (per match): a ``.result-con`` element holding a link to
+    ``/matches/<id>/...`` with ``.team1 .team``, ``.team2 .team``,
+    ``.result-score`` (two numbers), ``.event-name`` and ``.map-text`` (``bo3``
+    or a map name for BO1). Rows without two teams and a decisive score are skipped.
+    """
+    if not html or len(html) < 1000:
+        raise CollectionError("The results page response is unexpectedly short.")
+    lowered = html.lower()
+    if "just a moment" in lowered or "cf-chl-" in lowered or "captcha" in lowered:
+        raise CollectionError("The source returned an anti-bot challenge, not results data.")
+
+    soup = BeautifulSoup(html, "html.parser")
+    found: dict[str, dict[str, Any]] = {}
+    containers = soup.select(".result-con") or [
+        link.parent for link in soup.select('a[href^="/matches/"]') if isinstance(link.parent, Tag)
+    ]
+    for container in containers:
+        link = container if container.name == "a" and container.get("href") else container.select_one('a[href^="/matches/"]')
+        if not link:
+            continue
+        path = urlparse(str(link.get("href", ""))).path
+        id_match = MATCH_PATH_RE.match(path)
+        if not id_match or id_match.group("id") in found:
+            continue
+        team_a = node_text(container.select_one(".team1 .team")) or None
+        team_b = node_text(container.select_one(".team2 .team")) or None
+        score_node = container.select_one(".result-score")
+        score_a = score_b = None
+        if score_node:
+            spans = [node_text(span) for span in score_node.find_all("span")]
+            numbers = [int(value) for value in spans if value.isdigit()]
+            if len(numbers) >= 2:
+                score_a, score_b = numbers[0], numbers[1]
+            else:
+                parsed = SCORE_RE.match(node_text(score_node))
+                if parsed:
+                    score_a, score_b = int(parsed.group(1)), int(parsed.group(2))
+        if not team_a or not team_b or score_a is None or score_b is None or score_a == score_b:
+            continue
+        map_text = node_text(container.select_one(".map-text")).lower()
+        if map_text.startswith("def"):
+            continue  # forfeits are not rated
+        best_of: int | None = None
+        map_name: str | None = None
+        bo_match = re.match(r"bo([1-5])", map_text)
+        if bo_match:
+            best_of = int(bo_match.group(1))
+        elif map_text and MAP_TEXT_RE.match(map_text):
+            best_of, map_name = 1, map_text.capitalize()
+        # In BO1 results HLTV shows round scores, not maps won.
+        maps_a, maps_b = (score_a, score_b) if best_of != 1 and max(score_a, score_b) <= 5 else (
+            (1, 0) if score_a > score_b else (0, 1))
+        found[id_match.group("id")] = {
+            "id": f"hltv-{id_match.group('id')}",
+            "source": "HLTV",
+            "url": urljoin(source_url, path),
+            "played_at": _unix_utc(link, container),
+            "best_of": best_of,
+            "team_a": team_a,
+            "team_b": team_b,
+            "team_a_id": None,
+            "team_b_id": None,
+            "score_a": maps_a,
+            "score_b": maps_b,
+            "round_score": f"{score_a}-{score_b}" if best_of == 1 else None,
+            "map": map_name,
+            "winner": "a" if score_a > score_b else "b",
+            "event": node_text(container.select_one(".event-name")) or None,
+            "stage": None,
+            "tier": None,
+        }
+    if not found:
+        raise CollectionError("No finished matches were found on the results page; its structure may have changed.")
+    return list(found.values())
+
+
+def merge_results(existing: dict[str, Any], rows: list[dict[str, Any]], now: str, lookback_days: int = 270) -> dict[str, Any]:
+    by_id = {row["id"]: row for row in existing.get("matches", []) if isinstance(row, dict) and row.get("id")}
+    added = 0
+    for row in rows:
+        if row["id"] not in by_id:
+            added += 1
+        previous = by_id.get(row["id"], {})
+        if not row.get("played_at") and previous.get("played_at"):
+            row = {**row, "played_at": previous["played_at"]}
+        if not row.get("played_at"):
+            row = {**row, "played_at": now, "played_at_estimated": True}
+        by_id[row["id"]] = row
+    cutoff = (datetime.fromisoformat(now.replace("Z", "+00:00")) - timedelta(days=lookback_days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    matches = sorted((row for row in by_id.values() if (row.get("played_at") or "") >= cutoff),
+                     key=lambda row: (row.get("played_at") or "", row["id"]))
+    return {
+        "schema_version": 1, "project": "CS2EDGE", "source": "HLTV", "source_url": RESULTS_URL,
+        "collected_at": now, "lookback_days": lookback_days, "last_run": {"parsed": len(rows), "added": added},
+        "match_count": len(matches),
+        "notes": ["Parsed from one public results page request per run; no access controls are bypassed.",
+                  "Team identity across sources is matched by normalised team name in the model, not by ID."],
+        "matches": matches,
+    }
+
+
 def fetch_matches_page(timeout: int = 25) -> tuple[str, str]:
+    return fetch_page(MATCHES_URL, timeout)
+
+
+def fetch_page(url: str, timeout: int = 25) -> tuple[str, str]:
     headers = {
         "User-Agent": "Mozilla/5.0 (compatible; CS2EDGE-match-collector/0.1; +https://github.com/xTydan/cs2edge)",
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
@@ -239,7 +377,7 @@ def fetch_matches_page(timeout: int = 25) -> tuple[str, str]:
 
     try:
         # Do not follow redirects: each HTTP request counts against the source limit.
-        response = session.get(MATCHES_URL, timeout=timeout, allow_redirects=False)
+        response = session.get(url, timeout=timeout, allow_redirects=False)
         if response.status_code in (403, 429):
             raise CollectionError(
                 f"HLTV returned HTTP {response.status_code}. Collector will not "
@@ -258,7 +396,7 @@ def fetch_matches_page(timeout: int = 25) -> tuple[str, str]:
     except CollectionError:
         raise
     except requests.RequestException as exc:
-        raise CollectionError(f"Could not fetch HLTV matches page: {exc}") from exc
+        raise CollectionError(f"Could not fetch {url}: {type(exc).__name__}") from exc
 
 
 def build_payload(matches: list[dict[str, Any]], html: str, source_url: str) -> dict[str, Any]:
@@ -276,42 +414,67 @@ def build_payload(matches: list[dict[str, Any]], html: str, source_url: str) -> 
             "This file contains fixture discovery fields only.",
             "Displayed match times are retained as source-local strings; no timezone conversion is assumed.",
             "Missing fields remain null and are not inferred.",
-            "Match statistics, map data, veto and predictions are not collected in this first stage.",
+            "Finished matches are collected separately by --mode results; predictions are produced by the CS2EDGE model.",
         ],
         "matches": matches,
     }
 
 
+def write_status(path: str | None, mode: str, ok: bool, message: str, count: int | None = None) -> None:
+    """Record the outcome of the last attempt so the site can show the source health."""
+    if not path:
+        return
+    status_path = Path(path)
+    try:
+        status = json.loads(status_path.read_text(encoding="utf-8")) if status_path.exists() else {}
+    except ValueError:
+        status = {}
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    entry = status.get(mode, {})
+    entry.update({"last_attempt_at": now, "ok": ok, "message": message})
+    if ok:
+        entry["last_success_at"] = now
+        entry["count"] = count
+    status[mode] = entry
+    status_path.parent.mkdir(parents=True, exist_ok=True)
+    status_path.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
 def main() -> int:
-    parser = argparse.ArgumentParser(description="CS2EDGE HLTV fixture collector")
-    parser.add_argument("--output", default="data/matches.json", help="Output JSON path")
+    parser = argparse.ArgumentParser(description="CS2EDGE HLTV collector (one page request per run)")
+    parser.add_argument("--mode", choices=("fixtures", "results"), default="fixtures")
+    parser.add_argument("--output", default=None, help="Output JSON path")
+    parser.add_argument("--status", default=None, help="Optional JSON file recording the last attempt")
     parser.add_argument("--timeout", type=int, default=25)
     parser.add_argument("--pretty", action="store_true")
     args = parser.parse_args()
+    output_path = Path(args.output or ("data/hltv-fixtures.json" if args.mode == "fixtures" else "data/results-hltv.json"))
 
     logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
     try:
-        html, final_url = fetch_matches_page(timeout=args.timeout)
-        matches = parse_matches_html(html, final_url)
-        payload = build_payload(matches, html, final_url)
-    except CollectionError as exc:
+        if args.mode == "fixtures":
+            html, final_url = fetch_page(MATCHES_URL, timeout=args.timeout)
+            matches = parse_matches_html(html, final_url)
+            payload = build_payload(matches, html, final_url)
+            count = len(matches)
+        else:
+            html, final_url = fetch_page(RESULTS_URL, timeout=args.timeout)
+            rows = parse_results_html(html, final_url)
+            existing = json.loads(output_path.read_text(encoding="utf-8")) if output_path.exists() else {}
+            payload = merge_results(existing, rows, datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+            count = len(rows)
+    except (CollectionError, ValueError) as exc:
         LOG.error("%s", exc)
+        write_status(args.status, args.mode, False, str(exc))
         return 2
 
-    output_path = __import__("pathlib").Path(args.output)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2 if args.pretty else None) + "\n",
         encoding="utf-8",
     )
-    LOG.info("Saved %s matches to %s", len(matches), output_path)
-    for item in matches[:5]:
-        LOG.info(
-            "%s %s vs %s | %s | %s %s",
-            item["match_id"], item["team_a"] or "?", item["team_b"] or "?",
-            item["event"] or "event unknown", item["date"] or "date unknown",
-            item["time_display"] or "",
-        )
+    write_status(args.status, args.mode, True, f"Parsed {count} rows.", count)
+    LOG.info("Saved %s %s rows to %s", count, args.mode, output_path)
     return 0
 
 
