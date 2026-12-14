@@ -129,7 +129,7 @@ class PandaScoreClient:
                 timeout=self.timeout,
             )
         except requests.RequestException as exc:
-            raise PandaScoreError(f"Could not reach PandaScore ({state}): {exc}") from exc
+            raise PandaScoreError(f"Could not reach PandaScore ({state}): {type(exc).__name__}") from exc
         if response.status_code == 401:
             raise PandaScoreError("PandaScore rejected PANDASCORE_TOKEN (HTTP 401). Check the repository secret.")
         if response.status_code == 403:
@@ -139,8 +139,10 @@ class PandaScoreClient:
         try:
             response.raise_for_status()
             payload = response.json()
-        except (requests.RequestException, ValueError) as exc:
-            raise PandaScoreError(f"Invalid PandaScore response for {state}: {exc}") from exc
+        except requests.RequestException as exc:
+            raise PandaScoreError(f"PandaScore returned an HTTP error for {state} ({type(exc).__name__}).") from exc
+        except ValueError as exc:
+            raise PandaScoreError(f"PandaScore returned invalid JSON for {state}.") from exc
         if not isinstance(payload, list):
             raise PandaScoreError(f"PandaScore {state} response is not a JSON array.")
         return [row for row in payload if isinstance(row, dict)]
