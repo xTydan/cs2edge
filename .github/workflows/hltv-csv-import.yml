@@ -30,11 +30,23 @@ jobs:
           python-version: "3.12"
       - name: Run importer tests
         run: python -m unittest collector.tests.test_hltv_importer -v
+      - name: Check for supplied CSV exports
+        id: input
+        run: |
+          if [ -s data/hltv/import/recent_match_data.csv ] || [ -s data/hltv/import/team_data.csv ] || [ -s data/hltv/import/player_data.csv ]; then
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "available=false" >> "$GITHUB_OUTPUT"
+            echo "No CSV exports supplied. Import step is skipped; no empty dataset will overwrite the current snapshot."
+          fi
       - name: Normalize supplied CSV exports
+        if: steps.input.outputs.available == 'true'
         run: python collector/hltv_importer.py --input-dir data/hltv/import --output data/hltv-data.js --pretty
       - name: Validate generated JavaScript
+        if: steps.input.outputs.available == 'true'
         run: node --check data/hltv-data.js
       - name: Commit normalized snapshot
+        if: steps.input.outputs.available == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
