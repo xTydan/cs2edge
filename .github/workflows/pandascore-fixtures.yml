@@ -9,7 +9,7 @@ on:
       - ".github/workflows/pandascore-fixtures.yml"
   workflow_dispatch:
   schedule:
-    - cron: "13 */4 * * *"
+    - cron: "*/30 * * * *"
 
 permissions:
   contents: write
