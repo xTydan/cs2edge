@@ -235,13 +235,13 @@
     host.innerHTML =
       '<div class="workspace-metric-grid">' +
       metric("Teams in matchup data", data.team_count, "Distinct teams from collected comparisons") +
-      metric("Team profiles enriched", enrichedCount, "Cito team map-stats records collected so far") +
+      metric("Team profiles enriched", enrichedCount, "legacy Cito team map-stats records collected so far") +
       metric("World-ranked teams", data.teams.filter(team => worldRankById.has(team.id)).length, "Matched by provider team ID") +
       metric("Team stats refreshed", teamStatsPayload.collected_at ? fmtDate(teamStatsPayload.collected_at) : "Pending", "Latest collection batch") +
       '</div>' +
       '<div class="workspace-toolbar"><label class="workspace-search"><span>⌕</span><input id="workspaceTeamSearch" type="search" value="' + esc(state.teamQuery) + '" placeholder="Search collected teams" /></label><span class="workspace-muted">' + rows.length + ' of ' + data.team_count + ' teams</span></div>' +
       '<section class="panel workspace-panel">' +
-      sectionHeader("Collected team profiles", "Map samples are deduplicated by team and map. CT/T and economy columns come from the separate Cito team-stats endpoint and remain blank until collected.") +
+      sectionHeader("Collected team profiles", "Map samples are deduplicated by team and map. CT/T and economy columns come from the separate legacy Cito team-stats endpoint and remain blank until collected.") +
       (rows.length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>TEAM</th><th>WORLD RANK</th><th>MAPS PLAYED</th><th>MAP WIN RATE</th><th>CT WIN RATE</th><th>T WIN RATE</th><th>PISTOL WIN RATE</th><th>AVG ROUND DIFF / MAP</th><th>HISTORY</th><th></th></tr></thead><tbody>' +
       rows.map(team => {
         const profile = teamStatsById[team.id] || {};
@@ -325,13 +325,13 @@
     const linkedTeams = data.teams.filter(team => worldRankById.has(team.id)).length;
     host.innerHTML =
       '<div class="workspace-metric-grid">' +
-      metric("World ranking date", worldRanking.ranking_date || "Not collected", "Cito source publication date") +
+      metric("World ranking date", worldRanking.ranking_date || "Not collected", "legacy Cito source publication date") +
       metric("Teams in current snapshot", worldRanking.returned_teams || 0, "Top " + (worldRanking.requested_limit || 100) + " rows collected") +
       metric("Total source teams", worldRanking.total_teams || "—", "Provider-reported ranking size") +
       metric("Matchup teams found", linkedTeams, "Current collected matchup teams matched by team ID") +
       '</div>' +
       '<section class="panel workspace-panel">' +
-      sectionHeader("Cito world team ranking", "Source ranking from Cito. It is kept separate from CS2EDGE's experimental map-pool table and is not labelled as Valve VRS.", '<span class="workspace-tag">SOURCE RANKING</span>') +
+      sectionHeader("legacy Cito world team ranking", "Source ranking from legacy Cito. It is kept separate from CS2EDGE's experimental map-pool table and is not labelled as Valve VRS.", '<span class="workspace-tag">SOURCE RANKING</span>') +
       '<div class="workspace-toolbar"><label class="workspace-search"><span>⌕</span><input id="worldRankingSearch" type="search" value="' + esc(state.rankQuery) + '" placeholder="Search world ranking" /></label><span class="workspace-muted">' + sourceRows.length + ' of ' + worldRankRows.length + ' returned teams</span></div>' +
       (sourceRows.length ? '<div class="table-wrap"><table class="workspace-table"><thead><tr><th>RANK</th><th>TEAM</th><th>POINTS</th><th>CHANGE</th><th>REGION</th><th>RANKING DATE</th><th></th></tr></thead><tbody>' +
       sourceRows.map(row => {
@@ -340,7 +340,7 @@
         return '<tr><td><span class="workspace-rank">' + row.rank + '</span></td><td><strong>' + esc(row.team_name) + '</strong><small>' + esc(row.team_tag || row.team_id) + '</small></td><td>' + (row.points === null ? "—" : Number(row.points).toLocaleString()) + '</td><td>' + esc(change) + '</td><td>' + esc(row.region) + '</td><td>' + esc(row.ranking_date || worldRanking.ranking_date) + '</td><td>' + (localTeam ? matchupButton(localTeam.match_ids[0], "View") : '<span class="workspace-muted">—</span>') + '</td></tr>';
       }).join("") +
       '</tbody></table></div>' : noData(worldRankRows.length ? "No teams match this search" : "World ranking not collected yet", "The daily rankings collector saves up to 100 source rows and keeps dated snapshots for future historical comparisons.")) +
-      '<div class="workspace-note">Source: Cito API world ranking. Snapshot retrieved ' + esc(fmtDate(worldRanking.retrieved_at)) + '. This page currently stores the first 100 rows; pagination beyond the top 100 is not yet collected. Historical ranking snapshots are retained separately.</div>' +
+      '<div class="workspace-note">Source: legacy Cito API world ranking. Snapshot retrieved ' + esc(fmtDate(worldRanking.retrieved_at)) + '. This page currently stores the first 100 rows; pagination beyond the top 100 is not yet collected. Historical ranking snapshots are retained separately.</div>' +
       '</section>' +
       '<div class="workspace-two-col">' +
       '<section class="panel workspace-panel">' +
