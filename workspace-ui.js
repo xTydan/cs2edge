@@ -302,6 +302,21 @@
     const host = $("#mapsWorkspace");
     if (!host) return;
     const selected = data.maps.find(map => map.name === state.selectedMap) || data.maps[0] || null;
+    const hltv = window.CS2EDGE_HLTV_DATA || {};
+    const hltvMatches = Array.isArray(hltv.matches) ? hltv.matches : [];
+    const hltvMapStats = new Map();
+    hltvMatches.forEach(match => (Array.isArray(match.maps) ? match.maps : []).forEach(map => {
+      if (!map || !map.map) return;
+      const key = String(map.map);
+      if (!hltvMapStats.has(key)) hltvMapStats.set(key, { name: key, played: 0, team1Wins: 0, team2Wins: 0, picks: 0, bans: 0, scores: [] });
+      const row = hltvMapStats.get(key);
+      row.played++;
+      if (map.winner === "team_1") row.team1Wins++;
+      if (map.winner === "team_2") row.team2Wins++;
+      if (map.picked_by === "team_1" || map.picked_by === "team_2") row.picks++;
+      if (map.score) row.scores.push(String(map.score));
+    }));
+    const hltvMapRows = Array.from(hltvMapStats.values()).sort((a,b) => b.played-a.played || a.name.localeCompare(b.name));
     if (selected) state.selectedMap = selected.name;
     const cards = data.maps.map(map => {
       const screenshotUrl = mapScreenshotUrl(map.name);
@@ -338,6 +353,16 @@
       '</tbody></table></div>' : noData("No played-map samples", "The selected map has no recorded map results in the collected comparison set.")) +
       '</section>' +
       '<div class="workspace-note">Sample quality is a volume label only: insufficient (&lt;5), limited (5–9), developing (10–19), strong (20+). It does not measure opponent quality or statistical certainty. Veto rates are hidden when the provider supplies no veto sample. Last-played freshness is measured against the dataset collection timestamp; unknown dates are never treated as recent. This remains a partial collected sample, not the complete global map pool. Map icons are Valve game assets served via the CS2 Map Icons repository; rights remain with Valve.</div>' +
+      (hltvMapRows.length ? '<section class="panel workspace-panel">' +
+      sectionHeader("HLTV match-map results", "Aggregated only from imported recent_match_data.csv map rows. Win counts include only rows with a recorded team_1/team_2 winner; no map strength is inferred from incomplete samples.") +
+      '<div class="workspace-metric-grid">' +
+      metric("HLTV matches imported", hltvMatches.length, "Recent result export") +
+      metric("Map results", hltvMapRows.reduce((sum,row) => sum + row.played, 0), "Rows with a map name") +
+      metric("Distinct maps", hltvMapRows.length, "Observed in imported matches") +
+      metric("Map outcomes recorded", hltvMapRows.reduce((sum,row) => sum + row.team1Wins + row.team2Wins, 0), "Winner explicitly present") +
+      '</div><div class="table-wrap"><table class="workspace-table"><thead><tr><th>MAP</th><th>PLAYED</th><th>TEAM 1 WINS</th><th>TEAM 2 WINS</th><th>WINNER KNOWN</th><th>MAP PICK KNOWN</th></tr></thead><tbody>' +
+      hltvMapRows.map(row => '<tr><td><strong>' + esc(row.name) + '</strong></td><td>' + row.played + '</td><td>' + row.team1Wins + '</td><td>' + row.team2Wins + '</td><td>' + (row.team1Wins + row.team2Wins) + '</td><td>' + row.picks + '</td></tr>').join("") +
+      '</tbody></table></div></section>' : '') +
       sourceLine();
   }
 
