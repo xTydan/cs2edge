@@ -1,15 +1,4 @@
 
-const demoFixtures = [
-  {id:'1win-nemiga', time:'07:00', a:'1win', b:'Nemiga', event:'PGL Major Singapore 2026 Stage 2', format:'BO3', group:'major', tier:'Major'},
-  {id:'liquid-mibr', time:'07:00', a:'Liquid', b:'MIBR', event:'PGL Major Singapore 2026 Stage 2', format:'BO3', group:'major', tier:'Major'},
-  {id:'astralis-mongolz', time:'09:30', a:'Astralis', b:'The MongolZ', event:'PGL Major Singapore 2026 Stage 2', format:'BO3', group:'major', tier:'Major'},
-  {id:'flyquest-eternal-fire', time:'09:30', a:'FlyQuest', b:'Eternal Fire', event:'PGL Major Singapore 2026 Stage 2', format:'BO3', group:'major', tier:'Major'},
-  {id:'aimclub-xmeta', time:'10:00', a:'aimclub', b:'XMETA', event:'CCT 2026 Europe Series 15', format:'BO3', group:'other', tier:'Other'},
-  {id:'nip-navi', time:'12:00', a:'Ninjas in Pyjamas', b:'Natus Vincere', event:'PGL Major Singapore 2026 Stage 2', format:'BO3', group:'major', tier:'Major'},
-  {id:'100t-parivision', time:'12:00', a:'100 Thieves', b:'PARIVISION', event:'PGL Major Singapore 2026 Stage 2', format:'BO3', group:'major', tier:'Major'},
-  {id:'fnatic-brute', time:'12:00', a:'fnatic', b:'BRUTE', event:'ROG Journey Winter 2026', format:'BO3', group:'other', tier:'Other'},
-  {id:'betclic-alliance', time:'12:00', a:'Betclic', b:'Alliance', event:'ROG Journey Winter 2026', format:'BO3', group:'other', tier:'Other'}
-];
 const mapNames = ['Ancient','Anubis','Dust2','Inferno','Mirage','Nuke','Cache'];
 function formatDate(value, options) {
   if (!value) return null;
@@ -49,7 +38,7 @@ const importedFixtures = hasImportedFixturePayload ? window.CS2EDGE_DATA.matches
     status: item.status || 'upcoming'
   };
 }) : [];
-const fixtures = hasImportedFixturePayload ? importedFixtures : demoFixtures;
+const fixtures = importedFixtures;
 let currentFilter='all';
 let currentMatch=fixtures[0];
 const $ = (s,root=document)=>root.querySelector(s);
@@ -65,16 +54,16 @@ function renderDashboard(){
   const count = $('#matchesScheduledCount');
   if (count) count.textContent = String(fixtures.length).padStart(2,'0');
   const note = $('#matchesDataNote');
-  if (note) note.textContent = hasImportedFixturePayload ? 'Upcoming fixtures · connected data feed' : 'Reference fixtures · live data not connected';
+  if (note) note.textContent = hasImportedFixturePayload ? (window.CS2EDGE_DATA.source || 'Connected provider') + ' · free fixture feed' : 'No fixture provider payload';
   const panelTitle = $('#matchesPanelTitle');
-  if (panelTitle) panelTitle.textContent = hasImportedFixturePayload ? 'Upcoming matches' : 'Reference matches';
+  if (panelTitle) panelTitle.textContent = 'Upcoming matches';
   const panelSubtitle = $('#matchesPanelSubtitle');
-  if (panelSubtitle) panelSubtitle.textContent = hasImportedFixturePayload ? 'Fixtures supplied by the configured match-data provider' : 'Fixtures transcribed from the supplied HLTV screenshot';
+  if (panelSubtitle) panelSubtitle.textContent = hasImportedFixturePayload ? 'Live and upcoming fixtures supplied by ' + (window.CS2EDGE_DATA.source || 'the configured provider') : 'Waiting for a configured data provider';
   const sourceNote = $('#matchesSourceNote');
-  if (sourceNote) sourceNote.textContent = hasImportedFixturePayload ? 'Fixture metadata is imported automatically. Detailed HLTV statistics and map models are not connected yet.' : 'Reference fixtures are shown until an automated data source is configured.';
+  if (sourceNote) sourceNote.textContent = hasImportedFixturePayload ? 'Source: ' + (window.CS2EDGE_DATA.source || 'unknown') + '. Free-plan coverage is fixtures, match context and basic results; detailed post-match statistics are not included.' : 'No live fixture data is loaded. Configure PANDASCORE_TOKEN in GitHub Actions to enable the free fixtures feed.';
   const dateLabel = $('#dashboardDate');
   if (dateLabel) dateLabel.textContent = 'MATCH SCANNER · ' + new Date().toLocaleDateString(undefined,{day:'2-digit',month:'long',year:'numeric'}).toUpperCase();
-  const allCount = $('[data-filter="all"] span');
+  const status = $('.data-status');\n  if (status) status.textContent = fixtures.length ? (window.CS2EDGE_DATA.source || 'Data provider') + ' feed connected' : 'Fixture feed awaiting API token';\n  const allCount = $('[data-filter="all"] span');
   if (allCount) allCount.textContent = String(fixtures.length);
 }
 function renderMatches(){
