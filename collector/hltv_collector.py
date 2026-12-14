@@ -6,7 +6,6 @@ import json
 import logging
 import re
 import sys
-import time
 from datetime import datetime, timezone
 from pathlib import PurePosixPath
 from typing import Any
@@ -237,29 +236,29 @@ def fetch_matches_page(timeout: int = 25) -> tuple[str, str]:
     }
     session = requests.Session()
     session.headers.update(headers)
-    last_error: Exception | None = None
 
-    for attempt in range(1, 4):
-        try:
-            response = session.get(MATCHES_URL, timeout=timeout)
-            if response.status_code in (403, 429):
-                raise CollectionError(
-                    f"HLTV returned HTTP {response.status_code}. Collector will not "
-                    "try to bypass access controls or rate limits."
-                )
-            response.raise_for_status()
-            content_type = response.headers.get("content-type", "").lower()
-            if "html" not in content_type and "<html" not in response.text[:1000].lower():
-                raise CollectionError(f"Unexpected response content type: {content_type or 'unknown'}")
-            return response.text, response.url
-        except CollectionError:
-            raise
-        except requests.RequestException as exc:
-            last_error = exc
-            if attempt < 3:
-                time.sleep(attempt * 3)
-
-    raise CollectionError(f"Could not fetch HLTV matches page: {last_error}") from last_error
+    try:
+        # Do not follow redirects: each HTTP request counts against the source limit.
+        response = session.get(MATCHES_URL, timeout=timeout, allow_redirects=False)
+        if response.status_code in (403, 429):
+            raise CollectionError(
+                f"HLTV returned HTTP {response.status_code}. Collector will not "
+                "try to bypass access controls or rate limits."
+            )
+        if 300 <= response.status_code < 400:
+            raise CollectionError(
+                f"HLTV returned HTTP {response.status_code} redirect. "
+                "Collector stopped to keep this run to one request."
+            )
+        response.raise_for_status()
+        content_type = response.headers.get("content-type", "").lower()
+        if "html" not in content_type and "<html" not in response.text[:1000].lower():
+            raise CollectionError(f"Unexpected response content type: {content_type or 'unknown'}")
+        return response.text, response.url
+    except CollectionError:
+        raise
+    except requests.RequestException as exc:
+        raise CollectionError(f"Could not fetch HLTV matches page: {exc}") from exc
 
 
 def build_payload(matches: list[dict[str, Any]], html: str, source_url: str) -> dict[str, Any]:
