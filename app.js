@@ -26,7 +26,12 @@
   const fixtures = (MODEL && Array.isArray(MODEL.fixtures) ? MODEL.fixtures : (FIXTURE_FEED?.matches || []).map(m => ({
     id: m.match_id, source: m.source, starts_at: m.starts_at_utc, status: m.status === 'running' ? 'live' : 'upcoming',
     team_a: m.team_a, team_b: m.team_b, best_of: m.best_of, event: m.event, tier: m.event_tier, prediction: null, h2h: []
-  }))).map(f => ({ ...f, team_a: f.team_a || 'TBA', team_b: f.team_b || 'TBA' }));
+  }))).map(f => ({ ...f, team_a: f.team_a || 'TBA', team_b: f.team_b || 'TBA' }))
+    // If data is delayed, matches that must have ended long ago would show as LIVE/upcoming. Drop them:
+    // LIVE more than 6 h after the start (longer than a BO5), upcoming more than 3 h after the start.
+    .filter(f => { const t = parseDate(f.starts_at); if (!t) return true; const h = (Date.now() - t.getTime()) / 36e5; return f.status === 'live' ? h < 6 : h < 3; });
+  const DATA_AGE_MIN = MODEL ? (Date.now() - (parseDate(MODEL.generated_at)?.getTime() || Date.now())) / 6e4 : null;
+  const DATA_STALE = DATA_AGE_MIN !== null && DATA_AGE_MIN > 90;
   const teams = MODEL?.teams || {};
   const log = MODEL?.prediction_log || [];
   // HLTV detail from the owner's scraper (data/hltv-insights.js), keyed like MODEL.teams.
@@ -90,8 +95,10 @@
     $('#dashboardDate') && ($('#dashboardDate').textContent = 'MATCH SCANNER · ' + new Date().toLocaleDateString(undefined, { day: '2-digit', month: 'long', year: 'numeric' }).toUpperCase());
     const status = $('.data-status');
     if (status) {
-      status.classList.toggle('is-connected', Boolean(MODEL));
-      status.innerHTML = '<i></i> ' + esc(MODEL ? 'Model updated ' + ago(MODEL.generated_at) : (FIXTURE_FEED ? 'Fixtures only · model not built yet' : 'No data loaded'));
+      status.classList.toggle('is-connected', Boolean(MODEL) && !DATA_STALE);
+      status.classList.toggle('is-stale', DATA_STALE);
+      status.innerHTML = '<i></i> ' + esc(MODEL ? (DATA_STALE ? 'Data delayed · model updated ' : 'Model updated ') + ago(MODEL.generated_at) : (FIXTURE_FEED ? 'Fixtures only · model not built yet' : 'No data loaded'));
+      status.title = DATA_STALE ? 'The 30-minute refresh has not run recently. Matches that should already be over are hidden.' : '';
     }
     $('[data-filter="all"] span').textContent = String(fixtures.length);
     const sources = new Set(fixtures.flatMap(f => f.sources || [f.source]).filter(Boolean));

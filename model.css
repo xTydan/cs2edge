@@ -37,6 +37,8 @@
 .team-detail { margin-top:14px; }
 .clickable-row { cursor:pointer; }
 .table-scroll { overflow-x:auto; }
+.data-status.is-stale { color:#b26b1f; border-color:#f3d6b3; background:#fff7ee; }
+.data-status.is-stale i { background:#e08a2c; }
 /* HLTV detail (data/hltv-insights.js) */
 .rating-hi { color:#25865d; font-weight:800; }
 .rating-lo { color:#c55353; font-weight:800; }

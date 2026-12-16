@@ -1,0 +1,27 @@
+name: Refresh timer (next data refresh in 25 min)
+
+# Started by every data refresh. Waits 25 minutes and starts the next refresh, so the site keeps its
+# 30-minute cadence even when GitHub skips scheduled runs. Only one timer exists at a time: a newer
+# one cancels the waiting one. If the chain ever stops, the backup schedule in data-refresh.yml,
+# a new HLTV export or a manual run restarts it.
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+concurrency:
+  group: cs2edge-refresh-timer
+  cancel-in-progress: true
+
+jobs:
+  wait-and-dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Wait 25 minutes
+        run: sleep 1500
+      - name: Start data refresh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run data-refresh.yml --repo "${{ github.repository }}" --ref main

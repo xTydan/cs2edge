@@ -1,12 +1,26 @@
 name: CS2EDGE data refresh and predictions (every 30 min)
 
 on:
+  # GitHub often skips scheduled runs on busy days; the schedule is only a backup that restarts the
+  # self-sustaining cadence below (refresh -> refresh-timer.yml waits 25 min -> refresh ...).
   schedule:
     - cron: "7,37 * * * *"
   workflow_dispatch:
+  # Rebuild right after a new HLTV scraper export has been normalized.
+  workflow_run:
+    workflows: ["Normalize owner-supplied HLTV exports"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/data-refresh.yml"
+      - ".github/workflows/refresh-timer.yml"
+      - "collector/model.py"
+      - "collector/hltv_insights.py"
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: cs2edge-data-refresh
@@ -117,3 +131,9 @@ jobs:
             sleep 10
           done
           exit 1
+
+      - name: Schedule the next refresh in ~30 minutes
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run refresh-timer.yml --repo "${{ github.repository }}" --ref main || echo "::warning::Could not start the refresh timer"
