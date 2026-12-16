@@ -151,6 +151,9 @@ def normalize_match(row: dict[str, Any], retrieved_at: str) -> dict[str, Any] | 
     normalized_maps = []
     for item in maps:
         if isinstance(item, dict):
+            score = clean_scalar(item.get("score"))
+            if isinstance(score, str) and not re.fullmatch(r"\d+\s*[:-]\s*\d+", score):
+                continue  # mapa nierozegrana ("-:-")
             normalized_maps.append({
                 "map": clean_scalar(item.get("map")),
                 "picked_by": clean_scalar(item.get("picked_by")),
@@ -173,6 +176,8 @@ def normalize_match(row: dict[str, Any], retrieved_at: str) -> dict[str, Any] | 
         "played_at": when,
         "event": clean_scalar(row.get("event")), "event_id": source_id(row.get("event_id")),
         "format": clean_scalar(row.get("mode")), "best_of": best_of(row.get("mode")),
+        "forfeit": str(clean_scalar(row.get("forfeit"))).lower() in ("true", "1")
+                   or any(m.get("map") == "Default" for m in normalized_maps),
         "maps": normalized_maps, "lineups": normalize_lineups(row.get("lineups")),
         "retrieved_at": retrieved_at,
     }

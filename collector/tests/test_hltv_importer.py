@@ -75,6 +75,18 @@ class HltvImporterTests(unittest.TestCase):
         self.assertEqual({f["nick"]: f["avg_rating"] for f in form}, {"kalyambys": 1.52, "LK": 0.8})
         self.assertEqual(form[0]["team"], "KOMANDA")
 
+    def test_forfeit_is_flagged_and_skipped_by_model(self):
+        from collector.model import results_from_csv_import
+        row = normalize_match({"match_id": "2400259", "team_1": "Leo", "team_2": "Honved", "score_team_1": "1",
+                               "score_team_2": "0", "date": "16/11/2026", "mode": "Bo3", "forfeit": "True",
+                               "maps": '[{"map": "Dust2", "score": "-:-"}]'}, "now")
+        self.assertTrue(row["forfeit"])
+        self.assertEqual(row["maps"], [])
+        old_export = normalize_match({"team_1": "A", "team_2": "B", "score_team_1": "1", "score_team_2": "0",
+                                      "date": "16/11/2026", "maps": '[{"map": "Default", "score": "1:0"}]'}, "now")
+        self.assertTrue(old_export["forfeit"])
+        self.assertEqual(results_from_csv_import({"matches": [row, old_export]}), [])
+
     def test_scraper_date_format_without_datetime_utc(self):
         self.assertEqual(iso_date("01/08/2026"), "2026-08-01")
         row = normalize_match({"team_1": "A", "team_2": "B", "score_team_1": "1", "score_team_2": "0",

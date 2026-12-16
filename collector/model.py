@@ -126,6 +126,8 @@ def results_from_csv_import(payload: Any) -> list[dict[str, Any]]:
     rows = []
     for item in (payload or {}).get("matches", []) or []:
         a, b = item.get("score_team_a"), item.get("score_team_b")
+        if item.get("forfeit"):  # walkower - nie mowi nic o sile druzyn
+            continue
         if not isinstance(a, (int, float)) or not isinstance(b, (int, float)) or a == b:
             continue
         played = parse_time(item.get("played_at")) or parse_time(item.get("date"))
