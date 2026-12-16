@@ -46,7 +46,7 @@
         </div>
         <div class="hero-panel">
           <div class="hero-copy"><span class="hero-kicker"><span class="live-pulse"></span> CS2 MATCH RESEARCH</span><h2>Look beyond the win rate.</h2><p>Ratings are rebuilt every 30 minutes from finished matches collected from PandaScore and HLTV, then turned into series probabilities for each upcoming fixture.</p><button class="button button-white" data-open-first>Open next predicted match <span>→</span></button></div>
-          <div class="hero-art" aria-hidden="true"><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="art-card"><span>SERIES MODEL</span><b>Elo · BO3</b><small>Map-level ratings</small><div class="art-bars"><i></i><i></i></div></div><div class="art-orb"></div></div>
+          <div class="hero-art" aria-hidden="true"><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="art-card"><span>SERIES MODEL</span><b>BT · BO3</b><small>Map-level ratings</small><div class="art-bars"><i></i><i></i></div></div><div class="art-orb"></div></div>
         </div>
         <div class="metric-grid">
           <article class="metric-card"><div class="metric-top"><span>Matches scheduled</span><span class="metric-icon blue">◷</span></div><strong id="matchesScheduledCount">09</strong><small id="matchesDataNote">PandaScore + HLTV fixtures</small></article>
@@ -56,10 +56,10 @@
         </div>
         <div class="content-grid dashboard-grid">
           <section class="panel matches-panel"><div class="panel-heading"><div><h3 id="matchesPanelTitle">Upcoming matches</h3><p id="matchesPanelSubtitle">Next fixtures with model output</p></div><button class="text-button" data-goto="matches">View all →</button></div><div class="match-list" id="dashboardMatches"></div></section>
-          <section class="panel focus-panel"><div class="panel-heading"><div><h3>How predictions are made</h3><p>Model inputs and safeguards</p></div><span class="soft-tag">ELO · MAP LEVEL</span></div><div class="focus-list">
-            <div class="focus-item"><span class="focus-number">01</span><div><strong>Map-level Elo</strong><p>Every map won or lost moves both teams' ratings, scaled by how surprising the result was.</p></div></div>
+          <section class="panel focus-panel"><div class="panel-heading"><div><h3>How predictions are made</h3><p>Model inputs and safeguards</p></div><span class="soft-tag">MAP-LEVEL RATING</span></div><div class="focus-list">
+            <div class="focus-item"><span class="focus-number">01</span><div><strong>Joint map-level ratings</strong><p>All finished maps are fitted together, so results travel through common opponents to whole pools of teams.</p></div></div>
             <div class="focus-item"><span class="focus-number">02</span><div><strong>Series format</strong><p>Map win chance is converted into a BO1, BO3 or BO5 series probability.</p></div></div>
-            <div class="focus-item"><span class="focus-number">03</span><div><strong>Opponent strength</strong><p>Beating a strong team counts more; new teams start from their event tier.</p></div></div>
+            <div class="focus-item"><span class="focus-number">03</span><div><strong>Opponent strength</strong><p>Each team is anchored to the tier of its events; wins over weak opponents count for little.</p></div></div>
             <div class="focus-item"><span class="focus-number">04</span><div><strong>Tracked in public</strong><p>Each prediction is stored before the match starts and graded afterwards.</p></div></div>
           </div><div class="note-box"><span>i</span><p id="modelNote">Experimental model. Probabilities describe team strength from past results only. Map pools, lineups and player form from HLTV are shown in each match analysis but are not modelled yet.</p></div></section>
         </div>

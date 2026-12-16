@@ -149,7 +149,7 @@
         Object.entries(p.outcomes).map(([k, v]) => '<div><b>' + pct(v) + '</b><span>' + esc(k) + '</span></div>').join('') + '</div></article>' : '';
     const links = [f.hltv_url ? '<a class="workspace-link" href="' + esc(f.hltv_url) + '" target="_blank" rel="noopener">Match page on HLTV ↗</a>' : ''].join('');
     return '<div class="detail-top-grid"><article class="detail-card" style="grid-column:1/-1"><h3>Match outlook</h3><p class="card-sub">' +
-      (p ? 'Experimental Elo model. Probabilities reflect results only, not rosters, maps or vetoes.' : 'At least one team has fewer than ' + (MODEL?.parameters?.min_games || 8) + ' rated matches, so no probability is shown.') +
+      (p ? 'Experimental rating model fitted on all results at once, anchored by event tier. Probabilities reflect results only, not rosters, maps or vetoes.' : 'At least one team has fewer than ' + (MODEL?.parameters?.min_games || 8) + ' rated matches, so no probability is shown.') +
       '</p><div class="team-compare">' + side(f.team_a, p ? p.series_a : null, f.rating_a, f.games_a, ta, f.team_a_key) + side(f.team_b, p ? 1 - p.series_a : null, f.rating_b, f.games_b, tb, f.team_b_key) +
       '</div>' + (p ? '<div style="margin-top:14px">' + probBlock(f) + '</div>' : '') + links + '</article></div>' + outcomes + hltvSnapshot();
   }
@@ -251,11 +251,12 @@
   function modelTab() {
     const prm = MODEL?.parameters || {}, bt = MODEL?.backtest || {};
     return '<article class="detail-card"><h3>How this number is produced</h3><ul class="workspace-boundaries">' +
-      '<li>Every finished map moves both teams\' ratings by K × (maps won − expected maps) / √maps. K = ' + esc(prm.k ?? '—') + ', chosen by backtest.</li>' +
+      '<li>All finished maps are fitted together (Bradley–Terry): every result moves not only the two teams but, through common opponents, their whole pool. Older results count less (half-life ' + esc(prm.half_life_days ?? '—') + ' days).</li>' +
+      '<li>Each team is anchored to the tier of the events it plays (S ' + esc(prm.tier_prior?.s ?? 1620) + ' … D ' + esc(prm.tier_prior?.d ?? 1400) + ', prior strength ±' + esc(prm.prior_sd ?? '—') + '), so dominating weak opponents alone cannot lift a team to the top.</li>' +
       '<li>The map win chance is 1 / (1 + 10^(−rating difference / 400)); it is converted into a BO' + esc(current.best_of || 'N') + ' series probability.</li>' +
-      '<li>New teams start at a rating based on their event tier and move faster during their first ' + esc(prm.min_games ?? 8) + ' matches.</li>' +
-      '<li>Teams inactive for ' + esc(prm.inactivity_days ?? 60) + ' days are pulled ' + pct(prm.inactivity_regression) + ' back towards the average.</li>' +
-      '<li>Out-of-sample backtest: ' + esc(bt.matches || 0) + ' matches, accuracy ' + pct(bt.accuracy, 1) + ', log loss ' + num(bt.log_loss, 3) + ' (coin flip ' + num(bt.baseline_log_loss, 3) + ').</li>' +
+      '<li>A probability is shown once both teams have at least ' + esc(prm.min_games ?? 8) + ' rated matches.</li>' +
+      '<li>Out-of-sample backtest: ' + esc(bt.matches || 0) + ' matches, accuracy ' + pct(bt.accuracy, 1) + ', log loss ' + num(bt.log_loss, 3) + ' (coin flip ' + num(bt.baseline_log_loss, 3) + ')' +
+        (bt.tuning?.elo_baseline ? '; previous Elo model on the same matches: accuracy ' + pct(bt.tuning.elo_baseline.accuracy, 1) + ', log loss ' + num(bt.tuning.elo_baseline.log_loss, 3) : '') + '.</li>' +
       '<li>Not modelled yet: rosters and stand-ins, map pool and veto, LAN vs online, player form. The Maps and Players tabs show this HLTV data for context, but it does not change the probability.</li></ul></article>';
   }
   function renderDetailTab(tab) {
@@ -290,7 +291,9 @@
       '<div><span>Results in the model</span><b>' + esc((inp.combined_matches || 0) + (inp.first_match ? ' · ' + fmtDay(inp.first_match) + ' – ' + fmtDay(inp.last_match) : '')) + '</b></div>' +
       '</div></section></div>' +
       '<section class="panel workspace-panel">' + heading('Method', bt.method || '', MODEL.model_version) + '<ul class="workspace-boundaries">' +
-      '<li>K factor ' + esc(MODEL.parameters?.k) + ' was the best of ' + esc(Object.keys(bt.tuning?.grid_log_loss || {}).join(', ') || 'the default') + ' on the tuning part.</li>' +
+      '<li>Ratings are fitted on all results at once (Bradley–Terry, map level) and anchored to the tier of the events each team plays, so a team that only beats weak opponents is not lifted to the top. Half-life ' +
+        esc(MODEL.parameters?.half_life_days) + ' days and prior ±' + esc(MODEL.parameters?.prior_sd) + ' were the best of ' + esc(Object.keys(bt.tuning?.grid_log_loss || {}).join(', ') || 'the defaults') + ' on the tuning part.</li>' +
+      (bt.tuning?.elo_baseline ? '<li>Previous sequential Elo on the same holdout: accuracy ' + pct(bt.tuning.elo_baseline.accuracy, 1) + ', log loss ' + num(bt.tuning.elo_baseline.log_loss, 3) + ', Brier ' + num(bt.tuning.elo_baseline.brier, 3) + '.</li>' : '') +
       '<li>The same series reported by PandaScore and HLTV is counted once (same teams and winner within 36 hours).</li>' +
       '<li>Team identity across sources is matched by normalised name (e.g. "Team Vitality" = "Vitality"); rare name clashes are possible.</li>' +
       '<li>Forfeits and draws are excluded. Results older than 270 days are dropped.</li></ul></section>';
@@ -311,7 +314,7 @@
   function renderTeams() {
     const root = $('#teamsWorkspace'); if (!root) return;
     if (!teamList.length) { root.innerHTML = '<section class="panel workspace-panel">' + empty('No teams yet', 'Teams appear after the first results are collected.') + '</section>'; return; }
-    root.innerHTML = '<section class="panel workspace-panel">' + heading('All teams', teamList.length + ' teams with recent results. Click a row for recent matches.', 'ELO') +
+    root.innerHTML = '<section class="panel workspace-panel">' + heading('All teams', teamList.length + ' teams with recent results. Click a row for recent matches.', 'RATING') +
       '<div class="workspace-toolbar" style="margin-bottom:12px"><label class="workspace-search"><span>⌕</span><input id="teamSearch" type="search" placeholder="Search teams"></label></div><div id="teamsTableWrap"></div><div id="teamDetail" class="team-detail"></div></section>';
     const draw = () => {
       const term = ($('#teamSearch').value || '').trim().toLowerCase();
@@ -325,7 +328,7 @@
     const minGames = MODEL?.parameters?.min_games || 8;
     const cutoff = new Date(Date.now() - 60 * 864e5).toISOString().slice(0, 10);
     const ranked = teamList.filter(t => t.games >= minGames && t.last_played >= cutoff).slice(0, 50);
-    root.innerHTML = '<section class="panel workspace-panel">' + heading('Top 50 by rating', 'Requires ' + minGames + '+ rated matches and a match in the last 60 days. Ratings mix all tiers, so a dominant lower-tier team can rank high until it meets stronger opponents.', 'ELO') +
+    root.innerHTML = '<section class="panel workspace-panel">' + heading('Top 50 by rating', 'Requires ' + minGames + '+ rated matches and a match in the last 60 days. Ratings are fitted on all results together and anchored to event tier, so wins over weak opponents count for little.', 'BT · MAP') +
       (ranked.length ? teamTable(ranked, 'rankingsTable') : empty('No ranked teams yet', 'Rankings appear once teams have enough rated matches.')) + '<div id="rankDetail" class="team-detail"></div></section>' + topPlayers();
   }
   function topPlayers() {

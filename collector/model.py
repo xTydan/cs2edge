@@ -1,4 +1,8 @@
-"""CS2EDGE rating model: map-level Elo built from collected match results.
+"""CS2EDGE rating model: joint map-level Bradley-Terry ratings anchored by event tier (collector/rating_bt.py).
+
+Version bt-map-v2 replaces the sequential Elo of elo-map-v1, which over-rated teams that dominate weak
+pools (they mostly play each other, so Elo kept rewarding them). The Elo model is still replayed every
+run as a baseline and its backtest is reported next to the new one.
 
 Inputs (all optional, missing files are treated as empty):
   data/results-pandascore.json   finished matches from PandaScore
@@ -29,8 +33,13 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Iterable
 
+from collector.rating_bt import UNKNOWN_TIER_PRIOR, BTFit, chronological
+
 LOG = logging.getLogger("cs2edge.model")
-MODEL_VERSION = "elo-map-v1"
+MODEL_VERSION = "bt-map-v2"
+BT_GRID = ((45, 80), (90, 80), (90, 120), (180, 80), (180, 120))  # (half-life days, prior sd) tuned by backtest
+BT_DEFAULT = (90, 80)
+TREND_WEEKS = 12
 BASE_RATING = 1500.0
 TIER_PRIOR = {"s": 1620.0, "a": 1560.0, "b": 1500.0, "c": 1450.0, "d": 1400.0}
 MIN_GAMES = 8            # both teams need this many rated matches for a prediction
@@ -313,6 +322,29 @@ def tune(results: list[dict[str, Any]]) -> tuple[float, dict[str, Any], dict[str
     return best_k, metrics(holdout), {"grid_log_loss": {str(k): v for k, v in scores.items()}}, split_index
 
 
+def tune_bt(results: list[dict[str, Any]]) -> tuple[tuple[int, int], dict[str, Any], dict[str, Any], int]:
+    """Pick (half-life, prior sd) on the same tuning part as Elo; report the holdout for both models."""
+    elo_k, elo_holdout, _, split = tune(results)
+    _, base_evals = run_model(results, 32.0)
+    first = base_evals[0]["i"] if base_evals else len(results)
+    if len(base_evals) < 50:
+        evals = chronological(results, *BT_DEFAULT, MIN_GAMES, first, p_series)
+        return BT_DEFAULT, metrics(evals), {"note": "Too few eligible matches to tune; defaults used.",
+                                            "elo_baseline": {"k": elo_k, **_summary(elo_holdout)}}, 0
+    scores, runs = {}, {}
+    for hl, sd in BT_GRID:
+        runs[(hl, sd)] = chronological(results, hl, sd, MIN_GAMES, first, p_series)
+        scores[(hl, sd)] = metrics([e for e in runs[(hl, sd)] if e["i"] < split])["log_loss"]
+    best = min(scores, key=scores.get)
+    holdout = metrics([e for e in runs[best] if e["i"] >= split])
+    return best, holdout, {"grid_log_loss": {f"{hl}d/sd{sd}": v for (hl, sd), v in scores.items()},
+                           "elo_baseline": {"k": elo_k, **_summary(elo_holdout)}}, split
+
+
+def _summary(m: dict[str, Any]) -> dict[str, Any]:
+    return {key: m.get(key) for key in ("matches", "accuracy", "log_loss", "brier")}
+
+
 # ---------------------------------------------------------------- prediction log
 def update_prediction_log(log: list[dict[str, Any]], fixtures: list[dict[str, Any]], results: list[dict[str, Any]],
                           now: datetime) -> list[dict[str, Any]]:
@@ -386,23 +418,39 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
     ])
     results = [r for r in results if r["_t"] <= now]
 
-    k, backtest, tuning, split_index = tune(results)
-    model, _ = run_model(results, k)
+    (half_life, prior_sd), backtest, tuning, split_index = tune_bt(results)
+    fit = BTFit(half_life, prior_sd, iterations=200).fit(results, now)
+    games: dict[str, int] = defaultdict(int)
+    for row in results:
+        games[row["_ka"]] += 1
+        games[row["_kb"]] += 1
 
-    # team records
+    # team records and weekly rating snapshots (trend, change over ~30 days)
     names: dict[str, str] = {}
     team_rows: dict[str, list] = defaultdict(list)
-    history: dict[str, list] = defaultdict(list)
-    replay = EloModel(k)
     for row in results:
         names[row["_ka"]], names[row["_kb"]] = row["team_a"], row["team_b"]
-        replay.update(row)
         for key, opp, won, sf, sa in ((row["_ka"], row["team_b"], row["winner"] == "a", row.get("score_a"), row.get("score_b")),
                                       (row["_kb"], row["team_a"], row["winner"] == "b", row.get("score_b"), row.get("score_a"))):
             team_rows[key].append([iso(row["_t"])[:10], opp, "W" if won else "L",
                                    f"{sf}-{sa}" if sf is not None and sa is not None else None,
                                    row.get("event"), row.get("best_of")])
-            history[key].append((row["_t"], round(replay.rating[key], 1)))
+    history: dict[str, list] = defaultdict(list)
+    snapshot_30d: dict[str, float] = {}
+    warm = None
+    for weeks_back in range(TREND_WEEKS, 0, -1):
+        at = now - timedelta(weeks=weeks_back)
+        past = [r for r in results if r["_t"] < at]
+        if not past:
+            continue
+        snap = BTFit(half_life, prior_sd, iterations=40 if warm else 120).fit(past, at, warm)
+        warm = snap.rating
+        for key, value in snap.rating.items():
+            history[key].append(round(value, 1))
+        if weeks_back == 4:
+            snapshot_30d = dict(snap.rating)
+    for key, value in fit.rating.items():
+        history[key].append(round(value, 1))
 
     fixtures = fixtures_from_sources(read_js_payload(root / "matches-data.js"),
                                      read_json(root / "data/hltv-fixtures.json"), now)
@@ -413,10 +461,10 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
     for fixture in fixtures:
         ka, kb = fixture["_ka"], fixture["_kb"]
         fixture_keys.update(k_ for k_ in (ka, kb) if k_)
-        fixture["rating_a"] = round(model.rating[ka], 1) if ka in model.rating else None
-        fixture["rating_b"] = round(model.rating[kb], 1) if kb in model.rating else None
-        fixture["games_a"] = model.games.get(ka, 0) if ka else 0
-        fixture["games_b"] = model.games.get(kb, 0) if kb else 0
+        fixture["rating_a"] = round(fit.rating[ka], 1) if ka in fit.rating else None
+        fixture["rating_b"] = round(fit.rating[kb], 1) if kb in fit.rating else None
+        fixture["games_a"] = games.get(ka, 0) if ka else 0
+        fixture["games_b"] = games.get(kb, 0) if kb else 0
         fixture["team_a_key"], fixture["team_b_key"] = ka, kb
         meetings = by_pair.get(frozenset((ka, kb)), []) if ka and kb else []
         fixture["h2h"] = [{
@@ -426,7 +474,8 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
                      if m.get("score_a") is not None else None,
         } for m in meetings[-10:][::-1]]
         if ka and kb and fixture["games_a"] >= MIN_GAMES and fixture["games_b"] >= MIN_GAMES:
-            pm, ps = model.predict(ka, kb, fixture.get("best_of"))
+            pm = fit.p_map(ka, kb)
+            ps = p_series(pm, fixture.get("best_of"))
             fixture["prediction"] = {"map_a": round(pm, 4), "series_a": round(ps, 4),
                                      "outcomes": {key: round(v, 4) for key, v in series_outcomes(pm, fixture.get("best_of")).items()}}
         else:
@@ -437,27 +486,28 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
     log_entries = update_prediction_log(old_log.get("entries", []) if isinstance(old_log, dict) else [], fixtures, results, now)
 
     recent_cut = now - timedelta(days=180)
-    month_ago = now - timedelta(days=30)
     teams = {}
     for key, rows in team_rows.items():
         recent = [r for r in rows if r[0] >= iso(recent_cut)[:10]]
         if key not in fixture_keys and len(recent) < 5:
             continue
-        hist = history[key]
-        before = [rating for t, rating in hist if t <= month_ago]
+        if key not in fit.rating:
+            continue
+        before = snapshot_30d.get(key)
         teams[key] = {
-            "name": names[key], "rating": round(model.rating[key], 1), "games": model.games[key],
+            "name": names[key], "rating": round(fit.rating[key], 1), "games": games[key],
+            "prior": round(fit.mu.get(key, UNKNOWN_TIER_PRIOR), 1),
             "wins": sum(r[2] == "W" for r in rows), "losses": sum(r[2] == "L" for r in rows),
-            "last_played": rows[-1][0], "rating_30d_ago": before[-1] if before else None,
+            "last_played": rows[-1][0], "rating_30d_ago": round(before, 1) if before is not None else None,
             "recent": rows[-TEAM_RESULTS_KEPT:][::-1],
-            "trend": [rating for _, rating in hist[-20:]],
+            "trend": history[key][-(TREND_WEEKS + 1):],
         }
 
     sources = read_json(root / "data/source-status.json") or {}
     payload = {
         "schema_version": 1, "project": "CS2EDGE", "model_version": MODEL_VERSION, "generated_at": iso(now),
-        "parameters": {"k": k, "min_games": MIN_GAMES, "tier_prior": TIER_PRIOR,
-                       "inactivity_days": INACTIVITY_DAYS, "inactivity_regression": INACTIVITY_REGRESSION},
+        "parameters": {"half_life_days": half_life, "prior_sd": prior_sd, "min_games": MIN_GAMES,
+                       "tier_prior": TIER_PRIOR, "unknown_tier_prior": UNKNOWN_TIER_PRIOR},
         "inputs": {
             "pandascore_results": ps_results.get("match_count", 0), "pandascore_collected_at": ps_results.get("collected_at"),
             "pandascore_backfill_complete": ps_results.get("backfill_complete"),
@@ -468,7 +518,8 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
             "last_match": iso(results[-1]["_t"]) if results else None,
             "source_status": sources,
         },
-        "backtest": {**backtest, "method": "Chronological replay; K tuned on the first 70% of eligible matches, metrics on the last 30%.",
+        "backtest": {**backtest, "method": "Chronological replay: ratings refitted every day from earlier matches only; half-life and "
+                               "prior strength tuned on the first 70% of eligible matches, metrics on the last 30%.",
                      "tuning": tuning},
         "prediction_log_summary": log_summary(log_entries),
         "fixtures": fixtures,
@@ -491,8 +542,9 @@ def main() -> int:
     out.write_text("window.CS2EDGE_MODEL = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
     (args.root / args.log).write_text(json.dumps({"schema_version": 1, "model_version": MODEL_VERSION, "entries": log_entries},
                                                  ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    LOG.info("Model %s: %s results, K=%s, %s fixtures (%s with prediction), %s teams, holdout %s",
-             MODEL_VERSION, payload["inputs"]["combined_matches"], payload["parameters"]["k"], len(payload["fixtures"]),
+    LOG.info("Model %s: %s results, half-life=%sd prior_sd=%s, %s fixtures (%s with prediction), %s teams, holdout %s",
+             MODEL_VERSION, payload["inputs"]["combined_matches"], payload["parameters"]["half_life_days"],
+             payload["parameters"]["prior_sd"], len(payload["fixtures"]),
              sum(1 for f in payload["fixtures"] if f["prediction"]), len(payload["teams"]), payload["backtest"])
     return 0
 

@@ -27,7 +27,7 @@ After each run it pushes `recent_match_data.csv` and `team_data.csv` to `data/hl
 GitHub API; `hltv-csv-import.yml` then rebuilds `data/hltv-data.js` and `data/hltv-insights.js`.
 The site shows per-map records, picks, lineups and HLTV Rating 3.0 form in each match analysis, on the
 Maps page and in the Rankings player table. These inputs are displayed for context and are not part of the
-Elo probability yet. Forfeits are flagged and excluded everywhere.
+probability yet. Forfeits are flagged and excluded everywhere.
 
 The outcome of each collector is written to `data/source-status.json` and shown on the Analytics page.
 A failing source does not stop the run: the model is rebuilt from whatever is available.
@@ -53,16 +53,21 @@ uses the other sources. HLTV's terms restrict automated extraction, so keep the 
 HLTV CSV exports produced elsewhere (see `data/hltv/README.md`) can still be committed to
 `data/hltv/import/`; their matches are included in the model on the next run.
 
-## Model (`collector/model.py`, version `elo-map-v1`)
+## Model (`collector/model.py` + `collector/rating_bt.py`, version `bt-map-v2`)
 
-- Map-level Elo: after each series both teams move by `K × (maps won − expected maps) / √maps`.
+- Joint map-level Bradley–Terry ratings: all past maps are fitted together (maximum a posteriori),
+  each weighted by `0.5^(age / half-life)`. Through common opponents a result moves whole pools of
+  teams, not only the two teams that played.
+- Each team has a Gaussian prior centred on the average tier of its events (S 1620 … D 1400; teams
+  without tier information 1450). This fixes the main weakness of the previous Elo model, which
+  over-rated teams that dominate weak pools: with the same backtest accuracy, the ranking agrees much
+  better with HLTV's world ranking (Spearman 0.82 vs 0.69 on HLTV top 60, December 2026).
 - Map win chance `p = 1 / (1 + 10^(−Δrating/400))`, converted into a BO1/BO3/BO5 series probability.
-- New teams start from their event tier (S 1620 … D 1400) and move faster for their first 8 matches.
-- Teams inactive for 60 days are pulled 10% back towards 1500.
 - The same series from PandaScore and HLTV is counted once (same teams, same winner, within 36 h).
   Teams are matched across sources by normalised name ("Team Vitality" = "Vitality").
-- K is chosen on the first 70% of eligible matches (chronological replay); accuracy, log loss,
-  Brier score and calibration are reported on the remaining 30%.
+- Chronological backtest: ratings are refitted every day from earlier matches only. Half-life and prior
+  strength are chosen on the first 70% of eligible matches; accuracy, log loss, Brier score and calibration
+  are reported on the remaining 30%, next to the previous Elo model (`elo-map-v1`) on the same matches.
 - A probability is shown only when both teams have at least 8 rated matches.
 - Not modelled yet: rosters, maps and vetoes, LAN/online, player form (shown on the site from HLTV data, but not used in the probability).
 
