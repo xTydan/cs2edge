@@ -75,3 +75,14 @@ body { font-size: 15.5px; line-height: 1.45; }
 .flow-card.is-live { background: #fff; opacity: .85; }
 .odds-chip.is-book { background: #f4f1ff; border-color: #e4ddfb; }
 .odds-chip.is-book em { color: #6b55c4; }
+.map-rec { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+.map-rec b { color: #2f4a6b; }
+.map-rec span { font-weight: 700; color: #3b5675; }
+.map-rec em { font-style: normal; font-size: 11.5px; font-weight: 700; border-radius: 5px; padding: 1px 6px; }
+.rec-better { background: #e6f7f0; color: #0f8a62; }
+.rec-worse { background: #fdecec; color: #c4524f; }
+.rec-even { background: #f0f4f9; color: #7d8ca0; }
+.odds-cell strong { font-size: 15.5px; color: #1f3a5c; }
+.value-table td small, .odds-cell small { display: block; }
+.value-note b { color: #3b5675; }
+.edge-pos strong { color: #0f8a62; }

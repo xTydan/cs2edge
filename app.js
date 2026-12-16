@@ -226,21 +226,25 @@
     $('#matchesDataNote').textContent = sources.size ? [...sources].join(' + ') + ' fixtures' : 'No fixture source';
   }
 
+  const fairOdds = p => (p > 0 && p < 1) ? (1 / p).toFixed(2) : '—';
+  const valuePct = ev => ev == null ? '—' : (ev > 0 ? '+' : '') + Math.round(ev * 100) + '%';
   function renderValue() {
     const root = $('#valuePanel'); if (!root) return;
     const opps = computeOpportunities();
-    const intro = '<div class="panel-heading"><div><h3>Best opportunities</h3><p>Upcoming matches where the model gives a side at least ' + (VALUE_EDGE * 100) +
-      ' points more than the price on Polymarket or the bookmaker odds shown on HLTV (1 / odds) · ' + esc(priceAge()) + '</p></div><span class="soft-tag">MODEL VS MARKET</span></div>';
-    if (!MARKET && !opps.length) { root.innerHTML = intro + '<div class="empty-list-note">Market prices have not been collected yet. They are fetched from Polymarket every 30 minutes.</div>'; return; }
+    const intro = '<div class="panel-heading"><div><h3>Best opportunities</h3><p>Upcoming matches where the odds are higher than the model\'s fair odds · ' + esc(priceAge()) +
+      '</p></div><span class="soft-tag">MODEL VS MARKET</span></div>';
+    if (!MARKET && !opps.length) { root.innerHTML = intro + '<div class="empty-list-note">No odds have been collected yet.</div>'; return; }
     const rows = opps.slice(0, 10).map(o => '<tr><td><strong>' + esc(fmtTime(o.starts_at)) + '</strong><small>' + esc(fmtDay(o.starts_at)) + '</small></td><td><span class="table-match" data-open-match="' +
       esc(o.fixture_id) + '"><strong>' + esc(o.team) + '</strong> <span class="versus">vs</span> ' + esc(o.opponent) + '</span><small>' + esc((o.event || '') + (o.best_of ? ' · BO' + o.best_of : '')) +
-      '</small></td><td>' + esc(MARKET_LABEL[o.market] || o.market) + '<small>' + (o.source === 'bookmaker' ? 'bookmaker on HLTV' : 'Polymarket') + '</small></td><td><strong>' + pct(o.model, 1) + '</strong></td><td>' + pct(o.price, 1) + '<small>odds ' + esc(num(o.decimal_odds, 2)) +
-      '</small></td><td class="edge-pos">' + signedPct(o.edge) + (o.edge > 0.15 ? '<small class="gap-warn">large gap · check lineups and news</small>' : '') + '</td><td>' + (o.ev != null ? (o.ev > 0 ? '+' : '') + (o.ev * 100).toFixed(0) + '%' : '—') + '</td><td>' +
+      '</small></td><td>' + esc(MARKET_LABEL[o.market] || o.market) + '</td><td class="odds-cell"><strong>' + num(o.decimal_odds, 2) + '</strong><small>' + (o.source === 'bookmaker' ? 'bookmaker (HLTV)' : 'Polymarket') +
+      '</small></td><td class="odds-cell"><strong>' + fairOdds(o.model) + '</strong><small>model ' + pct(o.model) + '</small></td><td class="edge-pos"><strong>' + valuePct(o.ev) + '</strong>' +
+      (o.edge > 0.15 ? '<small class="gap-warn">big gap · check lineups and news</small>' : '') + '</td><td>' +
       (o.url ? '<a class="table-link" href="' + esc(o.url) + '" target="_blank" rel="noopener">' + (o.source === 'bookmaker' ? 'HLTV' : 'Polymarket') + ' ↗</a>' : '') + '</td></tr>').join('');
     root.innerHTML = intro + (rows
-      ? '<div class="table-scroll"><table class="workspace-table value-table"><thead><tr><th>START</th><th>PICK</th><th>MARKET</th><th>MODEL</th><th>PRICE</th><th>EDGE</th><th>EV / 1 UNIT</th><th></th></tr></thead><tbody>' + rows + '</tbody></table></div>'
-      : '<div class="empty-list-note">No upcoming match has a gap of ' + (VALUE_EDGE * 100) + '+ points right now (' + esc(MARKET.matched_fixtures || 0) + ' fixtures matched to Polymarket).</div>') +
-      '<p class="value-note">Edge = model chance − price to buy (Polymarket: the ask, fees not included; bookmaker: 1 / odds, which includes its margin). Bookmaker odds come from the HLTV page saved by the scraper and are used only when they are under 12 h old. The model has not yet been shown to beat market prices: every logged prediction stores the market price too, and the comparison is in Analytics. A large gap often means news the model cannot see, such as a stand-in or roster change. Not betting advice.</p>';
+      ? '<div class="table-scroll"><table class="workspace-table value-table"><thead><tr><th>START</th><th>PICK</th><th>MARKET</th><th>ODDS</th><th>MODEL ODDS</th><th>VALUE</th><th></th></tr></thead><tbody>' + rows + '</tbody></table></div>'
+      : '<div class="empty-list-note">No upcoming match has odds above the model\'s fair odds right now.</div>') +
+      '<p class="value-note"><b>How to read it:</b> model odds = 1 ÷ model chance (the odds at which a bet would break even if the model is right). Value = model chance × odds − 1: +20% means 1.20 back per 1 staked on average, <i>if</i> the model is right. ' +
+      'Listed when the model gives the pick at least ' + (VALUE_EDGE * 100) + ' percentage points more than the odds imply. The model has not yet been shown to beat the market (see Analytics), and a big gap often means news it cannot see, such as a stand-in. Not betting advice.</p>';
   }
 
   function renderFlow() {
@@ -316,43 +320,45 @@
     const mk = current.market;
     if (!mk) return (MARKET ? '<article class="detail-card"><h3>Market prices</h3>' + empty('No Polymarket market for this match', 'Polymarket lists mainly bigger CS2 matches; prices appear here when one is found with the same teams and start time.') + '</article>' : '') + bookmakerCard();
     const A = current.team_a, B = current.team_b, h = mk.history || {}, p = current.prediction;
-    const hrow = (label, point, note) => point ? '<tr><td>' + label + '<small>' + esc(fmtDay(point.t) + ' ' + fmtTime(point.t)) + '</small></td><td><strong>' + decOdds(point.mid_a) + '</strong><small>' + pct(point.mid_a, 1) +
-      '</small></td><td><strong>' + decOdds(1 - point.mid_a) + '</strong><small>' + pct(1 - point.mid_a, 1) + '</small></td><td>' + (note || '') + '</td></tr>' : '';
-    const closeNote = p && h.close ? (mk.in_play ? 'model ' + pct(p.series_a, 1) + ' vs close: <span class="' + (h.close_edge_a >= VALUE_EDGE ? 'edge-pos' : h.close_edge_a <= -VALUE_EDGE ? 'edge-neg' : '') + '">' + signedPct(h.close_edge_a) + ' for ' + esc(A) + '</span>' : 'latest pre-match price') : '';
+    const hrow = (label, point, note) => point ? '<tr><td>' + label + '<small>' + esc(fmtDay(point.t) + ' ' + fmtTime(point.t)) + '</small></td><td class="odds-cell"><strong>' + decOdds(point.mid_a) +
+      '</strong></td><td class="odds-cell"><strong>' + decOdds(1 - point.mid_a) + '</strong></td><td>' + (note || '') + '</td></tr>' : '';
+    const closeNote = p && h.close ? (mk.in_play ? 'model odds ' + fairOdds(p.series_a) + ' · ' + fairOdds(1 - p.series_a) : 'latest before the match') : '';
     const history = (h.open || h.close || h.live) ? '<h4 class="card-subhead">Price history · match winner</h4><div class="table-scroll"><table class="map-table compare-table"><thead><tr><th></th><th>' + esc(A) + '</th><th>' + esc(B) +
       '</th><th></th></tr></thead><tbody>' + hrow('Opening', h.open, 'first price seen') + hrow(mk.in_play ? 'Pre-match (close)' : 'Now', h.close, closeNote) +
       (mk.in_play ? hrow('Live', h.live, 'in-play, follows the score') : '') + '</tbody></table></div>' + priceLine(h.points) +
-      '<p class="card-sub" style="margin:6px 0 0">Line: chance of ' + esc(A) + ' over time (blue pre-match, orange in-play). Odds here are 1 / mid price.</p>' : '';
+      '<p class="card-sub" style="margin:6px 0 0">Line: how the market rated ' + esc(A) + ' over time (higher = shorter odds; blue before the match, orange during it).</p>' : '';
     const order = ['match', 'map1', 'map2', 'map3'].filter(k => mk.markets?.[k]);
     const side = (m, s_) => {
       const price = s_ === 'a' ? m.ask_a : 1 - m.bid_a, v = m.value?.[s_];
-      return '<td><strong>' + decOdds(price) + '</strong><small>buy at ' + pct(price, 1) + '</small>' + (v ? '<small class="' + (v.edge >= VALUE_EDGE ? 'edge-pos' : v.edge < 0 ? 'edge-neg' : '') + '">edge ' + signedPct(v.edge) + '</small>' : '') + '</td>';
+      return '<td class="odds-cell"><strong>' + decOdds(price) + '</strong>' + (v ? '<small class="' + (v.edge >= VALUE_EDGE ? 'edge-pos' : v.edge < 0 ? 'edge-neg' : '') + '">value ' + valuePct(v.ev) + '</small>' : '') + '</td>';
     };
     const rows = order.map(k => {
       const m = mk.markets[k];
-      if (!m.reliable) return '<tr><td>' + esc(MARKET_LABEL[k] || k) + '</td><td colspan="4"><span class="workspace-muted">' + (m.spread == null ? 'No open orders (map decided or market paused)' :
+      if (!m.reliable) return '<tr><td>' + esc(MARKET_LABEL[k] || k) + '</td><td colspan="3"><span class="workspace-muted">' + (m.spread == null ? 'No open orders (map decided or market paused)' :
         'Order book too thin (spread ' + pct(m.spread) + ', liquidity ' + usd(m.liquidity) + '), no fair price') + '</span></td></tr>';
-      return '<tr><td>' + esc(MARKET_LABEL[k] || k) + (k === 'map3' ? '<small>only if 1–1</small>' : '') + '</td>' + side(m, 'a') + side(m, 'b') + '<td>' + pct(m.mid_a, 1) +
-        '<small>market for ' + esc(A) + '</small></td><td>' + (m.model_a != null ? pct(m.model_a, 1) : '—') + '<small>model for ' + esc(A) + '</small></td></tr>';
+      return '<tr><td>' + esc(MARKET_LABEL[k] || k) + (k === 'map3' ? '<small>only if 1–1</small>' : '') + '</td>' + side(m, 'a') + side(m, 'b') + '<td class="odds-cell">' +
+        (m.model_a != null ? '<strong>' + fairOdds(m.model_a) + ' · ' + fairOdds(1 - m.model_a) + '</strong><small>' + pct(m.model_a) + ' · ' + pct(1 - m.model_a) + '</small>' : '—') + '</td></tr>';
     }).join('');
     return '<article class="detail-card"><h3>' + (mk.in_play ? 'Market prices · live now' : 'Market prices · Polymarket') + '</h3><p class="card-sub">' +
       (mk.in_play ? 'The match has started: these are in-play prices that follow the score, so no edge is calculated from them. The model is compared with the last price before the start (below).'
-        : 'Decimal odds = 1 / price to buy (ask). Map markets are compared with the model\'s average map chance, because the map order is not known before the veto.') +
+        : 'Odds to back each side now. Model odds = 1 ÷ model chance; value = model chance × odds − 1. Map markets use the model\'s chance for an average map, because the map order is known only after the veto.') +
       ' ' + esc(priceAge().replace(/^./, c => c.toUpperCase())) + '; fees not included.</p><div class="table-scroll"><table class="map-table compare-table"><thead><tr><th>MARKET</th><th>' + esc(A) + '</th><th>' + esc(B) +
-      '</th><th>MARKET %</th><th>MODEL %</th></tr></thead><tbody>' + rows + '</tbody></table></div>' + history +
+      '</th><th>MODEL ODDS</th></tr></thead><tbody>' + rows + '</tbody></table></div>' + history +
       (mk.url ? '<a class="workspace-link" href="' + esc(mk.url) + '" target="_blank" rel="noopener">Open on Polymarket ↗</a>' : '') + '</article>' + bookmakerCard() + flowCard();
   }
   function bookmakerCard() {
     const bk = current.bookmaker; if (!bk) return '';
     const A = current.team_a, B = current.team_b, p = current.prediction;
-    const row = (label, x, note) => x ? '<tr><td>' + label + '<small>' + esc(x.seen ? fmtDay(x.seen) + ' ' + fmtTime(x.seen) : '') + '</small></td><td><strong>' + num(x.a, 2) + '</strong><small>' + pct(x.fair_a, 1) +
-      ' fair</small></td><td><strong>' + num(x.b, 2) + '</strong><small>' + pct(1 - x.fair_a, 1) + ' fair</small></td><td>' + pct(x.margin, 1) + '</td><td>' + (note || '') + '</td></tr>' : '';
+    const row = (label, x, note) => x ? '<tr><td>' + label + '<small>' + esc(x.seen ? fmtDay(x.seen) + ' ' + fmtTime(x.seen) : '') + '</small></td><td class="odds-cell"><strong>' + num(x.a, 2) +
+      '</strong></td><td class="odds-cell"><strong>' + num(x.b, 2) + '</strong></td><td>' + (note || '') + '</td></tr>' : '';
     const v = bk.value;
-    const ev = v ? ['a', 'b'].map(k => '<span class="' + (v[k].edge >= VALUE_EDGE ? 'edge-pos' : '') + '">' + esc(k === 'a' ? A : B) + ' EV ' + (v[k].ev > 0 ? '+' : '') + (v[k].ev * 100).toFixed(0) + '%</span>').join(' · ') : '';
+    const ev = v ? ['a', 'b'].map(k => '<span class="' + (v[k].edge >= VALUE_EDGE ? 'edge-pos' : '') + '">' + esc(k === 'a' ? A : B) + ' value ' + valuePct(v[k].ev) + '</span>').join(' · ') : '';
     return '<article class="detail-card"><h3>Bookmaker odds · HLTV</h3><p class="card-sub">Odds of the bookmaker that HLTV features on its match list, saved by the scraper when it runs on your PC' +
-      (bk.fresh ? '' : ' (last pre-match odds are over 12 h old, so they are not used for opportunities)') + '. "Fair" removes the bookmaker margin. Model ' + (p ? pct(p.series_a, 1) + ' for ' + esc(A) : 'not available') + '.</p>' +
-      '<div class="table-scroll"><table class="map-table compare-table"><thead><tr><th></th><th>' + esc(A) + '</th><th>' + esc(B) + '</th><th>MARGIN</th><th></th></tr></thead><tbody>' +
-      row('Opening', bk.open, 'first odds seen') + row(current.status === 'live' ? 'Pre-match (close)' : 'Latest', bk.close, ev) + row('Live', bk.live, 'in-play') + '</tbody></table></div>' +
+      (bk.fresh ? '' : ' (the last odds before the match are over 12 h old, so they are not used for opportunities)') + '. Bookmaker margin ' + pct((bk.close || bk.live || bk.open || {}).margin, 1) + '.</p>' +
+      '<div class="table-scroll"><table class="map-table compare-table"><thead><tr><th></th><th>' + esc(A) + '</th><th>' + esc(B) + '</th><th></th></tr></thead><tbody>' +
+      row('Opening', bk.open, 'first odds seen') + row(current.status === 'live' ? 'Before the match' : 'Latest', bk.close, ev) + row('Live', bk.live, 'during the match') +
+      (p ? '<tr><td>Model<small>fair odds</small></td><td class="odds-cell"><strong>' + fairOdds(p.series_a) + '</strong></td><td class="odds-cell"><strong>' + fairOdds(1 - p.series_a) + '</strong></td><td></td></tr>' : '') +
+      '</tbody></table></div>' +
       (bk.url ? '<a class="workspace-link" href="' + esc(bk.url) + '" target="_blank" rel="noopener">Match page on HLTV ↗</a>' : '') + '</article>';
   }
   function flowCard() {
@@ -422,21 +428,31 @@
   function mapChances() {
     const p = current.prediction, pool = MM?.pool || [];
     if (!p || !p.maps || !pool.length) return '';
+    const A = current.team_a, B = current.team_b, perMap = MM.tau > 0;
     const recA = current.map_records?.a || {}, recB = current.map_records?.b || {};
-    const rec = (r, name) => r ? '<span><b>' + esc(name) + '</b> ' + r.won + '–' + (r.played - r.won) + ' · expected ' + num(r.expected, 1) +
-      ' <em class="' + (r.won - r.expected >= 0.5 ? 'edge-pos' : r.won - r.expected <= -0.5 ? 'edge-neg' : '') + '">(' + (r.won - r.expected >= 0 ? '+' : '') + num(r.won - r.expected, 1) + ')</em></span>'
-      : '<span><b>' + esc(name) + '</b> <span class="workspace-muted">not played</span></span>';
-    const sorted = pool.slice().sort((x, y) => (p.maps[y] ?? 0) - (p.maps[x] ?? 0));
-    const cards = sorted.map(m => {
-      const pa = p.maps[m]; const a = Math.round(pa * 100);
-      return '<div class="map-chance-card">' + mapArt(m, 'banner') + '<div class="map-chance-body"><div class="map-chance-title"><strong>' + esc(m) + '</strong><span>' + a + '% · ' + (100 - a) + '%</span></div>' +
-        '<div class="prob-bar"><i style="width:' + a + '%"></i><i style="width:' + (100 - a) + '%"></i></div><div class="map-chance-recs">' + rec(recA[m], current.team_a) + rec(recB[m], current.team_b) + '</div></div></div>';
+    const rec = (r, name) => {
+      if (!r) return '<div class="map-rec"><b>' + esc(name) + '</b><span class="workspace-muted">not played</span></div>';
+      const d = r.won - r.expected;
+      const tag = d >= 0.75 ? ['better', 'better than expected'] : d <= -0.75 ? ['worse', 'worse than expected'] : ['even', 'as expected'];
+      return '<div class="map-rec" title="' + esc(name + ' won ' + r.won + ' of ' + r.played + ' maps here; against these opponents the ratings expected about ' + num(r.expected, 1) + ' wins.') + '"><b>' + esc(name) + '</b><span>' +
+        r.won + '–' + (r.played - r.won) + '</span><em class="rec-' + tag[0] + '">' + tag[1] + '</em></div>';
+    };
+    const order = perMap ? pool.slice().sort((x, y) => (p.maps[y] ?? 0) - (p.maps[x] ?? 0)) : pool;
+    const cards = order.map(m => {
+      const pa = p.maps[m];
+      const head = perMap ? '<span>' + fairOdds(pa) + ' · ' + fairOdds(1 - pa) + '</span>' : '';
+      return '<div class="map-chance-card">' + mapArt(m, 'banner') + '<div class="map-chance-body"><div class="map-chance-title"><strong>' + esc(m) + '</strong>' + head + '</div>' +
+        (perMap ? '<div class="prob-bar"><i style="width:' + Math.round(pa * 100) + '%"></i><i style="width:' + (100 - Math.round(pa * 100)) + '%"></i></div>' : '') +
+        '<div class="map-chance-recs">' + rec(recA[m], A) + rec(recB[m], B) + '</div></div></div>';
     }).join('');
-    const note = MM.tau > 0
-      ? 'Per-map strength is on: each team\'s map record against the opponents it faced (rating-adjusted, shrunk to the overall level). Backtest on unseen days: log loss ' + num(MM.holdout_with_map_effects, 4) + ' with map effects vs ' + num(MM.holdout_without_map_effects, 4) + ' without.'
-      : 'Per-map strength is tested every run but is not used yet: on unseen days it predicted maps worse than the overall rating (log loss ' + num(MM.holdout_best_tau_found, 4) + ' vs ' + num(MM.holdout_without_map_effects, 4) +
-        ', ' + esc(MM.holdout_maps || 0) + ' maps), so each map shows the same overall chance. It switches on automatically once more HLTV map history shows a gain. The records show where each team beat (+) or fell short of (−) what its rating expected on that map.';
-    return '<article class="detail-card"><h3>Map win chances</h3><p class="card-sub">' + esc(current.team_a) + ' vs ' + esc(current.team_b) + ' on every map in the active pool. ' + note + '</p><div class="map-chance-grid">' + cards + '</div></article>';
+    const pm = p.map_a;
+    const intro = perMap
+      ? 'Model odds for each map (' + esc(A) + ' · ' + esc(B) + '), from the overall ratings plus each team\'s results on that map.'
+      : '<b>On any single map the model gives ' + esc(A) + ' ' + pct(pm) + ' (odds ' + fairOdds(pm) + ') and ' + esc(B) + ' ' + pct(1 - pm) + ' (odds ' + fairOdds(1 - pm) + ').</b> ' +
+        'It is the same for every map on purpose: map-by-map differences were tested on past matches and did not predict better yet (' + esc(MM.holdout_maps || 0) +
+        ' maps), so they are not used. They switch on by themselves once more map history shows they help.';
+    return '<article class="detail-card"><h3>Maps</h3><p class="card-sub">' + intro + '</p><div class="map-chance-grid">' + cards + '</div>' +
+      '<p class="card-sub" style="margin:12px 0 0">Each card: maps won–lost on that map in the HLTV data (' + esc(hltvWindow()) + '). "Better/worse than expected" compares the wins with what the ratings of the opponents they faced predicted; hover a line for the numbers. Small samples, so treat single maps with care.</p></article>';
   }
   function maps() {
     const a = hteam(current.team_a_key), b = hteam(current.team_b_key);
