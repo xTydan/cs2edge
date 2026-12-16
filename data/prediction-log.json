@@ -3,6 +3,20 @@
  "model_version": "bt-map-v2",
  "entries": [
   {
+   "id": "pandascore-1871166",
+   "source": "PandaScore",
+   "team_a": "BARCA",
+   "team_b": "Imperial",
+   "starts_at": "2026-12-17T22:00:00Z",
+   "best_of": 3,
+   "event": "Playoffs",
+   "prob_a": 0.2717,
+   "model_version": "bt-map-v2",
+   "predicted_at": "2026-12-16T15:06:15Z",
+   "first_predicted_at": "2026-12-16T15:06:15Z",
+   "status": "pending"
+  },
+  {
    "id": "pandascore-1856460",
    "source": "PandaScore",
    "team_a": "Butterfly",
@@ -12,7 +26,7 @@
    "event": "Playoffs",
    "prob_a": 0.43,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T09:09:24Z",
    "status": "pending"
   },
@@ -24,9 +38,9 @@
    "starts_at": "2026-12-17T10:00:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.3572,
+   "prob_a": 0.3575,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T06:18:03Z",
    "status": "pending"
   },
@@ -40,7 +54,7 @@
    "event": "Playoffs",
    "prob_a": 0.6781,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-14T22:25:56Z",
    "status": "pending"
   },
@@ -54,7 +68,7 @@
    "event": "Group A",
    "prob_a": 0.363,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T11:53:46Z",
    "status": "pending"
   },
@@ -68,7 +82,7 @@
    "event": "Playoffs",
    "prob_a": 0.7923,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T04:01:57Z",
    "status": "pending"
   },
@@ -82,7 +96,7 @@
    "event": "Playoffs",
    "prob_a": 0.8174,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T01:07:36Z",
    "status": "pending"
   },
@@ -96,7 +110,7 @@
    "event": "Playoffs",
    "prob_a": 0.6305,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-15T16:14:21Z",
    "status": "pending"
   },
@@ -124,7 +138,7 @@
    "event": "Playoffs",
    "prob_a": 0.3436,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T07:40:21Z",
    "status": "pending"
   },
@@ -138,7 +152,7 @@
    "event": "Playoffs",
    "prob_a": 0.7395,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-15T16:14:21Z",
    "status": "pending"
   },
@@ -152,7 +166,7 @@
    "event": "Playoffs",
    "prob_a": 0.3539,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T03:34:57Z",
    "status": "pending"
   },
@@ -166,7 +180,7 @@
    "event": "Group B",
    "prob_a": 0.7108,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T01:07:36Z",
    "status": "pending"
   },
@@ -180,7 +194,7 @@
    "event": "Group B",
    "prob_a": 0.4239,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T03:34:57Z",
    "status": "pending"
   },
@@ -194,7 +208,7 @@
    "event": "Group B",
    "prob_a": 0.4391,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T01:07:36Z",
    "status": "pending"
   },
@@ -208,7 +222,7 @@
    "event": "Group B",
    "prob_a": 0.6026,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T03:34:57Z",
    "status": "pending"
   },
@@ -236,7 +250,7 @@
    "event": "Group B",
    "prob_a": 0.658,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T01:07:36Z",
    "status": "pending"
   },
@@ -250,7 +264,7 @@
    "event": "Group B",
    "prob_a": 0.2753,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T01:07:36Z",
    "status": "pending"
   },
@@ -264,7 +278,7 @@
    "event": "Group B",
    "prob_a": 0.3267,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T01:07:36Z",
    "status": "pending"
   },
@@ -276,9 +290,9 @@
    "starts_at": "2026-12-16T17:45:00Z",
    "best_of": 1,
    "event": "Group B",
-   "prob_a": 0.586,
+   "prob_a": 0.5861,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T03:34:57Z",
    "status": "pending"
   },
@@ -292,7 +306,7 @@
    "event": "Group B",
    "prob_a": 0.4829,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T01:07:36Z",
    "status": "pending"
   },
@@ -306,7 +320,7 @@
    "event": "Group B",
    "prob_a": 0.3655,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T03:34:57Z",
    "status": "pending"
   },
@@ -318,9 +332,9 @@
    "starts_at": "2026-12-16T16:00:00Z",
    "best_of": 3,
    "event": "Group A",
-   "prob_a": 0.8075,
+   "prob_a": 0.8074,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T11:53:46Z",
    "status": "pending"
   },
@@ -334,7 +348,7 @@
    "event": "Group E",
    "prob_a": 0.7865,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-14T22:25:56Z",
    "status": "pending"
   },
@@ -348,7 +362,7 @@
    "event": "Group F",
    "prob_a": 0.7159,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-14T22:25:56Z",
    "status": "pending"
   },
@@ -360,9 +374,9 @@
    "starts_at": "2026-12-16T15:30:00Z",
    "best_of": 3,
    "event": "Group G",
-   "prob_a": 0.7755,
+   "prob_a": 0.7756,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-15T16:14:21Z",
    "status": "pending"
   },
@@ -376,7 +390,7 @@
    "event": "Group H",
    "prob_a": 0.7775,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T04:01:57Z",
    "status": "pending"
   },
@@ -390,7 +404,7 @@
    "event": "Group A",
    "prob_a": 0.3665,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T01:07:36Z",
    "status": "pending"
   },
@@ -402,9 +416,9 @@
    "starts_at": "2026-12-16T15:30:00Z",
    "best_of": 1,
    "event": "Group A",
-   "prob_a": 0.294,
+   "prob_a": 0.2939,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T14:38:44Z",
+   "predicted_at": "2026-12-16T15:06:15Z",
    "first_predicted_at": "2026-12-16T01:20:13Z",
    "status": "pending"
   },
