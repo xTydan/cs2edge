@@ -8,11 +8,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=dev" />
-  <link rel="stylesheet" href="detail-consistency.css?v=dev" />
-  <link rel="stylesheet" href="workspace.css?v=dev" />
-  <link rel="stylesheet" href="model.css?v=dev" />
-  <link rel="stylesheet" href="market.css?v=dev" />
+  <script>
+    // GitHub Pages caches files for up to 10 minutes; a 5-minute stamp makes browsers fetch new data and code by itself.
+    window.CS2EDGE_V = Math.floor(Date.now() / 300000);
+    ['styles.css', 'detail-consistency.css', 'workspace.css', 'model.css', 'market.css'].forEach(f => document.write('<link rel="stylesheet" href="' + f + '?v=' + window.CS2EDGE_V + '" />'));
+  </script>
 </head>
 <body>
   <div class="app-shell">
@@ -129,10 +129,8 @@
     </main>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="matches-data.js?v=dev"></script>
-  <script src="data/model.js?v=dev"></script>
-  <script src="data/hltv-insights.js?v=dev"></script>
-  <script src="map-art.js?v=dev"></script>
-  <script src="app.js?v=dev"></script>
+  <script>
+    ['matches-data.js', 'data/model.js', 'data/hltv-insights.js', 'map-art.js', 'app.js'].forEach(f => document.write('<script src="' + f + '?v=' + window.CS2EDGE_V + '"><\/script>'));
+  </script>
 </body>
 </html>

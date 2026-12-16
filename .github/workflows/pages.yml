@@ -34,14 +34,11 @@ jobs:
       - name: Validate static site files
         run: |
           for f in index.html styles.css detail-consistency.css workspace.css model.css app.js matches-data.js data/model.js; do test -f "$f"; done
-          grep -q 'data/model.js' index.html
-          grep -q 'model.css' index.html
+          grep -q "'data/model.js'" index.html
+          grep -q "'model.css'" index.html
           node --check app.js
           node --check matches-data.js
           node --check data/model.js
-
-      - name: Version asset URLs (browsers fetch new files after each deploy, no Ctrl+F5 needed)
-        run: sed -i "s/?v=dev/?v=${GITHUB_SHA::7}/g" index.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
