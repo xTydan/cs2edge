@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from collector.hltv_importer import build_payload, normalize_match, parse_cell
+from collector.hltv_importer import build_payload, iso_date, normalize_match, parse_cell, player_form
 
 
 class HltvImporterTests(unittest.TestCase):
@@ -55,6 +55,31 @@ class HltvImporterTests(unittest.TestCase):
             self.assertEqual(payload["matches"][0]["maps"][0]["map"], "Nuke")
             self.assertIn("field_coverage", payload)
             self.assertEqual(payload["data_status"], "imported_snapshot")
+
+    def test_scraper_v2_export_keeps_hltv_ids_dates_and_lineups(self):
+        lineups = ('{"team_1": [{"player_id": 25456, "nick": "kalyambys", "kills": 56, "deaths": 36, "adr": 91.7,'
+                   ' "kast": 77.6, "swing": 4.78, "rating": 1.52}], "team_2": [{"player_id": 13539, "nick": "LK",'
+                   ' "kills": 30, "deaths": 40, "adr": 70.1, "kast": 65.0, "swing": -3.3, "rating": 0.80}]}')
+        row = normalize_match({
+            "match_id": "2401252", "team_1": "KOMANDA", "team_2": "LEO SE", "team_1_id": "14181", "team_2_id": "13711",
+            "score_team_1": "2", "score_team_2": "1", "winner": "KOMANDA", "date": "15/12/2026", "hour": "21",
+            "datetime_utc": "2026-12-15T20:00+00:00", "event": "AR3NA", "event_id": "9538", "mode": "Bo3",
+            "maps": '[{"map": "Nuke", "picked_by": "N/A", "winner": "KOMANDA", "score": "13:7"}]',
+            "lineups": lineups,
+        }, "2026-12-16T00:00:00Z")
+        self.assertEqual(row["match_id"], "hltv-2401252")
+        self.assertEqual((row["team_a_id"], row["team_b_id"], row["event_id"]), (14181, 13711, 9538))
+        self.assertEqual((row["date"], row["played_at"], row["best_of"]), ("2026-12-15", "2026-12-15T20:00Z", 3))
+        self.assertEqual(row["lineups"]["team_1"][0]["rating"], 1.52)
+        form = player_form([row])
+        self.assertEqual({f["nick"]: f["avg_rating"] for f in form}, {"kalyambys": 1.52, "LK": 0.8})
+        self.assertEqual(form[0]["team"], "KOMANDA")
+
+    def test_scraper_date_format_without_datetime_utc(self):
+        self.assertEqual(iso_date("01/08/2026"), "2026-08-01")
+        row = normalize_match({"team_1": "A", "team_2": "B", "score_team_1": "1", "score_team_2": "0",
+                               "date": "01/08/2026", "hour": "9"}, "now")
+        self.assertEqual(row["played_at"], "2026-08-01T09:00:00Z")
 
     def test_empty_input_produces_empty_payload_without_fabrication(self):
         with tempfile.TemporaryDirectory() as temp:

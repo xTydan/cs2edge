@@ -128,13 +128,13 @@ def results_from_csv_import(payload: Any) -> list[dict[str, Any]]:
         a, b = item.get("score_team_a"), item.get("score_team_b")
         if not isinstance(a, (int, float)) or not isinstance(b, (int, float)) or a == b:
             continue
-        played = parse_time(item.get("date"))
+        played = parse_time(item.get("played_at")) or parse_time(item.get("date"))
         if not played:
             continue
         maps_known = max(a, b) <= 5
         rows.append({
             "id": item.get("match_id"), "source": "HLTV export", "played_at": iso(played),
-            "best_of": None, "team_a": item.get("team_a"), "team_b": item.get("team_b"),
+            "best_of": item.get("best_of"), "team_a": item.get("team_a"), "team_b": item.get("team_b"),
             "score_a": int(a) if maps_known else (1 if a > b else 0),
             "score_b": int(b) if maps_known else (0 if a > b else 1),
             "winner": "a" if a > b else "b", "event": item.get("event"), "tier": None,
