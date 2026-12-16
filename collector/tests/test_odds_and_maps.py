@@ -158,3 +158,84 @@ class MapModelTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+from collector import polymarket_flow as pf  # noqa: E402
+
+
+def raw_trade(ts, outcome, usd, wallet, price=0.5, cond="0xmatch", tx=None):
+    return {"side": "BUY", "timestamp": ts, "size": usd / price, "price": price, "condition_id": cond,
+            "proxy_wallet": wallet, "outcome": outcome, "transaction_hash": tx or f"0x{ts}{wallet}", "token_id": "1"}
+
+
+class HistoryTests(unittest.TestCase):
+    def test_open_close_and_live_are_kept_apart(self):
+        ev = pm.normalize_event(gamma_event(), NOW)            # starts 2026-12-17 12:00
+        h = pm.update_history(None, [ev], NOW)
+        e = h["events"][ev["id"]]
+        self.assertEqual(e["open"]["mid_a"], 0.785)
+        self.assertEqual(e["close"]["mid_a"], 0.785)
+        later = NOW + timedelta(hours=10)
+        ev2 = {**ev, "markets": {**ev["markets"], "match": {**ev["markets"]["match"], "mid_a": 0.70}}}
+        h = pm.update_history(h, [ev2], later)
+        live = NOW + timedelta(hours=17)                        # after the start
+        ev3 = {**ev, "markets": {**ev["markets"], "match": {**ev["markets"]["match"], "mid_a": 0.95}}}
+        h = pm.update_history(h, [ev3], live)
+        e = h["events"][ev["id"]]
+        self.assertEqual((e["open"]["mid_a"], e["close"]["mid_a"], e["live"]["mid_a"]), (0.785, 0.70, 0.95))
+        self.assertEqual([p[2] for p in e["points"]], [0, 0, 1])
+        h = pm.update_history(h, [], live + timedelta(days=4))
+        self.assertEqual(h["events"], {})                      # dropped 3 days after the start
+
+    def test_in_play_prices_are_not_valued_and_close_is_oriented(self):
+        ev = pm.normalize_event(gamma_event(), NOW)
+        h = pm.update_history(None, [ev], NOW)
+        f = fixture("Hype Tech", "Luminosity", p_series=0.35, status="live")
+        attach_markets([f], {"events": [ev]}, h, None, NOW)
+        mk = f["market"]
+        self.assertTrue(mk["in_play"])
+        self.assertIsNone(mk["markets"]["match"]["value"])
+        self.assertAlmostEqual(mk["history"]["close"]["mid_a"], 0.215)
+        self.assertAlmostEqual(mk["history"]["close_edge_a"], 0.135)
+        self.assertEqual(opportunities([f], NOW), [])
+
+
+class FlowTests(unittest.TestCase):
+    def test_summary_and_imbalance(self):
+        now = int(NOW.timestamp())
+        trades = [pf.normalize_trade(raw_trade(now - 4 * 3600, "Luminosity", 600, "w1")),
+                  pf.normalize_trade(raw_trade(now - 3 * 3600, "Hype Tech", 400, "w2")),
+                  pf.normalize_trade(raw_trade(now - 1200, "Hype Tech", 500, "w3")),
+                  pf.normalize_trade(raw_trade(now - 900, "Hype Tech", 400, "w4")),
+                  pf.normalize_trade(raw_trade(now - 600, "Hype Tech", 300, "w5")),
+                  pf.normalize_trade(raw_trade(now - 300, "Luminosity", 100, "w1"))]
+        s = pf.summarise(trades, ["Luminosity", "Hype Tech"], now)
+        hype = s["sides"][1]
+        self.assertEqual((hype["usd"], hype["recent_usd"], hype["recent_wallets"]), (1600, 1200, 3))
+        self.assertAlmostEqual(hype["recent_share"], 1200 / 1300, places=4)
+        self.assertAlmostEqual(hype["prior_share"], 0.4)
+        imb = pf.imbalance(s)
+        self.assertEqual(imb["team"], "Hype Tech")
+        self.assertFalse(imb["single_wallet"])
+        self.assertAlmostEqual(imb["delta_pp"], round((1200 / 1300 - 0.4) * 100, 1))
+
+    def test_one_wallet_is_flagged_and_sell_or_bad_rows_dropped(self):
+        now = int(NOW.timestamp())
+        trades = [pf.normalize_trade(raw_trade(now - 100 - i, "Hype Tech", 400, "whale")) for i in range(3)]
+        imb = pf.imbalance(pf.summarise(trades, ["Luminosity", "Hype Tech"], now))
+        self.assertTrue(imb["single_wallet"])
+        self.assertIsNone(pf.normalize_trade({**raw_trade(now, "A", 200, "x"), "side": "SELL"}))
+        self.assertIsNone(pf.normalize_trade({**raw_trade(now, "A", 200, "x"), "price": 1.5}))
+
+    def test_flow_is_attached_in_fixture_order(self):
+        now = int(NOW.timestamp())
+        ev = pm.normalize_event(gamma_event(), NOW)
+        ev["markets"]["match"]["condition_id"] = "0xmatch"
+        trades = [pf.normalize_trade(raw_trade(now - 60 * i, "Hype Tech", 300, f"w{i}")) for i in range(1, 5)]
+        flow = pf.build_flow([ev], trades, NOW, True)
+        self.assertEqual(flow["imbalances"][0]["team"], "Hype Tech")
+        f = fixture("Hype Tech", "Luminosity")
+        attach_markets([f], {"events": [ev]}, None, flow, NOW)
+        fm = f["market"]["flow"]["match"]
+        self.assertEqual(fm["a"]["team"], "Hype Tech")
+        self.assertEqual(fm["imbalance"]["side"], "a")

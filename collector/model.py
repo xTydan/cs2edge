@@ -416,8 +416,43 @@ def value_of(p_a: float, market: dict[str, Any]) -> dict[str, Any] | None:
     return out
 
 
-def attach_markets(fixtures: list[dict[str, Any]], odds: Any) -> dict[str, Any]:
+def orient_history(entry: dict[str, Any] | None, event: dict[str, Any], flipped: bool) -> dict[str, Any] | None:
+    """Opening, pre-match close and in-play prices of the match market, in the fixture's team order."""
+    if not entry:
+        return None
+    swap = flipped != (entry.get("team_a") != event.get("team_a"))
+    fix = lambda v: round(1 - v, 4) if (swap and v is not None) else v
+    out = {}
+    for key in ("open", "close", "live"):
+        point = entry.get(key)
+        out[key] = {"t": point["t"], "mid_a": fix(point.get("mid_a"))} if point else None
+    out["points"] = [[t, fix(v), live] for t, v, live in (entry.get("points") or [])[-60:]]
+    return out
+
+
+def orient_flow(flow: dict[str, Any] | None, team_a: str, team_b: str) -> dict[str, Any] | None:
+    """Buying flow per market with sides in the fixture's team order (matched by team key)."""
+    if not flow:
+        return None
+    ka, kb = team_key(team_a), team_key(team_b)
+    out = {}
+    for key, m in (flow.get("markets") or {}).items():
+        by_key = {team_key(s["team"]): s for s in m.get("sides", [])}
+        if ka not in by_key or kb not in by_key:
+            continue
+        imb = m.get("imbalance")
+        out[key] = {**{k: m.get(k) for k in ("total_usd", "recent_usd", "prior_usd", "rate_vs_prior")},
+                    "a": by_key[ka], "b": by_key[kb],
+                    "imbalance": ({**imb, "side": "a" if team_key(imb["team"]) == ka else "b"} if imb else None)}
+    return out or None
+
+
+def attach_markets(fixtures: list[dict[str, Any]], odds: Any, history: Any = None, flow: Any = None,
+                   now: datetime | None = None) -> dict[str, Any]:
     events = (odds or {}).get("events", []) or []
+    hist = (history or {}).get("events") or {}
+    flows = (flow or {}).get("events") or {}
+    now = now or datetime.now(timezone.utc)
     matched = 0
     for fixture in fixtures:
         fixture["market"] = None
@@ -426,20 +461,40 @@ def attach_markets(fixtures: list[dict[str, Any]], odds: Any) -> dict[str, Any]:
             continue
         event, flipped = found
         matched += 1
+        start = parse_time(fixture.get("starts_at")) or parse_time(event.get("starts_at"))
+        in_play = fixture.get("status") == "live" or bool(start and start <= now)
+        history_ = orient_history(hist.get(event.get("id")), event, flipped)
         markets = {}
         for key, raw in (event.get("markets") or {}).items():
             m = orient_market(raw, flipped)
+            m["in_play"] = in_play
             pred = fixture.get("prediction")
             if pred:
                 p = pred["series_a"] if key == "match" else pred["map_a"]
                 m["model_a"] = round(p, 4)
-                m["value"] = value_of(p, m)
+                # the model is a pre-match number: in-play prices are never compared with it
+                m["value"] = None if in_play else value_of(p, m)
             markets[key] = m
-        fixture["market"] = {"source": "Polymarket", "url": event.get("url"), "title": event.get("title"),
-                             "collected_at": (odds or {}).get("collected_at"), "markets": markets}
+        close = (history_ or {}).get("close")
+        if in_play and close and fixture.get("prediction"):
+            p = fixture["prediction"]["series_a"]
+            history_["close_edge_a"] = round(p - close["mid_a"], 4)
+        fixture["market"] = {"source": "Polymarket", "event_id": event.get("id"), "url": event.get("url"),
+                             "title": event.get("title"), "collected_at": (odds or {}).get("collected_at"),
+                             "in_play": in_play, "markets": markets, "history": history_,
+                             "flow": orient_flow(flows.get(event.get("id")), fixture["team_a"], fixture["team_b"])}
     return {"source": "Polymarket", "collected_at": (odds or {}).get("collected_at"), "events": len(events),
             "matched_fixtures": matched, "max_spread": (odds or {}).get("max_spread"),
             "min_liquidity": (odds or {}).get("min_liquidity")}
+
+
+def flow_summary(flow: Any, fixtures: list[dict[str, Any]]) -> dict[str, Any] | None:
+    """The largest buying imbalances of the last hour, linked to fixtures where matched."""
+    if not flow:
+        return None
+    by_event = {f["market"]["event_id"]: f["id"] for f in fixtures if f.get("market")}
+    return {k: flow.get(k) for k in ("collected_at", "window_minutes", "baseline_hours", "min_trade_usd", "complete", "trades")} | {
+        "imbalances": [{**i, "fixture_id": by_event.get(i["event_id"])} for i in (flow.get("imbalances") or [])[:12]]}
 
 
 def opportunities(fixtures: list[dict[str, Any]], now: datetime) -> list[dict[str, Any]]:
@@ -638,7 +693,9 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
             fixture["prediction"] = None
         fixture["map_records"] = {"a": map_record(ka), "b": map_record(kb)} if pool else None
 
-    market_info = attach_markets(fixtures, read_json(root / "data/odds-polymarket.json"))
+    flow_data = read_json(root / "data/flow-polymarket.json")
+    market_info = attach_markets(fixtures, read_json(root / "data/odds-polymarket.json"),
+                                 read_json(root / "data/odds-history.json"), flow_data, now)
     for fixture in fixtures:
         del fixture["_ka"], fixture["_kb"]
 
@@ -689,6 +746,7 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
                                 "predicted unseen maps better."},
         "market": market_info,
         "opportunities": opportunities(fixtures, now),
+        "flow": flow_summary(flow_data, fixtures),
         "prediction_log_summary": log_summary(log_entries),
         "fixtures": fixtures,
         "teams": teams,

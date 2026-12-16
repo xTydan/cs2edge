@@ -4,7 +4,10 @@ Polymarket is a prediction market: a share of a team pays 1 USD if the team wins
 market's probability. Only the order book's best bid and best ask are taken; a market whose spread is
 wider than MAX_SPREAD is kept but marked unreliable (thin books often sit at a placeholder 0.50/0.50).
 
-Output: data/odds-polymarket.json
+Output: data/odds-polymarket.json (current prices) and data/odds-history.json (opening price, last price
+before the start and the in-play line of the match-winner market, kept 3 days after the start).
+
+data/odds-polymarket.json
   events[]: slug, url, title, starts_at, best_of, team_a, team_b, markets{match, map1, map2, map3}
   market:   bid_a, ask_a (prices of team_a; team_b costs 1 - bid_a), mid_a, spread, liquidity, reliable
 """
@@ -92,7 +95,8 @@ def normalize_market(market: dict[str, Any]) -> dict[str, Any] | None:
     prices = [_num(p) for p in _list(market.get("outcomePrices"))]
     out: dict[str, Any] = {"outcomes": outcomes, "bid_a": bid, "ask_a": ask, "mid_a": None, "spread": None,
                            "liquidity": round(liquidity, 2), "displayed_a": prices[0] if prices else None,
-                           "accepting_orders": bool(market.get("acceptingOrders", True)), "reliable": False}
+                           "accepting_orders": bool(market.get("acceptingOrders", True)), "reliable": False,
+                           "condition_id": str(market.get("conditionId") or "").lower() or None}
     if bid is not None and ask is not None and 0 < bid < ask < 1:
         out["mid_a"] = round((bid + ask) / 2, 4)
         out["spread"] = round(ask - bid, 4)
@@ -166,10 +170,45 @@ def fetch_events(session: requests.Session, now: datetime) -> list[dict[str, Any
     return sorted(events.values(), key=lambda e: e["starts_at"] or "")
 
 
+HISTORY_POINTS = 120
+HISTORY_KEEP_DAYS = 3
+
+
+def update_history(history: dict[str, Any] | None, events: list[dict[str, Any]], now: datetime) -> dict[str, Any]:
+    """Opening price, last pre-start price ('close') and a price line of each event's match market.
+
+    Only reliable mid prices are recorded. Prices observed after the start are in-play prices and never
+    replace the pre-start close."""
+    out = dict((history or {}).get("events") or {})
+    stamp = _iso(now)
+    for event in events:
+        match = event["markets"].get("match") or {}
+        mid = match.get("mid_a") if match.get("reliable") else None
+        entry = out.get(event["id"]) or {"slug": event["slug"], "team_a": event["team_a"], "team_b": event["team_b"],
+                                         "open": None, "close": None, "points": []}
+        entry["starts_at"] = event["starts_at"]
+        if entry.get("team_a") != event["team_a"]:  # sides are defined by the first observation
+            mid = round(1 - mid, 4) if mid is not None else None
+        if mid is not None:
+            started = _time(event["starts_at"]) <= now
+            if not entry["open"] and not started:
+                entry["open"] = {"t": stamp, "mid_a": mid}
+            if not started:
+                entry["close"] = {"t": stamp, "mid_a": mid}
+            else:
+                entry["live"] = {"t": stamp, "mid_a": mid}
+            entry["points"] = (entry["points"] + [[stamp, mid, 1 if started else 0]])[-HISTORY_POINTS:]
+        out[event["id"]] = entry
+    keep_after = now - timedelta(days=HISTORY_KEEP_DAYS)
+    out = {k: v for k, v in out.items() if (_time(v.get("starts_at")) or now) >= keep_after}
+    return {"schema_version": 1, "updated_at": stamp, "events": out}
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Collect CS2 match prices from Polymarket.")
     parser.add_argument("--output", type=Path, default=Path("data/odds-polymarket.json"))
     parser.add_argument("--status", default=None)
+    parser.add_argument("--history", type=Path, default=Path("data/odds-history.json"))
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
     from collector.hltv_collector import write_status
@@ -187,6 +226,12 @@ def main() -> int:
                "event_count": len(events), "events": events}
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    try:
+        old = json.loads(args.history.read_text(encoding="utf-8")) if args.history.exists() else None
+    except ValueError:
+        old = None
+    args.history.write_text(json.dumps(update_history(old, events, now), ensure_ascii=False, separators=(",", ":")) + "\n",
+                            encoding="utf-8")
     reliable = sum(1 for e in events if e["markets"]["match"]["reliable"])
     write_status(args.status, "polymarket_odds", True, f"{len(events)} matches, {reliable} with a usable price", len(events))
     LOG.info("Polymarket: %s CS2 matches, %s with a usable match price", len(events), reliable)

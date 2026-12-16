@@ -53,13 +53,33 @@
   const decOdds = price => (price > 0 && price < 1) ? (1 / price).toFixed(2) : '—';
   const signedPct = v => (v === null || v === undefined) ? '—' : (v > 0 ? '+' : '') + (v * 100).toFixed(1) + ' pp';
   const matchMarket = f => { const m = f.market?.markets?.match; return m && m.reliable ? m : null; };
+  const plural = (n, word) => n + ' ' + word + (n === 1 ? '' : 's');
+  const usd = v => v == null ? '—' : '$' + Math.round(v).toLocaleString('en-US');
+  const pairChip = (label, a, b, cls, title) => '<span class="odds-chip ' + (cls || '') + '"' + (title ? ' title="' + esc(title) + '"' : '') + '><em>' + label + '</em><b>' + a + '</b><i>·</i><b>' + b + '</b></span>';
   function oddsChip(f) {
-    const m = matchMarket(f);
-    if (!m) return f.market ? '<span class="odds-chip is-thin" title="Polymarket order book too thin for a fair price">no price</span>' : '<span class="odds-none">—</span>';
-    const live = f.status === 'live';
-    const v = m.value, best = !live && v && v[v.pick].edge >= VALUE_EDGE ? v.pick : null;
-    return '<span class="odds-chip' + (live ? ' is-live' : '') + '" title="' + (live ? 'In-play prices: they follow the live score, the pre-match model is not comparable' : 'Decimal odds to buy each side on Polymarket (1 / price)') + '"><b class="' + (best === 'a' ? 'is-value' : '') + '">' + decOdds(m.ask_a) +
-      '</b><i>·</i><b class="' + (best === 'b' ? 'is-value' : '') + '">' + decOdds(1 - m.bid_a) + '</b></span>';
+    const mk = f.market;
+    if (!mk) return '<span class="odds-none">—</span>';
+    const m = mk.markets?.match, h = mk.history || {};
+    if (mk.in_play) {
+      const pre = h.close ? pairChip('PRE', decOdds(h.close.mid_a), decOdds(1 - h.close.mid_a), 'is-pre', 'Last Polymarket price before the start (mid)') : '';
+      const live = m && m.reliable ? pairChip('LIVE', decOdds(m.ask_a), decOdds(1 - m.bid_a), 'is-live', 'In-play price to buy now; follows the live score') : '';
+      return '<span class="odds-stack">' + (pre || '') + (live || (pre ? '' : '<span class="odds-chip is-thin">no price</span>')) + '</span>';
+    }
+    if (!m || !m.reliable) return '<span class="odds-chip is-thin" title="Polymarket order book too thin for a fair price">no price</span>';
+    const v = m.value, best = v && v[v.pick].edge >= VALUE_EDGE ? v.pick : null;
+    const moved = h.open && m.mid_a != null ? m.mid_a - h.open.mid_a : 0;
+    return '<span class="odds-stack"><span class="odds-chip" title="Decimal odds to buy each side on Polymarket (1 / price)"><b class="' + (best === 'a' ? 'is-value' : '') + '">' + decOdds(m.ask_a) +
+      '</b><i>·</i><b class="' + (best === 'b' ? 'is-value' : '') + '">' + decOdds(1 - m.bid_a) + '</b></span>' +
+      (h.open && Math.abs(moved) >= 0.02 ? '<small class="odds-move">open ' + decOdds(h.open.mid_a) + ' · ' + decOdds(1 - h.open.mid_a) + '</small>' : '') + '</span>';
+  }
+  function priceLine(points) {
+    const pts = (points || []).filter(p => p[1] != null);
+    if (pts.length < 2) return '';
+    const t0 = parseDate(pts[0][0]).getTime(), t1 = parseDate(pts[pts.length - 1][0]).getTime(), span = Math.max(1, t1 - t0);
+    const xy = p => ((parseDate(p[0]).getTime() - t0) / span * 296 + 2).toFixed(1) + ',' + (58 - p[1] * 56).toFixed(1);
+    const pre = pts.filter(p => !p[2]), live = pts.filter((p, i) => p[2] || (pts[i + 1] && pts[i + 1][2]));
+    return '<svg class="price-line" viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><line x1="0" x2="300" y1="30" y2="30" class="mid"/>' +
+      (pre.length > 1 ? '<polyline class="pre" points="' + pre.map(xy).join(' ') + '"/>' : '') + (live.length > 1 ? '<polyline class="live" points="' + live.map(xy).join(' ') + '"/>' : '') + '</svg>';
   }
   let currentFilter = 'all';
   let current = null;
@@ -141,6 +161,25 @@
       '<p class="value-note">Edge = model chance − price to buy (the ask; Polymarket fees not included). The model has not yet been shown to beat market prices: every logged prediction stores the market price too, and the comparison is in Analytics. A large gap often means news the model cannot see, such as a stand-in or roster change. Not betting advice.</p>';
   }
 
+  function renderFlow() {
+    const root = $('#flowPanel'); if (!root) return;
+    const F = MODEL?.flow;
+    if (!F) { root.style.display = 'none'; return; }
+    const list = (F.imbalances || []).filter(i => { const t = parseDate(i.starts_at); return !t || (Date.now() - t.getTime()) / 36e5 < 6; }).slice(0, 4);
+    const card = i => {
+      const other = i.team === i.team_a ? i.team_b : i.team_a;
+      const open = i.fixture_id ? ' data-open-match="' + esc(i.fixture_id) + '"' : '';
+      return '<div class="flow-card' + (i.single_wallet ? ' is-weak' : '') + '"' + open + '><div class="flow-card-top"><strong>' + esc(i.team) + ' <span class="versus">vs</span> ' + esc(other) + '</strong><span class="flow-share">' + pct(i.share) + '</span></div>' +
+        '<small>' + esc(MARKET_LABEL[i.market] || i.market) + ' · ' + esc(fmtDay(i.starts_at) + ' ' + fmtTime(i.starts_at)) + '</small><div class="prob-bar"><i style="width:' + (i.share * 100).toFixed(0) + '%"></i><i style="width:' + (100 - i.share * 100).toFixed(0) + '%"></i></div>' +
+        '<p>' + esc(i.team) + ': ' + usd(i.usd) + ' in ' + plural(i.buys, 'buy') + ' from ' + plural(i.wallets, 'wallet') + (i.delta_pp != null ? ' · ' + (i.delta_pp >= 0 ? '+' : '') + num(i.delta_pp, 0) + ' pp vs earlier' : ' · no earlier buys to compare') + '</p>' +
+        (i.single_wallet ? '<p class="flow-warn">Mostly one wallet</p>' : '') + (i.fixture_id ? '' : (i.url ? '<a class="table-link" href="' + esc(i.url) + '" target="_blank" rel="noopener">Polymarket ↗</a>' : '')) + '</div>';
+    };
+    root.innerHTML = '<div class="panel-heading"><div><h3>Biggest buying imbalances · last ' + (F.window_minutes || 60) + ' min</h3><p>Share of the observed Polymarket buys ($' + (F.min_trade_usd || 100) + '+) that went to one team, compared with the ' +
+      (F.baseline_hours || 6) + ' h before · ' + esc(ago(F.collected_at)) + '</p></div><span class="soft-tag">BUY FLOW</span></div>' +
+      (list.length ? '<div class="flow-grid">' + list.map(card).join('') + '</div>' : '<div class="empty-list-note">No market has a one-sided hour right now (75%+ of $500+ in buys).</div>') +
+      '<p class="value-note">Observed buys only, not net positions or full volume. A one-sided hour can come from one large wallet, hedging or public news; it is not proof of a fixed match or inside information.</p>';
+  }
+
   // ---------------------------------------------------------------- matches
   function renderMatches() {
     const term = ($('#matchSearch')?.value || '').trim().toLowerCase();
@@ -192,22 +231,52 @@
   function marketCard() {
     const mk = current.market;
     if (!mk) return MARKET ? '<article class="detail-card"><h3>Market prices</h3>' + empty('No Polymarket market for this match', 'Polymarket lists mainly bigger CS2 matches; prices appear here when one is found with the same teams and start time.') + '</article>' : '';
+    const A = current.team_a, B = current.team_b, h = mk.history || {}, p = current.prediction;
+    const hrow = (label, point, note) => point ? '<tr><td>' + label + '<small>' + esc(fmtDay(point.t) + ' ' + fmtTime(point.t)) + '</small></td><td><strong>' + decOdds(point.mid_a) + '</strong><small>' + pct(point.mid_a, 1) +
+      '</small></td><td><strong>' + decOdds(1 - point.mid_a) + '</strong><small>' + pct(1 - point.mid_a, 1) + '</small></td><td>' + (note || '') + '</td></tr>' : '';
+    const closeNote = p && h.close ? (mk.in_play ? 'model ' + pct(p.series_a, 1) + ' vs close: <span class="' + (h.close_edge_a >= VALUE_EDGE ? 'edge-pos' : h.close_edge_a <= -VALUE_EDGE ? 'edge-neg' : '') + '">' + signedPct(h.close_edge_a) + ' for ' + esc(A) + '</span>' : 'latest pre-match price') : '';
+    const history = (h.open || h.close || h.live) ? '<h4 class="card-subhead">Price history · match winner</h4><div class="table-scroll"><table class="map-table compare-table"><thead><tr><th></th><th>' + esc(A) + '</th><th>' + esc(B) +
+      '</th><th></th></tr></thead><tbody>' + hrow('Opening', h.open, 'first price seen') + hrow(mk.in_play ? 'Pre-match (close)' : 'Now', h.close, closeNote) +
+      (mk.in_play ? hrow('Live', h.live, 'in-play, follows the score') : '') + '</tbody></table></div>' + priceLine(h.points) +
+      '<p class="card-sub" style="margin:6px 0 0">Line: chance of ' + esc(A) + ' over time (blue pre-match, orange in-play). Odds here are 1 / mid price.</p>' : '';
     const order = ['match', 'map1', 'map2', 'map3'].filter(k => mk.markets?.[k]);
-    const side = (m, s) => {
-      const price = s === 'a' ? m.ask_a : 1 - m.bid_a;
-      const v = m.value?.[s];
+    const side = (m, s_) => {
+      const price = s_ === 'a' ? m.ask_a : 1 - m.bid_a, v = m.value?.[s_];
       return '<td><strong>' + decOdds(price) + '</strong><small>buy at ' + pct(price, 1) + '</small>' + (v ? '<small class="' + (v.edge >= VALUE_EDGE ? 'edge-pos' : v.edge < 0 ? 'edge-neg' : '') + '">edge ' + signedPct(v.edge) + '</small>' : '') + '</td>';
     };
     const rows = order.map(k => {
       const m = mk.markets[k];
-      if (!m.reliable) return '<tr><td>' + esc(MARKET_LABEL[k] || k) + '</td><td colspan="4"><span class="workspace-muted">Order book too thin (spread ' + (m.spread != null ? pct(m.spread) : '—') + ', liquidity $' + num(m.liquidity) + '), no fair price</span></td></tr>';
+      if (!m.reliable) return '<tr><td>' + esc(MARKET_LABEL[k] || k) + '</td><td colspan="4"><span class="workspace-muted">' + (m.spread == null ? 'No open orders (map decided or market paused)' :
+        'Order book too thin (spread ' + pct(m.spread) + ', liquidity ' + usd(m.liquidity) + '), no fair price') + '</span></td></tr>';
       return '<tr><td>' + esc(MARKET_LABEL[k] || k) + (k === 'map3' ? '<small>only if 1–1</small>' : '') + '</td>' + side(m, 'a') + side(m, 'b') + '<td>' + pct(m.mid_a, 1) +
-        '<small>market for ' + esc(current.team_a) + '</small></td><td>' + (m.model_a != null ? pct(m.model_a, 1) : '—') + '<small>model for ' + esc(current.team_a) + '</small></td></tr>';
+        '<small>market for ' + esc(A) + '</small></td><td>' + (m.model_a != null ? pct(m.model_a, 1) : '—') + '<small>model for ' + esc(A) + '</small></td></tr>';
     }).join('');
-    return '<article class="detail-card"><h3>Market prices · Polymarket</h3><p class="card-sub">Decimal odds = 1 / price to buy (ask). Map markets are compared with the model\'s average map chance, because the map order is not known before the veto. Prices ' +
-      esc(ago(mk.collected_at)) + '; fees not included.</p><div class="table-scroll"><table class="map-table compare-table"><thead><tr><th>MARKET</th><th>' + esc(current.team_a) + '</th><th>' + esc(current.team_b) +
-      '</th><th>MARKET %</th><th>MODEL %</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
-      (mk.url ? '<a class="workspace-link" href="' + esc(mk.url) + '" target="_blank" rel="noopener">Open on Polymarket ↗</a>' : '') + '</article>';
+    return '<article class="detail-card"><h3>' + (mk.in_play ? 'Market prices · live now' : 'Market prices · Polymarket') + '</h3><p class="card-sub">' +
+      (mk.in_play ? 'The match has started: these are in-play prices that follow the score, so no edge is calculated from them. The model is compared with the last price before the start (below).'
+        : 'Decimal odds = 1 / price to buy (ask). Map markets are compared with the model\'s average map chance, because the map order is not known before the veto.') +
+      ' Prices ' + esc(ago(mk.collected_at)) + '; fees not included.</p><div class="table-scroll"><table class="map-table compare-table"><thead><tr><th>MARKET</th><th>' + esc(A) + '</th><th>' + esc(B) +
+      '</th><th>MARKET %</th><th>MODEL %</th></tr></thead><tbody>' + rows + '</tbody></table></div>' + history +
+      (mk.url ? '<a class="workspace-link" href="' + esc(mk.url) + '" target="_blank" rel="noopener">Open on Polymarket ↗</a>' : '') + '</article>' + flowCard();
+  }
+  function flowCard() {
+    const fl = current.market?.flow, F = MODEL?.flow;
+    if (!fl || !fl.match) return '';
+    const A = current.team_a, B = current.team_b;
+    const block = (key, label) => {
+      const m = fl[key]; if (!m) return '';
+      const row = (s_, name) => '<tr><td><strong>' + esc(name) + '</strong></td><td><strong>' + usd(s_.recent_usd) + '</strong><small>' + (s_.recent_share != null ? pct(s_.recent_share) + ' of the hour' : 'no buys') +
+        '</small></td><td>' + (s_.prior_share != null ? pct(s_.prior_share) : '—') + '</td><td><strong>' + usd(s_.usd) + '</strong><small>' + pct(s_.share) + ' · ' + s_.buys + ' buys</small></td><td>' + s_.wallets +
+        '<small>largest ' + (s_.top_wallet_share != null ? pct(s_.top_wallet_share) : '—') + '</small></td><td>' + num(s_.avg_odds, 2) + '</td></tr>';
+      const imb = m.imbalance;
+      const flag = imb ? '<p class="flow-flag' + (imb.single_wallet ? ' is-weak' : '') + '">' + esc((imb.side === 'a' ? A : B)) + ' took ' + pct(imb.share) + ' of the last hour\'s buys (' + usd(imb.usd) + ', ' + imb.wallets + ' wallets' +
+        (imb.delta_pp != null ? ', ' + (imb.delta_pp >= 0 ? '+' : '') + num(imb.delta_pp, 0) + ' pp vs earlier' : '') + ').' + (imb.single_wallet ? ' Mostly one wallet, so it says little about the wider market.' : '') + '</p>' : '';
+      return '<h4 class="card-subhead">' + esc(label) + ' · ' + usd(m.total_usd) + ' bought in ' + (F?.baseline_hours || 6) + ' h' + (m.rate_vs_prior != null ? ' · last hour ' + num(m.rate_vs_prior, 1) + '× the usual pace' : '') + '</h4>' + flag +
+        '<div class="table-scroll"><table class="map-table compare-table"><thead><tr><th>TEAM</th><th>LAST ' + (F?.window_minutes || 60) + ' MIN</th><th>SHARE BEFORE</th><th>' + (F?.baseline_hours || 6) + ' H TOTAL</th><th>WALLETS</th><th>AVG ODDS</th></tr></thead><tbody>' +
+        row(m.a, A) + row(m.b, B) + '</tbody></table></div>';
+    };
+    return '<article class="detail-card"><h3>Buying flow · Polymarket</h3><p class="card-sub">Buys of $' + (F?.min_trade_usd || 100) + '+ seen in public Polymarket trades' + (F?.collected_at ? ', ' + esc(ago(F.collected_at)) : '') +
+      '. This is not the full volume or net positions, and an imbalance is not evidence of a fixed match or inside information: one big wallet, hedging or public news can explain it.</p>' +
+      block('match', 'Match winner') + block('map1', 'Map 1 winner') + block('map2', 'Map 2 winner') + block('map3', 'Map 3 winner') + '</article>';
   }
   function hltvSnapshot() {
     const a = hteam(current.team_a_key), b = hteam(current.team_b_key);
@@ -367,6 +436,8 @@
       srcLine('HLTV fixtures', st.fixtures?.ok, st.fixtures?.last_attempt_at, st.fixtures?.ok === false ? (st.fixtures.message || 'error') : ((st.fixtures?.count ?? 0) + ' fixtures')) +
       srcLine('HLTV scraper export', HLTV ? true : null, HLTV?.collected_at, (inp.hltv_csv_matches || 0) + ' matches' + (HLTV ? ' · ' + HLTV.forfeits_excluded + ' forfeits excluded · ' +
         Object.keys(HT).length + ' teams with maps and lineups' : '')) +
+      srcLine('Polymarket prices', st.polymarket_odds?.ok, st.polymarket_odds?.last_attempt_at, st.polymarket_odds?.message || 'not run yet') +
+      srcLine('Polymarket buying flow', st.polymarket_flow?.ok, st.polymarket_flow?.last_attempt_at, st.polymarket_flow?.message || 'not run yet') +
       '<div><span>Results in the model</span><b>' + esc((inp.combined_matches || 0) + (inp.first_match ? ' · ' + fmtDay(inp.first_match) + ' – ' + fmtDay(inp.last_match) : '')) + '</b></div>' +
       '</div></section></div>' +
       analyticsMarket(summary) +
@@ -536,5 +607,5 @@
   $('#matchSearch').addEventListener('input', renderMatches);
   $('#mobileMenu').addEventListener('click', () => $('#sidebar').classList.toggle('open'));
 
-  renderDashboard(); renderValue(); renderMatches(); renderAnalytics(); renderTeams(); renderMaps(); renderRankings(); renderHistory();
+  renderDashboard(); renderValue(); renderFlow(); renderMatches(); renderAnalytics(); renderTeams(); renderMaps(); renderRankings(); renderHistory();
 })();

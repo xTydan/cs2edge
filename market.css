@@ -45,3 +45,27 @@ body { font-size: 15.5px; line-height: 1.45; }
 .value-table .table-match strong { font-weight: 800; }
 .odds-chip.is-live { opacity: .6; }
 .gap-warn { color: #b7791f !important; font-weight: 600; }
+.odds-stack { display: inline-flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+.odds-chip em { font-style: normal; font-size: 10.5px; font-weight: 800; letter-spacing: .6px; color: #8a9ab0; margin-right: 2px; }
+.odds-chip.is-pre { background: #fff; }
+.odds-chip.is-live { background: #fff6ec; border-color: #f6dfc4; opacity: 1; }
+.odds-chip.is-live em { color: #c27a2c; }
+.odds-move { font-size: 11.5px; color: #8b99ab; }
+.card-subhead { font: 800 14px Manrope, sans-serif; color: #2f4a6b; margin: 18px 0 8px; }
+.price-line { width: 100%; height: 70px; margin-top: 10px; background: #f8fbff; border-radius: 8px; }
+.price-line .mid { stroke: #dfe7f2; stroke-dasharray: 4 4; }
+.price-line polyline { fill: none; stroke-width: 2.2; vector-effect: non-scaling-stroke; }
+.price-line .pre { stroke: #2f7de0; }
+.price-line .live { stroke: #e79a3d; }
+.flow-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.flow-card { border: 1px solid #e3ebf6; border-radius: 11px; padding: 13px 14px; background: #fbfdff; cursor: pointer; }
+.flow-card:hover { border-color: #bcd4f3; }
+.flow-card.is-weak { background: #fffaf3; border-color: #f2e0c6; }
+.flow-card-top { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
+.flow-card-top strong { font-size: 14.5px; color: #1f3a5c; }
+.flow-share { background: #e6f7f0; color: #0f8a62; font-weight: 800; border-radius: 6px; padding: 3px 7px; font-size: 13px; }
+.flow-card small { display: block; color: #8b99ab; font-size: 12px; margin: 4px 0 8px; }
+.flow-card p { margin: 8px 0 0; font-size: 13px; color: #556b86; line-height: 1.45; }
+.flow-warn { color: #b7791f !important; font-weight: 700; }
+.flow-flag { background: #eef7f2; border: 1px solid #d4eee2; color: #2d6b52; border-radius: 8px; padding: 8px 11px; font-size: 13px; margin: 0 0 8px; }
+.flow-flag.is-weak { background: #fff7ec; border-color: #f3e0c4; color: #8a5a1c; }

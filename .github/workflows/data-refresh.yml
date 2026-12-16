@@ -18,6 +18,7 @@ on:
       - "collector/model.py"
       - "collector/map_model.py"
       - "collector/polymarket_odds.py"
+      - "collector/polymarket_flow.py"
       - "collector/hltv_insights.py"
 
 permissions:
@@ -104,6 +105,10 @@ jobs:
         continue-on-error: true
         run: python -m collector.polymarket_odds --output data/odds-polymarket.json --status "$STATUS"
 
+      - name: Polymarket buying flow (public trades, read only)
+        continue-on-error: true
+        run: python -m collector.polymarket_flow --status "$STATUS"
+
       - name: Build ratings and predictions
         run: python -m collector.model
 
@@ -117,14 +122,17 @@ jobs:
           node --check data/model.js
           if [ -f data/hltv-insights.js ]; then node --check data/hltv-insights.js; fi
           python -m json.tool data/prediction-log.json > /dev/null
-          if [ -f data/odds-polymarket.json ]; then python -m json.tool data/odds-polymarket.json > /dev/null; fi
+          for f in data/odds-polymarket.json data/odds-history.json data/flow-polymarket.json; do
+            if [ -f "$f" ]; then python -m json.tool "$f" > /dev/null; fi
+          done
 
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for f in matches-data.js data/model.js data/hltv-insights.js data/prediction-log.json data/source-status.json \
-                   data/results-pandascore.json data/results-hltv.json data/hltv-fixtures.json data/odds-polymarket.json; do
+                   data/results-pandascore.json data/results-hltv.json data/hltv-fixtures.json data/odds-polymarket.json \
+                   data/odds-history.json data/flow-polymarket.json; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
           if git diff --cached --quiet; then
