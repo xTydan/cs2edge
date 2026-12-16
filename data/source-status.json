@@ -1,26 +1,26 @@
 {
   "pandascore_fixtures": {
-    "last_attempt_at": "2026-12-16T01:43:58Z",
+    "last_attempt_at": "2026-12-16T01:45:53Z",
     "ok": true,
     "message": "OK",
-    "last_success_at": "2026-12-16T01:43:58Z",
+    "last_success_at": "2026-12-16T01:45:53Z",
     "count": null
   },
   "pandascore_results": {
-    "last_attempt_at": "2026-12-16T01:43:58Z",
+    "last_attempt_at": "2026-12-16T01:45:53Z",
     "ok": true,
     "message": "OK",
-    "last_success_at": "2026-12-16T01:43:58Z",
+    "last_success_at": "2026-12-16T01:45:53Z",
     "count": null
   },
   "fixtures": {
-    "last_attempt_at": "2026-12-16T01:43:58Z",
+    "last_attempt_at": "2026-12-16T01:45:53Z",
     "ok": false,
     "message": "HLTV returned HTTP 403. Collector will not try to bypass access controls or rate limits."
   },
   "results": {
-    "last_attempt_at": "2026-12-16T01:45:07Z",
+    "last_attempt_at": "2026-12-16T01:46:53Z",
     "ok": false,
-    "message": "The source returned an anti-bot challenge, not results data."
+    "message": "HLTV returned HTTP 403. Collector will not try to bypass access controls or rate limits."
   }
 }
