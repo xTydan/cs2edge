@@ -42,6 +42,24 @@
   const playerUrl = p => p.player_id ? 'https://www.hltv.org/player/' + p.player_id + '/' + encodeURIComponent(String(p.nick || '').toLowerCase()) : null;
   const rating = v => (v === null || v === undefined) ? '—' : '<span class="' + (v >= 1.1 ? 'rating-hi' : v < 0.95 ? 'rating-lo' : '') + '">' + num(v, 2) + '</span>';
   const rank = h => h && h.world_ranking ? '#' + h.world_ranking : '—';
+  // ---------------------------------------------------------------- maps art & market prices
+  const ART = window.CS2EDGE_MAP_ART || null;
+  const mapArt = (m, cls) => ART ? ART.svg(m, { cls }) : '';
+  const mapBadge = m => '<span class="map-badge with-art">' + mapArt(m, 'thumb') + '<span>' + esc(m) + '</span></span>';
+  const MM = MODEL?.map_model || null;
+  const MARKET = MODEL?.market || null;
+  const VALUE_EDGE = 0.03;
+  const MARKET_LABEL = { match: 'Match winner', map1: 'Map 1 winner', map2: 'Map 2 winner', map3: 'Map 3 winner' };
+  const decOdds = price => (price > 0 && price < 1) ? (1 / price).toFixed(2) : '—';
+  const signedPct = v => (v === null || v === undefined) ? '—' : (v > 0 ? '+' : '') + (v * 100).toFixed(1) + ' pp';
+  const matchMarket = f => { const m = f.market?.markets?.match; return m && m.reliable ? m : null; };
+  function oddsChip(f) {
+    const m = matchMarket(f);
+    if (!m) return f.market ? '<span class="odds-chip is-thin" title="Polymarket order book too thin for a fair price">no price</span>' : '<span class="odds-none">—</span>';
+    const v = m.value, best = v && v[v.pick].edge >= VALUE_EDGE ? v.pick : null;
+    return '<span class="odds-chip" title="Decimal odds to buy each side on Polymarket (1 / price)"><b class="' + (best === 'a' ? 'is-value' : '') + '">' + decOdds(m.ask_a) +
+      '</b><i>·</i><b class="' + (best === 'b' ? 'is-value' : '') + '">' + decOdds(1 - m.bid_a) + '</b></span>';
+  }
   let currentFilter = 'all';
   let current = null;
 
@@ -75,9 +93,9 @@
   // ---------------------------------------------------------------- dashboard
   function fixtureRow(f) {
     const time = f.status === 'live' ? '<span class="state-pill live">LIVE</span>' : esc(fmtTime(f.starts_at)) + '<br><span class="table-event">' + esc(fmtDay(f.starts_at)) + '</span>';
-    return '<div class="match-row has-prob"><div class="match-time">' + time + '</div><div><div class="match-teams"><span class="team-name">' + esc(f.team_a) +
+    return '<div class="match-row has-prob has-odds"><div class="match-time">' + time + '</div><div><div class="match-teams"><span class="team-name">' + esc(f.team_a) +
       '</span><span class="versus">vs</span><span class="team-name">' + esc(f.team_b) + '</span></div><div class="event-name">' + esc((f.event || 'Event TBA') + (f.best_of ? ' · BO' + f.best_of : '')) +
-      '</div></div><div>' + probBlock(f, true) + '</div><button class="row-arrow" data-open-match="' + esc(f.id) + '" aria-label="Open ' + esc(f.team_a + ' vs ' + f.team_b) + '">→</button></div>';
+      '</div></div><div>' + probBlock(f, true) + '</div><div class="row-odds">' + oddsChip(f) + '</div><button class="row-arrow" data-open-match="' + esc(f.id) + '" aria-label="Open ' + esc(f.team_a + ' vs ' + f.team_b) + '">→</button></div>';
   }
   function renderDashboard() {
     const predicted = fixtures.filter(f => f.prediction);
@@ -105,6 +123,23 @@
     $('#matchesDataNote').textContent = sources.size ? [...sources].join(' + ') + ' fixtures' : 'No fixture source';
   }
 
+  function renderValue() {
+    const root = $('#valuePanel'); if (!root) return;
+    const opps = MODEL?.opportunities || [];
+    const intro = '<div class="panel-heading"><div><h3>Best opportunities</h3><p>Upcoming matches where the model gives a side at least ' + (VALUE_EDGE * 100) +
+      ' points more than its price to buy on Polymarket' + (MARKET?.collected_at ? ' · prices ' + esc(ago(MARKET.collected_at)) : '') + '</p></div><span class="soft-tag">MODEL VS MARKET</span></div>';
+    if (!MARKET) { root.innerHTML = intro + '<div class="empty-list-note">Market prices have not been collected yet. They are fetched from Polymarket every 30 minutes.</div>'; return; }
+    const rows = opps.slice(0, 10).map(o => '<tr><td><strong>' + esc(fmtTime(o.starts_at)) + '</strong><small>' + esc(fmtDay(o.starts_at)) + '</small></td><td><span class="table-match" data-open-match="' +
+      esc(o.fixture_id) + '"><strong>' + esc(o.team) + '</strong> <span class="versus">vs</span> ' + esc(o.opponent) + '</span><small>' + esc((o.event || '') + (o.best_of ? ' · BO' + o.best_of : '')) +
+      '</small></td><td>' + esc(MARKET_LABEL[o.market] || o.market) + '</td><td><strong>' + pct(o.model, 1) + '</strong></td><td>' + pct(o.price, 1) + '<small>odds ' + esc(num(o.decimal_odds, 2)) +
+      '</small></td><td class="edge-pos">' + signedPct(o.edge) + '</td><td>' + (o.ev != null ? (o.ev > 0 ? '+' : '') + (o.ev * 100).toFixed(0) + '%' : '—') + '</td><td>' +
+      (o.url ? '<a class="table-link" href="' + esc(o.url) + '" target="_blank" rel="noopener">Polymarket ↗</a>' : '') + '</td></tr>').join('');
+    root.innerHTML = intro + (rows
+      ? '<div class="table-scroll"><table class="workspace-table value-table"><thead><tr><th>START</th><th>PICK</th><th>MARKET</th><th>MODEL</th><th>PRICE</th><th>EDGE</th><th>EV / 1 UNIT</th><th></th></tr></thead><tbody>' + rows + '</tbody></table></div>'
+      : '<div class="empty-list-note">No upcoming match has a gap of ' + (VALUE_EDGE * 100) + '+ points right now (' + esc(MARKET.matched_fixtures || 0) + ' fixtures matched to Polymarket).</div>') +
+      '<p class="value-note">Edge = model chance − price to buy (the ask; Polymarket fees not included). The model has not yet been shown to beat market prices: every logged prediction stores the market price too, and the comparison is in Analytics. A large gap often means news the model cannot see, such as a stand-in or roster change. Not betting advice.</p>';
+  }
+
   // ---------------------------------------------------------------- matches
   function renderMatches() {
     const term = ($('#matchSearch')?.value || '').trim().toLowerCase();
@@ -113,8 +148,8 @@
     $('#matchesTable').innerHTML = filtered.map(f => '<tr><td>' + (f.status === 'live' ? '<span class="state-pill live">LIVE</span>' : '<strong>' + esc(fmtTime(f.starts_at)) + '</strong>') +
       '<br><span class="table-event">' + esc(fmtDay(f.starts_at)) + '</span></td><td><span class="table-match" data-open-match="' + esc(f.id) + '"><span class="team-pair">' + esc(f.team_a) +
       ' <span class="versus">vs</span> ' + esc(f.team_b) + '</span></span></td><td><span class="table-event">' + esc(f.event || 'Event TBA') + '</span></td><td><span class="table-tag">' +
-      esc(f.best_of ? 'BO' + f.best_of : 'TBA') + '</span></td><td>' + probBlock(f, true) + '</td><td><button class="view-match" data-open-match="' + esc(f.id) + '">View →</button></td></tr>').join('') ||
-      '<tr><td colspan="6" class="data-pending">No matches match your filters.</td></tr>';
+      esc(f.best_of ? 'BO' + f.best_of : 'TBA') + '</span></td><td>' + probBlock(f, true) + '</td><td>' + oddsChip(f) + '</td><td><button class="view-match" data-open-match="' + esc(f.id) + '">View →</button></td></tr>').join('') ||
+      '<tr><td colspan="7" class="data-pending">No matches match your filters.</td></tr>';
     const inputs = MODEL?.inputs;
     $('#matchesSourceNote').textContent = MODEL
       ? 'Fixtures from PandaScore and HLTV, merged by team name and start time. Model built ' + ago(MODEL.generated_at) + ' from ' + (inputs?.combined_matches || 0) +
@@ -151,7 +186,27 @@
     return '<div class="detail-top-grid"><article class="detail-card" style="grid-column:1/-1"><h3>Match outlook</h3><p class="card-sub">' +
       (p ? 'Experimental rating model fitted on all results at once, anchored by event tier. Probabilities reflect results only, not rosters, maps or vetoes.' : 'At least one team has fewer than ' + (MODEL?.parameters?.min_games || 8) + ' rated matches, so no probability is shown.') +
       '</p><div class="team-compare">' + side(f.team_a, p ? p.series_a : null, f.rating_a, f.games_a, ta, f.team_a_key) + side(f.team_b, p ? 1 - p.series_a : null, f.rating_b, f.games_b, tb, f.team_b_key) +
-      '</div>' + (p ? '<div style="margin-top:14px">' + probBlock(f) + '</div>' : '') + links + '</article></div>' + outcomes + hltvSnapshot();
+      '</div>' + (p ? '<div style="margin-top:14px">' + probBlock(f) + '</div>' : '') + links + '</article></div>' + marketCard() + outcomes + hltvSnapshot();
+  }
+  function marketCard() {
+    const mk = current.market;
+    if (!mk) return MARKET ? '<article class="detail-card"><h3>Market prices</h3>' + empty('No Polymarket market for this match', 'Polymarket lists mainly bigger CS2 matches; prices appear here when one is found with the same teams and start time.') + '</article>' : '';
+    const order = ['match', 'map1', 'map2', 'map3'].filter(k => mk.markets?.[k]);
+    const side = (m, s) => {
+      const price = s === 'a' ? m.ask_a : 1 - m.bid_a;
+      const v = m.value?.[s];
+      return '<td><strong>' + decOdds(price) + '</strong><small>buy at ' + pct(price, 1) + '</small>' + (v ? '<small class="' + (v.edge >= VALUE_EDGE ? 'edge-pos' : v.edge < 0 ? 'edge-neg' : '') + '">edge ' + signedPct(v.edge) + '</small>' : '') + '</td>';
+    };
+    const rows = order.map(k => {
+      const m = mk.markets[k];
+      if (!m.reliable) return '<tr><td>' + esc(MARKET_LABEL[k] || k) + '</td><td colspan="4"><span class="workspace-muted">Order book too thin (spread ' + (m.spread != null ? pct(m.spread) : '—') + ', liquidity $' + num(m.liquidity) + '), no fair price</span></td></tr>';
+      return '<tr><td>' + esc(MARKET_LABEL[k] || k) + (k === 'map3' ? '<small>only if 1–1</small>' : '') + '</td>' + side(m, 'a') + side(m, 'b') + '<td>' + pct(m.mid_a, 1) +
+        '<small>market for ' + esc(current.team_a) + '</small></td><td>' + (m.model_a != null ? pct(m.model_a, 1) : '—') + '<small>model for ' + esc(current.team_a) + '</small></td></tr>';
+    }).join('');
+    return '<article class="detail-card"><h3>Market prices · Polymarket</h3><p class="card-sub">Decimal odds = 1 / price to buy (ask). Map markets are compared with the model\'s average map chance, because the map order is not known before the veto. Prices ' +
+      esc(ago(mk.collected_at)) + '; fees not included.</p><div class="table-scroll"><table class="map-table compare-table"><thead><tr><th>MARKET</th><th>' + esc(current.team_a) + '</th><th>' + esc(current.team_b) +
+      '</th><th>MARKET %</th><th>MODEL %</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+      (mk.url ? '<a class="workspace-link" href="' + esc(mk.url) + '" target="_blank" rel="noopener">Open on Polymarket ↗</a>' : '') + '</article>';
   }
   function hltvSnapshot() {
     const a = hteam(current.team_a_key), b = hteam(current.team_b_key);
@@ -197,9 +252,28 @@
     return '<strong>' + r.won + '–' + (r.played - r.won) + '</strong> <span class="map-wr">' + pct(r.won / r.played) + '</span><small>rounds ' + (diff > 0 ? '+' : '') + diff +
       (r.picked ? ' · picked ' + r.picked + '×' : '') + '</small>';
   }
+  function mapChances() {
+    const p = current.prediction, pool = MM?.pool || [];
+    if (!p || !p.maps || !pool.length) return '';
+    const recA = current.map_records?.a || {}, recB = current.map_records?.b || {};
+    const rec = (r, name) => r ? '<span><b>' + esc(name) + '</b> ' + r.won + '–' + (r.played - r.won) + ' · expected ' + num(r.expected, 1) +
+      ' <em class="' + (r.won - r.expected >= 0.5 ? 'edge-pos' : r.won - r.expected <= -0.5 ? 'edge-neg' : '') + '">(' + (r.won - r.expected >= 0 ? '+' : '') + num(r.won - r.expected, 1) + ')</em></span>'
+      : '<span><b>' + esc(name) + '</b> <span class="workspace-muted">not played</span></span>';
+    const sorted = pool.slice().sort((x, y) => (p.maps[y] ?? 0) - (p.maps[x] ?? 0));
+    const cards = sorted.map(m => {
+      const pa = p.maps[m]; const a = Math.round(pa * 100);
+      return '<div class="map-chance-card">' + mapArt(m, 'banner') + '<div class="map-chance-body"><div class="map-chance-title"><strong>' + esc(m) + '</strong><span>' + a + '% · ' + (100 - a) + '%</span></div>' +
+        '<div class="prob-bar"><i style="width:' + a + '%"></i><i style="width:' + (100 - a) + '%"></i></div><div class="map-chance-recs">' + rec(recA[m], current.team_a) + rec(recB[m], current.team_b) + '</div></div></div>';
+    }).join('');
+    const note = MM.tau > 0
+      ? 'Per-map strength is on: each team\'s map record against the opponents it faced (rating-adjusted, shrunk to the overall level). Backtest on unseen days: log loss ' + num(MM.holdout_with_map_effects, 4) + ' with map effects vs ' + num(MM.holdout_without_map_effects, 4) + ' without.'
+      : 'Per-map strength is tested every run but is not used yet: on unseen days it predicted maps worse than the overall rating (log loss ' + num(MM.holdout_best_tau_found, 4) + ' vs ' + num(MM.holdout_without_map_effects, 4) +
+        ', ' + esc(MM.holdout_maps || 0) + ' maps), so each map shows the same overall chance. It switches on automatically once more HLTV map history shows a gain. The records show where each team beat (+) or fell short of (−) what its rating expected on that map.';
+    return '<article class="detail-card"><h3>Map win chances</h3><p class="card-sub">' + esc(current.team_a) + ' vs ' + esc(current.team_b) + ' on every map in the active pool. ' + note + '</p><div class="map-chance-grid">' + cards + '</div></article>';
+  }
   function maps() {
     const a = hteam(current.team_a_key), b = hteam(current.team_b_key);
-    if (!a && !b) return noHltv('Map pool');
+    if (!a && !b) return mapChances() + noHltv('Map pool');
     const pool = [...new Set([...(HLTV?.maps || []).map(m => m.map), ...Object.keys(a?.maps || {}), ...Object.keys(b?.maps || {}),
       ...Object.keys(a?.profile_map_winrates || {}), ...Object.keys(b?.profile_map_winrates || {})])];
     const prof = (h, m) => h?.profile_map_winrates?.[m] != null ? num(h.profile_map_winrates[m], 1) + '%' : '—';
@@ -218,10 +292,10 @@
       return '<li><strong>' + esc(name) + '</strong> picks: ' + esc(picks.join(', ') || 'none recorded') + '. Not played in the window: ' + esc(unplayed.join(', ') || '—') +
         ' (likely bans or simply not drawn).</li>';
     };
-    return '<article class="detail-card"><h3>Map pool</h3><p class="card-sub">Map record from HLTV matches in the scraper window (' + esc(hltvWindow()) +
+    return mapChances() + '<article class="detail-card"><h3>Map pool</h3><p class="card-sub">Map record from HLTV matches in the scraper window (' + esc(hltvWindow()) +
       '), plus the map win rates on each team\'s HLTV profile. Samples are small; treat single maps with care.</p><div class="table-scroll"><table class="map-table"><thead><tr><th>MAP</th><th>' +
       esc(current.team_a) + '</th><th>' + esc(current.team_b) + '</th><th>PROFILE ' + esc(current.team_a) + '</th><th>PROFILE ' + esc(current.team_b) + '</th><th>EDGE</th></tr></thead><tbody>' +
-      pool.map(m => '<tr><td><span class="map-badge">' + esc(m) + '</span></td><td>' + mapCell(a, m) + '</td><td>' + mapCell(b, m) + '</td><td>' + prof(a, m) + '</td><td>' + prof(b, m) +
+      pool.map(m => '<tr><td>' + mapBadge(m) + '</td><td>' + mapCell(a, m) + '</td><td>' + mapCell(b, m) + '</td><td>' + prof(a, m) + '</td><td>' + prof(b, m) +
         '</td><td>' + edge(m) + '</td></tr>').join('') + '</tbody></table></div></article>' +
       '<article class="detail-card"><h3>Veto tendencies</h3><p class="card-sub">Picks recorded on HLTV match pages. Bans are not exported yet, so unplayed maps are only a hint.</p><ul class="workspace-boundaries">' +
       vetoes(a, current.team_a) + vetoes(b, current.team_b) + '</ul></article>';
@@ -259,7 +333,9 @@
       '<li>A probability is shown once both teams have at least ' + esc(prm.min_games ?? 8) + ' rated matches.</li>' +
       '<li>Out-of-sample backtest: ' + esc(bt.matches || 0) + ' matches, accuracy ' + pct(bt.accuracy, 1) + ', log loss ' + num(bt.log_loss, 3) + ' (coin flip ' + num(bt.baseline_log_loss, 3) + ')' +
         (bt.tuning?.elo_baseline ? '; previous Elo model on the same matches: accuracy ' + pct(bt.tuning.elo_baseline.accuracy, 1) + ', log loss ' + num(bt.tuning.elo_baseline.log_loss, 3) : '') + '.</li>' +
-      '<li>Not modelled yet: rosters and stand-ins, map pool and veto, LAN vs online, player form. The Maps and Players tabs show this HLTV data for context, but it does not change the probability.</li></ul></article>';
+      '<li>Per-map strength (HLTV map results, rating-adjusted): ' + (MM ? (MM.tau > 0 ? 'used, it improved the map backtest.' : 'tested every run, not used yet because it did not beat the overall rating on unseen maps.') : 'not available.') + '</li>' +
+      '<li>Market prices (Polymarket) are shown next to the model and logged with each prediction, but never change the model\'s number.</li>' +
+      '<li>Not modelled yet: rosters and stand-ins, veto, LAN vs online, player form. The Maps and Players tabs show this HLTV data for context.</li></ul></article>';
   }
   function renderDetailTab(tab) {
     const content = { overview, form, maps, players, h2h, model: modelTab };
@@ -292,6 +368,7 @@
         Object.keys(HT).length + ' teams with maps and lineups' : '')) +
       '<div><span>Results in the model</span><b>' + esc((inp.combined_matches || 0) + (inp.first_match ? ' · ' + fmtDay(inp.first_match) + ' – ' + fmtDay(inp.last_match) : '')) + '</b></div>' +
       '</div></section></div>' +
+      analyticsMarket(summary) +
       '<section class="panel workspace-panel">' + heading('Method', bt.method || '', MODEL.model_version) + '<ul class="workspace-boundaries">' +
       '<li>Ratings are fitted on all results at once (Bradley–Terry, map level) and anchored to ' + (MODEL.parameters?.prior_source === 'hltv_ranking' ? 'the HLTV world ranking known before each match' : 'the tier of the events each team plays') +
         ', so a team that only beats weak opponents is not lifted to the top. Half-life ' +
@@ -302,6 +379,20 @@
       '<li>The same series reported by PandaScore and HLTV is counted once (same teams and winner within 36 hours).</li>' +
       '<li>Team identity across sources is matched by normalised name (e.g. "Team Vitality" = "Vitality"); rare name clashes are possible.</li>' +
       '<li>Forfeits and draws are excluded. Results older than 270 days are dropped.</li></ul></section>';
+  }
+
+  function analyticsMarket(summary) {
+    const vm = summary.vs_market;
+    const market = '<section class="panel workspace-panel">' + heading('Model vs market', 'Each prediction stores the Polymarket mid price at its last update before the start (when the book was liquid). After the result both are scored on the same matches.', 'POLYMARKET') +
+      (vm && vm.matches ? '<div class="workspace-metric-grid">' + metric('Matches compared', String(vm.matches), 'settled, with a market price') + metric('Model Brier', num(vm.model_brier, 3), 'lower is better') +
+        metric('Market Brier', num(vm.market_brier, 3), 'lower is better') + metric('Verdict', vm.matches < 100 ? 'Too early' : (vm.model_brier < vm.market_brier ? 'Model ahead' : 'Market ahead'), vm.matches < 100 ? 'needs 100+ matches' : 'on these matches') + '</div>'
+        : empty('No graded comparison yet', 'The first comparisons appear after matches with a Polymarket price have finished.')) +
+      '<div class="workspace-coverage-list" style="margin-top:12px"><div><span>Polymarket prices</span><b>' + esc(MARKET ? (MARKET.events || 0) + ' CS2 matches · ' + (MARKET.matched_fixtures || 0) + ' matched to fixtures · ' + ago(MARKET.collected_at) : 'not collected yet') + '</b></div></div></section>';
+    const maps = MM ? '<section class="panel workspace-panel">' + heading('Per-map model', 'Team strength on each map on top of the overall rating, fitted on HLTV map results and tested by daily refits (tuning before ' + esc(MM.split_day || '—') + ', holdout after).', 'MAPS') +
+      (MM.note ? '<p class="workspace-note">' + esc(MM.note) + '</p>' : '<div class="workspace-metric-grid">' + metric('HLTV maps', String(MM.maps || 0), (MM.evaluated_maps || 0) + ' evaluated') +
+        metric('Without map effects', num(MM.holdout_without_map_effects, 4), 'holdout log loss') + metric('With map effects', num(MM.holdout_best_tau_found, 4), 'holdout log loss, best tuned setting') +
+        metric('Status', MM.tau > 0 ? 'In use' : 'Not used', MM.tau > 0 ? 'beat the overall rating' : 'no gain yet') + '</div>') + '</section>' : '';
+    return market + maps;
   }
 
   // ---------------------------------------------------------------- teams & rankings
@@ -358,7 +449,7 @@
 
   function teamHltv(key) {
     const h = hteam(key); if (!h) return '';
-    const mapRows = Object.entries(h.maps || {}).map(([m, r]) => '<tr><td><span class="map-badge">' + esc(m) + '</span></td><td>' + r.won + '–' + (r.played - r.won) + ' · ' + pct(r.won / r.played) +
+    const mapRows = Object.entries(h.maps || {}).map(([m, r]) => '<tr><td>' + mapBadge(m) + '</td><td>' + r.won + '–' + (r.played - r.won) + ' · ' + pct(r.won / r.played) +
       '</td><td>' + (r.rounds_for - r.rounds_against > 0 ? '+' : '') + (r.rounds_for - r.rounds_against) + '</td><td>' + (r.picked || 0) + '</td><td>' +
       (h.profile_map_winrates?.[m] != null ? num(h.profile_map_winrates[m], 1) + '%' : '—') + '</td></tr>').join('');
     return '<div class="workspace-note" style="margin-top:14px"><strong>HLTV</strong> · world ' + rank(h) + (h.valve_ranking ? ' · Valve #' + h.valve_ranking : '') + (h.region ? ' · ' + esc(h.region) : '') +
@@ -376,16 +467,18 @@
     const rows = HLTV?.maps || [];
     if (!rows.length) {
       root.innerHTML = '<section class="panel workspace-panel">' + heading('Map pool', 'Per-map statistics come from the HLTV scraper exports. None have been imported yet.', 'DATA GAP') +
-        '<div class="workspace-chip-list">' + MAPS.map(m => '<span>' + esc(m) + '</span>').join('') + '</div></section>';
+        '<div class="map-gallery">' + MAPS.map(m => '<div class="map-gallery-card">' + mapArt(m, 'banner') + '<div><strong>' + esc(m) + '</strong></div></div>').join('') + '</div></section>';
       return;
     }
     const total = rows.reduce((s, r) => s + r.played, 0);
-    root.innerHTML = '<div class="workspace-metric-grid">' + metric('Matches', String(HLTV.match_count), hltvWindow()) + metric('Maps played', String(total), 'excluding forfeits') +
+    const gallery = '<div class="map-gallery">' + rows.map(r => '<div class="map-gallery-card">' + mapArt(r.map, 'banner') + '<div><strong>' + esc(r.map) + '</strong><span>' + r.played + ' maps · ' +
+      pct(r.played / total, 1) + (r.top_teams?.[0] ? ' · best: ' + esc(r.top_teams[0].name) : '') + '</span></div></div>').join('') + '</div>';
+    root.innerHTML = gallery + '<div class="workspace-metric-grid">' + metric('Matches', String(HLTV.match_count), hltvWindow()) + metric('Maps played', String(total), 'excluding forfeits') +
       metric('Most played', rows[0].map, pct(rows[0].played / total, 1) + ' of maps') + metric('Teams with map data', String(Object.values(HT).filter(t => Object.keys(t.maps || {}).length).length), 'HLTV scraper') + '</div>' +
       '<section class="panel workspace-panel">' + heading('Map pool usage', 'Every map played in the HLTV matches collected by the scraper. Picks are maps chosen by a team; deciders are the leftover map.', 'HLTV') +
       '<div class="table-scroll"><table class="workspace-table"><thead><tr><th>MAP</th><th>PLAYED</th><th>SHARE</th><th>PICKED</th><th>DECIDER</th><th>AVG ROUNDS</th><th>OVERTIME</th><th>BEST TEAMS (' +
       esc(HLTV.params?.min_team_maps_for_top || 5) + '+ MAPS)</th></tr></thead><tbody>' +
-      rows.map(r => '<tr><td><span class="map-badge">' + esc(r.map) + '</span></td><td><strong>' + r.played + '</strong></td><td><div class="share-bar"><i style="width:' + (r.played / rows[0].played * 100).toFixed(0) +
+      rows.map(r => '<tr><td>' + mapBadge(r.map) + '</td><td><strong>' + r.played + '</strong></td><td><div class="share-bar"><i style="width:' + (r.played / rows[0].played * 100).toFixed(0) +
         '%"></i></div><small>' + pct(r.played / total, 1) + '</small></td><td>' + r.picks + '</td><td>' + r.deciders + '</td><td>' + num(r.avg_rounds, 1) + '</td><td>' + pct(r.overtime_pct, 1) + '</td><td>' +
         (r.top_teams.length ? r.top_teams.map(t => '<span class="team-chip" data-team-link="' + esc(t.key) + '">' + esc(t.name) + ' ' + t.won + '–' + (t.played - t.won) + '</span>').join(' ') : '<span class="workspace-muted">—</span>') +
         '</td></tr>').join('') + '</tbody></table></div></section>';
@@ -406,7 +499,7 @@
       '<section class="panel workspace-panel">' + heading('Prediction log', 'Probability as it stood when the match started. Values are never changed afterwards.', MODEL?.model_version) +
       '<div class="table-scroll"><table class="workspace-table"><thead><tr><th>START</th><th>MATCH</th><th>PREDICTION</th><th>RESULT</th><th>STATUS</th></tr></thead><tbody>' +
       log.map(e => '<tr><td><strong>' + esc(fmtDay(e.starts_at)) + '</strong><small>' + esc(fmtTime(e.starts_at)) + '</small></td><td><strong>' + esc(e.team_a + ' vs ' + e.team_b) + '</strong><small>' + esc((e.event || '') + (e.best_of ? ' · BO' + e.best_of : '')) +
-        '</small></td><td>' + probBlock({ prediction: { series_a: e.prob_a } }, true) + '</td><td>' + esc(e.status === 'settled' ? e.winner + (e.score && !e.score.includes('null') ? ' ' + e.score : '') : '—') +
+        '</small></td><td>' + probBlock({ prediction: { series_a: e.prob_a } }, true) + (e.market_a != null ? '<small>Polymarket ' + pct(e.market_a) + ' / ' + pct(1 - e.market_a) + '</small>' : '') + '</td><td>' + esc(e.status === 'settled' ? e.winner + (e.score && !e.score.includes('null') ? ' ' + e.score : '') : '—') +
         '</td><td><span class="state-pill ' + state(e) + '">' + label[state(e)] + '</span></td></tr>').join('') + '</tbody></table></div></section>';
   }
 
@@ -442,5 +535,5 @@
   $('#matchSearch').addEventListener('input', renderMatches);
   $('#mobileMenu').addEventListener('click', () => $('#sidebar').classList.toggle('open'));
 
-  renderDashboard(); renderMatches(); renderAnalytics(); renderTeams(); renderMaps(); renderRankings(); renderHistory();
+  renderDashboard(); renderValue(); renderMatches(); renderAnalytics(); renderTeams(); renderMaps(); renderRankings(); renderHistory();
 })();

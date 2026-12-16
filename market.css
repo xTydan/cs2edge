@@ -1,0 +1,45 @@
+/* Odds, value board, map chances and map illustrations. Loaded last. */
+body { font-size: 15.5px; line-height: 1.45; }
+.match-row.has-odds { grid-template-columns: 58px minmax(0, 1fr) 104px 104px 30px; }
+.row-odds { text-align: right; }
+.odds-chip { display: inline-flex; align-items: center; gap: 5px; background: #f3f7fc; border: 1px solid #e3ebf6; border-radius: 7px; padding: 5px 8px; font-weight: 700; color: #2b4565; white-space: nowrap; font-size: 14px; }
+.odds-chip i { font-style: normal; color: #a9b5c4; }
+.odds-chip b.is-value { color: #0f8a62; }
+.odds-chip.is-thin { color: #9aa7b7; font-weight: 600; font-size: 12.5px; }
+.odds-none { color: #b0bac7; }
+.value-panel { margin-bottom: 18px; }
+.value-table td small, .compare-table td small, .map-table td small { display: block; color: #8b99ab; font-size: 12px; margin-top: 3px; }
+.edge-pos { color: #0f8a62 !important; font-weight: 700; }
+.edge-neg { color: #c4524f !important; }
+.value-note { font-size: 12.5px; color: #7d8ca0; line-height: 1.55; margin: 12px 2px 0; }
+.empty-list-note { color: #8191a5; font-size: 13.5px; padding: 10px 2px; }
+
+/* map illustrations */
+.map-art { display: block; width: 100%; height: 100%; }
+.map-badge.with-art { display: inline-flex; align-items: center; gap: 9px; padding: 3px 9px 3px 3px; font-size: 13.5px; }
+.map-badge.with-art .map-art.thumb { width: 46px; height: 28px; border-radius: 4px; flex: none; }
+.map-chance-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+.map-chance-card { border: 1px solid #e6edf6; border-radius: 11px; overflow: hidden; background: #fff; }
+.map-chance-card .map-art.banner { height: 92px; }
+.map-chance-body { padding: 11px 13px 13px; }
+.map-chance-title { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
+.map-chance-title strong { font: 800 16px Manrope, sans-serif; color: #1f3a5c; }
+.map-chance-title span { font-weight: 700; color: #3b5675; font-size: 14px; }
+.map-chance-recs { display: grid; gap: 4px; margin-top: 9px; font-size: 12.5px; color: #6d7f95; }
+.map-chance-recs b { color: #2f4a6b; }
+.map-chance-recs em { font-style: normal; }
+.map-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; margin-bottom: 18px; }
+.map-gallery-card { background: #fff; border: 1px solid #e6edf6; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); }
+.map-gallery-card .map-art.banner { height: 104px; }
+.map-gallery-card > div { padding: 11px 13px; }
+.map-gallery-card strong { display: block; font: 800 16px Manrope, sans-serif; color: #1f3a5c; }
+.map-gallery-card span { font-size: 12.5px; color: #7d8ca0; }
+
+@media (max-width: 760px) {
+  .match-row.has-odds { grid-template-columns: 46px minmax(0, 1fr) 64px 25px; }
+  .match-row.has-odds .row-odds { grid-column: 2 / 4; text-align: left; }
+  .odds-chip { font-size: 13px; }
+}
+#view-match-detail .map-table .map-badge.with-art, .detail-content .map-badge.with-art, .workspace-content .map-badge.with-art, .map-pool-table .map-badge.with-art { display: inline-flex; white-space: nowrap; }
+.value-table .table-match { font-weight: 500; }
+.value-table .table-match strong { font-weight: 800; }

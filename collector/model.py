@@ -11,6 +11,7 @@ Inputs (all optional, missing files are treated as empty):
   matches-data.js                PandaScore running/upcoming fixtures
   data/hltv-fixtures.json        HLTV fixtures page
   data/prediction-log.json       predictions stored by earlier runs
+  data/odds-polymarket.json      Polymarket prices of upcoming matches (collector/polymarket_odds.py)
   data/source-status.json        last attempt of each collector
 
 Outputs:
@@ -33,6 +34,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Iterable
 
+from collector.map_model import MapOffsets, active_pool, backtest as map_backtest, map_rows
 from collector.rating_bt import UNKNOWN_TIER_PRIOR, BTFit, RankPrior, chronological
 
 LOG = logging.getLogger("cs2edge.model")
@@ -51,6 +53,8 @@ INACTIVITY_DAYS = 60
 INACTIVITY_REGRESSION = 0.10
 TEAM_RESULTS_KEPT = 15
 DROP_WORDS = {"team", "esports", "esport", "gaming", "clan", "club", "gg", "e-sports"}
+VALUE_MIN_EDGE = 0.03    # model probability minus the price to buy, listed as an opportunity above this
+ODDS_MATCH_HOURS = 12
 ALIASES = {"navi": "natusvincere", "na'vi": "natusvincere", "vp": "virtuspro", "mouz": "mouz",
            "mousesports": "mouz", "faze": "faze", "nip": "ninjasinpyjamas", "g2": "g2"}
 
@@ -366,6 +370,102 @@ def _summary(m: dict[str, Any]) -> dict[str, Any]:
     return {key: m.get(key) for key in ("matches", "accuracy", "log_loss", "brier")}
 
 
+# ---------------------------------------------------------------- market prices
+def match_market(fixture: dict[str, Any], events: list[dict[str, Any]]) -> tuple[dict[str, Any], bool] | None:
+    """Find the Polymarket event of a fixture; returns (event, flipped) where flipped means team_a is the fixture's B.
+
+    Only exact team keys match: a prefix rule would pair "Spirit" with "Spirit Academy"."""
+    ka, kb = fixture.get("_ka"), fixture.get("_kb")
+    start = parse_time(fixture.get("starts_at"))
+    if not ka or not kb:
+        return None
+    best = None
+    for event in events:
+        ea, eb = team_key(event.get("team_a")), team_key(event.get("team_b"))
+        when = parse_time(event.get("starts_at"))
+        gap = abs((when - start).total_seconds()) / 3600 if when and start else 0.0
+        if gap > ODDS_MATCH_HOURS:
+            continue
+        for flipped, (x, y) in ((False, (ea, eb)), (True, (eb, ea))):
+            if x == ka and y == kb and (best is None or gap < best[0]):
+                best = (gap, event, flipped)
+    return (best[1], best[2]) if best else None
+
+
+def orient_market(market: dict[str, Any], flipped: bool) -> dict[str, Any]:
+    out = {k: market.get(k) for k in ("bid_a", "ask_a", "mid_a", "spread", "liquidity", "reliable")}
+    if flipped:
+        bid, ask, mid = out["bid_a"], out["ask_a"], out["mid_a"]
+        out["bid_a"] = round(1 - ask, 4) if ask is not None else None
+        out["ask_a"] = round(1 - bid, 4) if bid is not None else None
+        out["mid_a"] = round(1 - mid, 4) if mid is not None else None
+    return out
+
+
+def value_of(p_a: float, market: dict[str, Any]) -> dict[str, Any] | None:
+    """Edge of the model against the price to BUY each side (ask for A, 1 - bid for B)."""
+    if not market.get("reliable") or market.get("ask_a") is None or market.get("bid_a") is None:
+        return None
+    cost_a, cost_b = market["ask_a"], 1 - market["bid_a"]
+    sides = {"a": (p_a, cost_a), "b": (1 - p_a, cost_b)}
+    out = {}
+    for side, (p, cost) in sides.items():
+        out[side] = {"price": round(cost, 4), "decimal_odds": round(1 / cost, 3) if cost > 0 else None,
+                     "edge": round(p - cost, 4), "ev": round(p / cost - 1, 4) if cost > 0 else None}
+    out["pick"] = max(("a", "b"), key=lambda k: out[k]["edge"])
+    return out
+
+
+def attach_markets(fixtures: list[dict[str, Any]], odds: Any) -> dict[str, Any]:
+    events = (odds or {}).get("events", []) or []
+    matched = 0
+    for fixture in fixtures:
+        fixture["market"] = None
+        found = match_market(fixture, events)
+        if not found:
+            continue
+        event, flipped = found
+        matched += 1
+        markets = {}
+        for key, raw in (event.get("markets") or {}).items():
+            m = orient_market(raw, flipped)
+            pred = fixture.get("prediction")
+            if pred:
+                p = pred["series_a"] if key == "match" else pred["map_a"]
+                m["model_a"] = round(p, 4)
+                m["value"] = value_of(p, m)
+            markets[key] = m
+        fixture["market"] = {"source": "Polymarket", "url": event.get("url"), "title": event.get("title"),
+                             "collected_at": (odds or {}).get("collected_at"), "markets": markets}
+    return {"source": "Polymarket", "collected_at": (odds or {}).get("collected_at"), "events": len(events),
+            "matched_fixtures": matched, "max_spread": (odds or {}).get("max_spread"),
+            "min_liquidity": (odds or {}).get("min_liquidity")}
+
+
+def opportunities(fixtures: list[dict[str, Any]], now: datetime) -> list[dict[str, Any]]:
+    """Upcoming matches where the model's chance is above the price to buy by at least VALUE_MIN_EDGE."""
+    out = []
+    for f in fixtures:
+        start = parse_time(f.get("starts_at"))
+        if f.get("status") == "live" or not f.get("market") or not f.get("prediction") or (start and start <= now):
+            continue
+        for key, m in f["market"]["markets"].items():
+            v = m.get("value")
+            if not v:
+                continue
+            side = v["pick"]
+            if v[side]["edge"] < VALUE_MIN_EDGE:
+                continue
+            out.append({"fixture_id": f["id"], "market": key, "team": f["team_a"] if side == "a" else f["team_b"],
+                        "opponent": f["team_b"] if side == "a" else f["team_a"], "side": side,
+                        "model": round(m["model_a"] if side == "a" else 1 - m["model_a"], 4),
+                        "mid": (m["mid_a"] if side == "a" else round(1 - m["mid_a"], 4)) if m.get("mid_a") is not None else None,
+                        **v[side], "liquidity": m.get("liquidity"), "starts_at": f.get("starts_at"),
+                        "event": f.get("event"), "best_of": f.get("best_of"), "url": f["market"].get("url")})
+    out.sort(key=lambda o: -(o["ev"] or 0))
+    return out[:40]
+
+
 # ---------------------------------------------------------------- prediction log
 def update_prediction_log(log: list[dict[str, Any]], fixtures: list[dict[str, Any]], results: list[dict[str, Any]],
                           now: datetime) -> list[dict[str, Any]]:
@@ -378,11 +478,14 @@ def update_prediction_log(log: list[dict[str, Any]], fixtures: list[dict[str, An
         entry = by_id.get(fixture["id"])
         if entry and entry.get("status") != "pending":
             continue
+        match_market_ = ((fixture.get("market") or {}).get("markets") or {}).get("match") or {}
+        market_a = match_market_.get("mid_a") if match_market_.get("reliable") else None
         by_id[fixture["id"]] = {
             "id": fixture["id"], "source": fixture["source"], "team_a": fixture["team_a"], "team_b": fixture["team_b"],
             "starts_at": fixture["starts_at"], "best_of": fixture.get("best_of"), "event": fixture.get("event"),
             "prob_a": pred["series_a"], "model_version": MODEL_VERSION, "predicted_at": iso(now),
             "first_predicted_at": (entry or {}).get("first_predicted_at") or iso(now), "status": "pending",
+            "market_a": market_a if market_a is not None else (entry or {}).get("market_a"),
         }
 
     results_by_id = {str(r.get("id")): r for r in results}
@@ -404,6 +507,8 @@ def update_prediction_log(log: list[dict[str, Any]], fixtures: list[dict[str, An
             winner_key = result["_winner_key"]
             y = 1 if winner_key == ka else 0
             p = entry["prob_a"]
+            if entry.get("market_a") is not None:
+                entry["market_brier"] = round((entry["market_a"] - y) ** 2, 4)
             entry.update({
                 "status": "settled", "winner": entry["team_a"] if y else entry["team_b"],
                 "correct": (p >= 0.5) == bool(y), "brier": round((p - y) ** 2, 4),
@@ -423,6 +528,11 @@ def log_summary(entries: list[dict[str, Any]]) -> dict[str, Any]:
     if settled:
         out["accuracy"] = round(sum(e["correct"] for e in settled) / len(settled), 4)
         out["brier"] = round(sum(e["brier"] for e in settled) / len(settled), 4)
+    priced = [e for e in settled if e.get("market_brier") is not None]
+    if priced:  # same matches, model vs the market price at the last update before the start
+        out["vs_market"] = {"matches": len(priced),
+                            "model_brier": round(sum(e["brier"] for e in priced) / len(priced), 4),
+                            "market_brier": round(sum(e["market_brier"] for e in priced) / len(priced), 4)}
     return out
 
 
@@ -476,6 +586,27 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
     for key, value in fit.rating.items():
         history[key].append(round(value, 1))
 
+    # per-map layer on top of the overall rating (HLTV maps only); used only if the backtest shows a gain
+    maps = map_rows(csv_import, team_key, parse_time)
+    map_test = map_backtest(results, maps, half_life, prior_sd, rank_prior)
+    offsets = MapOffsets(map_test["tau"]).fit(maps, fit, now)
+    pool = active_pool(maps, now) if maps else []
+    expected: dict[tuple[str, str], float] = defaultdict(float)
+    for r in maps:
+        p_ = offsets.p(fit, r["_ka"], r["_kb"], r["map"]) if map_test["tau"] else fit.p_map(r["_ka"], r["_kb"])
+        expected[(r["_ka"], r["map"])] += p_
+        expected[(r["_kb"], r["map"])] += 1 - p_
+
+    def map_record(key: str | None) -> dict[str, Any]:
+        out = {}
+        for name in pool:
+            n = offsets.played.get((key, name), 0) if key else 0
+            if n:
+                out[name] = {"played": int(n), "won": int(offsets.won[(key, name)]),
+                             "expected": round(expected[(key, name)], 2),
+                             "offset": round(offsets.off.get((key, name), 0.0) / (math.log(10) / 400), 1)}
+        return out
+
     fixtures = fixtures_from_sources(read_js_payload(root / "matches-data.js"),
                                      read_json(root / "data/hltv-fixtures.json"), now)
     by_pair: dict[frozenset, list[dict[str, Any]]] = defaultdict(list)
@@ -501,9 +632,14 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
             pm = fit.p_map(ka, kb)
             ps = p_series(pm, fixture.get("best_of"))
             fixture["prediction"] = {"map_a": round(pm, 4), "series_a": round(ps, 4),
-                                     "outcomes": {key: round(v, 4) for key, v in series_outcomes(pm, fixture.get("best_of")).items()}}
+                                     "outcomes": {key: round(v, 4) for key, v in series_outcomes(pm, fixture.get("best_of")).items()},
+                                     "maps": {name: round(offsets.p(fit, ka, kb, name), 4) for name in pool}}
         else:
             fixture["prediction"] = None
+        fixture["map_records"] = {"a": map_record(ka), "b": map_record(kb)} if pool else None
+
+    market_info = attach_markets(fixtures, read_json(root / "data/odds-polymarket.json"))
+    for fixture in fixtures:
         del fixture["_ka"], fixture["_kb"]
 
     old_log = read_json(root / "data/prediction-log.json") or {}
@@ -547,6 +683,12 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
         "backtest": {**backtest, "method": "Chronological replay: ratings refitted every day from earlier matches only; half-life and "
                                "prior strength tuned on the first 70% of eligible matches, metrics on the last 30%.",
                      "tuning": tuning},
+        "map_model": {**map_test, "pool": pool,
+                      "method": "Overall rating plus a team-by-map adjustment fitted on HLTV map results, shrunk towards 0; "
+                                "the adjustment size is tuned by daily chronological refits and set to 0 unless it "
+                                "predicted unseen maps better."},
+        "market": market_info,
+        "opportunities": opportunities(fixtures, now),
         "prediction_log_summary": log_summary(log_entries),
         "fixtures": fixtures,
         "teams": teams,

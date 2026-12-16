@@ -89,6 +89,20 @@ ratings (`collector/form.py`, gain −0.0004 on 154 test matches) and a probabil
 start time passes the entry is frozen; when the result is collected it is graded (correct/wrong,
 Brier score). Entries without a result after 7 days are marked void.
 
+## Market prices and per-map chances
+
+* `collector/polymarket_odds.py` reads Polymarket's public Gamma API (read only, no key) every refresh and writes
+  `data/odds-polymarket.json`: match winner and map 1/2/3 winner prices of upcoming CS2 matches. A book wider than
+  12 points or under $50 liquidity is kept but marked unreliable and never shown as a price.
+* `collector/model.py` matches them to fixtures (exact team key, start within 12 h), computes the edge of the model
+  against the price to buy each side, lists upcoming gaps of 3+ points as `opportunities`, and stores the market
+  mid price with every logged prediction. After results, `prediction_log_summary.vs_market` compares the Brier score
+  of the model and of the market on the same matches. Prices never change the model's probability.
+* `collector/map_model.py` adds a team-by-map adjustment fitted on HLTV map results on top of the overall rating.
+  Its size is tuned by daily chronological refits and set to 0 unless it predicted unseen maps better
+  (`map_model` in `data/model.js`). With one month of HLTV maps it did not, so all maps show the overall chance.
+* `map-art.js` draws original map illustrations (not Valve artwork).
+
 ## Tests
 
 ```

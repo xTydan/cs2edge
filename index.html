@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="detail-consistency.css" />
   <link rel="stylesheet" href="workspace.css" />
   <link rel="stylesheet" href="model.css" />
+  <link rel="stylesheet" href="market.css" />
 </head>
 <body>
   <div class="app-shell">
@@ -54,6 +55,7 @@
           <article class="metric-card"><div class="metric-top"><span>Backtest accuracy</span><span class="metric-icon orange">◇</span></div><strong id="dashboardEdgeCount">—</strong><small id="dashboardEdgeNote">Out-of-sample, chronological</small></article>
           <article class="metric-card"><div class="metric-top"><span>Rated matches</span><span class="metric-icon green">▤</span></div><strong id="dashboardCoverageCount">—</strong><small id="dashboardCoverageNote">Finished matches in the model</small></article>
         </div>
+        <section class="panel value-panel" id="valuePanel"></section>
         <div class="content-grid dashboard-grid">
           <section class="panel matches-panel"><div class="panel-heading"><div><h3 id="matchesPanelTitle">Upcoming matches</h3><p id="matchesPanelSubtitle">Next fixtures with model output</p></div><button class="text-button" data-goto="matches">View all →</button></div><div class="match-list" id="dashboardMatches"></div></section>
           <section class="panel focus-panel"><div class="panel-heading"><div><h3>How predictions are made</h3><p>Model inputs and safeguards</p></div><span class="soft-tag">MAP-LEVEL RATING</span></div><div class="focus-list">
@@ -69,7 +71,7 @@
       <section class="view" id="view-matches">
         <div class="page-heading"><p class="eyebrow">FIXTURE CENTRE</p><h1>Matches<span class="heading-period">.</span></h1><p class="page-subtitle">Browse the reference schedule and open a match to inspect its analytical profile.</p></div>
         <section class="panel"><div class="toolbar"><div class="filter-pills" id="matchFilters"><button class="filter-pill active" data-filter="all">All matches <span>0</span></button><button class="filter-pill" data-filter="predicted">With prediction</button><button class="filter-pill" data-filter="live">Live</button></div><label class="search-box"><span>⌕</span><input id="matchSearch" type="search" placeholder="Search teams or tournaments" /></label></div>
-          <div class="table-wrap"><table class="match-table"><thead><tr><th>TIME</th><th>MATCH</th><th>TOURNAMENT</th><th>FORMAT</th><th>PREDICTION</th><th></th></tr></thead><tbody id="matchesTable"></tbody></table></div>
+          <div class="table-wrap"><table class="match-table"><thead><tr><th>TIME</th><th>MATCH</th><th>TOURNAMENT</th><th>FORMAT</th><th>PREDICTION</th><th>ODDS</th><th></th></tr></thead><tbody id="matchesTable"></tbody></table></div>
         </section>
         <div class="source-note"><b>Data note</b><span id="matchesSourceNote">Fixtures from PandaScore and HLTV.</span></div>
       </section>
@@ -104,6 +106,7 @@
   <script src="matches-data.js"></script>
   <script src="data/model.js"></script>
   <script src="data/hltv-insights.js"></script>
+  <script src="map-art.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
