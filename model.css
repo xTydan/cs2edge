@@ -37,6 +37,19 @@
 .team-detail { margin-top:14px; }
 .clickable-row { cursor:pointer; }
 .table-scroll { overflow-x:auto; }
+/* HLTV detail (data/hltv-insights.js) */
+.rating-hi { color:#25865d; font-weight:800; }
+.rating-lo { color:#c55353; font-weight:800; }
+.map-wr { color:#7d8ea3; font-size:9px; }
+.map-table small, .workspace-table small { display:block; color:#9aa6b5; font-size:9px; margin-top:2px; }
+.table-link { color:#2f78d0; text-decoration:none; font-weight:700; }
+.table-link:hover { text-decoration:underline; }
+.compare-table td:first-child { color:#7d8ea3; }
+.compare-table td:not(:first-child), .compare-table th:not(:first-child) { text-align:center; }
+.share-bar { width:90px; height:6px; border-radius:6px; background:#eef2f7; overflow:hidden; }
+.share-bar i { display:block; height:100%; background:#3f8ae9; }
+.team-chip { display:inline-block; margin:2px 4px 2px 0; padding:4px 7px; border-radius:6px; background:#f0f5fc; color:#3a6797; font:700 9px 'DM Sans',sans-serif; cursor:pointer; white-space:nowrap; }
+.team-chip:hover { background:#e2ecfa; }
 @media (max-width:760px) {
   .match-row.has-prob { grid-template-columns:40px minmax(0,1fr) 92px 25px; }
   .prob { min-width:0; }

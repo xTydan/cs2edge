@@ -11,7 +11,9 @@ on:
     paths:
       - "data/hltv/import/*.csv"
       - "collector/hltv_importer.py"
+      - "collector/hltv_insights.py"
       - "collector/tests/test_hltv_importer.py"
+      - "collector/tests/test_hltv_insights.py"
       - ".github/workflows/hltv-csv-import.yml"
   workflow_dispatch:
 
@@ -34,7 +36,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Run importer tests
-        run: python -m unittest collector.tests.test_hltv_importer -v
+        run: python -m unittest collector.tests.test_hltv_importer collector.tests.test_hltv_insights -v
       - name: Check for supplied CSV exports
         id: input
         run: |
@@ -47,18 +49,23 @@ jobs:
       - name: Normalize supplied CSV exports
         if: steps.input.outputs.available == 'true'
         run: python collector/hltv_importer.py --input-dir data/hltv/import --output data/hltv-data.js --pretty
+      - name: Build site insights (maps, lineups, player form)
+        if: steps.input.outputs.available == 'true'
+        run: python -m collector.hltv_insights
       - name: Validate generated JavaScript
         if: steps.input.outputs.available == 'true'
-        run: node --check data/hltv-data.js
+        run: |
+          node --check data/hltv-data.js
+          node --check data/hltv-insights.js
       - name: Commit normalized snapshot
         if: steps.input.outputs.available == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet -- data/hltv-data.js; then
+          git add data/hltv-data.js data/hltv-insights.js
+          if git diff --cached --quiet; then
             echo "No normalized data changes."
           else
-            git add data/hltv-data.js
             git commit -m "Update normalized HLTV data snapshot"
             git pull --rebase origin main
             git push

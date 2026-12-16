@@ -87,17 +87,22 @@ jobs:
       - name: Build ratings and predictions
         run: python -m collector.model
 
+      - name: Build HLTV site insights
+        continue-on-error: true
+        run: python -m collector.hltv_insights
+
       - name: Validate generated files
         run: |
           node --check matches-data.js
           node --check data/model.js
+          if [ -f data/hltv-insights.js ]; then node --check data/hltv-insights.js; fi
           python -m json.tool data/prediction-log.json > /dev/null
 
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in matches-data.js data/model.js data/prediction-log.json data/source-status.json \
+          for f in matches-data.js data/model.js data/hltv-insights.js data/prediction-log.json data/source-status.json \
                    data/results-pandascore.json data/results-hltv.json data/hltv-fixtures.json; do
             if [ -f "$f" ]; then git add "$f"; fi
           done

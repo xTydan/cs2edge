@@ -18,6 +18,16 @@ ratings, stores predictions for upcoming matches and grades earlier predictions.
 | Fixtures (one page request) | HLTV `/matches` | `data/hltv-fixtures.json` |
 | Finished matches (one page request, 60 s later) | HLTV `/results` | `data/results-hltv.json` |
 | Ratings, predictions, prediction log | all of the above + `data/hltv-data.js` | `data/model.js`, `data/prediction-log.json` |
+| Site insights: map pools, lineups, player form | `data/hltv-data.js` | `data/hltv-insights.js` |
+
+### HLTV scraper (owner's computer)
+
+The owner runs a maintained fork of python-hltv-scraper locally (HLTV refuses GitHub-hosted runners).
+After each run it pushes `recent_match_data.csv` and `team_data.csv` to `data/hltv/import/` through the
+GitHub API; `hltv-csv-import.yml` then rebuilds `data/hltv-data.js` and `data/hltv-insights.js`.
+The site shows per-map records, picks, lineups and HLTV Rating 3.0 form in each match analysis, on the
+Maps page and in the Rankings player table. These inputs are displayed for context and are not part of the
+Elo probability yet. Forfeits are flagged and excluded everywhere.
 
 The outcome of each collector is written to `data/source-status.json` and shown on the Analytics page.
 A failing source does not stop the run: the model is rebuilt from whatever is available.
@@ -54,7 +64,7 @@ HLTV CSV exports produced elsewhere (see `data/hltv/README.md`) can still be com
 - K is chosen on the first 70% of eligible matches (chronological replay); accuracy, log loss,
   Brier score and calibration are reported on the remaining 30%.
 - A probability is shown only when both teams have at least 8 rated matches.
-- Not modelled: rosters, maps and vetoes, LAN/online, player form.
+- Not modelled yet: rosters, maps and vetoes, LAN/online, player form (shown on the site from HLTV data, but not used in the probability).
 
 ### Prediction log
 
