@@ -56,7 +56,18 @@
   const plural = (n, word) => n + ' ' + word + (n === 1 ? '' : 's');
   const usd = v => v == null ? '—' : '$' + Math.round(v).toLocaleString('en-US');
   const pairChip = (label, a, b, cls, title) => '<span class="odds-chip ' + (cls || '') + '"' + (title ? ' title="' + esc(title) + '"' : '') + '><em>' + label + '</em><b>' + a + '</b><i>·</i><b>' + b + '</b></span>';
+  function bookChip(f) {
+    const bk = f.bookmaker; if (!bk) return '';
+    const p = (f.status === 'live' && bk.live) ? bk.live : bk.close || bk.live;
+    if (!p) return '';
+    return pairChip('BK', num(p.a, 2), num(p.b, 2), 'is-book', 'Bookmaker odds shown on HLTV (' + (p === bk.live ? 'in-play' : 'pre-match') + '), seen ' + fmtDay(p.seen) + ' ' + fmtTime(p.seen));
+  }
   function oddsChip(f) {
+    const inner = polyChip(f), book = bookChip(f);
+    if (!book) return inner;
+    return '<span class="odds-stack">' + (inner.includes('odds-none') ? '' : inner) + book + '</span>';
+  }
+  function polyChip(f) {
     const mk = f.market;
     if (!mk) return '<span class="odds-none">—</span>';
     const m = mk.markets?.match, h = mk.history || {};
@@ -94,8 +105,16 @@
         const v = m.value; if (!v || v[v.pick].edge < VALUE_EDGE) return;
         const sd = v.pick;
         out.push({ fixture_id: f.id, market: key, team: sd === 'a' ? f.team_a : f.team_b, opponent: sd === 'a' ? f.team_b : f.team_a, side: sd,
-          model: sd === 'a' ? m.model_a : 1 - m.model_a, ...v[sd], liquidity: m.liquidity, starts_at: f.starts_at, event: f.event, best_of: f.best_of, url: f.market.url });
+          model: sd === 'a' ? m.model_a : 1 - m.model_a, ...v[sd], liquidity: m.liquidity, starts_at: f.starts_at, event: f.event, best_of: f.best_of, url: f.market.url, source: 'polymarket' });
       });
+    });
+    fixtures.forEach(f => {
+      const t = parseDate(f.starts_at), bk = f.bookmaker, v = bk?.value;
+      if (f.status === 'live' || !f.prediction || !v || !bk.fresh || (t && t.getTime() <= now) || v[v.pick].edge < VALUE_EDGE) return;
+      const sd = v.pick;
+      out.push({ fixture_id: f.id, market: 'match', source: 'bookmaker', team: sd === 'a' ? f.team_a : f.team_b, opponent: sd === 'a' ? f.team_b : f.team_a, side: sd,
+        model: sd === 'a' ? f.prediction.series_a : 1 - f.prediction.series_a, price: v[sd].price, decimal_odds: v[sd].odds, edge: v[sd].edge, ev: v[sd].ev,
+        starts_at: f.starts_at, event: f.event, best_of: f.best_of, url: bk.url });
     });
     return out.sort((x, y) => (y.ev || 0) - (x.ev || 0)).slice(0, 40);
   }
@@ -211,17 +230,17 @@
     const root = $('#valuePanel'); if (!root) return;
     const opps = computeOpportunities();
     const intro = '<div class="panel-heading"><div><h3>Best opportunities</h3><p>Upcoming matches where the model gives a side at least ' + (VALUE_EDGE * 100) +
-      ' points more than its price to buy on Polymarket · ' + esc(priceAge()) + '</p></div><span class="soft-tag">MODEL VS MARKET</span></div>';
-    if (!MARKET) { root.innerHTML = intro + '<div class="empty-list-note">Market prices have not been collected yet. They are fetched from Polymarket every 30 minutes.</div>'; return; }
+      ' points more than the price on Polymarket or the bookmaker odds shown on HLTV (1 / odds) · ' + esc(priceAge()) + '</p></div><span class="soft-tag">MODEL VS MARKET</span></div>';
+    if (!MARKET && !opps.length) { root.innerHTML = intro + '<div class="empty-list-note">Market prices have not been collected yet. They are fetched from Polymarket every 30 minutes.</div>'; return; }
     const rows = opps.slice(0, 10).map(o => '<tr><td><strong>' + esc(fmtTime(o.starts_at)) + '</strong><small>' + esc(fmtDay(o.starts_at)) + '</small></td><td><span class="table-match" data-open-match="' +
       esc(o.fixture_id) + '"><strong>' + esc(o.team) + '</strong> <span class="versus">vs</span> ' + esc(o.opponent) + '</span><small>' + esc((o.event || '') + (o.best_of ? ' · BO' + o.best_of : '')) +
-      '</small></td><td>' + esc(MARKET_LABEL[o.market] || o.market) + '</td><td><strong>' + pct(o.model, 1) + '</strong></td><td>' + pct(o.price, 1) + '<small>odds ' + esc(num(o.decimal_odds, 2)) +
+      '</small></td><td>' + esc(MARKET_LABEL[o.market] || o.market) + '<small>' + (o.source === 'bookmaker' ? 'bookmaker on HLTV' : 'Polymarket') + '</small></td><td><strong>' + pct(o.model, 1) + '</strong></td><td>' + pct(o.price, 1) + '<small>odds ' + esc(num(o.decimal_odds, 2)) +
       '</small></td><td class="edge-pos">' + signedPct(o.edge) + (o.edge > 0.15 ? '<small class="gap-warn">large gap · check lineups and news</small>' : '') + '</td><td>' + (o.ev != null ? (o.ev > 0 ? '+' : '') + (o.ev * 100).toFixed(0) + '%' : '—') + '</td><td>' +
-      (o.url ? '<a class="table-link" href="' + esc(o.url) + '" target="_blank" rel="noopener">Polymarket ↗</a>' : '') + '</td></tr>').join('');
+      (o.url ? '<a class="table-link" href="' + esc(o.url) + '" target="_blank" rel="noopener">' + (o.source === 'bookmaker' ? 'HLTV' : 'Polymarket') + ' ↗</a>' : '') + '</td></tr>').join('');
     root.innerHTML = intro + (rows
       ? '<div class="table-scroll"><table class="workspace-table value-table"><thead><tr><th>START</th><th>PICK</th><th>MARKET</th><th>MODEL</th><th>PRICE</th><th>EDGE</th><th>EV / 1 UNIT</th><th></th></tr></thead><tbody>' + rows + '</tbody></table></div>'
       : '<div class="empty-list-note">No upcoming match has a gap of ' + (VALUE_EDGE * 100) + '+ points right now (' + esc(MARKET.matched_fixtures || 0) + ' fixtures matched to Polymarket).</div>') +
-      '<p class="value-note">Edge = model chance − price to buy (the ask; Polymarket fees not included). The model has not yet been shown to beat market prices: every logged prediction stores the market price too, and the comparison is in Analytics. A large gap often means news the model cannot see, such as a stand-in or roster change. Not betting advice.</p>';
+      '<p class="value-note">Edge = model chance − price to buy (Polymarket: the ask, fees not included; bookmaker: 1 / odds, which includes its margin). Bookmaker odds come from the HLTV page saved by the scraper and are used only when they are under 12 h old. The model has not yet been shown to beat market prices: every logged prediction stores the market price too, and the comparison is in Analytics. A large gap often means news the model cannot see, such as a stand-in or roster change. Not betting advice.</p>';
   }
 
   function renderFlow() {
@@ -295,7 +314,7 @@
   }
   function marketCard() {
     const mk = current.market;
-    if (!mk) return MARKET ? '<article class="detail-card"><h3>Market prices</h3>' + empty('No Polymarket market for this match', 'Polymarket lists mainly bigger CS2 matches; prices appear here when one is found with the same teams and start time.') + '</article>' : '';
+    if (!mk) return (MARKET ? '<article class="detail-card"><h3>Market prices</h3>' + empty('No Polymarket market for this match', 'Polymarket lists mainly bigger CS2 matches; prices appear here when one is found with the same teams and start time.') + '</article>' : '') + bookmakerCard();
     const A = current.team_a, B = current.team_b, h = mk.history || {}, p = current.prediction;
     const hrow = (label, point, note) => point ? '<tr><td>' + label + '<small>' + esc(fmtDay(point.t) + ' ' + fmtTime(point.t)) + '</small></td><td><strong>' + decOdds(point.mid_a) + '</strong><small>' + pct(point.mid_a, 1) +
       '</small></td><td><strong>' + decOdds(1 - point.mid_a) + '</strong><small>' + pct(1 - point.mid_a, 1) + '</small></td><td>' + (note || '') + '</td></tr>' : '';
@@ -321,7 +340,20 @@
         : 'Decimal odds = 1 / price to buy (ask). Map markets are compared with the model\'s average map chance, because the map order is not known before the veto.') +
       ' ' + esc(priceAge().replace(/^./, c => c.toUpperCase())) + '; fees not included.</p><div class="table-scroll"><table class="map-table compare-table"><thead><tr><th>MARKET</th><th>' + esc(A) + '</th><th>' + esc(B) +
       '</th><th>MARKET %</th><th>MODEL %</th></tr></thead><tbody>' + rows + '</tbody></table></div>' + history +
-      (mk.url ? '<a class="workspace-link" href="' + esc(mk.url) + '" target="_blank" rel="noopener">Open on Polymarket ↗</a>' : '') + '</article>' + flowCard();
+      (mk.url ? '<a class="workspace-link" href="' + esc(mk.url) + '" target="_blank" rel="noopener">Open on Polymarket ↗</a>' : '') + '</article>' + bookmakerCard() + flowCard();
+  }
+  function bookmakerCard() {
+    const bk = current.bookmaker; if (!bk) return '';
+    const A = current.team_a, B = current.team_b, p = current.prediction;
+    const row = (label, x, note) => x ? '<tr><td>' + label + '<small>' + esc(x.seen ? fmtDay(x.seen) + ' ' + fmtTime(x.seen) : '') + '</small></td><td><strong>' + num(x.a, 2) + '</strong><small>' + pct(x.fair_a, 1) +
+      ' fair</small></td><td><strong>' + num(x.b, 2) + '</strong><small>' + pct(1 - x.fair_a, 1) + ' fair</small></td><td>' + pct(x.margin, 1) + '</td><td>' + (note || '') + '</td></tr>' : '';
+    const v = bk.value;
+    const ev = v ? ['a', 'b'].map(k => '<span class="' + (v[k].edge >= VALUE_EDGE ? 'edge-pos' : '') + '">' + esc(k === 'a' ? A : B) + ' EV ' + (v[k].ev > 0 ? '+' : '') + (v[k].ev * 100).toFixed(0) + '%</span>').join(' · ') : '';
+    return '<article class="detail-card"><h3>Bookmaker odds · HLTV</h3><p class="card-sub">Odds of the bookmaker that HLTV features on its match list, saved by the scraper when it runs on your PC' +
+      (bk.fresh ? '' : ' (last pre-match odds are over 12 h old, so they are not used for opportunities)') + '. "Fair" removes the bookmaker margin. Model ' + (p ? pct(p.series_a, 1) + ' for ' + esc(A) : 'not available') + '.</p>' +
+      '<div class="table-scroll"><table class="map-table compare-table"><thead><tr><th></th><th>' + esc(A) + '</th><th>' + esc(B) + '</th><th>MARGIN</th><th></th></tr></thead><tbody>' +
+      row('Opening', bk.open, 'first odds seen') + row(current.status === 'live' ? 'Pre-match (close)' : 'Latest', bk.close, ev) + row('Live', bk.live, 'in-play') + '</tbody></table></div>' +
+      (bk.url ? '<a class="workspace-link" href="' + esc(bk.url) + '" target="_blank" rel="noopener">Match page on HLTV ↗</a>' : '') + '</article>';
   }
   function flowCard() {
     const fl = current.market?.flow, F = MODEL?.flow;

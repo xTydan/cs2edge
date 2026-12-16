@@ -249,3 +249,32 @@ class FlowTests(unittest.TestCase):
         fm = f["market"]["flow"]["match"]
         self.assertEqual(fm["a"]["team"], "Hype Tech")
         self.assertEqual(fm["imbalance"]["side"], "a")
+
+
+from collector.model import attach_bookmaker, read_bookmaker_odds  # noqa: E402
+
+
+class BookmakerTests(unittest.TestCase):
+    def test_read_attach_orient_and_value(self):
+        import tempfile
+        from pathlib import Path
+        path = Path(tempfile.mkdtemp()) / "bookmaker_odds.csv"
+        path.write_text("match_id,match_url,team_1,team_2,start_utc,live,open_1,open_2,open_seen,close_1,close_2,close_seen,live_1,live_2,live_seen,last_seen\n"
+                        "2401386,https://www.hltv.org/matches/2401386/x,Without a Roof,DETONATE,2026-12-17T00:30Z,False,"
+                        "1.25,3.6,2026-12-16T18:00Z,1.30,3.20,2026-12-16T19:30Z,,,,2026-12-16T19:30Z\n", encoding="utf-8")
+        rows = read_bookmaker_odds(path)
+        f = fixture("Detonate", "Without a Roof", p_series=0.37, starts="2026-12-17T00:30:00Z")
+        stale = fixture("Detonate", "Without a Roof", p_series=0.37, starts="2026-12-19T00:30:00Z", fid="ps-9")
+        self.assertEqual(attach_bookmaker([f, stale], rows, NOW), 1)
+        bk = f["bookmaker"]
+        self.assertEqual((bk["close"]["a"], bk["close"]["b"], bk["open"]["a"]), (3.2, 1.3, 3.6))
+        self.assertAlmostEqual(bk["close"]["fair_a"], round((1 / 3.2) / (1 / 3.2 + 1 / 1.3), 4))
+        self.assertTrue(bk["fresh"])
+        self.assertAlmostEqual(bk["value"]["a"]["ev"], round(0.37 * 3.2 - 1, 4))
+        self.assertEqual(bk["value"]["pick"], "a")
+        opps = opportunities([f], NOW)
+        self.assertEqual([(o["source"], o["team"]) for o in opps], [("bookmaker", "Detonate")])
+        self.assertIsNone(stale["bookmaker"])   # different day: not the same match
+        late = NOW + timedelta(hours=20)
+        attach_bookmaker([f], rows, late)
+        self.assertFalse(f["bookmaker"]["fresh"])  # odds older than 12 h are not used for opportunities

@@ -12,6 +12,7 @@ Inputs (all optional, missing files are treated as empty):
   data/hltv-fixtures.json        HLTV fixtures page
   data/prediction-log.json       predictions stored by earlier runs
   data/odds-polymarket.json      Polymarket prices of upcoming matches (collector/polymarket_odds.py)
+  data/hltv/import/bookmaker_odds.csv  bookmaker odds shown on HLTV /matches (owner's scraper)
   data/source-status.json        last attempt of each collector
 
 Outputs:
@@ -24,6 +25,7 @@ that match, so the backtest never uses information from the future.
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import logging
 import math
@@ -500,26 +502,98 @@ def flow_summary(flow: Any, fixtures: list[dict[str, Any]]) -> dict[str, Any] | 
         "imbalances": [{**i, "fixture_id": by_event.get(i["event_id"])} for i in (flow.get("imbalances") or [])[:12]]}
 
 
+BOOKMAKER_MAX_AGE_HOURS = 12   # pre-match bookmaker odds older than this are shown but not used for opportunities
+
+
+def read_bookmaker_odds(path: Path) -> list[dict[str, Any]]:
+    if not path.exists():
+        return []
+    rows = []
+    with path.open(encoding="utf-8", newline="") as fh:
+        for row in csv.DictReader(fh):
+            def num(key):
+                try:
+                    v = float(row.get(key) or "")
+                except ValueError:
+                    return None
+                return v if v > 1 else None
+            rows.append({**row, **{k: num(k) for k in ("open_1", "open_2", "close_1", "close_2", "live_1", "live_2")},
+                         "live": str(row.get("live")).lower() == "true"})
+    return rows
+
+
+def attach_bookmaker(fixtures: list[dict[str, Any]], rows: list[dict[str, Any]], now: datetime) -> int:
+    """Bookmaker odds from HLTV /matches, in the fixture's team order (exact team keys, start within 12 h)."""
+    matched = 0
+    for f in fixtures:
+        f["bookmaker"] = None
+        ka, kb = f.get("_ka"), f.get("_kb")
+        start = parse_time(f.get("starts_at"))
+        best = None
+        for r in rows:
+            k1, k2 = team_key(r.get("team_1")), team_key(r.get("team_2"))
+            if {k1, k2} != {ka, kb} or not ka or not kb:
+                continue
+            when = parse_time(r.get("start_utc"))
+            gap = abs((when - start).total_seconds()) / 3600 if when and start else (0.0 if r["live"] or f.get("status") == "live" else 99)
+            if gap <= ODDS_MATCH_HOURS and (best is None or gap < best[0]):
+                best = (gap, r, k1 != ka)
+        if not best:
+            continue
+        _, r, flip = best
+
+        def pair(prefix: str, seen_key: str) -> dict[str, Any] | None:
+            o1, o2 = r.get(prefix + "_1"), r.get(prefix + "_2")
+            if not o1 or not o2:
+                return None
+            a, b = (o2, o1) if flip else (o1, o2)
+            over = 1 / a + 1 / b
+            return {"a": a, "b": b, "fair_a": round((1 / a) / over, 4), "margin": round(over - 1, 4), "seen": r.get(seen_key)}
+        close = pair("close", "close_seen")
+        out = {"source": "HLTV (featured bookmaker)", "url": r.get("match_url"), "open": pair("open", "open_seen"),
+               "close": close, "live": pair("live", "live_seen"), "last_seen": r.get("last_seen")}
+        seen = parse_time((close or {}).get("seen"))
+        out["fresh"] = bool(close and seen and now - seen <= timedelta(hours=BOOKMAKER_MAX_AGE_HOURS))
+        pred = f.get("prediction")
+        if pred and close:
+            p = pred["series_a"]
+            out["value"] = {s_: {"odds": o, "price": round(1 / o, 4), "edge": round(q - 1 / o, 4), "ev": round(q * o - 1, 4)}
+                            for s_, q, o in (("a", p, close["a"]), ("b", 1 - p, close["b"]))}
+            out["value"]["pick"] = max(("a", "b"), key=lambda k: out["value"][k]["edge"])
+        f["bookmaker"] = out
+        matched += 1
+    return matched
+
+
 def opportunities(fixtures: list[dict[str, Any]], now: datetime) -> list[dict[str, Any]]:
     """Upcoming matches where the model's chance is above the price to buy by at least VALUE_MIN_EDGE."""
     out = []
     for f in fixtures:
         start = parse_time(f.get("starts_at"))
-        if f.get("status") == "live" or not f.get("market") or not f.get("prediction") or (start and start <= now):
+        if f.get("status") == "live" or not f.get("prediction") or (start and start <= now):
             continue
-        for key, m in f["market"]["markets"].items():
+        for key, m in ((f.get("market") or {}).get("markets") or {}).items():
             v = m.get("value")
             if not v:
                 continue
             side = v["pick"]
             if v[side]["edge"] < VALUE_MIN_EDGE:
                 continue
-            out.append({"fixture_id": f["id"], "market": key, "team": f["team_a"] if side == "a" else f["team_b"],
+            out.append({"fixture_id": f["id"], "market": key, "source": "polymarket", "team": f["team_a"] if side == "a" else f["team_b"],
                         "opponent": f["team_b"] if side == "a" else f["team_a"], "side": side,
                         "model": round(m["model_a"] if side == "a" else 1 - m["model_a"], 4),
                         "mid": (m["mid_a"] if side == "a" else round(1 - m["mid_a"], 4)) if m.get("mid_a") is not None else None,
                         **v[side], "liquidity": m.get("liquidity"), "starts_at": f.get("starts_at"),
                         "event": f.get("event"), "best_of": f.get("best_of"), "url": f["market"].get("url")})
+        bk = f.get("bookmaker") or {}
+        v = bk.get("value")
+        if v and bk.get("fresh") and v[v["pick"]]["edge"] >= VALUE_MIN_EDGE:
+            side = v["pick"]
+            out.append({"fixture_id": f["id"], "market": "match", "source": "bookmaker",
+                        "team": f["team_a"] if side == "a" else f["team_b"], "opponent": f["team_b"] if side == "a" else f["team_a"],
+                        "side": side, "model": round(f["prediction"]["series_a"] if side == "a" else 1 - f["prediction"]["series_a"], 4),
+                        "price": v[side]["price"], "decimal_odds": v[side]["odds"], "edge": v[side]["edge"], "ev": v[side]["ev"],
+                        "starts_at": f.get("starts_at"), "event": f.get("event"), "best_of": f.get("best_of"), "url": bk.get("url")})
     out.sort(key=lambda o: -(o["ev"] or 0))
     return out[:40]
 
@@ -699,6 +773,8 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
     flow_data = read_json(root / "data/flow-polymarket.json")
     market_info = attach_markets(fixtures, read_json(root / "data/odds-polymarket.json"),
                                  read_json(root / "data/odds-history.json"), flow_data, now)
+    bookmaker_matched = attach_bookmaker(fixtures, read_bookmaker_odds(root / "data/hltv/import/bookmaker_odds.csv"), now)
+    market_info["bookmaker_matched"] = bookmaker_matched
     for fixture in fixtures:
         del fixture["_ka"], fixture["_kb"]
 

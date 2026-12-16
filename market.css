@@ -73,3 +73,5 @@ body { font-size: 15.5px; line-height: 1.45; }
 .flow-pre { background: #e8f1ff; color: #2c6cc0; }
 .flow-live { background: #fff1e0; color: #b86d1d; }
 .flow-card.is-live { background: #fff; opacity: .85; }
+.odds-chip.is-book { background: #f4f1ff; border-color: #e4ddfb; }
+.odds-chip.is-book em { color: #6b55c4; }

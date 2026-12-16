@@ -102,6 +102,11 @@ Brier score). Entries without a result after 7 days are marked void.
   Its size is tuned by daily chronological refits and set to 0 unless it predicted unseen maps better
   (`map_model` in `data/model.js`). With one month of HLTV maps it did not, so all maps show the overall chance.
 * `map-art.js` draws original map illustrations (not Valve artwork).
+* The page itself refreshes Polymarket prices from the public CLOB API (`POST /prices`) on every load and every
+  60 s, and recomputes edges and opportunities in the browser. If the request fails, the 30-minute snapshot stays.
+* Bookmaker odds: the owner's scraper saves HLTV /matches and exports `bookmaker_odds.csv` (opening, last
+  pre-match and in-play odds of the bookmaker HLTV features). The model matches them to fixtures and lists
+  value against them only while the pre-match odds are under 12 h old.
 
 ## Tests
 
