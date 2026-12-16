@@ -3,12 +3,12 @@ window.CS2EDGE_DATA = {
   "project": "CS2EDGE",
   "source": "PandaScore",
   "source_endpoint": "/csgo/matches/{running,upcoming}",
-  "collected_at": "2026-12-16T16:54:50+00:00",
-  "match_count": 110,
+  "collected_at": "2026-12-16T17:22:25+00:00",
+  "match_count": 106,
   "data_status": "fixture_discovery_only",
   "coverage": "free_fixtures_results_context",
   "source_meta": {
-    "running_returned": 10,
+    "running_returned": 6,
     "upcoming_returned": 100
   },
   "notes": [
@@ -38,33 +38,9 @@ window.CS2EDGE_DATA = {
       "event_id": "22477",
       "event_tier": "d",
       "stage": "Group Stage",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
-    },
-    {
-      "match_id": "pandascore-1871192",
-      "source": "PandaScore",
-      "source_match_id": "1871192",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-16T14:02:05Z",
-      "best_of": 3,
-      "status": "running",
-      "team_a": "Team Nemesis",
-      "team_b": "magic",
-      "team_a_id": "pandascore-team-137289",
-      "team_b_id": "pandascore-team-137739",
-      "team_a_score": 1,
-      "team_b_score": 1,
-      "winner_team_id": null,
-      "event": "Playoffs",
-      "event_id": "22643",
-      "event_tier": "c",
-      "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
-      "detailed_stats_available": true
     },
     {
       "match_id": "pandascore-1865387",
@@ -86,32 +62,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22623",
       "event_tier": "c",
       "stage": "Group G",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
-      "detailed_stats_available": true
-    },
-    {
-      "match_id": "pandascore-1865349",
-      "source": "PandaScore",
-      "source_match_id": "1865349",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-16T15:30:41Z",
-      "best_of": 3,
-      "status": "running",
-      "team_a": "Envy",
-      "team_b": "Balkan Outlaws",
-      "team_a_id": "pandascore-team-3222",
-      "team_b_id": "pandascore-team-139529",
-      "team_a_score": 1,
-      "team_b_score": 0,
-      "winner_team_id": null,
-      "event": "Group E",
-      "event_id": "22621",
-      "event_tier": "c",
-      "stage": "Group E",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -134,8 +86,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22624",
       "event_tier": "c",
       "stage": "Group H",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -158,8 +110,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22622",
       "event_tier": "c",
       "stage": "Group F",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -182,8 +134,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22614",
       "event_tier": "d",
       "stage": "Group A",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -199,15 +151,15 @@ window.CS2EDGE_DATA = {
       "team_b": "Västerås",
       "team_a_id": "pandascore-team-127911",
       "team_b_id": "pandascore-team-138280",
-      "team_a_score": 0,
+      "team_a_score": 1,
       "team_b_score": 0,
       "winner_team_id": null,
       "event": "Group B",
       "event_id": "22638",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -224,110 +176,14 @@ window.CS2EDGE_DATA = {
       "team_a_id": "pandascore-team-130733",
       "team_b_id": "pandascore-team-128068",
       "team_a_score": 0,
-      "team_b_score": 0,
+      "team_b_score": 1,
       "winner_team_id": null,
       "event": "Group B",
       "event_id": "22638",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
-      "detailed_stats_available": true
-    },
-    {
-      "match_id": "pandascore-1865612",
-      "source": "PandaScore",
-      "source_match_id": "1865612",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-16T16:16:08Z",
-      "best_of": 1,
-      "status": "running",
-      "team_a": "Lazer Cats",
-      "team_b": "WBT Academy",
-      "team_a_id": "pandascore-team-132426",
-      "team_b_id": "pandascore-team-138976",
-      "team_a_score": 0,
-      "team_b_score": 0,
-      "winner_team_id": null,
-      "event": "Group A",
-      "event_id": "22627",
-      "event_tier": "d",
-      "stage": "Group A",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
-      "detailed_stats_available": true
-    },
-    {
-      "match_id": "pandascore-1865613",
-      "source": "PandaScore",
-      "source_match_id": "1865613",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-16T16:18:31Z",
-      "best_of": 1,
-      "status": "running",
-      "team_a": "REVENIX",
-      "team_b": "ASTRAL",
-      "team_a_id": "pandascore-team-139065",
-      "team_b_id": "pandascore-team-137440",
-      "team_a_score": 0,
-      "team_b_score": 0,
-      "winner_team_id": null,
-      "event": "Group A",
-      "event_id": "22627",
-      "event_tier": "d",
-      "stage": "Group A",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
-      "detailed_stats_available": true
-    },
-    {
-      "match_id": "pandascore-1865568",
-      "source": "PandaScore",
-      "source_match_id": "1865568",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-16T17:00:00Z",
-      "best_of": 1,
-      "status": "not_started",
-      "team_a": "Rebels Gaming",
-      "team_b": "BIG Academy",
-      "team_a_id": "pandascore-team-134251",
-      "team_b_id": "pandascore-team-126694",
-      "team_a_score": 0,
-      "team_b_score": 0,
-      "winner_team_id": null,
-      "event": "Group B",
-      "event_id": "22626",
-      "event_tier": "d",
-      "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
-      "detailed_stats_available": true
-    },
-    {
-      "match_id": "pandascore-1865577",
-      "source": "PandaScore",
-      "source_match_id": "1865577",
-      "hltv_match_id": null,
-      "hltv_url": null,
-      "starts_at_utc": "2026-12-16T17:00:00Z",
-      "best_of": 1,
-      "status": "not_started",
-      "team_a": "FC Famalicão Esports",
-      "team_b": "SemperFi Esports",
-      "team_a_id": "pandascore-team-137271",
-      "team_b_id": "pandascore-team-135428",
-      "team_a_score": 0,
-      "team_b_score": 0,
-      "winner_team_id": null,
-      "event": "Group B",
-      "event_id": "22626",
-      "event_tier": "d",
-      "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -350,8 +206,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22643",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -364,18 +220,66 @@ window.CS2EDGE_DATA = {
       "best_of": 3,
       "status": "not_started",
       "team_a": "Sökerorg",
-      "team_b": null,
+      "team_b": "Team Nemesis",
       "team_a_id": "pandascore-team-139343",
-      "team_b_id": null,
+      "team_b_id": "pandascore-team-137289",
       "team_a_score": 0,
-      "team_b_score": null,
+      "team_b_score": 0,
       "winner_team_id": null,
       "event": "Playoffs",
       "event_id": "22643",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
+      "detailed_stats_available": true
+    },
+    {
+      "match_id": "pandascore-1865568",
+      "source": "PandaScore",
+      "source_match_id": "1865568",
+      "hltv_match_id": null,
+      "hltv_url": null,
+      "starts_at_utc": "2026-12-16T18:15:00Z",
+      "best_of": 1,
+      "status": "not_started",
+      "team_a": "Rebels Gaming",
+      "team_b": "BIG Academy",
+      "team_a_id": "pandascore-team-134251",
+      "team_b_id": "pandascore-team-126694",
+      "team_a_score": 0,
+      "team_b_score": 0,
+      "winner_team_id": null,
+      "event": "Group B",
+      "event_id": "22626",
+      "event_tier": "d",
+      "stage": "Group B",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
+      "detailed_stats_available": true
+    },
+    {
+      "match_id": "pandascore-1865577",
+      "source": "PandaScore",
+      "source_match_id": "1865577",
+      "hltv_match_id": null,
+      "hltv_url": null,
+      "starts_at_utc": "2026-12-16T18:15:00Z",
+      "best_of": 1,
+      "status": "not_started",
+      "team_a": "FC Famalicão Esports",
+      "team_b": "SemperFi Esports",
+      "team_a_id": "pandascore-team-137271",
+      "team_b_id": "pandascore-team-135428",
+      "team_a_score": 0,
+      "team_b_score": 0,
+      "winner_team_id": null,
+      "event": "Group B",
+      "event_id": "22626",
+      "event_tier": "d",
+      "stage": "Group B",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -398,8 +302,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22626",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -422,8 +326,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22626",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -446,8 +350,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22657",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -470,8 +374,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22657",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -494,8 +398,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22657",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -518,8 +422,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22657",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -542,8 +446,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22615",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -566,8 +470,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22638",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -579,19 +483,19 @@ window.CS2EDGE_DATA = {
       "starts_at_utc": "2026-12-16T19:00:00Z",
       "best_of": 3,
       "status": "not_started",
-      "team_a": null,
-      "team_b": null,
-      "team_a_id": null,
-      "team_b_id": null,
-      "team_a_score": null,
-      "team_b_score": null,
+      "team_a": "Inner Circle Esports",
+      "team_b": "PURE",
+      "team_a_id": "pandascore-team-136497",
+      "team_b_id": "pandascore-team-138419",
+      "team_a_score": 0,
+      "team_b_score": 0,
       "winner_team_id": null,
       "event": "Playoffs",
       "event_id": "22625",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -603,19 +507,19 @@ window.CS2EDGE_DATA = {
       "starts_at_utc": "2026-12-16T19:00:00Z",
       "best_of": 3,
       "status": "not_started",
-      "team_a": null,
-      "team_b": null,
-      "team_a_id": null,
-      "team_b_id": null,
-      "team_a_score": null,
-      "team_b_score": null,
+      "team_a": "HOTU",
+      "team_b": "WBT",
+      "team_a_id": "pandascore-team-130569",
+      "team_b_id": "pandascore-team-138841",
+      "team_a_score": 0,
+      "team_b_score": 0,
       "winner_team_id": null,
       "event": "Playoffs",
       "event_id": "22625",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -627,19 +531,19 @@ window.CS2EDGE_DATA = {
       "starts_at_utc": "2026-12-16T19:00:00Z",
       "best_of": 3,
       "status": "not_started",
-      "team_a": null,
-      "team_b": null,
-      "team_a_id": null,
-      "team_b_id": null,
-      "team_a_score": null,
-      "team_b_score": null,
+      "team_a": "Heroic",
+      "team_b": "ILLYRIANS",
+      "team_a_id": "pandascore-team-3246",
+      "team_b_id": "pandascore-team-130980",
+      "team_a_score": 0,
+      "team_b_score": 0,
       "winner_team_id": null,
       "event": "Playoffs",
       "event_id": "22625",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -651,19 +555,19 @@ window.CS2EDGE_DATA = {
       "starts_at_utc": "2026-12-16T19:00:00Z",
       "best_of": 3,
       "status": "not_started",
-      "team_a": null,
-      "team_b": null,
-      "team_a_id": null,
-      "team_b_id": null,
-      "team_a_score": null,
-      "team_b_score": null,
+      "team_a": "BBL",
+      "team_b": "9INE",
+      "team_a_id": "pandascore-team-139180",
+      "team_b_id": "pandascore-team-126408",
+      "team_a_score": 0,
+      "team_b_score": 0,
       "winner_team_id": null,
       "event": "Playoffs",
       "event_id": "22625",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -686,8 +590,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22644",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -710,8 +614,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22644",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -734,8 +638,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22626",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -758,8 +662,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22626",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -782,8 +686,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22626",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -806,8 +710,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22626",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -830,8 +734,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22644",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -854,8 +758,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22644",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -878,8 +782,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22626",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -902,8 +806,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22626",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -926,8 +830,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22641",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -950,8 +854,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22666",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -974,8 +878,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22666",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -998,8 +902,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22680",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -1022,8 +926,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22680",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -1046,8 +950,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22680",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -1070,8 +974,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22642",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1094,8 +998,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22666",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -1118,8 +1022,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22680",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -1142,8 +1046,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22671",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1166,8 +1070,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22671",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1190,8 +1094,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22658",
       "event_tier": "d",
       "stage": "Group A",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -1214,8 +1118,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22658",
       "event_tier": "d",
       "stage": "Group A",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -1238,8 +1142,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22658",
       "event_tier": "d",
       "stage": "Group A",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -1262,8 +1166,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22671",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1286,8 +1190,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22671",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1310,8 +1214,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22659",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -1334,8 +1238,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22659",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -1358,8 +1262,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22659",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -1382,8 +1286,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22614",
       "event_tier": "d",
       "stage": "Group A",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1406,8 +1310,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22636",
       "event_tier": "d",
       "stage": "Group C",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -1430,8 +1334,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22581",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1454,8 +1358,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22671",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1478,8 +1382,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22653",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1502,8 +1406,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22628",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1526,8 +1430,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22628",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1550,8 +1454,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22636",
       "event_tier": "d",
       "stage": "Group C",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -1574,8 +1478,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22581",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1598,8 +1502,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22615",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1622,8 +1526,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22625",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1646,8 +1550,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22625",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1670,8 +1574,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22625",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1694,8 +1598,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22625",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1708,18 +1612,18 @@ window.CS2EDGE_DATA = {
       "best_of": 3,
       "status": "not_started",
       "team_a": "fnatic",
-      "team_b": null,
+      "team_b": "magic",
       "team_a_id": "pandascore-team-3217",
-      "team_b_id": null,
+      "team_b_id": "pandascore-team-137739",
       "team_a_score": 0,
-      "team_b_score": null,
+      "team_b_score": 0,
       "winner_team_id": null,
       "event": "Playoffs",
       "event_id": "22643",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1742,8 +1646,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22643",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1766,8 +1670,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22614",
       "event_tier": "d",
       "stage": "Group A",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1790,8 +1694,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22628",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1814,8 +1718,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22628",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1838,8 +1742,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22625",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1862,8 +1766,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22625",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1886,8 +1790,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22625",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1910,8 +1814,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22625",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1934,8 +1838,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22638",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1958,8 +1862,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22615",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -1982,8 +1886,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22628",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -2006,8 +1910,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22628",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -2030,8 +1934,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22643",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -2054,8 +1958,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22657",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -2078,8 +1982,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22657",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -2102,8 +2006,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22657",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -2126,8 +2030,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22657",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -2150,8 +2054,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22625",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -2174,8 +2078,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22625",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -2198,8 +2102,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22625",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -2222,8 +2126,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22625",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -2246,8 +2150,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22644",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -2270,8 +2174,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22644",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -2294,8 +2198,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22638",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -2318,8 +2222,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22644",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -2342,8 +2246,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22644",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -2366,8 +2270,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22641",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -2390,8 +2294,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22680",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -2414,8 +2318,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22680",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -2438,8 +2342,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22680",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -2462,8 +2366,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22680",
       "event_tier": "d",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -2486,8 +2390,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22642",
       "event_tier": "c",
       "stage": "Playoffs",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -2510,8 +2414,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22658",
       "event_tier": "d",
       "stage": "Group A",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -2534,8 +2438,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22658",
       "event_tier": "d",
       "stage": "Group A",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -2558,8 +2462,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22658",
       "event_tier": "d",
       "stage": "Group A",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -2582,8 +2486,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22672",
       "event_tier": "d",
       "stage": "Group A",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": true
     },
     {
@@ -2606,8 +2510,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22659",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -2630,8 +2534,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22659",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     },
     {
@@ -2654,8 +2558,8 @@ window.CS2EDGE_DATA = {
       "event_id": "22659",
       "event_tier": "d",
       "stage": "Group B",
-      "last_synced_at": "2026-12-16T16:54:50+00:00",
-      "last_verified_at": "2026-12-16T16:54:50+00:00",
+      "last_synced_at": "2026-12-16T17:22:25+00:00",
+      "last_verified_at": "2026-12-16T17:22:25+00:00",
       "detailed_stats_available": false
     }
   ]
