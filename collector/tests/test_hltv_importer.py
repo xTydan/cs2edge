@@ -93,6 +93,22 @@ class HltvImporterTests(unittest.TestCase):
                                "date": "01/08/2026", "hour": "9"}, "now")
         self.assertEqual(row["played_at"], "2026-08-01T09:00:00Z")
 
+    def test_ranking_history_is_grouped_by_week(self):
+        with tempfile.TemporaryDirectory() as temp:
+            folder = Path(temp)
+            rows = [{"date": "2026-12-07", "rank": "2", "team_id": "4494", "team_name": "MOUZ", "points": "576"},
+                    {"date": "2026-12-07", "rank": "1", "team_id": "8297", "team_name": "FURIA", "points": "1000"},
+                    {"date": "2026-11-30", "rank": "1", "team_id": "4494", "team_name": "MOUZ", "points": "900"},
+                    {"date": "bad", "rank": "1", "team_id": "1", "team_name": "X", "points": "1"}]
+            with (folder / "ranking_history.csv").open("w", encoding="utf-8", newline="") as handle:
+                writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+                writer.writeheader()
+                writer.writerows(rows)
+            payload = build_payload(folder, "now")
+            self.assertEqual([s["date"] for s in payload["rankings"]], ["2026-11-30", "2026-12-07"])
+            self.assertEqual(payload["rankings"][1]["teams"][0], {"rank": 1, "team_id": 8297, "name": "FURIA", "points": 1000})
+            self.assertEqual(payload["ranking_weeks"], 2)
+
     def test_empty_input_produces_empty_payload_without_fabrication(self):
         with tempfile.TemporaryDirectory() as temp:
             payload = build_payload(Path(temp), "now")

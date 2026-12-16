@@ -254,6 +254,20 @@ def player_form(matches: list[dict[str, Any]], last_n: int = 10) -> list[dict[st
     return out
 
 
+def read_rankings(path: Path) -> list[dict[str, Any]]:
+    """ranking_history.csv (date, rank, team_id, team_name, points) -> weekly snapshots, oldest first."""
+    snaps: dict[str, list[dict[str, Any]]] = {}
+    for row in read_csv(path):
+        day = iso_date(row.get("date"))
+        rank = as_number(row.get("rank"))
+        name = clean_scalar(row.get("team_name"))
+        if not day or not isinstance(rank, (int, float)) or not name:
+            continue
+        snaps.setdefault(day, []).append({"rank": int(rank), "team_id": source_id(row.get("team_id")),
+                                          "name": str(name), "points": as_number(row.get("points"))})
+    return [{"date": day, "teams": sorted(teams, key=lambda t: t["rank"])} for day, teams in sorted(snaps.items())]
+
+
 def build_payload(input_dir: Path, retrieved_at: str | None = None) -> dict[str, Any]:
     retrieved_at = retrieved_at or datetime.now(timezone.utc).isoformat(timespec="seconds")
     matches = [item for row in read_csv(input_dir / "recent_match_data.csv")
@@ -263,11 +277,12 @@ def build_payload(input_dir: Path, retrieved_at: str | None = None) -> dict[str,
     players = [item for row in read_csv(input_dir / "player_data.csv")
                if (item := normalize_player(row, retrieved_at)) is not None]
     form = player_form(matches)
+    rankings = read_rankings(input_dir / "ranking_history.csv")
     return {
         "schema_version": 3, "project": "CS2EDGE", "source": "HLTV owner-supplied exports",
         "collected_at": retrieved_at, "data_status": "imported_snapshot",
         "match_count": len(matches), "team_count": len(teams), "player_count": len(players),
-        "player_form_count": len(form),
+        "player_form_count": len(form), "ranking_weeks": len(rankings),
         "coverage": {"matches": "recent_match_data.csv", "teams": "team_data.csv",
                      "players": "player_data.csv"},
         "field_coverage": {
@@ -284,7 +299,7 @@ def build_payload(input_dir: Path, retrieved_at: str | None = None) -> dict[str,
             "Imported snapshots are separate from PandaScore fixtures and legacy analytical datasets.",
             "Missing fields remain null; imported values are not automatically treated as current live data.",
         ],
-        "matches": matches, "teams": teams, "players": players, "player_form": form,
+        "matches": matches, "teams": teams, "players": players, "player_form": form, "rankings": rankings,
     }
 
 

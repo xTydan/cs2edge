@@ -3,8 +3,8 @@ from __future__ import annotations
 import unittest
 from datetime import datetime, timedelta, timezone
 
-from collector.model import EloModel
-from collector.rating_bt import BTFit, maps_of
+from collector.model import EloModel, team_key
+from collector.rating_bt import BTFit, RankPrior, maps_of
 
 NOW = datetime(2026, 12, 16, tzinfo=timezone.utc)
 
@@ -60,6 +60,26 @@ class RatingBTTests(unittest.TestCase):
         fresh = [row("a", "b", "b", NOW - timedelta(days=2), "b") for _ in range(3)]
         fit = BTFit(half_life_days=45).fit(old + fresh, NOW)
         self.assertGreater(fit.get("b"), fit.get("a"))
+
+    def test_rank_prior_has_no_look_ahead_and_expires(self):
+        snaps = [{"date": "2026-12-07", "teams": [{"rank": 1, "name": "Team Top"}, {"rank": 30, "name": "Mid"}]},
+                 {"date": "2026-12-14", "teams": [{"rank": 2, "name": "Top"}]}]
+        rp = RankPrior(snaps, 60, team_key)
+        self.assertEqual(rp(datetime(2026, 12, 7, 20, tzinfo=timezone.utc)), {})        # published that day: not yet used
+        p = rp(datetime(2026, 12, 8, 1, tzinfo=timezone.utc))
+        self.assertAlmostEqual(p["mid"], 1550.0)                                          # anchor: rank 30 -> 1550
+        self.assertGreater(p["top"], p["mid"])                                            # "Team Top" == "Top"
+        self.assertNotIn("mid", rp(datetime(2026, 12, 15, 1, tzinfo=timezone.utc)))      # newer snapshot replaces it
+        self.assertEqual(rp(datetime(2027, 1, 30, tzinfo=timezone.utc)), {})              # older than 21 days
+
+    def test_rank_prior_overrides_tier_prior(self):
+        rows = schedule()
+        prior = {"bully": 1300.0, "top": 1700.0}                                          # ranking says: bully is weak
+        plain = BTFit(prior_sd=80).fit(rows, NOW)
+        fit = BTFit(prior_sd=80).fit(rows, NOW, prior=prior)
+        self.assertEqual(fit.mu["bully"], prior["bully"])
+        self.assertEqual(fit.mu["mid"], plain.mu["mid"])                                  # no ranking -> tier prior stays
+        self.assertLess(fit.get("bully"), plain.get("bully"))                             # low rank pulls the bully down
 
     def test_maps_of(self):
         self.assertEqual(maps_of({"winner": "a", "score_a": 2, "score_b": 1}), (2, 1))

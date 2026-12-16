@@ -252,7 +252,9 @@
     const prm = MODEL?.parameters || {}, bt = MODEL?.backtest || {};
     return '<article class="detail-card"><h3>How this number is produced</h3><ul class="workspace-boundaries">' +
       '<li>All finished maps are fitted together (Bradley–Terry): every result moves not only the two teams but, through common opponents, their whole pool. Older results count less (half-life ' + esc(prm.half_life_days ?? '—') + ' days).</li>' +
-      '<li>Each team is anchored to the tier of the events it plays (S ' + esc(prm.tier_prior?.s ?? 1620) + ' … D ' + esc(prm.tier_prior?.d ?? 1400) + ', prior strength ±' + esc(prm.prior_sd ?? '—') + '), so dominating weak opponents alone cannot lift a team to the top.</li>' +
+      (prm.prior_source === 'hltv_ranking'
+        ? '<li>Each team is anchored to its position in the HLTV world ranking published before the match (unranked teams: the tier of their events), prior strength ±' + esc(prm.prior_sd ?? '—') + '. The backtest chose this over event tiers.</li>'
+        : '<li>Each team is anchored to the tier of the events it plays (S ' + esc(prm.tier_prior?.s ?? 1620) + ' … D ' + esc(prm.tier_prior?.d ?? 1400) + ', prior strength ±' + esc(prm.prior_sd ?? '—') + '), so dominating weak opponents alone cannot lift a team to the top.</li>') +
       '<li>The map win chance is 1 / (1 + 10^(−rating difference / 400)); it is converted into a BO' + esc(current.best_of || 'N') + ' series probability.</li>' +
       '<li>A probability is shown once both teams have at least ' + esc(prm.min_games ?? 8) + ' rated matches.</li>' +
       '<li>Out-of-sample backtest: ' + esc(bt.matches || 0) + ' matches, accuracy ' + pct(bt.accuracy, 1) + ', log loss ' + num(bt.log_loss, 3) + ' (coin flip ' + num(bt.baseline_log_loss, 3) + ')' +
@@ -291,8 +293,11 @@
       '<div><span>Results in the model</span><b>' + esc((inp.combined_matches || 0) + (inp.first_match ? ' · ' + fmtDay(inp.first_match) + ' – ' + fmtDay(inp.last_match) : '')) + '</b></div>' +
       '</div></section></div>' +
       '<section class="panel workspace-panel">' + heading('Method', bt.method || '', MODEL.model_version) + '<ul class="workspace-boundaries">' +
-      '<li>Ratings are fitted on all results at once (Bradley–Terry, map level) and anchored to the tier of the events each team plays, so a team that only beats weak opponents is not lifted to the top. Half-life ' +
+      '<li>Ratings are fitted on all results at once (Bradley–Terry, map level) and anchored to ' + (MODEL.parameters?.prior_source === 'hltv_ranking' ? 'the HLTV world ranking known before each match' : 'the tier of the events each team plays') +
+        ', so a team that only beats weak opponents is not lifted to the top. Half-life ' +
         esc(MODEL.parameters?.half_life_days) + ' days and prior ±' + esc(MODEL.parameters?.prior_sd) + ' were the best of ' + esc(Object.keys(bt.tuning?.grid_log_loss || {}).join(', ') || 'the defaults') + ' on the tuning part.</li>' +
+      (bt.tuning?.rank_prior_holdout ? '<li>Anchor comparison on the same holdout (' + esc(bt.tuning.ranking_weeks) + ' weeks of HLTV rankings): event tier log loss ' + num(bt.tuning.tier_prior_holdout?.log_loss, 3) +
+        ', HLTV ranking log loss ' + num(bt.tuning.rank_prior_holdout?.log_loss, 3) + '. Chosen: ' + (MODEL.parameters?.prior_source === 'hltv_ranking' ? 'HLTV ranking' : 'event tier') + ' (decided on the tuning part only).</li>' : '') +
       (bt.tuning?.elo_baseline ? '<li>Previous sequential Elo on the same holdout: accuracy ' + pct(bt.tuning.elo_baseline.accuracy, 1) + ', log loss ' + num(bt.tuning.elo_baseline.log_loss, 3) + ', Brier ' + num(bt.tuning.elo_baseline.brier, 3) + '.</li>' : '') +
       '<li>The same series reported by PandaScore and HLTV is counted once (same teams and winner within 36 hours).</li>' +
       '<li>Team identity across sources is matched by normalised name (e.g. "Team Vitality" = "Vitality"); rare name clashes are possible.</li>' +

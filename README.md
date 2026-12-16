@@ -65,6 +65,11 @@ HLTV CSV exports produced elsewhere (see `data/hltv/README.md`) can still be com
 - Map win chance `p = 1 / (1 + 10^(−Δrating/400))`, converted into a BO1/BO3/BO5 series probability.
 - The same series from PandaScore and HLTV is counted once (same teams, same winner, within 36 h).
   Teams are matched across sources by normalised name ("Team Vitality" = "Vitality").
+- HLTV ranking anchor (optional): when the owner's scraper exports weekly HLTV world rankings
+  (`ranking_history.csv`), the prior mean can come from the team's ranking position published **before**
+  the match (`RankPrior`, used from the day after publication, max 21 days old; unranked teams keep the
+  tier prior). The backtest picks this anchor only if it beats the tier prior by 0.002 log loss on the
+  tuning part; the choice and both holdout scores are shown on the Analytics page.
 - Chronological backtest: ratings are refitted every day from earlier matches only. Half-life and prior
   strength are chosen on the first 70% of eligible matches; accuracy, log loss, Brier score and calibration
   are reported on the remaining 30%, next to the previous Elo model (`elo-map-v1`) on the same matches.

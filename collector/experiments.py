@@ -25,7 +25,7 @@ from pathlib import Path
 
 from collector import model as M
 from collector.form import LineupForm
-from collector.rating_bt import chronological
+from collector.rating_bt import RankPrior, chronological
 
 
 def _logit(p: float) -> float:
@@ -58,10 +58,14 @@ def load(root: Path):
 
 def run(root: Path = Path(".")) -> None:
     results, csv = load(root)
-    (half_life, prior_sd), backtest, _, split = M.tune_bt(results)
+    rankings = csv.get("rankings") or []
+    (half_life, prior_sd, slope), backtest, _, split = M.tune_bt(results, rankings)
     _, base = M.run_model(results, 32.0)
-    evals = chronological(results, half_life, prior_sd, M.MIN_GAMES, base[0]["i"] if base else 0, M.p_series)
-    print(f"{len(results)} results; model {M.MODEL_VERSION} half-life {half_life}d prior sd {prior_sd}; holdout log loss {backtest.get('log_loss')}")
+    prior = RankPrior(rankings, slope, M.team_key) if slope else None
+    evals = chronological(results, half_life, prior_sd, M.MIN_GAMES, base[0]["i"] if base else 0, M.p_series,
+                          prior_at=prior)
+    print(f"{len(results)} results; model {M.MODEL_VERSION} half-life {half_life}d prior sd {prior_sd} "
+          f"prior {'HLTV ranking slope ' + str(slope) if slope else 'event tier'}; holdout log loss {backtest.get('log_loss')}")
 
     # 1. lineup form
     form = LineupForm(csv, M.team_key, M.parse_time)

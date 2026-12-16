@@ -33,12 +33,14 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Iterable
 
-from collector.rating_bt import UNKNOWN_TIER_PRIOR, BTFit, chronological
+from collector.rating_bt import UNKNOWN_TIER_PRIOR, BTFit, RankPrior, chronological
 
 LOG = logging.getLogger("cs2edge.model")
 MODEL_VERSION = "bt-map-v2"
 BT_GRID = ((45, 80), (90, 80), (90, 120), (180, 80), (180, 120))  # (half-life days, prior sd) tuned by backtest
 BT_DEFAULT = (90, 80)
+RANK_SLOPES = (40, 60, 80, 100)   # HLTV-ranking prior: rating points per ln(rank); tried only when ranking history exists
+RANK_MIN_GAIN = 0.002        # the ranking prior must beat the tier prior by this much on the tuning part
 TREND_WEEKS = 12
 BASE_RATING = 1500.0
 TIER_PRIOR = {"s": 1620.0, "a": 1560.0, "b": 1500.0, "c": 1450.0, "d": 1400.0}
@@ -322,23 +324,42 @@ def tune(results: list[dict[str, Any]]) -> tuple[float, dict[str, Any], dict[str
     return best_k, metrics(holdout), {"grid_log_loss": {str(k): v for k, v in scores.items()}}, split_index
 
 
-def tune_bt(results: list[dict[str, Any]]) -> tuple[tuple[int, int], dict[str, Any], dict[str, Any], int]:
-    """Pick (half-life, prior sd) on the same tuning part as Elo; report the holdout for both models."""
+def tune_bt(results: list[dict[str, Any]], rankings: list[dict[str, Any]] | None = None
+            ) -> tuple[tuple[int, int, int | None], dict[str, Any], dict[str, Any], int]:
+    """Pick (half-life, prior sd, prior source) on the same tuning part as Elo; report the holdout.
+
+    Prior source: event tier (always) or the HLTV world ranking public before each match (when the
+    scraper has exported ranking history). The ranking prior is chosen only if it beats the best tier
+    setting by RANK_MIN_GAIN log loss on the tuning part; the holdout is never used for the choice."""
     elo_k, elo_holdout, _, split = tune(results)
     _, base_evals = run_model(results, 32.0)
     first = base_evals[0]["i"] if base_evals else len(results)
+    elo = {"elo_baseline": {"k": elo_k, **_summary(elo_holdout)}}
     if len(base_evals) < 50:
         evals = chronological(results, *BT_DEFAULT, MIN_GAMES, first, p_series)
-        return BT_DEFAULT, metrics(evals), {"note": "Too few eligible matches to tune; defaults used.",
-                                            "elo_baseline": {"k": elo_k, **_summary(elo_holdout)}}, 0
+        return (*BT_DEFAULT, None), metrics(evals), {"note": "Too few eligible matches to tune; defaults used.", **elo}, 0
+    priors: dict[int | None, Any] = {None: None}
+    for slope in RANK_SLOPES:
+        rp = RankPrior(rankings or [], slope, team_key)
+        if rp:
+            priors[slope] = rp
     scores, runs = {}, {}
     for hl, sd in BT_GRID:
-        runs[(hl, sd)] = chronological(results, hl, sd, MIN_GAMES, first, p_series)
-        scores[(hl, sd)] = metrics([e for e in runs[(hl, sd)] if e["i"] < split])["log_loss"]
-    best = min(scores, key=scores.get)
+        for slope, rp in priors.items():
+            ev = chronological(results, hl, sd, MIN_GAMES, first, p_series, prior_at=rp)
+            runs[(hl, sd, slope)] = ev
+            scores[(hl, sd, slope)] = metrics([e for e in ev if e["i"] < split])["log_loss"]
+    best_tier = min((k for k in scores if k[2] is None), key=scores.get)
+    rank_keys = [k for k in scores if k[2] is not None]
+    best_rank = min(rank_keys, key=scores.get) if rank_keys else None
+    best = best_rank if best_rank and scores[best_rank] <= scores[best_tier] - RANK_MIN_GAIN else best_tier
     holdout = metrics([e for e in runs[best] if e["i"] >= split])
-    return best, holdout, {"grid_log_loss": {f"{hl}d/sd{sd}": v for (hl, sd), v in scores.items()},
-                           "elo_baseline": {"k": elo_k, **_summary(elo_holdout)}}, split
+    info = {"grid_log_loss": {f"{hl}d/sd{sd}/" + (f"rank{sl}" if sl else "tier"): v for (hl, sd, sl), v in scores.items()}, **elo}
+    if best_rank:
+        info["tier_prior_holdout"] = _summary(metrics([e for e in runs[best_tier] if e["i"] >= split]))
+        info["rank_prior_holdout"] = _summary(metrics([e for e in runs[best_rank] if e["i"] >= split]))
+        info["ranking_weeks"] = len(rankings or [])
+    return best, holdout, info, split
 
 
 def _summary(m: dict[str, Any]) -> dict[str, Any]:
@@ -418,8 +439,10 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
     ])
     results = [r for r in results if r["_t"] <= now]
 
-    (half_life, prior_sd), backtest, tuning, split_index = tune_bt(results)
-    fit = BTFit(half_life, prior_sd, iterations=200).fit(results, now)
+    rankings = csv_import.get("rankings") or []
+    (half_life, prior_sd, rank_slope), backtest, tuning, split_index = tune_bt(results, rankings)
+    rank_prior = RankPrior(rankings, rank_slope, team_key) if rank_slope else None
+    fit = BTFit(half_life, prior_sd, iterations=200).fit(results, now, None, rank_prior(now) if rank_prior else None)
     games: dict[str, int] = defaultdict(int)
     for row in results:
         games[row["_ka"]] += 1
@@ -443,7 +466,8 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
         past = [r for r in results if r["_t"] < at]
         if not past:
             continue
-        snap = BTFit(half_life, prior_sd, iterations=40 if warm else 120).fit(past, at, warm)
+        snap = BTFit(half_life, prior_sd, iterations=40 if warm else 120).fit(past, at, warm,
+                                                                               rank_prior(at) if rank_prior else None)
         warm = snap.rating
         for key, value in snap.rating.items():
             history[key].append(round(value, 1))
@@ -507,6 +531,8 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
     payload = {
         "schema_version": 1, "project": "CS2EDGE", "model_version": MODEL_VERSION, "generated_at": iso(now),
         "parameters": {"half_life_days": half_life, "prior_sd": prior_sd, "min_games": MIN_GAMES,
+                       "prior_source": "hltv_ranking" if rank_slope else "event_tier", "rank_slope": rank_slope,
+                       "rank_anchor": {"rank": RankPrior.ANCHOR_RANK, "rating": RankPrior.ANCHOR_RATING},
                        "tier_prior": TIER_PRIOR, "unknown_tier_prior": UNKNOWN_TIER_PRIOR},
         "inputs": {
             "pandascore_results": ps_results.get("match_count", 0), "pandascore_collected_at": ps_results.get("collected_at"),
