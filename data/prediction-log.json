@@ -12,9 +12,10 @@
    "event": "Playoffs",
    "prob_a": 0.7336,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T19:21:12Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.66
   },
   {
    "id": "pandascore-1856461",
@@ -26,9 +27,10 @@
    "event": "Playoffs",
    "prob_a": 0.6269,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T18:45:41Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.65
   },
   {
    "id": "pandascore-1871169",
@@ -40,9 +42,10 @@
    "event": "Playoffs",
    "prob_a": 0.3781,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T15:33:26Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.335
   },
   {
    "id": "pandascore-1871166",
@@ -54,9 +57,10 @@
    "event": "Playoffs",
    "prob_a": 0.2722,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T15:06:15Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.275
   },
   {
    "id": "pandascore-1873585",
@@ -68,9 +72,10 @@
    "event": "Playoffs",
    "prob_a": 0.4248,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T20:47:26Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": null
   },
   {
    "id": "pandascore-1875133",
@@ -82,9 +87,10 @@
    "event": "Playoffs",
    "prob_a": 0.6558,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T21:14:41Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": null
   },
   {
    "id": "pandascore-1871197",
@@ -96,9 +102,10 @@
    "event": "Playoffs",
    "prob_a": 0.46,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T17:23:28Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.55
   },
   {
    "id": "pandascore-1865408",
@@ -110,9 +117,10 @@
    "event": "Playoffs",
    "prob_a": 0.3747,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T19:21:12Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.405
   },
   {
    "id": "pandascore-1865410",
@@ -124,9 +132,10 @@
    "event": "Playoffs",
    "prob_a": 0.7595,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T19:21:12Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.845
   },
   {
    "id": "pandascore-1865409",
@@ -138,9 +147,10 @@
    "event": "Playoffs",
    "prob_a": 0.4717,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T19:48:33Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.665
   },
   {
    "id": "pandascore-1865411",
@@ -152,9 +162,10 @@
    "event": "Playoffs",
    "prob_a": 0.715,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T19:48:33Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.825
   },
   {
    "id": "pandascore-1856460",
@@ -166,9 +177,10 @@
    "event": "Playoffs",
    "prob_a": 0.4282,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T09:09:24Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": null
   },
   {
    "id": "pandascore-1872496",
@@ -180,9 +192,10 @@
    "event": "Playoffs",
    "prob_a": 0.359,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T06:18:03Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.215
   },
   {
    "id": "pandascore-1856459",
@@ -194,9 +207,10 @@
    "event": "Playoffs",
    "prob_a": 0.6782,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-14T22:25:56Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.825
   },
   {
    "id": "pandascore-1865077",
@@ -208,9 +222,10 @@
    "event": "Group A",
    "prob_a": 0.3409,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T11:53:46Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.275
   },
   {
    "id": "pandascore-1875954",
@@ -222,9 +237,10 @@
    "event": "Playoffs",
    "prob_a": 0.7921,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T04:01:57Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.9
   },
   {
    "id": "pandascore-1871168",
@@ -236,9 +252,10 @@
    "event": "Playoffs",
    "prob_a": 0.8173,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T01:07:36Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.875
   },
   {
    "id": "pandascore-1875953",
@@ -250,9 +267,10 @@
    "event": "Playoffs",
    "prob_a": 0.6305,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-15T16:14:21Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.745
   },
   {
    "id": "pandascore-1875957",
@@ -278,9 +296,10 @@
    "event": "Playoffs",
    "prob_a": 0.3437,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T07:40:21Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": null
   },
   {
    "id": "pandascore-1865594",
@@ -292,9 +311,10 @@
    "event": "Group B",
    "prob_a": 0.7027,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T01:07:36Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.6
   },
   {
    "id": "pandascore-1865595",
@@ -306,9 +326,10 @@
    "event": "Group B",
    "prob_a": 0.5035,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T03:34:57Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.375
   },
   {
    "id": "pandascore-1871165",
@@ -320,9 +341,40 @@
    "event": "Playoffs",
    "prob_a": 0.7391,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-15T16:14:21Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.805
+  },
+  {
+   "id": "pandascore-1865592",
+   "source": "PandaScore",
+   "team_a": "FC Famalicão Esports",
+   "team_b": "ABT Esports",
+   "starts_at": "2026-12-16T22:00:00Z",
+   "best_of": 1,
+   "event": "Group B",
+   "prob_a": 0.469,
+   "model_version": "bt-map-v2",
+   "predicted_at": "2026-12-16T21:43:01Z",
+   "first_predicted_at": "2026-12-16T01:07:36Z",
+   "status": "pending",
+   "market_a": 0.725
+  },
+  {
+   "id": "pandascore-1865593",
+   "source": "PandaScore",
+   "team_a": "BIG Academy",
+   "team_b": "SemperFi Esports",
+   "starts_at": "2026-12-16T22:00:00Z",
+   "best_of": 1,
+   "event": "Group B",
+   "prob_a": 0.6699,
+   "model_version": "bt-map-v2",
+   "predicted_at": "2026-12-16T21:43:01Z",
+   "first_predicted_at": "2026-12-16T03:34:57Z",
+   "status": "pending",
+   "market_a": 0.69
   },
   {
    "id": "pandascore-1865592",
@@ -362,9 +414,10 @@
    "event": "Playoffs",
    "prob_a": 0.3362,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T21:35:46Z",
+   "predicted_at": "2026-12-16T21:43:01Z",
    "first_predicted_at": "2026-12-16T03:34:57Z",
-   "status": "pending"
+   "status": "pending",
+   "market_a": 0.345
   },
   {
    "id": "pandascore-1865590",
@@ -397,7 +450,7 @@
    "correct": false,
    "brier": 0.5037,
    "score": "1-0",
-   "settled_at": "2026-12-16T21:35:46Z",
+   "settled_at": "2026-12-16T21:43:01Z",
    "result_source": "PandaScore"
   },
   {

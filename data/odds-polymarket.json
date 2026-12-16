@@ -1,0 +1,2654 @@
+{
+ "schema_version": 1,
+ "source": "Polymarket Gamma API",
+ "collected_at": "2026-12-16T21:43:00Z",
+ "max_spread": 0.12,
+ "min_liquidity": 50.0,
+ "event_count": 64,
+ "events": [
+  {
+   "id": "1568354",
+   "slug": "cs2-wbta-innerc-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-wbta-innerc-2026-12-16",
+   "title": "Counter-Strike: WBT Academy vs Inner Circle Academy (BO3) - ESL Challenger League Europe Finals Playoffs",
+   "starts_at": "2026-12-16T14:00:00Z",
+   "best_of": 3,
+   "team_a": "WBT Academy",
+   "team_b": "Inner Circle Academy",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "WBT Academy",
+      "Inner Circle Academy"
+     ],
+     "bid_a": 0.58,
+     "ask_a": 0.59,
+     "mid_a": 0.585,
+     "spread": 0.01,
+     "liquidity": 5078.67,
+     "displayed_a": 0.585,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1560371",
+   "slug": "cs2-b8-ht1-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-b8-ht1-2026-12-16",
+   "title": "Counter-Strike: B8 vs Hype Tech (BO3) - DraculaN Group G",
+   "starts_at": "2026-12-16T15:30:00Z",
+   "best_of": 3,
+   "team_a": "B8",
+   "team_b": "Hype Tech",
+   "markets": {
+    "map2": {
+     "outcomes": [
+      "B8",
+      "Hype Tech"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 38244.19,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "B8",
+      "Hype Tech"
+     ],
+     "bid_a": 0.999,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 111144.03,
+     "displayed_a": 0.9995,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1554953",
+   "slug": "cs2-zotix-nxt2-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-zotix-nxt2-2026-12-16",
+   "title": "Counter-Strike: ZOTIX vs NEXT (BO1) - Roman Imperium Cup Group A",
+   "starts_at": "2026-12-16T16:10:00Z",
+   "best_of": 1,
+   "team_a": "ZOTIX",
+   "team_b": "NEXT",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "ZOTIX",
+      "NEXT"
+     ],
+     "bid_a": 0.999,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 3782.24,
+     "displayed_a": 0.9995,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1554951",
+   "slug": "cs2-lc-wbta-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-lc-wbta-2026-12-16",
+   "title": "Counter-Strike: Lazer Cats vs WBT Academy (BO1) - Roman Imperium Cup Group A",
+   "starts_at": "2026-12-16T16:15:00Z",
+   "best_of": 1,
+   "team_a": "Lazer Cats",
+   "team_b": "WBT Academy",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "Lazer Cats",
+      "WBT Academy"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 7568.91,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1555444",
+   "slug": "cs2-fcf-sfe-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-fcf-sfe-2026-12-16",
+   "title": "Counter-Strike: FC Famalicão Esports vs SemperFi Esports (BO1) - Roman Imperium Cup Group B",
+   "starts_at": "2026-12-16T18:15:00Z",
+   "best_of": 1,
+   "team_a": "FC Famalicão Esports",
+   "team_b": "SemperFi Esports",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "FC Famalicão Esports",
+      "SemperFi Esports"
+     ],
+     "bid_a": 0.999,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 25073.39,
+     "displayed_a": 0.9995,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1555443",
+   "slug": "cs2-rbls-biga-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-rbls-biga-2026-12-16",
+   "title": "Counter-Strike: Rebels Gaming vs BIG Academy (BO1) - Roman Imperium Cup Group B",
+   "starts_at": "2026-12-16T18:15:00Z",
+   "best_of": 1,
+   "team_a": "Rebels Gaming",
+   "team_b": "BIG Academy",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "Rebels Gaming",
+      "BIG Academy"
+     ],
+     "bid_a": 0.999,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 20001.56,
+     "displayed_a": 0.9995,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1568017",
+   "slug": "cs2-ns1-aaa-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-ns1-aaa-2026-12-16",
+   "title": "Counter-Strike: ex-NoScope eSports vs against All authority (BO3) - ESEA European Finals Playoffs",
+   "starts_at": "2026-12-16T18:30:00Z",
+   "best_of": 3,
+   "team_a": "ex-NoScope eSports",
+   "team_b": "against All authority",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "ex-NoScope eSports",
+      "against All authority"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 19737.95,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1572530",
+   "slug": "cs2-nem-skr2-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-nem-skr2-2026-12-16",
+   "title": "Counter-Strike: Team Nemesis vs Sökerorg (BO3) - ESL Challenger League Europe Finals Playoffs",
+   "starts_at": "2026-12-16T18:40:00Z",
+   "best_of": 3,
+   "team_a": "Team Nemesis",
+   "team_b": "Sökerorg",
+   "markets": {
+    "map2": {
+     "outcomes": [
+      "Team Nemesis",
+      "Sökerorg"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 48003.69,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "Team Nemesis",
+      "Sökerorg"
+     ],
+     "bid_a": 0.621,
+     "ask_a": 0.628,
+     "mid_a": 0.6245,
+     "spread": 0.007,
+     "liquidity": 15053.18,
+     "displayed_a": 0.6245,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1568013",
+   "slug": "cs2-defeat-fs5-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-defeat-fs5-2026-12-16",
+   "title": "Counter-Strike: DEFEATERS vs Fever Squad (BO3) - ESEA European Finals Playoffs",
+   "starts_at": "2026-12-16T18:45:00Z",
+   "best_of": 3,
+   "team_a": "DEFEATERS",
+   "team_b": "Fever Squad",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "DEFEATERS",
+      "Fever Squad"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 23354.81,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1568010",
+   "slug": "cs2-r67-sparx-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-r67-sparx-2026-12-16",
+   "title": "Counter-Strike: ryba67 vs SPARX (BO3) - ESEA European Finals Playoffs",
+   "starts_at": "2026-12-16T18:45:00Z",
+   "best_of": 3,
+   "team_a": "ryba67",
+   "team_b": "SPARX",
+   "markets": {
+    "map2": {
+     "outcomes": [
+      "ryba67",
+      "SPARX"
+     ],
+     "bid_a": 0.999,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 12644.86,
+     "displayed_a": 0.9995,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "ryba67",
+      "SPARX"
+     ],
+     "bid_a": 0.62,
+     "ask_a": 0.63,
+     "mid_a": 0.625,
+     "spread": 0.01,
+     "liquidity": 6030.91,
+     "displayed_a": 0.625,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1568006",
+   "slug": "cs2-bbv-gg1-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-bbv-gg1-2026-12-16",
+   "title": "Counter-Strike: Bad Beavers vs Galaxy Gaming (BO3) - ESEA European Finals Playoffs",
+   "starts_at": "2026-12-16T18:45:00Z",
+   "best_of": 3,
+   "team_a": "Bad Beavers",
+   "team_b": "Galaxy Gaming",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "Bad Beavers",
+      "Galaxy Gaming"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 22569.16,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1572704",
+   "slug": "cs2-dusty-msc-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-dusty-msc-2026-12-16",
+   "title": "Counter-Strike: DUSTY vs MASONIC (BO3) - Epicbet Open Group B",
+   "starts_at": "2026-12-16T19:00:00Z",
+   "best_of": 3,
+   "team_a": "DUSTY",
+   "team_b": "MASONIC",
+   "markets": {
+    "map2": {
+     "outcomes": [
+      "DUSTY",
+      "MASONIC"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 8348.31,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "DUSTY",
+      "MASONIC"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 8852.84,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1572471",
+   "slug": "cs2-hotu-wbt-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-hotu-wbt-2026-12-16",
+   "title": "Counter-Strike: HOTU vs WBT (BO3) - DraculaN Playoffs",
+   "starts_at": "2026-12-16T19:00:00Z",
+   "best_of": 3,
+   "team_a": "HOTU",
+   "team_b": "WBT",
+   "markets": {
+    "map2": {
+     "outcomes": [
+      "HOTU",
+      "WBT"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 77577.67,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "HOTU",
+      "WBT"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 48486.01,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1572438",
+   "slug": "cs2-ice-pure-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-ice-pure-2026-12-16",
+   "title": "Counter-Strike: Inner Circle Esports vs PURE (BO3) - DraculaN Playoffs",
+   "starts_at": "2026-12-16T19:00:00Z",
+   "best_of": 3,
+   "team_a": "Inner Circle Esports",
+   "team_b": "PURE",
+   "markets": {
+    "map2": {
+     "outcomes": [
+      "Inner Circle Esports",
+      "PURE"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 114437.27,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "Inner Circle Esports",
+      "PURE"
+     ],
+     "bid_a": 0.76,
+     "ask_a": 0.78,
+     "mid_a": 0.77,
+     "spread": 0.02,
+     "liquidity": 18948.25,
+     "displayed_a": 0.77,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1572101",
+   "slug": "cs2-eye-js1-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-eye-js1-2026-12-16",
+   "title": "Counter-Strike: EYEBALLERS vs Johnny Speeds (BO3) - Svenska Cupen Group B",
+   "starts_at": "2026-12-16T19:00:00Z",
+   "best_of": 3,
+   "team_a": "EYEBALLERS",
+   "team_b": "Johnny Speeds",
+   "markets": {
+    "map2": {
+     "outcomes": [
+      "EYEBALLERS",
+      "Johnny Speeds"
+     ],
+     "bid_a": 0.999,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 32886.25,
+     "displayed_a": 0.9995,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "EYEBALLERS",
+      "Johnny Speeds"
+     ],
+     "bid_a": 0.15,
+     "ask_a": 0.17,
+     "mid_a": 0.16,
+     "spread": 0.02,
+     "liquidity": 8691.54,
+     "displayed_a": 0.16,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1565490",
+   "slug": "cs2-boreal-boysba-2026-12-15",
+   "url": "https://polymarket.com/event/cs2-boreal-boysba-2026-12-15",
+   "title": "Counter-Strike: Borealis vs BoysBand (BO3) - CCT Europe Contenders #12 Playoffs",
+   "starts_at": "2026-12-16T19:15:00Z",
+   "best_of": 3,
+   "team_a": "Borealis",
+   "team_b": "BoysBand",
+   "markets": {
+    "map2": {
+     "outcomes": [
+      "Borealis",
+      "BoysBand"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 30430.47,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "Borealis",
+      "BoysBand"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 27832.39,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1565489",
+   "slug": "cs2-masq-1wingl-2026-12-15",
+   "url": "https://polymarket.com/event/cs2-masq-1wingl-2026-12-15",
+   "title": "Counter-Strike: MASQ vs 1wing Lab (BO3) - CCT Europe Contenders #12 Playoffs",
+   "starts_at": "2026-12-16T19:15:00Z",
+   "best_of": 3,
+   "team_a": "MASQ",
+   "team_b": "1wing Lab",
+   "markets": {
+    "map2": {
+     "outcomes": [
+      "MASQ",
+      "1wing Lab"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 9956.81,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "MASQ",
+      "1wing Lab"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 22429.38,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1572472",
+   "slug": "cs2-hero-ill4-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-hero-ill4-2026-12-16",
+   "title": "Counter-Strike: Heroic vs ILLYRIANS (BO3) - DraculaN Playoffs",
+   "starts_at": "2026-12-16T19:25:00Z",
+   "best_of": 3,
+   "team_a": "Heroic",
+   "team_b": "ILLYRIANS",
+   "markets": {
+    "map2": {
+     "outcomes": [
+      "Heroic",
+      "ILLYRIANS"
+     ],
+     "bid_a": 0.999,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 19241.79,
+     "displayed_a": 0.9995,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "Heroic",
+      "ILLYRIANS"
+     ],
+     "bid_a": 0.999,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 24728.5,
+     "displayed_a": 0.9995,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1555785",
+   "slug": "cs2-abt-biga-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-abt-biga-2026-12-16",
+   "title": "Counter-Strike: ABT Esports vs BIG Academy (BO1) - Roman Imperium Cup Group B",
+   "starts_at": "2026-12-16T19:30:00Z",
+   "best_of": 1,
+   "team_a": "ABT Esports",
+   "team_b": "BIG Academy",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "ABT Esports",
+      "BIG Academy"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 36898.44,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1555784",
+   "slug": "cs2-rbls-sfe-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-rbls-sfe-2026-12-16",
+   "title": "Counter-Strike: Rebels Gaming vs SemperFi Esports (BO1) - Roman Imperium Cup Group B",
+   "starts_at": "2026-12-16T19:40:00Z",
+   "best_of": 1,
+   "team_a": "Rebels Gaming",
+   "team_b": "SemperFi Esports",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "Rebels Gaming",
+      "SemperFi Esports"
+     ],
+     "bid_a": 0.999,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 20094.99,
+     "displayed_a": 0.9995,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1572405",
+   "slug": "cs2-bbl1-9ine-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-bbl1-9ine-2026-12-16",
+   "title": "Counter-Strike: BBL vs 9INE (BO3) - DraculaN Playoffs",
+   "starts_at": "2026-12-16T20:00:00Z",
+   "best_of": 3,
+   "team_a": "BBL",
+   "team_b": "9INE",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "BBL",
+      "9INE"
+     ],
+     "bid_a": 0.999,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 61935.45,
+     "displayed_a": 0.9995,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "map2": {
+     "outcomes": [
+      "BBL",
+      "9INE"
+     ],
+     "bid_a": 0.99,
+     "ask_a": 0.992,
+     "mid_a": 0.991,
+     "spread": 0.002,
+     "liquidity": 23313.86,
+     "displayed_a": 0.991,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "match": {
+     "outcomes": [
+      "BBL",
+      "9INE"
+     ],
+     "bid_a": 0.991,
+     "ask_a": 0.995,
+     "mid_a": 0.993,
+     "spread": 0.004,
+     "liquidity": 63517.06,
+     "displayed_a": 0.993,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1556105",
+   "slug": "cs2-fcf-biga-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-fcf-biga-2026-12-16",
+   "title": "Counter-Strike: FC Famalicão Esports vs BIG Academy (BO1) - Roman Imperium Cup Group B",
+   "starts_at": "2026-12-16T20:45:00Z",
+   "best_of": 1,
+   "team_a": "FC Famalicão Esports",
+   "team_b": "BIG Academy",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "FC Famalicão Esports",
+      "BIG Academy"
+     ],
+     "bid_a": 0.999,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 29131.22,
+     "displayed_a": 0.9995,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1556104",
+   "slug": "cs2-rbls-abt-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-rbls-abt-2026-12-16",
+   "title": "Counter-Strike: Rebels Gaming vs ABT Esports (BO1) - Roman Imperium Cup Group B",
+   "starts_at": "2026-12-16T21:00:00Z",
+   "best_of": 1,
+   "team_a": "Rebels Gaming",
+   "team_b": "ABT Esports",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "Rebels Gaming",
+      "ABT Esports"
+     ],
+     "bid_a": 0.13,
+     "ask_a": 0.14,
+     "mid_a": 0.135,
+     "spread": 0.01,
+     "liquidity": 11155.02,
+     "displayed_a": 0.145,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1565495",
+   "slug": "cs2-joulup-haze-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-joulup-haze-2026-12-16",
+   "title": "Counter-Strike: jouluposti2005 vs Haze (BO3) - CCT Europe Contenders #12 Playoffs",
+   "starts_at": "2026-12-16T21:45:00Z",
+   "best_of": 3,
+   "team_a": "jouluposti2005",
+   "team_b": "Haze",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "jouluposti2005",
+      "Haze"
+     ],
+     "bid_a": 0.41,
+     "ask_a": 0.55,
+     "mid_a": 0.48,
+     "spread": 0.14,
+     "liquidity": 2548.21,
+     "displayed_a": 0.48,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "map2": {
+     "outcomes": [
+      "jouluposti2005",
+      "Haze"
+     ],
+     "bid_a": 0.39,
+     "ask_a": 0.52,
+     "mid_a": 0.455,
+     "spread": 0.13,
+     "liquidity": 2201.15,
+     "displayed_a": 0.455,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "jouluposti2005",
+      "Haze"
+     ],
+     "bid_a": 0.33,
+     "ask_a": 0.41,
+     "mid_a": 0.37,
+     "spread": 0.08,
+     "liquidity": 4188.77,
+     "displayed_a": 0.37,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1565491",
+   "slug": "cs2-dnk2-yng-2026-12-15",
+   "url": "https://polymarket.com/event/cs2-dnk2-yng-2026-12-15",
+   "title": "Counter-Strike: DNK vs yngods (BO3) - CCT Europe Contenders #12 Playoffs",
+   "starts_at": "2026-12-16T21:45:00Z",
+   "best_of": 3,
+   "team_a": "DNK",
+   "team_b": "yngods",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "DNK",
+      "yngods"
+     ],
+     "bid_a": 0.04,
+     "ask_a": 0.81,
+     "mid_a": 0.425,
+     "spread": 0.77,
+     "liquidity": 26.31,
+     "displayed_a": 0.425,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "map2": {
+     "outcomes": [
+      "DNK",
+      "yngods"
+     ],
+     "bid_a": 0.16,
+     "ask_a": 0.75,
+     "mid_a": 0.455,
+     "spread": 0.59,
+     "liquidity": 37.67,
+     "displayed_a": 0.455,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "DNK",
+      "yngods"
+     ],
+     "bid_a": 0.33,
+     "ask_a": 0.36,
+     "mid_a": 0.345,
+     "spread": 0.03,
+     "liquidity": 3075.59,
+     "displayed_a": 0.345,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1557829",
+   "slug": "cs2-dendel-tdp-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-dendel-tdp-2026-12-16",
+   "title": "Counter-Strike: DENDELE CS vs Turma do Pagode (BO3) - ESL Challenger League South America Finals Playoffs",
+   "starts_at": "2026-12-16T22:00:00Z",
+   "best_of": 3,
+   "team_a": "DENDELE CS",
+   "team_b": "Turma do Pagode",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "DENDELE CS",
+      "Turma do Pagode"
+     ],
+     "bid_a": 0.73,
+     "ask_a": 0.77,
+     "mid_a": 0.75,
+     "spread": 0.04,
+     "liquidity": 8541.64,
+     "displayed_a": 0.75,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "map2": {
+     "outcomes": [
+      "DENDELE CS",
+      "Turma do Pagode"
+     ],
+     "bid_a": 0.72,
+     "ask_a": 0.73,
+     "mid_a": 0.725,
+     "spread": 0.01,
+     "liquidity": 6931.67,
+     "displayed_a": 0.725,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "match": {
+     "outcomes": [
+      "DENDELE CS",
+      "Turma do Pagode"
+     ],
+     "bid_a": 0.8,
+     "ask_a": 0.81,
+     "mid_a": 0.805,
+     "spread": 0.01,
+     "liquidity": 26311.33,
+     "displayed_a": 0.805,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1556460",
+   "slug": "cs2-biga-sfe-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-biga-sfe-2026-12-16",
+   "title": "Counter-Strike: BIG Academy vs SemperFi Esports (BO1) - Roman Imperium Cup Group B",
+   "starts_at": "2026-12-16T22:00:00Z",
+   "best_of": 1,
+   "team_a": "BIG Academy",
+   "team_b": "SemperFi Esports",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "BIG Academy",
+      "SemperFi Esports"
+     ],
+     "bid_a": 0.68,
+     "ask_a": 0.7,
+     "mid_a": 0.69,
+     "spread": 0.02,
+     "liquidity": 10905.97,
+     "displayed_a": 0.69,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1556458",
+   "slug": "cs2-fcf-abt-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-fcf-abt-2026-12-16",
+   "title": "Counter-Strike: FC Famalicão Esports vs ABT Esports (BO1) - Roman Imperium Cup Group B",
+   "starts_at": "2026-12-16T22:00:00Z",
+   "best_of": 1,
+   "team_a": "FC Famalicão Esports",
+   "team_b": "ABT Esports",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "FC Famalicão Esports",
+      "ABT Esports"
+     ],
+     "bid_a": 0.72,
+     "ask_a": 0.73,
+     "mid_a": 0.725,
+     "spread": 0.01,
+     "liquidity": 18084.44,
+     "displayed_a": 0.725,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1556966",
+   "slug": "cs2-abt-sfe-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-abt-sfe-2026-12-16",
+   "title": "Counter-Strike: ABT Esports vs SemperFi Esports (BO1) - Roman Imperium Cup Group B",
+   "starts_at": "2026-12-16T22:45:00Z",
+   "best_of": 1,
+   "team_a": "ABT Esports",
+   "team_b": "SemperFi Esports",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "ABT Esports",
+      "SemperFi Esports"
+     ],
+     "bid_a": 0.37,
+     "ask_a": 0.38,
+     "mid_a": 0.375,
+     "spread": 0.01,
+     "liquidity": 14252.96,
+     "displayed_a": 0.375,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1556964",
+   "slug": "cs2-rbls-fcf-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-rbls-fcf-2026-12-16",
+   "title": "Counter-Strike: Rebels Gaming vs FC Famalicão Esports (BO1) - Roman Imperium Cup Group B",
+   "starts_at": "2026-12-16T22:45:00Z",
+   "best_of": 1,
+   "team_a": "Rebels Gaming",
+   "team_b": "FC Famalicão Esports",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "Rebels Gaming",
+      "FC Famalicão Esports"
+     ],
+     "bid_a": 0.59,
+     "ask_a": 0.61,
+     "mid_a": 0.6,
+     "spread": 0.02,
+     "liquidity": 8405.13,
+     "displayed_a": 0.6,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1566098",
+   "slug": "cs2-withou-dtn1-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-withou-dtn1-2026-12-16",
+   "title": "Counter-Strike: Without a Roof vs Detonate (BO3) - NSTLGA League Black Pearl Cup Playoffs",
+   "starts_at": "2026-12-16T23:30:00Z",
+   "best_of": 3,
+   "team_a": "Without a Roof",
+   "team_b": "Detonate",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "Without a Roof",
+      "Detonate"
+     ],
+     "bid_a": 0.66,
+     "ask_a": 0.72,
+     "mid_a": 0.69,
+     "spread": 0.06,
+     "liquidity": 5244.11,
+     "displayed_a": 0.69,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "map2": {
+     "outcomes": [
+      "Without a Roof",
+      "Detonate"
+     ],
+     "bid_a": 0.71,
+     "ask_a": 0.72,
+     "mid_a": 0.715,
+     "spread": 0.01,
+     "liquidity": 3697.74,
+     "displayed_a": 0.715,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "match": {
+     "outcomes": [
+      "Without a Roof",
+      "Detonate"
+     ],
+     "bid_a": 0.74,
+     "ask_a": 0.75,
+     "mid_a": 0.745,
+     "spread": 0.01,
+     "liquidity": 17191.17,
+     "displayed_a": 0.745,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1571648",
+   "slug": "cs2-minecr-milk-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-minecr-milk-2026-12-16",
+   "title": "Counter-Strike: minecraft hangover vs Milk (BO3) - ESEA North American Finals Playoffs",
+   "starts_at": "2026-12-17T01:30:00Z",
+   "best_of": 3,
+   "team_a": "minecraft hangover",
+   "team_b": "Milk",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "minecraft hangover",
+      "Milk"
+     ],
+     "bid_a": 0.03,
+     "ask_a": 0.56,
+     "mid_a": 0.295,
+     "spread": 0.53,
+     "liquidity": 10.98,
+     "displayed_a": 0.295,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "map2": {
+     "outcomes": [
+      "minecraft hangover",
+      "Milk"
+     ],
+     "bid_a": 0.03,
+     "ask_a": 0.55,
+     "mid_a": 0.29,
+     "spread": 0.52,
+     "liquidity": 10.61,
+     "displayed_a": 0.29,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "minecraft hangover",
+      "Milk"
+     ],
+     "bid_a": 0.1,
+     "ask_a": 0.18,
+     "mid_a": 0.14,
+     "spread": 0.08,
+     "liquidity": 218.85,
+     "displayed_a": 0.14,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1571647",
+   "slug": "cs2-farmvi-ue1-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-farmvi-ue1-2026-12-16",
+   "title": "Counter-Strike: FarmVille vs Orbit Esports (BO3) - ESEA North American Finals Playoffs",
+   "starts_at": "2026-12-17T01:30:00Z",
+   "best_of": 3,
+   "team_a": "FarmVille",
+   "team_b": "Orbit Esports",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "FarmVille",
+      "Orbit Esports"
+     ],
+     "bid_a": 0.49,
+     "ask_a": 0.74,
+     "mid_a": 0.615,
+     "spread": 0.25,
+     "liquidity": 128.12,
+     "displayed_a": 0.615,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "map2": {
+     "outcomes": [
+      "FarmVille",
+      "Orbit Esports"
+     ],
+     "bid_a": 0.49,
+     "ask_a": 0.74,
+     "mid_a": 0.615,
+     "spread": 0.25,
+     "liquidity": 112.46,
+     "displayed_a": 0.615,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "FarmVille",
+      "Orbit Esports"
+     ],
+     "bid_a": 0.66,
+     "ask_a": 0.71,
+     "mid_a": 0.685,
+     "spread": 0.05,
+     "liquidity": 637.43,
+     "displayed_a": 0.685,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1571646",
+   "slug": "cs2-sp-keepta-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-sp-keepta-2026-12-16",
+   "title": "Counter-Strike: Swole Patrol vs Keep Talking (BO3) - ESEA North American Finals Playoffs",
+   "starts_at": "2026-12-17T01:30:00Z",
+   "best_of": 3,
+   "team_a": "Swole Patrol",
+   "team_b": "Keep Talking",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "Swole Patrol",
+      "Keep Talking"
+     ],
+     "bid_a": 0.57,
+     "ask_a": 0.82,
+     "mid_a": 0.695,
+     "spread": 0.25,
+     "liquidity": 120.37,
+     "displayed_a": 0.695,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "map2": {
+     "outcomes": [
+      "Swole Patrol",
+      "Keep Talking"
+     ],
+     "bid_a": 0.55,
+     "ask_a": 0.82,
+     "mid_a": 0.685,
+     "spread": 0.27,
+     "liquidity": 113.34,
+     "displayed_a": 0.685,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "Swole Patrol",
+      "Keep Talking"
+     ],
+     "bid_a": 0.81,
+     "ask_a": 0.84,
+     "mid_a": 0.825,
+     "spread": 0.03,
+     "liquidity": 3044.5,
+     "displayed_a": 0.825,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1557976",
+   "slug": "cs2-voc-cce-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-voc-cce-2026-12-16",
+   "title": "Counter-Strike: Voca vs Chicken Coop Esports (BO3) - ESL Challenger League North America Finals Playoffs",
+   "starts_at": "2026-12-17T02:00:00Z",
+   "best_of": 3,
+   "team_a": "Voca",
+   "team_b": "Chicken Coop Esports",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "Voca",
+      "Chicken Coop Esports"
+     ],
+     "bid_a": 0.78,
+     "ask_a": 0.8,
+     "mid_a": 0.79,
+     "spread": 0.02,
+     "liquidity": 2677.01,
+     "displayed_a": 0.79,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "map2": {
+     "outcomes": [
+      "Voca",
+      "Chicken Coop Esports"
+     ],
+     "bid_a": 0.79,
+     "ask_a": 0.8,
+     "mid_a": 0.795,
+     "spread": 0.01,
+     "liquidity": 2589.21,
+     "displayed_a": 0.795,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "match": {
+     "outcomes": [
+      "Voca",
+      "Chicken Coop Esports"
+     ],
+     "bid_a": 0.87,
+     "ask_a": 0.88,
+     "mid_a": 0.875,
+     "spread": 0.01,
+     "liquidity": 3716.58,
+     "displayed_a": 0.875,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1569557",
+   "slug": "cs2-mars-iowast-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-mars-iowast-2026-12-16",
+   "title": "Counter-Strike: Marsborne vs Iowa Stormboar (BO3) - NSTLGA League Black Pearl Cup Playoffs",
+   "starts_at": "2026-12-17T02:30:00Z",
+   "best_of": 3,
+   "team_a": "Marsborne",
+   "team_b": "Iowa Stormboar",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "Marsborne",
+      "Iowa Stormboar"
+     ],
+     "bid_a": 0.71,
+     "ask_a": 0.89,
+     "mid_a": 0.8,
+     "spread": 0.18,
+     "liquidity": 2217.25,
+     "displayed_a": 0.8,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "map2": {
+     "outcomes": [
+      "Marsborne",
+      "Iowa Stormboar"
+     ],
+     "bid_a": 0.71,
+     "ask_a": 0.91,
+     "mid_a": 0.81,
+     "spread": 0.2,
+     "liquidity": 2188.94,
+     "displayed_a": 0.81,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "Marsborne",
+      "Iowa Stormboar"
+     ],
+     "bid_a": 0.89,
+     "ask_a": 0.91,
+     "mid_a": 0.9,
+     "spread": 0.02,
+     "liquidity": 4196.92,
+     "displayed_a": 0.9,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1571649",
+   "slug": "cs2-theese-themil-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-theese-themil-2026-12-16",
+   "title": "Counter-Strike: The ESEA Clout Tokens vs The Milkmen (BO3) - ESEA North American Finals Playoffs",
+   "starts_at": "2026-12-17T03:00:00Z",
+   "best_of": 3,
+   "team_a": "The ESEA Clout Tokens",
+   "team_b": "The Milkmen",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "The ESEA Clout Tokens",
+      "The Milkmen"
+     ],
+     "bid_a": 0.4,
+     "ask_a": 0.65,
+     "mid_a": 0.525,
+     "spread": 0.25,
+     "liquidity": 107.43,
+     "displayed_a": 0.525,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "map2": {
+     "outcomes": [
+      "The ESEA Clout Tokens",
+      "The Milkmen"
+     ],
+     "bid_a": 0.4,
+     "ask_a": 0.65,
+     "mid_a": 0.525,
+     "spread": 0.25,
+     "liquidity": 124.0,
+     "displayed_a": 0.525,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "The ESEA Clout Tokens",
+      "The Milkmen"
+     ],
+     "bid_a": 0.52,
+     "ask_a": 0.55,
+     "mid_a": 0.535,
+     "spread": 0.03,
+     "liquidity": 487.47,
+     "displayed_a": 0.535,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1569289",
+   "slug": "cs2-6yuboj-maestr1-2026-12-16",
+   "url": "https://polymarket.com/event/cs2-6yuboj-maestr1-2026-12-16",
+   "title": "Counter-Strike: 6yuBoJlbl vs Maestro (BO1) - eXTREMESLAND Stage 1 Group B",
+   "starts_at": "2026-12-17T04:00:00Z",
+   "best_of": 1,
+   "team_a": "6yuBoJlbl",
+   "team_b": "Maestro",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "6yuBoJlbl",
+      "Maestro"
+     ],
+     "bid_a": 0.74,
+     "ask_a": 0.85,
+     "mid_a": 0.795,
+     "spread": 0.11,
+     "liquidity": 640.65,
+     "displayed_a": 0.795,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1569290",
+   "slug": "cs2-noraga-stalli-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-noraga-stalli-2026-12-17",
+   "title": "Counter-Strike: Nora Gaming vs Stallions (BO1) - eXTREMESLAND Stage 1 Group B",
+   "starts_at": "2026-12-17T05:00:00Z",
+   "best_of": 1,
+   "team_a": "Nora Gaming",
+   "team_b": "Stallions",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "Nora Gaming",
+      "Stallions"
+     ],
+     "bid_a": 0.71,
+     "ask_a": 0.9,
+     "mid_a": 0.805,
+     "spread": 0.19,
+     "liquidity": 304.81,
+     "displayed_a": 0.805,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1571594",
+   "slug": "cs2-iq-egypt-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-iq-egypt-2026-12-17",
+   "title": "Counter-Strike: Iraq vs Egypt (BO1) - IESF World Championship Group A",
+   "starts_at": "2026-12-17T06:00:00Z",
+   "best_of": 1,
+   "team_a": "Iraq",
+   "team_b": "Egypt",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "Iraq",
+      "Egypt"
+     ],
+     "bid_a": 0.56,
+     "ask_a": 0.68,
+     "mid_a": 0.62,
+     "spread": 0.12,
+     "liquidity": 481.62,
+     "displayed_a": 0.62,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1571593",
+   "slug": "cs2-ltu-kaz1-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-ltu-kaz1-2026-12-17",
+   "title": "Counter-Strike: Lithuania vs Kazakhstan (BO1) - IESF World Championship Group A",
+   "starts_at": "2026-12-17T06:00:00Z",
+   "best_of": 1,
+   "team_a": "Lithuania",
+   "team_b": "Kazakhstan",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "Lithuania",
+      "Kazakhstan"
+     ],
+     "bid_a": 0.57,
+     "ask_a": 0.6,
+     "mid_a": 0.585,
+     "spread": 0.03,
+     "liquidity": 1294.44,
+     "displayed_a": 0.585,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1571592",
+   "slug": "cs2-ind-uni-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-ind-uni-2026-12-17",
+   "title": "Counter-Strike: Indonesia vs United States (BO1) - IESF World Championship Group A",
+   "starts_at": "2026-12-17T06:00:00Z",
+   "best_of": 1,
+   "team_a": "Indonesia",
+   "team_b": "United States",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "Indonesia",
+      "United States"
+     ],
+     "bid_a": 0.14,
+     "ask_a": 0.17,
+     "mid_a": 0.155,
+     "spread": 0.03,
+     "liquidity": 639.58,
+     "displayed_a": 0.155,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1571597",
+   "slug": "cs2-aus1-zaf1-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-aus1-zaf1-2026-12-17",
+   "title": "Counter-Strike: Australia vs South Africa (BO1) - IESF World Championship Group B",
+   "starts_at": "2026-12-17T07:30:00Z",
+   "best_of": 1,
+   "team_a": "Australia",
+   "team_b": "South Africa",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "Australia",
+      "South Africa"
+     ],
+     "bid_a": 0.79,
+     "ask_a": 0.8,
+     "mid_a": 0.795,
+     "spread": 0.01,
+     "liquidity": 1362.92,
+     "displayed_a": 0.795,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1571596",
+   "slug": "cs2-mon3-irn1-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-mon3-irn1-2026-12-17",
+   "title": "Counter-Strike: Mongolia vs Iran (BO1) - IESF World Championship Group B",
+   "starts_at": "2026-12-17T07:30:00Z",
+   "best_of": 1,
+   "team_a": "Mongolia",
+   "team_b": "Iran",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "Mongolia",
+      "Iran"
+     ],
+     "bid_a": 0.65,
+     "ask_a": 0.74,
+     "mid_a": 0.695,
+     "spread": 0.09,
+     "liquidity": 1407.8,
+     "displayed_a": 0.695,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1571595",
+   "slug": "cs2-rou-arg1-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-rou-arg1-2026-12-17",
+   "title": "Counter-Strike: Romania vs Argentina (BO1) - IESF World Championship Group B",
+   "starts_at": "2026-12-17T07:30:00Z",
+   "best_of": 1,
+   "team_a": "Romania",
+   "team_b": "Argentina",
+   "markets": {
+    "match": {
+     "outcomes": [
+      "Romania",
+      "Argentina"
+     ],
+     "bid_a": 0.72,
+     "ask_a": 0.76,
+     "mid_a": 0.74,
+     "spread": 0.04,
+     "liquidity": 530.93,
+     "displayed_a": 0.74,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1571711",
+   "slug": "cs2-coinst-skr2-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-coinst-skr2-2026-12-17",
+   "title": "Counter-Strike: Coinstep United vs Sökerorg (BO3) - Svenska Cupen Group A",
+   "starts_at": "2026-12-17T09:00:00Z",
+   "best_of": 3,
+   "team_a": "Coinstep United",
+   "team_b": "Sökerorg",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "Coinstep United",
+      "Sökerorg"
+     ],
+     "bid_a": 0.34,
+     "ask_a": 0.39,
+     "mid_a": 0.365,
+     "spread": 0.05,
+     "liquidity": 411.82,
+     "displayed_a": 0.365,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "map2": {
+     "outcomes": [
+      "Coinstep United",
+      "Sökerorg"
+     ],
+     "bid_a": 0.26,
+     "ask_a": 0.31,
+     "mid_a": 0.285,
+     "spread": 0.05,
+     "liquidity": 314.14,
+     "displayed_a": 0.285,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "match": {
+     "outcomes": [
+      "Coinstep United",
+      "Sökerorg"
+     ],
+     "bid_a": 0.25,
+     "ask_a": 0.3,
+     "mid_a": 0.275,
+     "spread": 0.05,
+     "liquidity": 1793.5,
+     "displayed_a": 0.275,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1559440",
+   "slug": "cs2-pha-don-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-pha-don-2026-12-17",
+   "title": "Counter-Strike: Phantom vs Donstu Esports (BO3) - European Pro League Playoffs",
+   "starts_at": "2026-12-17T09:00:00Z",
+   "best_of": 3,
+   "team_a": "Phantom",
+   "team_b": "Donstu Esports",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "Phantom",
+      "Donstu Esports"
+     ],
+     "bid_a": 0.72,
+     "ask_a": 0.76,
+     "mid_a": 0.74,
+     "spread": 0.04,
+     "liquidity": 2828.49,
+     "displayed_a": 0.74,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "map2": {
+     "outcomes": [
+      "Phantom",
+      "Donstu Esports"
+     ],
+     "bid_a": 0.73,
+     "ask_a": 0.77,
+     "mid_a": 0.75,
+     "spread": 0.04,
+     "liquidity": 2937.43,
+     "displayed_a": 0.75,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "match": {
+     "outcomes": [
+      "Phantom",
+      "Donstu Esports"
+     ],
+     "bid_a": 0.82,
+     "ask_a": 0.83,
+     "mid_a": 0.825,
+     "spread": 0.01,
+     "liquidity": 5726.47,
+     "displayed_a": 0.825,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1565869",
+   "slug": "cs2-nexvoi-tyloo-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-nexvoi-tyloo-2026-12-17",
+   "title": "Counter-Strike: NEXVOID vs TYLOO (BO3) - ESL Challenger League Asia-Pacific Finals Playoffs",
+   "starts_at": "2026-12-17T10:00:00Z",
+   "best_of": 3,
+   "team_a": "NEXVOID",
+   "team_b": "TYLOO",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "NEXVOID",
+      "TYLOO"
+     ],
+     "bid_a": 0.24,
+     "ask_a": 0.27,
+     "mid_a": 0.255,
+     "spread": 0.03,
+     "liquidity": 928.25,
+     "displayed_a": 0.255,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "map2": {
+     "outcomes": [
+      "NEXVOID",
+      "TYLOO"
+     ],
+     "bid_a": 0.24,
+     "ask_a": 0.25,
+     "mid_a": 0.245,
+     "spread": 0.01,
+     "liquidity": 793.88,
+     "displayed_a": 0.245,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "match": {
+     "outcomes": [
+      "NEXVOID",
+      "TYLOO"
+     ],
+     "bid_a": 0.21,
+     "ask_a": 0.22,
+     "mid_a": 0.215,
+     "spread": 0.01,
+     "liquidity": 7336.4,
+     "displayed_a": 0.215,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1559929",
+   "slug": "cs2-btf-glt-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-btf-glt-2026-12-17",
+   "title": "Counter-Strike: Butterfly vs GLITCH (BO3) - European Pro League Playoffs",
+   "starts_at": "2026-12-17T11:30:00Z",
+   "best_of": 3,
+   "team_a": "Butterfly",
+   "team_b": "GLITCH",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "Butterfly",
+      "GLITCH"
+     ],
+     "bid_a": 0.59,
+     "ask_a": 0.65,
+     "mid_a": 0.62,
+     "spread": 0.06,
+     "liquidity": 1057.58,
+     "displayed_a": 0.62,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "map2": {
+     "outcomes": [
+      "Butterfly",
+      "GLITCH"
+     ],
+     "bid_a": 0.61,
+     "ask_a": 0.68,
+     "mid_a": 0.645,
+     "spread": 0.07,
+     "liquidity": 921.54,
+     "displayed_a": 0.645,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "match": {
+     "outcomes": [
+      "Butterfly",
+      "GLITCH"
+     ],
+     "bid_a": 0.58,
+     "ask_a": 0.62,
+     "mid_a": 0.6,
+     "spread": 0.04,
+     "liquidity": 7217.38,
+     "displayed_a": 0.6,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1573277",
+   "slug": "cs2-lg6-ht1-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-lg6-ht1-2026-12-17",
+   "title": "Counter-Strike: Luminosity vs Hype Tech (BO3) - DraculaN Playoffs",
+   "starts_at": "2026-12-17T12:00:00Z",
+   "best_of": 3,
+   "team_a": "Luminosity",
+   "team_b": "Hype Tech",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "Luminosity",
+      "Hype Tech"
+     ],
+     "bid_a": 0.3,
+     "ask_a": 0.83,
+     "mid_a": 0.565,
+     "spread": 0.53,
+     "liquidity": 104.91,
+     "displayed_a": 0.565,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "map2": {
+     "outcomes": [
+      "Luminosity",
+      "Hype Tech"
+     ],
+     "bid_a": 0.34,
+     "ask_a": 0.73,
+     "mid_a": 0.535,
+     "spread": 0.39,
+     "liquidity": 124.2,
+     "displayed_a": 0.535,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "Luminosity",
+      "Hype Tech"
+     ],
+     "bid_a": 0.79,
+     "ask_a": 0.86,
+     "mid_a": 0.825,
+     "spread": 0.07,
+     "liquidity": 1586.93,
+     "displayed_a": 0.825,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1573272",
+   "slug": "cs2-b8-mnte-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-b8-mnte-2026-12-17",
+   "title": "Counter-Strike: B8 vs Monte (BO3) - DraculaN Playoffs",
+   "starts_at": "2026-12-17T12:00:00Z",
+   "best_of": 3,
+   "team_a": "B8",
+   "team_b": "Monte",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "B8",
+      "Monte"
+     ],
+     "bid_a": 0.42,
+     "ask_a": 0.62,
+     "mid_a": 0.52,
+     "spread": 0.2,
+     "liquidity": 147.56,
+     "displayed_a": 0.52,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "map2": {
+     "outcomes": [
+      "B8",
+      "Monte"
+     ],
+     "bid_a": 0.65,
+     "ask_a": 0.71,
+     "mid_a": 0.68,
+     "spread": 0.06,
+     "liquidity": 158.16,
+     "displayed_a": 0.68,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "match": {
+     "outcomes": [
+      "B8",
+      "Monte"
+     ],
+     "bid_a": 0.65,
+     "ask_a": 0.68,
+     "mid_a": 0.665,
+     "spread": 0.03,
+     "liquidity": 1432.7,
+     "displayed_a": 0.665,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1573000",
+   "slug": "cs2-sta6-bal2-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-sta6-bal2-2026-12-17",
+   "title": "Counter-Strike: STATE vs Balkan Outlaws (BO3) - DraculaN Playoffs",
+   "starts_at": "2026-12-17T12:00:00Z",
+   "best_of": 3,
+   "team_a": "STATE",
+   "team_b": "Balkan Outlaws",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "STATE",
+      "Balkan Outlaws"
+     ],
+     "bid_a": 0.66,
+     "ask_a": 0.7,
+     "mid_a": 0.68,
+     "spread": 0.04,
+     "liquidity": 293.6,
+     "displayed_a": 0.68,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "map2": {
+     "outcomes": [
+      "STATE",
+      "Balkan Outlaws"
+     ],
+     "bid_a": 0.67,
+     "ask_a": 0.73,
+     "mid_a": 0.7,
+     "spread": 0.06,
+     "liquidity": 263.65,
+     "displayed_a": 0.7,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "match": {
+     "outcomes": [
+      "STATE",
+      "Balkan Outlaws"
+     ],
+     "bid_a": 0.83,
+     "ask_a": 0.86,
+     "mid_a": 0.845,
+     "spread": 0.03,
+     "liquidity": 3028.0,
+     "displayed_a": 0.845,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1572988",
+   "slug": "cs2-envy-ef1-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-envy-ef1-2026-12-17",
+   "title": "Counter-Strike: Envy vs Eternal Fire (BO3) - DraculaN Playoffs",
+   "starts_at": "2026-12-17T12:00:00Z",
+   "best_of": 3,
+   "team_a": "Envy",
+   "team_b": "Eternal Fire",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "Envy",
+      "Eternal Fire"
+     ],
+     "bid_a": 0.42,
+     "ask_a": 0.48,
+     "mid_a": 0.45,
+     "spread": 0.06,
+     "liquidity": 1705.4,
+     "displayed_a": 0.45,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "map2": {
+     "outcomes": [
+      "Envy",
+      "Eternal Fire"
+     ],
+     "bid_a": 0.38,
+     "ask_a": 0.44,
+     "mid_a": 0.41,
+     "spread": 0.06,
+     "liquidity": 1720.26,
+     "displayed_a": 0.41,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "match": {
+     "outcomes": [
+      "Envy",
+      "Eternal Fire"
+     ],
+     "bid_a": 0.4,
+     "ask_a": 0.41,
+     "mid_a": 0.405,
+     "spread": 0.01,
+     "liquidity": 4491.13,
+     "displayed_a": 0.405,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1572102",
+   "slug": "cs2-brbs-lilmix-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-brbs-lilmix-2026-12-17",
+   "title": "Counter-Strike: BRB SHOOTERS vs Lilmix (BO3) - Svenska Cupen Group B",
+   "starts_at": "2026-12-17T12:00:00Z",
+   "best_of": 3,
+   "team_a": "BRB SHOOTERS",
+   "team_b": "Lilmix",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "BRB SHOOTERS",
+      "Lilmix"
+     ],
+     "bid_a": 0.54,
+     "ask_a": 0.71,
+     "mid_a": 0.625,
+     "spread": 0.17,
+     "liquidity": 300.24,
+     "displayed_a": 0.625,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "map2": {
+     "outcomes": [
+      "BRB SHOOTERS",
+      "Lilmix"
+     ],
+     "bid_a": 0.51,
+     "ask_a": 0.59,
+     "mid_a": 0.55,
+     "spread": 0.08,
+     "liquidity": 305.18,
+     "displayed_a": 0.55,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "match": {
+     "outcomes": [
+      "BRB SHOOTERS",
+      "Lilmix"
+     ],
+     "bid_a": 0.57,
+     "ask_a": 0.62,
+     "mid_a": 0.595,
+     "spread": 0.05,
+     "liquidity": 1090.3,
+     "displayed_a": 0.595,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1572672",
+   "slug": "cs2-fnc-mgc-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-fnc-mgc-2026-12-17",
+   "title": "Counter-Strike: fnatic vs magic (BO3) - ESL Challenger League Europe Finals Playoffs",
+   "starts_at": "2026-12-17T14:00:00Z",
+   "best_of": 3,
+   "team_a": "fnatic",
+   "team_b": "magic",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "fnatic",
+      "magic"
+     ],
+     "bid_a": 0.47,
+     "ask_a": 0.64,
+     "mid_a": 0.555,
+     "spread": 0.17,
+     "liquidity": 1859.66,
+     "displayed_a": 0.555,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "map2": {
+     "outcomes": [
+      "fnatic",
+      "magic"
+     ],
+     "bid_a": 0.5,
+     "ask_a": 0.52,
+     "mid_a": 0.51,
+     "spread": 0.02,
+     "liquidity": 1576.83,
+     "displayed_a": 0.51,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "match": {
+     "outcomes": [
+      "fnatic",
+      "magic"
+     ],
+     "bid_a": 0.54,
+     "ask_a": 0.56,
+     "mid_a": 0.55,
+     "spread": 0.02,
+     "liquidity": 10773.93,
+     "displayed_a": 0.55,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1572737",
+   "slug": "cs2-ksm-vsters-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-ksm-vsters-2026-12-17",
+   "title": "Counter-Strike: KUUSAMO.gg vs Västerås (BO3) - Epicbet Open Group B",
+   "starts_at": "2026-12-17T17:00:00Z",
+   "best_of": 3,
+   "team_a": "KUUSAMO.gg",
+   "team_b": "Västerås",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "KUUSAMO.gg",
+      "Västerås"
+     ],
+     "bid_a": 0.72,
+     "ask_a": 0.79,
+     "mid_a": 0.755,
+     "spread": 0.07,
+     "liquidity": 244.07,
+     "displayed_a": 0.755,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "map2": {
+     "outcomes": [
+      "KUUSAMO.gg",
+      "Västerås"
+     ],
+     "bid_a": 0.72,
+     "ask_a": 0.78,
+     "mid_a": 0.75,
+     "spread": 0.06,
+     "liquidity": 224.04,
+     "displayed_a": 0.75,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "match": {
+     "outcomes": [
+      "KUUSAMO.gg",
+      "Västerås"
+     ],
+     "bid_a": 0.76,
+     "ask_a": 0.78,
+     "mid_a": 0.77,
+     "spread": 0.02,
+     "liquidity": 356.92,
+     "displayed_a": 0.77,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1573768",
+   "slug": "cs2-f123-fs5-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-f123-fs5-2026-12-17",
+   "title": "Counter-Strike: fish123 vs Fever Squad (BO3) - ESEA European Finals Playoffs",
+   "starts_at": "2026-12-17T18:30:00Z",
+   "best_of": 3,
+   "team_a": "fish123",
+   "team_b": "Fever Squad",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "fish123",
+      "Fever Squad"
+     ],
+     "bid_a": 0.04,
+     "ask_a": 0.96,
+     "mid_a": 0.5,
+     "spread": 0.92,
+     "liquidity": 75.9,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "map2": {
+     "outcomes": [
+      "fish123",
+      "Fever Squad"
+     ],
+     "bid_a": 0.04,
+     "ask_a": 0.96,
+     "mid_a": 0.5,
+     "spread": 0.92,
+     "liquidity": 75.9,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "fish123",
+      "Fever Squad"
+     ],
+     "bid_a": 0.06,
+     "ask_a": 0.92,
+     "mid_a": 0.49,
+     "spread": 0.86,
+     "liquidity": 99.2,
+     "displayed_a": 0.49,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1573767",
+   "slug": "cs2-boreal-gg1-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-boreal-gg1-2026-12-17",
+   "title": "Counter-Strike: Borealis vs Galaxy Gaming (BO3) - ESEA European Finals Playoffs",
+   "starts_at": "2026-12-17T18:30:00Z",
+   "best_of": 3,
+   "team_a": "Borealis",
+   "team_b": "Galaxy Gaming",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "Borealis",
+      "Galaxy Gaming"
+     ],
+     "bid_a": 0.04,
+     "ask_a": 0.96,
+     "mid_a": 0.5,
+     "spread": 0.92,
+     "liquidity": 75.9,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "map2": {
+     "outcomes": [
+      "Borealis",
+      "Galaxy Gaming"
+     ],
+     "bid_a": 0.04,
+     "ask_a": 0.96,
+     "mid_a": 0.5,
+     "spread": 0.92,
+     "liquidity": 75.9,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "Borealis",
+      "Galaxy Gaming"
+     ],
+     "bid_a": 0.06,
+     "ask_a": 0.92,
+     "mid_a": 0.49,
+     "spread": 0.86,
+     "liquidity": 99.1,
+     "displayed_a": 0.49,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1562688",
+   "slug": "cs2-bar2-imp11-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-bar2-imp11-2026-12-17",
+   "title": "Counter-Strike: BARCA vs Imperial (BO3) - ESL Challenger League South America Finals Playoffs",
+   "starts_at": "2026-12-17T22:00:00Z",
+   "best_of": 3,
+   "team_a": "BARCA",
+   "team_b": "Imperial",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "BARCA",
+      "Imperial"
+     ],
+     "bid_a": 0.28,
+     "ask_a": 0.36,
+     "mid_a": 0.32,
+     "spread": 0.08,
+     "liquidity": 3717.53,
+     "displayed_a": 0.32,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "map2": {
+     "outcomes": [
+      "BARCA",
+      "Imperial"
+     ],
+     "bid_a": 0.28,
+     "ask_a": 0.33,
+     "mid_a": 0.305,
+     "spread": 0.05,
+     "liquidity": 3450.14,
+     "displayed_a": 0.305,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "match": {
+     "outcomes": [
+      "BARCA",
+      "Imperial"
+     ],
+     "bid_a": 0.27,
+     "ask_a": 0.28,
+     "mid_a": 0.275,
+     "spread": 0.01,
+     "liquidity": 5069.66,
+     "displayed_a": 0.275,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1563490",
+   "slug": "cs2-lag-mars-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-lag-mars-2026-12-17",
+   "title": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League North America Finals Playoffs",
+   "starts_at": "2026-12-18T02:00:00Z",
+   "best_of": 3,
+   "team_a": "LAG Gaming",
+   "team_b": "Marsborne",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "LAG Gaming",
+      "Marsborne"
+     ],
+     "bid_a": 0.35,
+     "ask_a": 0.38,
+     "mid_a": 0.365,
+     "spread": 0.03,
+     "liquidity": 1262.35,
+     "displayed_a": 0.365,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "map2": {
+     "outcomes": [
+      "LAG Gaming",
+      "Marsborne"
+     ],
+     "bid_a": 0.36,
+     "ask_a": 0.58,
+     "mid_a": 0.47,
+     "spread": 0.22,
+     "liquidity": 891.85,
+     "displayed_a": 0.47,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "LAG Gaming",
+      "Marsborne"
+     ],
+     "bid_a": 0.33,
+     "ask_a": 0.34,
+     "mid_a": 0.335,
+     "spread": 0.01,
+     "liquidity": 8512.03,
+     "displayed_a": 0.335,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1570031",
+   "slug": "cs2-ace1-navij1-2026-12-18",
+   "url": "https://polymarket.com/event/cs2-ace1-navij1-2026-12-18",
+   "title": "Counter-Strike: Acend vs NAVI Junior (BO3) - European Pro League Playoffs",
+   "starts_at": "2026-12-18T09:00:00Z",
+   "best_of": 3,
+   "team_a": "Acend",
+   "team_b": "NAVI Junior",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "Acend",
+      "NAVI Junior"
+     ],
+     "bid_a": 0.38,
+     "ask_a": 0.65,
+     "mid_a": 0.515,
+     "spread": 0.27,
+     "liquidity": 986.94,
+     "displayed_a": 0.515,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "map2": {
+     "outcomes": [
+      "Acend",
+      "NAVI Junior"
+     ],
+     "bid_a": 0.63,
+     "ask_a": 0.67,
+     "mid_a": 0.65,
+     "spread": 0.04,
+     "liquidity": 1148.99,
+     "displayed_a": 0.65,
+     "accepting_orders": true,
+     "reliable": true
+    },
+    "match": {
+     "outcomes": [
+      "Acend",
+      "NAVI Junior"
+     ],
+     "bid_a": 0.62,
+     "ask_a": 0.68,
+     "mid_a": 0.65,
+     "spread": 0.06,
+     "liquidity": 4795.74,
+     "displayed_a": 0.65,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1570032",
+   "slug": "cs2-qua1-spe1-2026-12-18",
+   "url": "https://polymarket.com/event/cs2-qua1-spe1-2026-12-18",
+   "title": "Counter-Strike: QUAZAR vs Spectre Esports (BO3) - European Pro League Playoffs",
+   "starts_at": "2026-12-18T11:30:00Z",
+   "best_of": 3,
+   "team_a": "QUAZAR",
+   "team_b": "Spectre Esports",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "QUAZAR",
+      "Spectre Esports"
+     ],
+     "bid_a": 0.36,
+     "ask_a": 0.65,
+     "mid_a": 0.505,
+     "spread": 0.29,
+     "liquidity": 1006.16,
+     "displayed_a": 0.505,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "map2": {
+     "outcomes": [
+      "QUAZAR",
+      "Spectre Esports"
+     ],
+     "bid_a": 0.39,
+     "ask_a": 0.65,
+     "mid_a": 0.52,
+     "spread": 0.26,
+     "liquidity": 871.68,
+     "displayed_a": 0.52,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "QUAZAR",
+      "Spectre Esports"
+     ],
+     "bid_a": 0.65,
+     "ask_a": 0.67,
+     "mid_a": 0.66,
+     "spread": 0.02,
+     "liquidity": 4204.12,
+     "displayed_a": 0.66,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  },
+  {
+   "id": "1570609",
+   "slug": "cs2-g1-nicetr-2026-12-19",
+   "url": "https://polymarket.com/event/cs2-g1-nicetr-2026-12-19",
+   "title": "Counter-Strike: GenOne vs Nice Try (BO3) - European Pro League Playoffs",
+   "starts_at": "2026-12-19T09:00:00Z",
+   "best_of": 3,
+   "team_a": "GenOne",
+   "team_b": "Nice Try",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "GenOne",
+      "Nice Try"
+     ],
+     "bid_a": 0.05,
+     "ask_a": 0.95,
+     "mid_a": 0.5,
+     "spread": 0.9,
+     "liquidity": 101.8,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "map2": {
+     "outcomes": [
+      "GenOne",
+      "Nice Try"
+     ],
+     "bid_a": 0.05,
+     "ask_a": 0.95,
+     "mid_a": 0.5,
+     "spread": 0.9,
+     "liquidity": 100.8,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "GenOne",
+      "Nice Try"
+     ],
+     "bid_a": 0.39,
+     "ask_a": 0.55,
+     "mid_a": 0.47,
+     "spread": 0.16,
+     "liquidity": 974.88,
+     "displayed_a": 0.47,
+     "accepting_orders": true,
+     "reliable": false
+    }
+   }
+  },
+  {
+   "id": "1571857",
+   "slug": "cs2-forzer-ff-2026-12-19",
+   "url": "https://polymarket.com/event/cs2-forzer-ff-2026-12-19",
+   "title": "Counter-Strike: FORZE Reload vs Fire Flux Esports (BO3) - European Pro League Playoffs",
+   "starts_at": "2026-12-19T11:30:00Z",
+   "best_of": 3,
+   "team_a": "FORZE Reload",
+   "team_b": "Fire Flux Esports",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "FORZE Reload",
+      "Fire Flux Esports"
+     ],
+     "bid_a": 0.05,
+     "ask_a": 0.95,
+     "mid_a": 0.5,
+     "spread": 0.9,
+     "liquidity": 98.36,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "map2": {
+     "outcomes": [
+      "FORZE Reload",
+      "Fire Flux Esports"
+     ],
+     "bid_a": 0.05,
+     "ask_a": 0.95,
+     "mid_a": 0.5,
+     "spread": 0.9,
+     "liquidity": 98.36,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false
+    },
+    "match": {
+     "outcomes": [
+      "FORZE Reload",
+      "Fire Flux Esports"
+     ],
+     "bid_a": 0.68,
+     "ask_a": 0.73,
+     "mid_a": 0.705,
+     "spread": 0.05,
+     "liquidity": 934.1,
+     "displayed_a": 0.705,
+     "accepting_orders": true,
+     "reliable": true
+    }
+   }
+  }
+ ]
+}
