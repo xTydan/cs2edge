@@ -437,13 +437,21 @@
       return '<div class="map-rec" title="' + esc(name + ' won ' + r.won + ' of ' + r.played + ' maps here; against these opponents the ratings expected about ' + num(r.expected, 1) + ' wins.') + '"><b>' + esc(name) + '</b><span>' +
         r.won + '–' + (r.played - r.won) + '</span><em class="rec-' + tag[0] + '">' + tag[1] + '</em></div>';
     };
-    const order = perMap ? pool.slice().sort((x, y) => (p.maps[y] ?? 0) - (p.maps[x] ?? 0)) : pool;
+    const V = current.veto?.maps || null;
+    const order = V ? pool.slice().sort((x, y) => (V[y]?.played ?? 0) - (V[x]?.played ?? 0))
+      : perMap ? pool.slice().sort((x, y) => (p.maps[y] ?? 0) - (p.maps[x] ?? 0)) : pool;
+    const vetoLine = m => {
+      const v = V?.[m]; if (!v) return '';
+      const who = v.pick_a >= 0.25 && v.pick_a >= v.pick_b ? 'usually ' + A + '\'s pick' : v.pick_b >= 0.25 ? 'usually ' + B + '\'s pick' : v.decider >= 0.25 ? 'often the decider' : '';
+      const lvl = v.played >= 0.6 ? 'likely' : v.played >= 0.3 ? 'possible' : 'unlikely';
+      return '<div class="veto-line"><em class="veto-' + lvl + '">' + lvl + ' · ' + pct(v.played) + '</em>' + (who ? '<span>' + esc(who) + '</span>' : '') + '</div>';
+    };
     const cards = order.map(m => {
       const pa = p.maps[m];
       const head = perMap ? '<span>' + fairOdds(pa) + ' · ' + fairOdds(1 - pa) + '</span>' : '';
       return '<div class="map-chance-card">' + mapArt(m, 'banner') + '<div class="map-chance-body"><div class="map-chance-title"><strong>' + esc(m) + '</strong>' + head + '</div>' +
         (perMap ? '<div class="prob-bar"><i style="width:' + Math.round(pa * 100) + '%"></i><i style="width:' + (100 - Math.round(pa * 100)) + '%"></i></div>' : '') +
-        '<div class="map-chance-recs">' + rec(recA[m], A) + rec(recB[m], B) + '</div></div></div>';
+        vetoLine(m) + '<div class="map-chance-recs">' + rec(recA[m], A) + rec(recB[m], B) + '</div></div></div>';
     }).join('');
     const pm = p.map_a;
     const intro = perMap
@@ -451,7 +459,14 @@
       : '<b>On any single map the model gives ' + esc(A) + ' ' + pct(pm) + ' (odds ' + fairOdds(pm) + ') and ' + esc(B) + ' ' + pct(1 - pm) + ' (odds ' + fairOdds(1 - pm) + ').</b> ' +
         'It is the same for every map on purpose: map-by-map differences were tested on past matches and did not predict better yet (' + esc(MM.holdout_maps || 0) +
         ' maps), so they are not used. They switch on by themselves once more map history shows they help.';
-    return '<article class="detail-card"><h3>Maps</h3><p class="card-sub">' + intro + '</p><div class="map-chance-grid">' + cards + '</div>' +
+    const VM = MODEL?.veto_model;
+    const habits = (t, name) => t ? '<li><strong>' + esc(name) + '</strong> (' + plural(t.vetoes, 'veto') + '): bans ' +
+      esc((t.bans || []).map(([m, x]) => m + ' ' + pct(x)).join(', ') || '—') + ' · picks ' + esc((t.picks || []).map(([m, x]) => m + ' ' + pct(x)).join(', ') || '—') + '</li>'
+      : '<li><strong>' + esc(name) + '</strong>: no veto data</li>';
+    const vetoBlock = current.veto ? '<h4 class="card-subhead">Picks and bans</h4><p class="card-sub">Cards are sorted by how likely each map is to be played: the veto is simulated from both teams\' recent bans and picks, with either team starting.' +
+      (VM && VM.matches ? ' Checked on ' + VM.matches + ' past matches: the most likely maps were actually played ' + pct(VM.top_maps_hit_rate) + ' of the time (random guess ' + pct(VM.top_maps_hit_rate_random) + ').' : '') +
+      '</p><ul class="workspace-boundaries">' + habits(current.veto.a, A) + habits(current.veto.b, B) + '</ul>' : '';
+    return '<article class="detail-card"><h3>Maps</h3><p class="card-sub">' + intro + '</p>' + vetoBlock + '<div class="map-chance-grid">' + cards + '</div>' +
       '<p class="card-sub" style="margin:12px 0 0">Each card: maps won–lost on that map in the HLTV data (' + esc(hltvWindow()) + '). "Better/worse than expected" compares the wins with what the ratings of the opponents they faced predicted; hover a line for the numbers. Small samples, so treat single maps with care.</p></article>';
   }
   function maps() {

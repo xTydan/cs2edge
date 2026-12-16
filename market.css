@@ -86,3 +86,8 @@ body { font-size: 15.5px; line-height: 1.45; }
 .value-table td small, .odds-cell small { display: block; }
 .value-note b { color: #3b5675; }
 .edge-pos strong { color: #0f8a62; }
+.veto-line { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; margin: 2px 0 8px; font-size: 12.5px; color: #6d7f95; }
+.veto-line em { font-style: normal; font-weight: 800; border-radius: 5px; padding: 1px 7px; font-size: 12px; }
+.veto-likely { background: #e3efff; color: #2463b8; }
+.veto-possible { background: #f2f5f9; color: #556b86; }
+.veto-unlikely { background: #f7f7f7; color: #9aa6b5; }

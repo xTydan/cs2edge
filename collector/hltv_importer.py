@@ -179,8 +179,22 @@ def normalize_match(row: dict[str, Any], retrieved_at: str) -> dict[str, Any] | 
         "forfeit": str(clean_scalar(row.get("forfeit"))).lower() in ("true", "1")
                    or any(m.get("map") == "Default" for m in normalized_maps),
         "maps": normalized_maps, "lineups": normalize_lineups(row.get("lineups")),
+        "lan": {"true": True, "false": False}.get(str(clean_scalar(row.get("lan"))).lower()),
+        "veto": normalize_veto(row.get("veto")),
         "retrieved_at": retrieved_at,
     }
+
+
+def normalize_veto(value: Any) -> list[dict[str, Any]]:
+    """[{step, team, action: ban|pick|left, map}] from the scraper's veto column; anything else -> []."""
+    raw = parse_cell(value)
+    out = []
+    for v in raw if isinstance(raw, list) else []:
+        if not isinstance(v, dict) or v.get("action") not in ("ban", "pick", "left") or not v.get("map"):
+            continue
+        out.append({"step": int(v["step"]) if str(v.get("step", "")).isdigit() else None,
+                    "team": clean_scalar(v.get("team")), "action": v["action"], "map": str(v["map"])})
+    return out
 
 
 def normalize_team(row: dict[str, Any], retrieved_at: str) -> dict[str, Any] | None:

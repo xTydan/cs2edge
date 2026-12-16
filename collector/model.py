@@ -38,6 +38,7 @@ from typing import Any, Iterable
 
 from collector.map_model import MapOffsets, active_pool, backtest as map_backtest, map_rows
 from collector.rating_bt import UNKNOWN_TIER_PRIOR, BTFit, RankPrior, chronological
+from collector import veto as veto_model
 
 LOG = logging.getLogger("cs2edge.model")
 MODEL_VERSION = "bt-map-v2"
@@ -368,6 +369,31 @@ def tune_bt(results: list[dict[str, Any]], rankings: list[dict[str, Any]] | None
     return best, holdout, info, split
 
 
+TUNING_CACHE = "data/model-tuning.json"
+
+
+def cached_tuning(root: Path, results: list[dict[str, Any]], rankings: list[dict[str, Any]], now: datetime):
+    """The full parameter search (every half-life, prior and ranking setting, replayed day by day) takes minutes,
+    so it runs once per UTC day; the other runs of the day reuse its choice and its holdout numbers."""
+    path = root / TUNING_CACHE
+    signature = {"version": MODEL_VERSION, "grid": [list(g) for g in BT_GRID], "slopes": list(RANK_SLOPES),
+                 "ranking_weeks": len(rankings or [])}
+    cached = read_json(path)
+    if (isinstance(cached, dict) and cached.get("day") == now.strftime("%Y-%m-%d")
+            and cached.get("signature") == signature and cached.get("result")):
+        r = cached["result"]
+        info = {**r["tuning"], "cached_from": cached.get("computed_at")}
+        return tuple(r["params"]), r["backtest"], info, r["split_index"]
+    params, backtest, tuning, split = tune_bt(results, rankings)
+    try:
+        path.write_text(json.dumps({"day": now.strftime("%Y-%m-%d"), "computed_at": iso(now), "signature": signature,
+                                    "result": {"params": list(params), "backtest": backtest, "tuning": tuning,
+                                               "split_index": split}}, indent=1) + "\n", encoding="utf-8")
+    except OSError as exc:
+        LOG.warning("Could not write %s: %s", path, exc)
+    return params, backtest, tuning, split
+
+
 def _summary(m: dict[str, Any]) -> dict[str, Any]:
     return {key: m.get(key) for key in ("matches", "accuracy", "log_loss", "brier")}
 
@@ -682,7 +708,7 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
     results = [r for r in results if r["_t"] <= now]
 
     rankings = csv_import.get("rankings") or []
-    (half_life, prior_sd, rank_slope), backtest, tuning, split_index = tune_bt(results, rankings)
+    (half_life, prior_sd, rank_slope), backtest, tuning, split_index = cached_tuning(root, results, rankings, now)
     rank_prior = RankPrior(rankings, rank_slope, team_key) if rank_slope else None
     fit = BTFit(half_life, prior_sd, iterations=200).fit(results, now, None, rank_prior(now) if rank_prior else None)
     games: dict[str, int] = defaultdict(int)
@@ -739,6 +765,13 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
                              "offset": round(offsets.off.get((key, name), 0.0) / (math.log(10) / 400), 1)}
         return out
 
+    # map veto tendencies (HLTV veto data) and the chronological check of the map predictions
+    vrows = veto_model.veto_rows(csv_import, team_key, parse_time)
+    veto_tend = veto_model.fit(vrows, now)
+    veto_base = veto_model.pool_average(veto_tend)
+    veto_pool = (vrows[-1]["pool"] if vrows and len(vrows[-1]["pool"]) == 7 else pool)
+    veto_check = veto_model.backtest(vrows) if vrows else {"matches": 0, "note": "No veto data exported yet."}
+
     fixtures = fixtures_from_sources(read_js_payload(root / "matches-data.js"),
                                      read_json(root / "data/hltv-fixtures.json"), now)
     by_pair: dict[frozenset, list[dict[str, Any]]] = defaultdict(list)
@@ -769,6 +802,7 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
         else:
             fixture["prediction"] = None
         fixture["map_records"] = {"a": map_record(ka), "b": map_record(kb)} if pool else None
+        fixture["veto"] = veto_model.for_fixture(veto_tend, veto_base, veto_pool, ka, kb, fixture.get("best_of")) if vrows else None
 
     flow_data = read_json(root / "data/flow-polymarket.json")
     market_info = attach_markets(fixtures, read_json(root / "data/odds-polymarket.json"),
@@ -823,6 +857,9 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
                       "method": "Overall rating plus a team-by-map adjustment fitted on HLTV map results, shrunk towards 0; "
                                 "the adjustment size is tuned by daily chronological refits and set to 0 unless it "
                                 "predicted unseen maps better."},
+        "veto_model": {**veto_check, "teams_with_vetoes": len(veto_tend), "vetoes": len(vrows), "pool": veto_pool,
+                       "method": "Each team's bans and picks (weighted towards recent matches, smoothed to the pool average) are "
+                                 "used to simulate the veto with both possible starting teams."},
         "market": market_info,
         "opportunities": opportunities(fixtures, now),
         "flow": flow_summary(flow_data, fixtures),

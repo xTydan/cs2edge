@@ -40,6 +40,9 @@ jobs:
           node --check matches-data.js
           node --check data/model.js
 
+      - name: Version asset URLs (browsers fetch new files after each deploy, no Ctrl+F5 needed)
+        run: sed -i "s/?v=dev/?v=${GITHUB_SHA::7}/g" index.html
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
