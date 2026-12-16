@@ -108,6 +108,20 @@ Brier score). Entries without a result after 7 days are marked void.
   pre-match and in-play odds of the bookmaker HLTV features). The model matches them to fixtures and lists
   value against them only while the pre-match odds are under 12 h old.
 
+## Pages, filters, picks and bans, market watch
+
+* Every page has its own address (`#/matches?only=odds&sort=value`, `#/match/<id>/maps`, `#/opportunities`,
+  `#/activity` ...), so links, refresh and the back button work. Matches can be filtered by status, prediction,
+  odds, value, unusual market, tier and day, and sorted by start, value or favourite.
+* `collector/veto.py`: each team's bans and picks from the scraper's veto data (time-weighted, smoothed to the pool
+  average); the veto of a fixture is simulated with either team starting, giving how likely each map is to be
+  played and who usually picks it. A chronological check reports how often the most likely maps were played.
+* `market_anomaly` in `collector/model.py` flags unusual pre-match market activity when independent signals point
+  at the same team (Polymarket move since opening, a sharp late move, the bookmaker moving the same way,
+  one-sided buying). It describes the market, not the reason.
+* The full parameter search runs once per UTC day (`data/model-tuning.json`); other refreshes reuse it.
+* `pages.yml` stamps asset URLs with the commit, so browsers load new files after each deploy.
+
 ## Tests
 
 ```

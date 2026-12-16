@@ -17,11 +17,13 @@
 <body>
   <div class="app-shell">
     <aside class="sidebar" id="sidebar">
-      <a class="brand" href="#dashboard" aria-label="CS2EDGE home"><span class="brand-mark">C</span><span>CS2<span class="brand-blue">EDGE</span></span></a>
+      <a class="brand" href="#/" aria-label="CS2EDGE home"><span class="brand-mark">C</span><span>CS2<span class="brand-blue">EDGE</span></span></a>
       <div class="sidebar-label">WORKSPACE</div>
       <nav class="side-nav" aria-label="Main navigation">
         <button class="nav-item active" data-view="dashboard"><span class="nav-icon">▦</span>Dashboard</button>
         <button class="nav-item" data-view="matches"><span class="nav-icon">◷</span>Matches</button>
+        <button class="nav-item" data-view="opportunities"><span class="nav-icon">◆</span>Opportunities</button>
+        <button class="nav-item" data-view="activity"><span class="nav-icon">⚑</span>Market activity</button>
         <button class="nav-item" data-view="analytics"><span class="nav-icon">▥</span>Analytics</button>
         <button class="nav-item" data-view="teams"><span class="nav-icon">♧</span>Teams</button>
         <button class="nav-item" data-view="maps"><span class="nav-icon">▧</span>Maps</button>
@@ -71,7 +73,17 @@
 
       <section class="view" id="view-matches">
         <div class="page-heading"><p class="eyebrow">FIXTURE CENTRE</p><h1>Matches<span class="heading-period">.</span></h1><p class="page-subtitle">Browse the reference schedule and open a match to inspect its analytical profile.</p></div>
-        <section class="panel"><div class="toolbar"><div class="filter-pills" id="matchFilters"><button class="filter-pill active" data-filter="all">All matches <span>0</span></button><button class="filter-pill" data-filter="predicted">With prediction</button><button class="filter-pill" data-filter="live">Live</button></div><label class="search-box"><span>⌕</span><input id="matchSearch" type="search" placeholder="Search teams or tournaments" /></label></div>
+        <section class="panel"><div class="toolbar"><div class="filter-pills" id="matchFilters"><button class="filter-pill active" data-filter="all">All <span>0</span></button><button class="filter-pill" data-filter="upcoming">Upcoming <span>0</span></button><button class="filter-pill" data-filter="live">Live <span>0</span></button></div><label class="search-box"><span>⌕</span><input id="matchSearch" type="search" placeholder="Search teams or tournaments" /></label></div>
+          <div class="filter-bar" id="matchFilterBar">
+            <label class="filter-check"><input type="checkbox" data-flag="prediction"> With prediction</label>
+            <label class="filter-check"><input type="checkbox" data-flag="odds"> With odds</label>
+            <label class="filter-check"><input type="checkbox" data-flag="value"> Value only</label>
+            <label class="filter-check"><input type="checkbox" data-flag="unusual"> Unusual market</label>
+            <select id="filterTier" aria-label="Tier"><option value="">All tiers</option><option value="s">Tier S</option><option value="a">Tier A</option><option value="b">Tier B</option><option value="c">Tier C</option><option value="d">Tier D</option></select>
+            <select id="filterDay" aria-label="Day"><option value="">Any day</option><option value="today">Today</option><option value="tomorrow">Tomorrow</option></select>
+            <select id="filterSort" aria-label="Sort"><option value="time">Sort: start time</option><option value="value">Sort: best value</option><option value="fav">Sort: clearest favourite</option></select>
+            <button class="text-button" id="filterReset">Reset</button>
+          </div>
           <div class="table-wrap"><table class="match-table"><thead><tr><th>TIME</th><th>MATCH</th><th>TOURNAMENT</th><th>FORMAT</th><th>PREDICTION</th><th>ODDS</th><th></th></tr></thead><tbody id="matchesTable"></tbody></table></div>
         </section>
         <div class="source-note"><b>Data note</b><span id="matchesSourceNote">Fixtures from PandaScore and HLTV.</span></div>
@@ -84,6 +96,19 @@
         <div class="detail-content" id="detailContent"></div>
       </section>
 
+      <section class="view" id="view-opportunities">
+        <div class="page-heading"><p class="eyebrow">MODEL VS MARKET</p><h1>Opportunities<span class="heading-period">.</span></h1><p class="page-subtitle">Every upcoming market where the odds are higher than the model's fair odds.</p></div>
+        <section class="panel"><div class="filter-bar" style="margin-bottom:14px">
+          <select id="oppSource" aria-label="Source"><option value="">Polymarket and bookmaker</option><option value="polymarket">Polymarket only</option><option value="bookmaker">Bookmaker only</option></select>
+          <select id="oppMarket" aria-label="Market"><option value="">All markets</option><option value="match">Match winner</option><option value="maps">Map winners</option></select>
+          <select id="oppMin" aria-label="Minimum value"><option value="0">Any value</option><option value="0.1">Value 10%+</option><option value="0.25">Value 25%+</option></select>
+          <label class="filter-check"><input type="checkbox" id="oppNoBig"> Hide big gaps</label>
+        </div><div id="opportunitiesWorkspace"></div></section>
+      </section>
+      <section class="view" id="view-activity">
+        <div class="page-heading"><p class="eyebrow">MARKET WATCH</p><h1>Market activity<span class="heading-period">.</span></h1><p class="page-subtitle">Unusual odds movements and one-sided buying on Polymarket and at the bookmaker.</p></div>
+        <div id="activityWorkspace" class="workspace-content"></div>
+      </section>
       <section class="view" id="view-analytics">
         <div class="page-heading"><p class="eyebrow">RESEARCH WORKSPACE</p><h1>Analytics<span class="heading-period">.</span></h1><p class="page-subtitle">Backtest results, calibration and the health of every data source.</p></div>
         <div id="analyticsWorkspace" class="workspace-content"></div>

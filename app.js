@@ -53,6 +53,7 @@
   const decOdds = price => (price > 0 && price < 1) ? (1 / price).toFixed(2) : '—';
   const signedPct = v => (v === null || v === undefined) ? '—' : (v > 0 ? '+' : '') + (v * 100).toFixed(1) + ' pp';
   const matchMarket = f => { const m = f.market?.markets?.match; return m && m.reliable ? m : null; };
+  const ppDelta = d => { const r = Math.round(d); return r === 0 ? '±0' : (r > 0 ? '+' : '') + r; };
   const plural = (n, word) => n + ' ' + word + (n === 1 ? '' : 's');
   const usd = v => v == null ? '—' : '$' + Math.round(v).toLocaleString('en-US');
   const pairChip = (label, a, b, cls, title) => '<span class="odds-chip ' + (cls || '') + '"' + (title ? ' title="' + esc(title) + '"' : '') + '><em>' + label + '</em><b>' + a + '</b><i>·</i><b>' + b + '</b></span>';
@@ -150,7 +151,7 @@
       if (mk.in_play && mm?.reliable && mk.history) mk.history.live = { t: new Date().toISOString(), mid_a: mm.mid_a };
     });
     LIVE.ok = true; LIVE.at = new Date(); LIVE.error = null; LIVE.busy = false;
-    renderDashboard(); renderValue(); renderMatches();
+    renderDashboard(); renderValue(); renderMatches(); renderOpportunities();
     const activeTab = $('.detail-tab.active')?.dataset.tab;
     if (current && $('#view-match-detail')?.classList.contains('active') && activeTab === 'overview') renderDetailTab('overview');
   }
@@ -221,30 +222,40 @@
       status.innerHTML = '<i></i> ' + esc(MODEL ? (DATA_STALE ? 'Data delayed · model updated ' : 'Model updated ') + ago(MODEL.generated_at) : (FIXTURE_FEED ? 'Fixtures only · model not built yet' : 'No data loaded'));
       status.title = DATA_STALE ? 'The 30-minute refresh has not run recently. Matches that should already be over are hidden.' : '';
     }
-    $('[data-filter="all"] span').textContent = String(fixtures.length);
+
     const sources = new Set(fixtures.flatMap(f => f.sources || [f.source]).filter(Boolean));
     $('#matchesDataNote').textContent = sources.size ? [...sources].join(' + ') + ' fixtures' : 'No fixture source';
   }
 
   const fairOdds = p => (p > 0 && p < 1) ? (1 / p).toFixed(2) : '—';
   const valuePct = ev => ev == null ? '—' : (ev > 0 ? '+' : '') + Math.round(ev * 100) + '%';
-  function renderValue() {
-    const root = $('#valuePanel'); if (!root) return;
-    const opps = computeOpportunities();
-    const intro = '<div class="panel-heading"><div><h3>Best opportunities</h3><p>Upcoming matches where the odds are higher than the model\'s fair odds · ' + esc(priceAge()) +
-      '</p></div><span class="soft-tag">MODEL VS MARKET</span></div>';
-    if (!MARKET && !opps.length) { root.innerHTML = intro + '<div class="empty-list-note">No odds have been collected yet.</div>'; return; }
-    const rows = opps.slice(0, 10).map(o => '<tr><td><strong>' + esc(fmtTime(o.starts_at)) + '</strong><small>' + esc(fmtDay(o.starts_at)) + '</small></td><td><span class="table-match" data-open-match="' +
+  function oppTable(list) {
+    const rows = list.map(o => '<tr><td><strong>' + esc(fmtTime(o.starts_at)) + '</strong><small>' + esc(fmtDay(o.starts_at)) + '</small></td><td><span class="table-match" data-open-match="' +
       esc(o.fixture_id) + '"><strong>' + esc(o.team) + '</strong> <span class="versus">vs</span> ' + esc(o.opponent) + '</span><small>' + esc((o.event || '') + (o.best_of ? ' · BO' + o.best_of : '')) +
       '</small></td><td>' + esc(MARKET_LABEL[o.market] || o.market) + '</td><td class="odds-cell"><strong>' + num(o.decimal_odds, 2) + '</strong><small>' + (o.source === 'bookmaker' ? 'bookmaker (HLTV)' : 'Polymarket') +
       '</small></td><td class="odds-cell"><strong>' + fairOdds(o.model) + '</strong><small>model ' + pct(o.model) + '</small></td><td class="edge-pos"><strong>' + valuePct(o.ev) + '</strong>' +
       (o.edge > 0.15 ? '<small class="gap-warn">big gap · check lineups and news</small>' : '') + '</td><td>' +
       (o.url ? '<a class="table-link" href="' + esc(o.url) + '" target="_blank" rel="noopener">' + (o.source === 'bookmaker' ? 'HLTV' : 'Polymarket') + ' ↗</a>' : '') + '</td></tr>').join('');
-    root.innerHTML = intro + (rows
-      ? '<div class="table-scroll"><table class="workspace-table value-table"><thead><tr><th>START</th><th>PICK</th><th>MARKET</th><th>ODDS</th><th>MODEL ODDS</th><th>VALUE</th><th></th></tr></thead><tbody>' + rows + '</tbody></table></div>'
-      : '<div class="empty-list-note">No upcoming match has odds above the model\'s fair odds right now.</div>') +
-      '<p class="value-note"><b>How to read it:</b> model odds = 1 ÷ model chance (the odds at which a bet would break even if the model is right). Value = model chance × odds − 1: +20% means 1.20 back per 1 staked on average, <i>if</i> the model is right. ' +
-      'Listed when the model gives the pick at least ' + (VALUE_EDGE * 100) + ' percentage points more than the odds imply. The model has not yet been shown to beat the market (see Analytics), and a big gap often means news it cannot see, such as a stand-in. Not betting advice.</p>';
+    return '<div class="table-scroll"><table class="workspace-table value-table"><thead><tr><th>START</th><th>PICK</th><th>MARKET</th><th>ODDS</th><th>MODEL ODDS</th><th>VALUE</th><th></th></tr></thead><tbody>' + rows + '</tbody></table></div>';
+  }
+  const VALUE_NOTE = '<p class="value-note"><b>How to read it:</b> model odds = 1 ÷ model chance (the odds at which a bet would break even if the model is right). Value = model chance × odds − 1: +20% means 1.20 back per 1 staked on average, <i>if</i> the model is right. ' +
+    'Listed when the model gives the pick at least ' + (VALUE_EDGE * 100) + ' percentage points more than the odds imply. The model has not yet been shown to beat the market (see Analytics), and a big gap often means news it cannot see, such as a stand-in. Not betting advice.</p>';
+  function renderValue() {
+    const root = $('#valuePanel'); if (!root) return;
+    const opps = computeOpportunities();
+    const intro = '<div class="panel-heading"><div><h3>Best opportunities</h3><p>Upcoming matches where the odds are higher than the model\'s fair odds · ' + esc(priceAge()) +
+      '</p></div>' + (opps.length > 6 ? '<a class="text-button" href="#/opportunities">View all ' + opps.length + ' →</a>' : '<span class="soft-tag">MODEL VS MARKET</span>') + '</div>';
+    if (!MARKET && !opps.length) { root.innerHTML = intro + '<div class="empty-list-note">No odds have been collected yet.</div>'; return; }
+    root.innerHTML = intro + (opps.length ? oppTable(opps.slice(0, 6)) : '<div class="empty-list-note">No upcoming match has odds above the model\'s fair odds right now.</div>') + VALUE_NOTE;
+    renderOpportunities();
+  }
+  function renderOpportunities() {
+    const root = $('#opportunitiesWorkspace'); if (!root) return;
+    const src = $('#oppSource')?.value || '', mkt = $('#oppMarket')?.value || '', min = parseFloat($('#oppMin')?.value || '0'), noBig = $('#oppNoBig')?.checked;
+    const list = computeOpportunities().filter(o => (!src || o.source === src) && (!mkt || (mkt === 'match' ? o.market === 'match' : o.market !== 'match')) &&
+      (o.ev || 0) >= min && !(noBig && o.edge > 0.15));
+    root.innerHTML = '<p class="card-sub" style="margin:0 0 10px">' + list.length + ' markets · ' + esc(priceAge()) + '</p>' +
+      (list.length ? oppTable(list) : '<div class="empty-list-note">Nothing matches these filters right now.</div>') + VALUE_NOTE;
   }
 
   function renderFlow() {
@@ -259,25 +270,76 @@
       const open = i.fixture_id ? ' data-open-match="' + esc(i.fixture_id) + '"' : '';
       return '<div class="flow-card' + (i.single_wallet ? ' is-weak' : '') + (i.in_play ? ' is-live' : '') + '"' + open + '>' + (i.in_play ? '<span class="flow-live">LIVE · in-play buying follows the score</span>' : '<span class="flow-pre">PRE-MATCH</span>') + '<div class="flow-card-top"><strong>' + esc(i.team) + ' <span class="versus">vs</span> ' + esc(other) + '</strong><span class="flow-share">' + pct(i.share) + '</span></div>' +
         '<small>' + esc(MARKET_LABEL[i.market] || i.market) + ' · ' + esc(fmtDay(i.starts_at) + ' ' + fmtTime(i.starts_at)) + '</small><div class="prob-bar"><i style="width:' + (i.share * 100).toFixed(0) + '%"></i><i style="width:' + (100 - i.share * 100).toFixed(0) + '%"></i></div>' +
-        '<p>' + esc(i.team) + ': ' + usd(i.usd) + ' in ' + plural(i.buys, 'buy') + ' from ' + plural(i.wallets, 'wallet') + (i.delta_pp != null ? ' · ' + (i.delta_pp >= 0 ? '+' : '') + num(i.delta_pp, 0) + ' pp vs earlier' : ' · no earlier buys to compare') + '</p>' +
+        '<p>' + esc(i.team) + ': ' + usd(i.usd) + ' in ' + plural(i.buys, 'buy') + ' from ' + plural(i.wallets, 'wallet') + (i.delta_pp != null ? ' · ' + ppDelta(i.delta_pp) + ' pp vs earlier' : ' · no earlier buys to compare') + '</p>' +
         (i.single_wallet ? '<p class="flow-warn">Mostly one wallet</p>' : '') + (i.fixture_id ? '' : (i.url ? '<a class="table-link" href="' + esc(i.url) + '" target="_blank" rel="noopener">Polymarket ↗</a>' : '')) + '</div>';
     };
-    root.innerHTML = '<div class="panel-heading"><div><h3>Biggest buying imbalances · last ' + (F.window_minutes || 60) + ' min</h3><p>Share of the observed Polymarket buys ($' + (F.min_trade_usd || 100) + '+) that went to one team, compared with the ' +
+    const anomalies = MODEL?.anomalies || [];
+    root.innerHTML = (anomalies.length ? '<a class="anomaly-strip" href="#/activity">⚑ ' + anomalies.length + (anomalies.length === 1 ? ' match' : ' matches') + ' with unusual odds movement · see Market activity →</a>' : '') +
+      '<div class="panel-heading"><div><h3>Biggest buying imbalances · last ' + (F.window_minutes || 60) + ' min</h3><p>Share of the observed Polymarket buys ($' + (F.min_trade_usd || 100) + '+) that went to one team, compared with the ' +
       (F.baseline_hours || 6) + ' h before · ' + esc(ago(F.collected_at)) + '</p></div><span class="soft-tag">BUY FLOW</span></div>' +
       (list.length ? '<div class="flow-grid">' + list.map(card).join('') + '</div>' : '<div class="empty-list-note">No market has a one-sided hour right now (75%+ of $500+ in buys).</div>') +
       '<p class="value-note">Observed buys only, not net positions or full volume. A one-sided hour can come from one large wallet, hedging or public news; it is not proof of a fixed match or inside information.</p>';
   }
 
+  function anomalyCard(a) {
+    return '<div class="anomaly-card is-' + a.level + '" data-open-match="' + esc(a.fixture_id) + '"><div class="flow-card-top"><strong>' + esc(a.team_a) + ' <span class="versus">vs</span> ' + esc(a.team_b) +
+      '</strong><span class="anomaly-score">' + (a.level === 'high' ? 'strong' : 'watch') + ' · ' + a.score + '</span></div><small>' + esc((a.event || '') + ' · ' + (a.status === 'live' ? 'live' : fmtDay(a.starts_at) + ' ' + fmtTime(a.starts_at)) +
+      (a.lower_tier ? ' · lower-tier event' : '')) + '</small><p>Money moved towards <b>' + esc(a.team) + '</b>:</p><ul>' + a.reasons.map(r => '<li>' + esc(r) + '</li>').join('') + '</ul></div>';
+  }
+  function renderActivity() {
+    const root = $('#activityWorkspace'); if (!root) return;
+    const A = MODEL?.anomalies || [], F = MODEL?.flow;
+    const imb = (F?.imbalances || []).filter(i => { const t = parseDate(i.starts_at); return !t || (Date.now() - t.getTime()) / 36e5 < 6; });
+    const flowCard = i => {
+      const other = i.team === i.team_a ? i.team_b : i.team_a;
+      return '<div class="flow-card' + (i.single_wallet ? ' is-weak' : '') + (i.in_play ? ' is-live' : '') + '"' + (i.fixture_id ? ' data-open-match="' + esc(i.fixture_id) + '"' : '') + '>' +
+        (i.in_play ? '<span class="flow-live">LIVE · follows the score</span>' : '<span class="flow-pre">PRE-MATCH</span>') + '<div class="flow-card-top"><strong>' + esc(i.team) + ' <span class="versus">vs</span> ' + esc(other) +
+        '</strong><span class="flow-share">' + pct(i.share) + '</span></div><small>' + esc((MARKET_LABEL[i.market] || i.market) + ' · ' + fmtDay(i.starts_at) + ' ' + fmtTime(i.starts_at)) + '</small><p>' + usd(i.usd) + ' in ' +
+        plural(i.buys, 'buy') + ' from ' + plural(i.wallets, 'wallet') + (i.delta_pp != null ? ' · ' + ppDelta(i.delta_pp) + ' pp vs earlier' : '') + '</p>' +
+        (i.single_wallet ? '<p class="flow-warn">Mostly one wallet</p>' : '') + '</div>';
+    };
+    root.innerHTML = '<section class="panel workspace-panel">' + heading('Unusual odds movements', 'Matches where at least two independent signals point at the same team before the start: a large or sudden move of the Polymarket odds, the bookmaker odds moving the same way, or one-sided buying.', 'WATCH') +
+      (A.length ? '<div class="flow-grid">' + A.map(anomalyCard).join('') + '</div>' : empty('Nothing unusual right now', 'Odds history builds up from each 30-minute refresh, so moves since opening become visible a few hours after a market opens.')) +
+      '<p class="value-note">A flag describes the market, not the reason. Odds move for many ordinary reasons: a stand-in or roster news, illness, visa problems, a team announcing a lineup, or a few large bettors. Inside information or a fixed match are possible explanations too, especially at lower tiers, but a flag is never proof. Check the news before drawing conclusions.</p></section>' +
+      '<section class="panel workspace-panel">' + heading('One-sided buying · last ' + (F?.window_minutes || 60) + ' min', 'Share of the observed Polymarket buys ($' + (F?.min_trade_usd || 100) + '+) that went to one team, compared with the ' + (F?.baseline_hours || 6) + ' h before.', 'BUY FLOW') +
+      (imb.length ? '<div class="flow-grid">' + imb.map(flowCard).join('') + '</div>' : empty('No one-sided hour', 'No market had 75%+ of $500+ in buys go to one team in the last hour.')) + '</section>';
+  }
+
   // ---------------------------------------------------------------- matches
+  const FILTERS = { status: 'all', flags: new Set(), tier: '', day: '', sort: 'time' };
+  const bestValue = f => {
+    const vals = [];
+    Object.values(f.market?.markets || {}).forEach(m => { if (m.value) vals.push(m.value[m.value.pick].ev); });
+    const v = f.bookmaker?.value; if (v && f.bookmaker.fresh) vals.push(v[v.pick].ev);
+    return vals.length ? Math.max(...vals) : null;
+  };
+  const dayKey = d => d ? d.toDateString() : '';
+  function matchFilter(f) {
+    const t = parseDate(f.starts_at), now = new Date();
+    if (FILTERS.status === 'live' && f.status !== 'live') return false;
+    if (FILTERS.status === 'upcoming' && f.status === 'live') return false;
+    if (FILTERS.flags.has('prediction') && !f.prediction) return false;
+    if (FILTERS.flags.has('odds') && !(f.market || f.bookmaker)) return false;
+    if (FILTERS.flags.has('value') && !((bestValue(f) || 0) > 0 && computeOpportunities().some(o => o.fixture_id === f.id))) return false;
+    if (FILTERS.flags.has('unusual') && !f.anomaly) return false;
+    if (FILTERS.tier && String(f.tier || '').toLowerCase() !== FILTERS.tier) return false;
+    if (FILTERS.day === 'today' && dayKey(t) !== dayKey(now)) return false;
+    if (FILTERS.day === 'tomorrow' && dayKey(t) !== dayKey(new Date(now.getTime() + 864e5))) return false;
+    return true;
+  }
+  const anomalyBadge = f => f.anomaly ? '<span class="anomaly-badge is-' + f.anomaly.level + '" title="' + esc(f.anomaly.reasons.join('; ')) + '">⚑ unusual market</span>' : '';
   function renderMatches() {
     const term = ($('#matchSearch')?.value || '').trim().toLowerCase();
-    const filtered = fixtures.filter(f => (currentFilter === 'all' || (currentFilter === 'predicted' && f.prediction) || (currentFilter === 'live' && f.status === 'live')) &&
-      (f.team_a + ' ' + f.team_b + ' ' + (f.event || '')).toLowerCase().includes(term));
+    let filtered = fixtures.filter(f => matchFilter(f) && (f.team_a + ' ' + f.team_b + ' ' + (f.event || '')).toLowerCase().includes(term));
+    if (FILTERS.sort === 'value') filtered = filtered.slice().sort((x, y) => (bestValue(y) ?? -9) - (bestValue(x) ?? -9));
+    if (FILTERS.sort === 'fav') filtered = filtered.slice().sort((x, y) => Math.abs((y.prediction?.series_a ?? 0.5) - 0.5) - Math.abs((x.prediction?.series_a ?? 0.5) - 0.5));
     $('#matchesTable').innerHTML = filtered.map(f => '<tr><td>' + (f.status === 'live' ? '<span class="state-pill live">LIVE</span>' : '<strong>' + esc(fmtTime(f.starts_at)) + '</strong>') +
       '<br><span class="table-event">' + esc(fmtDay(f.starts_at)) + '</span></td><td><span class="table-match" data-open-match="' + esc(f.id) + '"><span class="team-pair">' + esc(f.team_a) +
-      ' <span class="versus">vs</span> ' + esc(f.team_b) + '</span></span></td><td><span class="table-event">' + esc(f.event || 'Event TBA') + '</span></td><td><span class="table-tag">' +
-      esc(f.best_of ? 'BO' + f.best_of : 'TBA') + '</span></td><td>' + probBlock(f, true) + '</td><td>' + oddsChip(f) + '</td><td><button class="view-match" data-open-match="' + esc(f.id) + '">View →</button></td></tr>').join('') ||
+      ' <span class="versus">vs</span> ' + esc(f.team_b) + '</span></span>' + anomalyBadge(f) + '</td><td><span class="table-event">' + esc(f.event || 'Event TBA') + (f.tier ? ' · tier ' + esc(String(f.tier).toUpperCase()) : '') +
+      '</span></td><td><span class="table-tag">' + esc(f.best_of ? 'BO' + f.best_of : 'TBA') + '</span></td><td>' + probBlock(f, true) + '</td><td>' + oddsChip(f) + '</td><td><button class="view-match" data-open-match="' + esc(f.id) + '">View →</button></td></tr>').join('') ||
       '<tr><td colspan="7" class="data-pending">No matches match your filters.</td></tr>';
+    const counts = { all: fixtures.length, upcoming: fixtures.filter(f => f.status !== 'live').length, live: fixtures.filter(f => f.status === 'live').length };
+    $$('#matchFilters [data-filter]').forEach(b => { const sp = b.querySelector('span'); if (sp) sp.textContent = String(counts[b.dataset.filter] ?? ''); });
     const inputs = MODEL?.inputs;
     $('#matchesSourceNote').textContent = MODEL
       ? 'Fixtures from PandaScore and HLTV, merged by team name and start time. Model built ' + ago(MODEL.generated_at) + ' from ' + (inputs?.combined_matches || 0) +
@@ -286,9 +348,9 @@
   }
 
   // ---------------------------------------------------------------- match detail
-  function openMatch(id) {
-    current = fixtures.find(f => String(f.id) === String(id)) || fixtures[0];
-    if (!current) return;
+  function openMatch(id, tab = 'overview') {
+    current = fixtures.find(f => String(f.id) === String(id)) || null;
+    if (!current) { switchView('matches'); toast('This match is no longer in the schedule.'); return; }
     $('#detailEvent').textContent = (current.event || 'Event TBA').toUpperCase();
     $('#detailTeamA').textContent = current.team_a; $('#detailTeamB').textContent = current.team_b;
     $('#detailDate').textContent = current.status === 'live' ? 'Live now' : fmtFull(current.starts_at);
@@ -297,8 +359,9 @@
     const logged = log.find(e => String(e.id) === String(current.id));
     $('#detailStatus').innerHTML = '<span class="status-dot"></span> ' + esc(current.status === 'live' ? 'Live · prediction locked'
       : current.prediction ? (logged ? 'Prediction logged ' + ago(logged.predicted_at) : 'Prediction available') : 'Not enough data for a prediction');
-    $$('.detail-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === 'overview'));
-    renderDetailTab('overview');
+    const valid = $$('.detail-tab').some(b => b.dataset.tab === tab) ? tab : 'overview';
+    $$('.detail-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === valid));
+    renderDetailTab(valid);
     switchView('match-detail');
   }
   function teamOf(key) { return key ? teams[key] : null; }
@@ -314,7 +377,9 @@
     return '<div class="detail-top-grid"><article class="detail-card" style="grid-column:1/-1"><h3>Match outlook</h3><p class="card-sub">' +
       (p ? 'Experimental rating model fitted on all results at once, anchored by event tier. Probabilities reflect results only, not rosters, maps or vetoes.' : 'At least one team has fewer than ' + (MODEL?.parameters?.min_games || 8) + ' rated matches, so no probability is shown.') +
       '</p><div class="team-compare">' + side(f.team_a, p ? p.series_a : null, f.rating_a, f.games_a, ta, f.team_a_key) + side(f.team_b, p ? 1 - p.series_a : null, f.rating_b, f.games_b, tb, f.team_b_key) +
-      '</div>' + (p ? '<div style="margin-top:14px">' + probBlock(f) + '</div>' : '') + links + '</article></div>' + marketCard() + outcomes + hltvSnapshot();
+      '</div>' + (p ? '<div style="margin-top:14px">' + probBlock(f) + '</div>' : '') + links + '</article></div>' +
+      (f.anomaly ? '<article class="detail-card"><h3>Unusual market activity</h3>' + anomalyCard({ ...f.anomaly, fixture_id: f.id, team_a: f.team_a, team_b: f.team_b, starts_at: f.starts_at, status: f.status, event: f.event }) +
+        '<p class="value-note">A flag describes the market, not the reason; see Market activity for what it can and cannot mean.</p></article>' : '') + marketCard() + outcomes + hltvSnapshot();
   }
   function marketCard() {
     const mk = current.market;
@@ -372,7 +437,7 @@
         '<small>largest ' + (s_.top_wallet_share != null ? pct(s_.top_wallet_share) : '—') + '</small></td><td>' + num(s_.avg_odds, 2) + '</td></tr>';
       const imb = m.imbalance;
       const flag = imb ? '<p class="flow-flag' + (imb.single_wallet ? ' is-weak' : '') + '">' + esc((imb.side === 'a' ? A : B)) + ' took ' + pct(imb.share) + ' of the last hour\'s buys (' + usd(imb.usd) + ', ' + plural(imb.wallets, 'wallet') +
-        (imb.delta_pp != null ? ', ' + (imb.delta_pp >= 0 ? '+' : '') + num(imb.delta_pp, 0) + ' pp vs earlier' : '') + ').' + (imb.single_wallet ? ' Mostly one wallet, so it says little about the wider market.' : '') + '</p>' : '';
+        (imb.delta_pp != null ? ', ' + ppDelta(imb.delta_pp) + ' pp vs earlier' : '') + ').' + (imb.single_wallet ? ' Mostly one wallet, so it says little about the wider market.' : '') + '</p>' : '';
       return '<h4 class="card-subhead">' + esc(label) + ' · ' + usd(m.total_usd) + ' bought in ' + (F?.baseline_hours || 6) + ' h' + (m.rate_vs_prior != null ? ' · last hour ' + num(m.rate_vs_prior, 1) + '× the usual pace' : '') + '</h4>' + flag +
         '<div class="table-scroll"><table class="map-table compare-table"><thead><tr><th>TEAM</th><th>LAST ' + (F?.window_minutes || 60) + ' MIN</th><th>SHARE BEFORE</th><th>' + (F?.baseline_hours || 6) + ' H TOTAL</th><th>WALLETS</th><th>AVG ODDS</th></tr></thead><tbody>' +
         row(m.a, A) + row(m.b, B) + '</tbody></table></div>';
@@ -704,39 +769,90 @@
   }
 
   // ---------------------------------------------------------------- navigation
+  const TITLES = { dashboard: 'Dashboard', matches: 'Matches', opportunities: 'Opportunities', activity: 'Market activity', analytics: 'Analytics',
+    teams: 'Teams', maps: 'Maps', rankings: 'Rankings', history: 'Prediction history', 'match-detail': 'Match analysis' };
+  let shownView = null;
   function switchView(name) {
+    if (!TITLES[name]) name = 'dashboard';
     $$('.view').forEach(v => v.classList.remove('active'));
     const target = $('#view-' + name); if (target) target.classList.add('active');
     $$('.nav-item').forEach(b => b.classList.toggle('active', b.dataset.view === name || (name === 'match-detail' && b.dataset.view === 'matches')));
-    $('#topbarSection').textContent = name === 'match-detail' ? 'Match analysis' : name.charAt(0).toUpperCase() + name.slice(1);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    $('#topbarSection').textContent = TITLES[name];
+    document.title = (name === 'dashboard' ? '' : (name === 'match-detail' && current ? current.team_a + ' vs ' + current.team_b : TITLES[name]) + ' · ') + 'CS2EDGE';
+    if (shownView !== name) window.scrollTo({ top: 0 });
+    shownView = name;
     $('#sidebar').classList.remove('open');
   }
+  function toast(msg) { const t = $('#toast'); if (!t) return; t.textContent = msg; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 2600); }
+  // ---------------------------------------------------------------- routing: every page has its own address (#/matches, #/match/<id>/maps ...)
+  const go = path => { const h = '#/' + path; if (location.hash !== h) location.hash = h; else route(); };
+  function filterQuery() {
+    const q = new URLSearchParams();
+    if (FILTERS.status !== 'all') q.set('status', FILTERS.status);
+    if (FILTERS.flags.size) q.set('only', [...FILTERS.flags].join(','));
+    if (FILTERS.tier) q.set('tier', FILTERS.tier);
+    if (FILTERS.day) q.set('day', FILTERS.day);
+    if (FILTERS.sort !== 'time') q.set('sort', FILTERS.sort);
+    const term = ($('#matchSearch')?.value || '').trim(); if (term) q.set('q', term);
+    return q.toString();
+  }
+  function applyFilterQuery(query) {
+    const q = new URLSearchParams(query || '');
+    FILTERS.status = ['upcoming', 'live'].includes(q.get('status')) ? q.get('status') : 'all';
+    FILTERS.flags = new Set((q.get('only') || '').split(',').filter(x => ['prediction', 'odds', 'value', 'unusual'].includes(x)));
+    FILTERS.tier = q.get('tier') || ''; FILTERS.day = q.get('day') || ''; FILTERS.sort = q.get('sort') || 'time';
+    if ($('#matchSearch')) $('#matchSearch').value = q.get('q') || '';
+    $$('#matchFilters [data-filter]').forEach(b => b.classList.toggle('active', b.dataset.filter === FILTERS.status));
+    $$('#matchFilterBar [data-flag]').forEach(c => { c.checked = FILTERS.flags.has(c.dataset.flag); });
+    if ($('#filterTier')) $('#filterTier').value = FILTERS.tier;
+    if ($('#filterDay')) $('#filterDay').value = FILTERS.day;
+    if ($('#filterSort')) $('#filterSort').value = FILTERS.sort;
+  }
+  function syncFilters() { const q = filterQuery(); history.replaceState(null, '', '#/matches' + (q ? '?' + q : '')); renderMatches(); }
+  function route() {
+    const raw = location.hash.replace(/^#\/?/, '');
+    const [path, query] = raw.split('?');
+    const parts = path.split('/').filter(Boolean).map(x => { try { return decodeURIComponent(x); } catch (e) { return x; } });
+    if (parts[0] === 'match' && parts[1]) { openMatch(parts[1], parts[2] || 'overview'); return; }
+    const name = TITLES[parts[0]] && parts[0] !== 'match-detail' ? parts[0] : 'dashboard';
+    if (name === 'matches') { applyFilterQuery(query); renderMatches(); }
+    switchView(name);
+  }
+  window.addEventListener('hashchange', route);
   document.addEventListener('click', e => {
-    const nav = e.target.closest('[data-view]'); if (nav) { switchView(nav.dataset.view); return; }
-    const goto = e.target.closest('[data-goto]'); if (goto) { switchView(goto.dataset.goto); return; }
+    const nav = e.target.closest('[data-view]'); if (nav) { go(nav.dataset.view === 'dashboard' ? '' : nav.dataset.view); return; }
+    const gt = e.target.closest('[data-goto]'); if (gt) { go(gt.dataset.goto === 'dashboard' ? '' : gt.dataset.goto); return; }
     const first = e.target.closest('[data-open-first]');
-    if (first) { const f = fixtures.find(x => x.prediction) || fixtures[0]; if (f) openMatch(f.id); return; }
-    const open = e.target.closest('[data-open-match]'); if (open) { openMatch(open.dataset.openMatch); return; }
+    if (first) { const f = fixtures.find(x => x.prediction) || fixtures[0]; if (f) go('match/' + encodeURIComponent(f.id)); return; }
+    if (e.target.closest('a[href]')) return;
+    const open = e.target.closest('[data-open-match]'); if (open) { go('match/' + encodeURIComponent(open.dataset.openMatch)); return; }
     const tab = e.target.closest('[data-tab]');
-    if (tab) { $$('.detail-tab').forEach(b => b.classList.toggle('active', b === tab)); renderDetailTab(tab.dataset.tab); return; }
+    if (tab && current) {
+      history.replaceState(null, '', '#/match/' + encodeURIComponent(current.id) + (tab.dataset.tab === 'overview' ? '' : '/' + tab.dataset.tab));
+      $$('.detail-tab').forEach(b => b.classList.toggle('active', b === tab)); renderDetailTab(tab.dataset.tab); return;
+    }
     const filter = e.target.closest('[data-filter]');
-    if (filter) { currentFilter = filter.dataset.filter; $$('.filter-pill').forEach(b => b.classList.toggle('active', b === filter)); renderMatches(); return; }
+    if (filter) { FILTERS.status = filter.dataset.filter; $$('.filter-pill').forEach(b => b.classList.toggle('active', b === filter)); syncFilters(); return; }
     const teamLink = e.target.closest('[data-team-link]');
     if (teamLink) {
       const key = teamLink.dataset.teamLink, name = teams[key]?.name || hteam(key)?.name || '';
-      switchView('teams');
+      go('teams');
       const search = $('#teamSearch'); if (search) { search.value = name; search.dispatchEvent(new Event('input')); }
       showTeam(key, $('#teamDetail')); return;
     }
     const teamRowEl = e.target.closest('[data-team]');
     if (teamRowEl) { showTeam(teamRowEl.dataset.team, teamRowEl.closest('#rankingsTable') ? $('#rankDetail') : $('#teamDetail')); }
   });
-  $('#matchSearch').addEventListener('input', renderMatches);
+  $$('#matchFilterBar [data-flag]').forEach(c => c.addEventListener('change', () => { if (c.checked) FILTERS.flags.add(c.dataset.flag); else FILTERS.flags.delete(c.dataset.flag); syncFilters(); }));
+  [['#filterTier', 'tier'], ['#filterDay', 'day'], ['#filterSort', 'sort']].forEach(([sel, key]) => $(sel)?.addEventListener('change', e => { FILTERS[key] = e.target.value; syncFilters(); }));
+  $('#filterReset')?.addEventListener('click', () => { applyFilterQuery(''); syncFilters(); });
+  ['#oppSource', '#oppMarket', '#oppMin', '#oppNoBig'].forEach(sel => $(sel)?.addEventListener('change', renderOpportunities));
+  $('#matchSearch').addEventListener('input', syncFilters);
   $('#mobileMenu').addEventListener('click', () => $('#sidebar').classList.toggle('open'));
 
   refreshPrices();
   setInterval(() => { if (document.visibilityState === 'visible') refreshPrices(); }, 60000);
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && (!LIVE.at || Date.now() - LIVE.at > 60000)) refreshPrices(); });
-  renderDashboard(); renderValue(); renderFlow(); renderMatches(); renderAnalytics(); renderTeams(); renderMaps(); renderRankings(); renderHistory();
+  renderDashboard(); renderValue(); renderFlow(); renderActivity(); renderMatches(); renderAnalytics(); renderTeams(); renderMaps(); renderRankings(); renderHistory();
+  route();
 })();

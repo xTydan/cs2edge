@@ -278,3 +278,48 @@ class BookmakerTests(unittest.TestCase):
         late = NOW + timedelta(hours=20)
         attach_bookmaker([f], rows, late)
         self.assertFalse(f["bookmaker"]["fresh"])  # odds older than 12 h are not used for opportunities
+
+
+from collector.model import market_anomaly  # noqa: E402
+
+
+class AnomalyTests(unittest.TestCase):
+    def base(self, open_a, close_a, points=None, flow=None, bk=None, p=0.6):
+        f = fixture("Alpha", "Beta", p_series=p)
+        f["tier"] = "d"
+        f["market"] = {"in_play": False, "history": {"open": {"t": "2026-12-16T08:00:00Z", "mid_a": open_a},
+                                                      "close": {"t": "2026-12-16T19:00:00Z", "mid_a": close_a},
+                                                      "points": points or []},
+                       "flow": flow}
+        f["bookmaker"] = bk
+        return f
+
+    def test_two_signals_on_the_same_team_are_flagged(self):
+        pts = [["2026-12-16T08:00:00Z", 0.60, 0], ["2026-12-16T15:00:00Z", 0.58, 0], ["2026-12-16T19:00:00Z", 0.35, 0]]
+        flow = {"match": {"imbalance": {"side": "b", "share": 0.9, "usd": 3000, "wallets": 5, "single_wallet": False}}}
+        a = market_anomaly(self.base(0.60, 0.35, pts, flow), NOW)
+        self.assertEqual(a["side"], "b")
+        self.assertEqual(a["team"], "Beta")
+        self.assertGreaterEqual(a["score"], 65)
+        self.assertTrue(a["lower_tier"])
+        self.assertTrue(any("since opening" in r for r in a["reasons"]))
+        self.assertTrue(any("last 3 hours" in r for r in a["reasons"]))
+
+    def test_single_signal_or_small_moves_are_not_flagged(self):
+        self.assertIsNone(market_anomaly(self.base(0.60, 0.35), NOW))          # one signal only
+        self.assertIsNone(market_anomaly(self.base(0.60, 0.57), NOW))          # small move
+        flow = {"match": {"imbalance": {"side": "a", "share": 0.9, "usd": 3000, "wallets": 5, "single_wallet": False}}}
+        self.assertIsNone(market_anomaly(self.base(0.60, 0.35, None, flow), NOW))  # buying the other team: not counted
+
+    def test_one_sharp_late_move_is_flagged(self):
+        pts = [["2026-12-16T08:00:00Z", 0.70, 0], ["2026-12-16T15:00:00Z", 0.70, 0], ["2026-12-16T19:00:00Z", 0.30, 0]]
+        a = market_anomaly(self.base(0.70, 0.30, pts), NOW)
+        self.assertEqual(a["side"], "b")
+        slow = [["2026-12-16T08:00:00Z", 0.70, 0], ["2026-12-16T12:00:00Z", 0.45, 0], ["2026-12-16T19:00:00Z", 0.42, 0]]
+        self.assertIsNone(market_anomaly(self.base(0.70, 0.42, slow), NOW))   # gradual drift, one source
+
+    def test_bookmaker_confirms(self):
+        bk = {"open": {"a": 1.6, "b": 2.3, "fair_a": 0.59}, "close": {"a": 2.4, "b": 1.55, "fair_a": 0.39}}
+        a = market_anomaly(self.base(0.60, 0.36, None, None, bk), NOW)
+        self.assertEqual(a["side"], "b")
+        self.assertTrue(any("bookmaker" in r for r in a["reasons"]))

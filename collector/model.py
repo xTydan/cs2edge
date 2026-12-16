@@ -591,6 +591,74 @@ def attach_bookmaker(fixtures: list[dict[str, Any]], rows: list[dict[str, Any]],
     return matched
 
 
+def _logit(p: float) -> float:
+    p = min(0.98, max(0.02, p))
+    return math.log(p / (1 - p))
+
+
+def market_anomaly(f: dict[str, Any], now: datetime) -> dict[str, Any] | None:
+    """Unusual pre-match market activity: several independent signals pointing at the same team.
+
+    Signals (each scored, all measured before the start): Polymarket price move since opening, a fast move in
+    the last 3 h, the bookmaker's odds moving the same way, one-sided pre-match buying of that team on
+    Polymarket, and a market that moved away from the model's view. Flagged only with 2+ signals and score 45+.
+    This describes the market; it does not say why (injury, stand-in, news, inside information, manipulation)."""
+    mk, bk, pred = f.get("market") or {}, f.get("bookmaker") or {}, f.get("prediction")
+    h = mk.get("history") or {}
+    reasons: list[dict[str, Any]] = []
+    direction = 0.0
+    pts = [(parse_time(t), v) for t, v, live in (h.get("points") or []) if not live and v is not None]
+    pts = [(t, v) for t, v in pts if t]
+    if h.get("open") and h.get("close"):
+        move = _logit(h["close"]["mid_a"]) - _logit(h["open"]["mid_a"])
+        if abs(move) >= 0.35:
+            reasons.append({"kind": "price_move", "score": min(35, round(abs(move) * 40)), "side": "a" if move > 0 else "b",
+                            "text": f"Polymarket odds moved from {1 / max(0.02, h['open']['mid_a'] if move > 0 else 1 - h['open']['mid_a']):.2f} "
+                                    f"to {1 / max(0.02, h['close']['mid_a'] if move > 0 else 1 - h['close']['mid_a']):.2f} since opening"})
+            direction += move
+    if len(pts) >= 2:
+        last_t = pts[-1][0]
+        before = [v for t, v in pts if t <= last_t - timedelta(hours=3)]
+        if before:
+            fast = _logit(pts[-1][1]) - _logit(before[-1])   # change over the last 3 h before the latest price
+            if abs(fast) >= 0.3:
+                reasons.append({"kind": "fast_move", "score": 15, "side": "a" if fast > 0 else "b",
+                                "text": "most of the move came in the last 3 hours"})
+                direction += fast
+    if bk.get("open") and bk.get("close"):
+        bmove = _logit(bk["close"]["fair_a"]) - _logit(bk["open"]["fair_a"])
+        if abs(bmove) >= 0.3:
+            reasons.append({"kind": "bookmaker_move", "score": min(25, round(abs(bmove) * 35)), "side": "a" if bmove > 0 else "b",
+                            "text": f"bookmaker odds moved too ({bk['open']['a']:.2f} / {bk['open']['b']:.2f} -> {bk['close']['a']:.2f} / {bk['close']['b']:.2f})"})
+            direction += bmove
+    side = "a" if direction > 0 else "b" if direction < 0 else None
+    imb = (((mk.get("flow") or {}).get("match") or {}).get("imbalance"))
+    if imb and not mk.get("in_play") and (side is None or imb.get("side") == side):
+        weak = imb.get("single_wallet")
+        reasons.append({"kind": "buying", "score": 8 if weak else 20, "side": imb.get("side"),
+                        "text": f"{round(imb['share'] * 100)}% of the last hour's Polymarket buys went to this team (${round(imb['usd']):,})"
+                                + (" - mostly one wallet" if weak else f" from {imb['wallets']} wallets")})
+        side = side or imb.get("side")
+    if pred and side and h.get("close"):
+        market_p = h["close"]["mid_a"] if side == "a" else 1 - h["close"]["mid_a"]
+        model_p = pred["series_a"] if side == "a" else 1 - pred["series_a"]
+        if market_p - model_p >= 0.15:
+            reasons.append({"kind": "against_model", "score": 10, "side": side,
+                            "text": f"the market now gives this team {round(market_p * 100)}%, the model {round(model_p * 100)}%"})
+    reasons = [r for r in reasons if r["side"] == side] if side else []
+    score = min(100, sum(r["score"] for r in reasons))
+    # independent sources: Polymarket price, bookmaker odds, Polymarket buying (the model gap only adds weight)
+    kinds = {r["kind"] for r in reasons}
+    sources = len({"polymarket" if k in ("price_move", "fast_move") else k for k in kinds} - {"against_model"})
+    sharp = "price_move" in kinds and "fast_move" in kinds and score >= 55
+    if score < 45 or (sources < 2 and not sharp):
+        return None
+    return {"score": score, "level": "high" if score >= 65 else "watch", "side": side,
+            "team": f["team_a"] if side == "a" else f["team_b"],
+            "lower_tier": (f.get("tier") or "").lower() in ("c", "d", ""),
+            "reasons": [r["text"] for r in sorted(reasons, key=lambda r: -r["score"])]}
+
+
 def opportunities(fixtures: list[dict[str, Any]], now: datetime) -> list[dict[str, Any]]:
     """Upcoming matches where the model's chance is above the price to buy by at least VALUE_MIN_EDGE."""
     out = []
@@ -810,6 +878,8 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
     bookmaker_matched = attach_bookmaker(fixtures, read_bookmaker_odds(root / "data/hltv/import/bookmaker_odds.csv"), now)
     market_info["bookmaker_matched"] = bookmaker_matched
     for fixture in fixtures:
+        fixture["anomaly"] = market_anomaly(fixture, now)
+    for fixture in fixtures:
         del fixture["_ka"], fixture["_kb"]
 
     old_log = read_json(root / "data/prediction-log.json") or {}
@@ -862,6 +932,9 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
                                  "used to simulate the veto with both possible starting teams."},
         "market": market_info,
         "opportunities": opportunities(fixtures, now),
+        "anomalies": sorted(({"fixture_id": f["id"], "team_a": f["team_a"], "team_b": f["team_b"], "starts_at": f.get("starts_at"),
+                              "status": f.get("status"), "event": f.get("event"), "tier": f.get("tier"), **f["anomaly"]}
+                             for f in fixtures if f.get("anomaly")), key=lambda a: -a["score"]),
         "flow": flow_summary(flow_data, fixtures),
         "prediction_log_summary": log_summary(log_entries),
         "fixtures": fixtures,

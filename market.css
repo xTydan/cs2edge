@@ -91,3 +91,18 @@ body { font-size: 15.5px; line-height: 1.45; }
 .veto-likely { background: #e3efff; color: #2463b8; }
 .veto-possible { background: #f2f5f9; color: #556b86; }
 .veto-unlikely { background: #f7f7f7; color: #9aa6b5; }
+.filter-bar { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin: -4px 0 16px; }
+.filter-check { display: inline-flex; align-items: center; gap: 6px; font-size: 13.5px; color: #3b5675; background: #f5f8fc; border: 1px solid #e3ebf6; border-radius: 8px; padding: 6px 10px; cursor: pointer; }
+.filter-check input { accent-color: #2878e8; }
+.filter-bar select { font: 500 13.5px 'DM Sans', sans-serif; color: #2b4565; border: 1px solid #e3ebf6; border-radius: 8px; padding: 7px 10px; background: #fff; }
+.anomaly-badge { display: inline-block; margin-left: 8px; font-size: 11.5px; font-weight: 800; border-radius: 6px; padding: 2px 7px; background: #fff4e0; color: #a5620f; border: 1px solid #f4dcb2; vertical-align: 1px; }
+.anomaly-badge.is-high { background: #fdeaea; color: #b8403c; border-color: #f4c6c4; }
+.anomaly-card { border: 1px solid #f4dcb2; background: #fffaf2; border-radius: 11px; padding: 13px 15px; cursor: pointer; }
+.anomaly-card.is-high { border-color: #f1c1bf; background: #fff6f5; }
+.anomaly-card small { display: block; color: #8b99ab; font-size: 12px; margin: 4px 0 6px; }
+.anomaly-card p { margin: 6px 0 4px; font-size: 13.5px; color: #3b5675; }
+.anomaly-card ul { margin: 0; padding-left: 18px; font-size: 13px; color: #556b86; line-height: 1.5; }
+.anomaly-score { font-size: 12px; font-weight: 800; color: #a5620f; background: #fff0d6; border-radius: 6px; padding: 3px 7px; white-space: nowrap; }
+.is-high .anomaly-score { color: #b8403c; background: #fde0df; }
+.anomaly-strip { display: block; margin: -4px 0 14px; padding: 9px 12px; border-radius: 9px; background: #fff4e0; color: #8a5a1c; font-weight: 700; font-size: 13.5px; text-decoration: none; border: 1px solid #f4dcb2; }
+.text-button { text-decoration: none; }
