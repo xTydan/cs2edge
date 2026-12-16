@@ -1,0 +1,132 @@
+{
+ "day": "2026-12-16",
+ "computed_at": "2026-12-16T23:17:52Z",
+ "signature": {
+  "version": "bt-map-v2",
+  "grid": [
+   [
+    45,
+    80
+   ],
+   [
+    90,
+    80
+   ],
+   [
+    90,
+    120
+   ],
+   [
+    180,
+    80
+   ],
+   [
+    180,
+    120
+   ]
+  ],
+  "slopes": [
+   40,
+   60,
+   80,
+   100
+  ],
+  "ranking_weeks": 26
+ },
+ "result": {
+  "params": [
+   180,
+   120,
+   null
+  ],
+  "backtest": {
+   "matches": 2118,
+   "accuracy": 0.6341,
+   "brier": 0.2229,
+   "log_loss": 0.6359,
+   "baseline_log_loss": 0.6931,
+   "calibration": [
+    {
+     "range": "50-60%",
+     "matches": 922,
+     "predicted": 0.5494,
+     "actual": 0.5499
+    },
+    {
+     "range": "60-70%",
+     "matches": 680,
+     "predicted": 0.6472,
+     "actual": 0.65
+    },
+    {
+     "range": "70-80%",
+     "matches": 359,
+     "predicted": 0.7433,
+     "actual": 0.7354
+    },
+    {
+     "range": "80-90%",
+     "matches": 140,
+     "predicted": 0.8421,
+     "actual": 0.8214
+    },
+    {
+     "range": "90-100%",
+     "matches": 17,
+     "predicted": 0.9148,
+     "actual": 0.8824
+    }
+   ]
+  },
+  "tuning": {
+   "grid_log_loss": {
+    "45d/sd80/tier": 0.6488,
+    "45d/sd80/rank40": 0.6475,
+    "45d/sd80/rank60": 0.6458,
+    "45d/sd80/rank80": 0.6452,
+    "45d/sd80/rank100": 0.6455,
+    "90d/sd80/tier": 0.6455,
+    "90d/sd80/rank40": 0.6446,
+    "90d/sd80/rank60": 0.6433,
+    "90d/sd80/rank80": 0.6427,
+    "90d/sd80/rank100": 0.6428,
+    "90d/sd120/tier": 0.6409,
+    "90d/sd120/rank40": 0.6403,
+    "90d/sd120/rank60": 0.6397,
+    "90d/sd120/rank80": 0.6394,
+    "90d/sd120/rank100": 0.6393,
+    "180d/sd80/tier": 0.6443,
+    "180d/sd80/rank40": 0.6435,
+    "180d/sd80/rank60": 0.6425,
+    "180d/sd80/rank80": 0.642,
+    "180d/sd80/rank100": 0.642,
+    "180d/sd120/tier": 0.6401,
+    "180d/sd120/rank40": 0.6396,
+    "180d/sd120/rank60": 0.6392,
+    "180d/sd120/rank80": 0.6389,
+    "180d/sd120/rank100": 0.6389
+   },
+   "elo_baseline": {
+    "k": 24.0,
+    "matches": 2118,
+    "accuracy": 0.6298,
+    "log_loss": 0.6419,
+    "brier": 0.2253
+   },
+   "tier_prior_holdout": {
+    "matches": 2118,
+    "accuracy": 0.6341,
+    "log_loss": 0.6359,
+    "brier": 0.2229
+   },
+   "rank_prior_holdout": {
+    "matches": 2118,
+    "accuracy": 0.6355,
+    "log_loss": 0.6349,
+    "brier": 0.2225
+   },
+   "ranking_weeks": 26
+  },
+  "split_index": 8359
+ }
+}

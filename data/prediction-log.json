@@ -12,7 +12,7 @@
    "event": "Playoffs",
    "prob_a": 0.7326,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T19:21:12Z",
    "status": "pending",
    "market_a": 0.66
@@ -27,7 +27,7 @@
    "event": "Playoffs",
    "prob_a": 0.6266,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T18:45:41Z",
    "status": "pending",
    "market_a": 0.66
@@ -42,10 +42,10 @@
    "event": "Playoffs",
    "prob_a": 0.3781,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T15:33:26Z",
    "status": "pending",
-   "market_a": 0.33
+   "market_a": 0.345
   },
   {
    "id": "pandascore-1871166",
@@ -57,10 +57,10 @@
    "event": "Playoffs",
    "prob_a": 0.2726,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T15:06:15Z",
    "status": "pending",
-   "market_a": 0.275
+   "market_a": 0.295
   },
   {
    "id": "pandascore-1873585",
@@ -70,9 +70,9 @@
    "starts_at": "2026-12-17T21:45:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.4251,
+   "prob_a": 0.4248,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T20:47:26Z",
    "status": "pending",
    "market_a": null
@@ -87,7 +87,7 @@
    "event": "Playoffs",
    "prob_a": 0.6893,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T22:02:31Z",
    "status": "pending",
    "market_a": null
@@ -102,7 +102,7 @@
    "event": "Playoffs",
    "prob_a": 0.6943,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T22:10:55Z",
    "status": "pending",
    "market_a": null
@@ -115,9 +115,9 @@
    "starts_at": "2026-12-17T18:30:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.6559,
+   "prob_a": 0.6561,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T21:14:41Z",
    "status": "pending",
    "market_a": null
@@ -130,9 +130,9 @@
    "starts_at": "2026-12-17T15:30:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.4282,
+   "prob_a": 0.4283,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T22:02:31Z",
    "status": "pending",
    "market_a": null
@@ -147,7 +147,7 @@
    "event": "Playoffs",
    "prob_a": 0.1475,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T22:10:55Z",
    "status": "pending",
    "market_a": null
@@ -162,7 +162,7 @@
    "event": "Playoffs",
    "prob_a": 0.4603,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T17:23:28Z",
    "status": "pending",
    "market_a": 0.555
@@ -175,9 +175,9 @@
    "starts_at": "2026-12-17T14:00:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.5417,
+   "prob_a": 0.5418,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T22:54:30Z",
    "status": "pending",
    "market_a": null
@@ -192,10 +192,10 @@
    "event": "Playoffs",
    "prob_a": 0.3759,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T19:21:12Z",
    "status": "pending",
-   "market_a": 0.415
+   "market_a": 0.45
   },
   {
    "id": "pandascore-1865410",
@@ -207,10 +207,10 @@
    "event": "Playoffs",
    "prob_a": 0.7592,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T19:21:12Z",
    "status": "pending",
-   "market_a": 0.835
+   "market_a": 0.815
   },
   {
    "id": "pandascore-1865409",
@@ -222,7 +222,7 @@
    "event": "Playoffs",
    "prob_a": 0.4715,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T19:48:33Z",
    "status": "pending",
    "market_a": 0.655
@@ -237,7 +237,7 @@
    "event": "Playoffs",
    "prob_a": 0.7151,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T19:48:33Z",
    "status": "pending",
    "market_a": 0.765
@@ -252,7 +252,7 @@
    "event": "Playoffs",
    "prob_a": 0.4279,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T09:09:24Z",
    "status": "pending",
    "market_a": null
@@ -265,12 +265,12 @@
    "starts_at": "2026-12-17T10:00:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.3594,
+   "prob_a": 0.3596,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T06:18:03Z",
    "status": "pending",
-   "market_a": 0.185
+   "market_a": 0.18
   },
   {
    "id": "pandascore-1856459",
@@ -280,12 +280,12 @@
    "starts_at": "2026-12-17T09:00:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.6777,
+   "prob_a": 0.6776,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-14T22:25:56Z",
    "status": "pending",
-   "market_a": 0.82
+   "market_a": 0.815
   },
   {
    "id": "pandascore-1865077",
@@ -297,10 +297,10 @@
    "event": "Group A",
    "prob_a": 0.3252,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T11:53:46Z",
    "status": "pending",
-   "market_a": 0.275
+   "market_a": 0.265
   },
   {
    "id": "pandascore-1875954",
@@ -312,10 +312,10 @@
    "event": "Playoffs",
    "prob_a": 0.7921,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T04:01:57Z",
    "status": "pending",
-   "market_a": 0.915
+   "market_a": 0.905
   },
   {
    "id": "pandascore-1871168",
@@ -327,7 +327,7 @@
    "event": "Playoffs",
    "prob_a": 0.8172,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T01:07:36Z",
    "status": "pending",
    "market_a": 0.875
@@ -342,10 +342,10 @@
    "event": "Playoffs",
    "prob_a": 0.6305,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-15T16:14:21Z",
    "status": "pending",
-   "market_a": 0.755
+   "market_a": 0.745
   },
   {
    "id": "pandascore-1875957",
@@ -371,7 +371,7 @@
    "event": "Playoffs",
    "prob_a": 0.3437,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T22:54:30Z",
+   "predicted_at": "2026-12-16T23:17:52Z",
    "first_predicted_at": "2026-12-16T07:40:21Z",
    "status": "pending",
    "market_a": null
@@ -453,7 +453,13 @@
    "model_version": "bt-map-v2",
    "predicted_at": "2026-12-16T21:35:46Z",
    "first_predicted_at": "2026-12-16T03:34:57Z",
-   "status": "pending"
+   "status": "settled",
+   "winner": "BIG Academy",
+   "correct": true,
+   "brier": 0.109,
+   "score": "1-0",
+   "settled_at": "2026-12-16T23:17:52Z",
+   "result_source": "PandaScore"
   },
   {
    "id": "pandascore-1873577",
