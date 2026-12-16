@@ -165,11 +165,13 @@
     const root = $('#flowPanel'); if (!root) return;
     const F = MODEL?.flow;
     if (!F) { root.style.display = 'none'; return; }
-    const list = (F.imbalances || []).filter(i => { const t = parseDate(i.starts_at); return !t || (Date.now() - t.getTime()) / 36e5 < 6; }).slice(0, 4);
+    const recent = (F.imbalances || []).filter(i => { const t = parseDate(i.starts_at); return !t || (Date.now() - t.getTime()) / 36e5 < 6; });
+    const pre = recent.filter(i => !i.in_play), live = recent.filter(i => i.in_play);
+    const list = pre.slice(0, 4).concat(live.slice(0, Math.max(0, 4 - pre.length)));
     const card = i => {
       const other = i.team === i.team_a ? i.team_b : i.team_a;
       const open = i.fixture_id ? ' data-open-match="' + esc(i.fixture_id) + '"' : '';
-      return '<div class="flow-card' + (i.single_wallet ? ' is-weak' : '') + '"' + open + '><div class="flow-card-top"><strong>' + esc(i.team) + ' <span class="versus">vs</span> ' + esc(other) + '</strong><span class="flow-share">' + pct(i.share) + '</span></div>' +
+      return '<div class="flow-card' + (i.single_wallet ? ' is-weak' : '') + (i.in_play ? ' is-live' : '') + '"' + open + '>' + (i.in_play ? '<span class="flow-live">LIVE · in-play buying follows the score</span>' : '<span class="flow-pre">PRE-MATCH</span>') + '<div class="flow-card-top"><strong>' + esc(i.team) + ' <span class="versus">vs</span> ' + esc(other) + '</strong><span class="flow-share">' + pct(i.share) + '</span></div>' +
         '<small>' + esc(MARKET_LABEL[i.market] || i.market) + ' · ' + esc(fmtDay(i.starts_at) + ' ' + fmtTime(i.starts_at)) + '</small><div class="prob-bar"><i style="width:' + (i.share * 100).toFixed(0) + '%"></i><i style="width:' + (100 - i.share * 100).toFixed(0) + '%"></i></div>' +
         '<p>' + esc(i.team) + ': ' + usd(i.usd) + ' in ' + plural(i.buys, 'buy') + ' from ' + plural(i.wallets, 'wallet') + (i.delta_pp != null ? ' · ' + (i.delta_pp >= 0 ? '+' : '') + num(i.delta_pp, 0) + ' pp vs earlier' : ' · no earlier buys to compare') + '</p>' +
         (i.single_wallet ? '<p class="flow-warn">Mostly one wallet</p>' : '') + (i.fixture_id ? '' : (i.url ? '<a class="table-link" href="' + esc(i.url) + '" target="_blank" rel="noopener">Polymarket ↗</a>' : '')) + '</div>';

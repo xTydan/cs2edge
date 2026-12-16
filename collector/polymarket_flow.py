@@ -183,12 +183,15 @@ def build_flow(events: list[dict[str, Any]], trades: list[dict[str, Any]], now: 
             summary["imbalance"] = imbalance(summary)
             markets[key] = summary
             if summary["imbalance"]:
+                start = _time(e.get("starts_at"))
                 ranked.append({"event_id": e["id"], "market": key, "title": e.get("title"), "url": e.get("url"),
+                               "in_play": bool(start and start <= now),
                                "starts_at": e.get("starts_at"), "team_a": e.get("team_a"), "team_b": e.get("team_b"),
                                **summary["imbalance"]})
         if markets:
             out_events[e["id"]] = {"slug": e.get("slug"), "starts_at": e.get("starts_at"), "markets": markets}
-    ranked.sort(key=lambda r: (-r["score"], -r["usd"]))
+    # pre-match imbalances first: in-play buying mostly follows the live score
+    ranked.sort(key=lambda r: (r["in_play"], -r["score"], -r["usd"]))
     return {"schema_version": 1, "source": "Polymarket Data API /v2/trades (BUY)", "collected_at": _iso(now),
             "window_minutes": WINDOW_MINUTES, "baseline_hours": BASELINE_HOURS, "min_trade_usd": MIN_TRADE_USD,
             "complete": complete, "trades": len(trades), "events": out_events, "imbalances": ranked[:20]}

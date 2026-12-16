@@ -234,6 +234,13 @@ class FlowTests(unittest.TestCase):
         trades = [pf.normalize_trade(raw_trade(now - 60 * i, "Hype Tech", 300, f"w{i}")) for i in range(1, 5)]
         flow = pf.build_flow([ev], trades, NOW, True)
         self.assertEqual(flow["imbalances"][0]["team"], "Hype Tech")
+        self.assertFalse(flow["imbalances"][0]["in_play"])   # starts 2026-12-17 12:00, after NOW
+        later = NOW + timedelta(hours=17)                    # one hour after the start
+        lt = int(later.timestamp())
+        live_trades = [pf.normalize_trade(raw_trade(lt - 60 * i, "Hype Tech", 300, f"w{i}")) for i in range(1, 5)]
+        live_flow = pf.build_flow([ev], live_trades, later, True)
+        self.assertEqual(len(live_flow["imbalances"]), 1)
+        self.assertTrue(live_flow["imbalances"][0]["in_play"])
         f = fixture("Hype Tech", "Luminosity")
         attach_markets([f], {"events": [ev]}, None, flow, NOW)
         fm = f["market"]["flow"]["match"]

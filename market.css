@@ -69,3 +69,7 @@ body { font-size: 15.5px; line-height: 1.45; }
 .flow-warn { color: #b7791f !important; font-weight: 700; }
 .flow-flag { background: #eef7f2; border: 1px solid #d4eee2; color: #2d6b52; border-radius: 8px; padding: 8px 11px; font-size: 13px; margin: 0 0 8px; }
 .flow-flag.is-weak { background: #fff7ec; border-color: #f3e0c4; color: #8a5a1c; }
+.flow-pre, .flow-live { display: inline-block; font-size: 10.5px; font-weight: 800; letter-spacing: .6px; border-radius: 5px; padding: 2px 6px; margin-bottom: 7px; }
+.flow-pre { background: #e8f1ff; color: #2c6cc0; }
+.flow-live { background: #fff1e0; color: #b86d1d; }
+.flow-card.is-live { background: #fff; opacity: .85; }
