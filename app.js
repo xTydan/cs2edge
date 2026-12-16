@@ -265,10 +265,10 @@
     const block = (key, label) => {
       const m = fl[key]; if (!m) return '';
       const row = (s_, name) => '<tr><td><strong>' + esc(name) + '</strong></td><td><strong>' + usd(s_.recent_usd) + '</strong><small>' + (s_.recent_share != null ? pct(s_.recent_share) + ' of the hour' : 'no buys') +
-        '</small></td><td>' + (s_.prior_share != null ? pct(s_.prior_share) : '—') + '</td><td><strong>' + usd(s_.usd) + '</strong><small>' + pct(s_.share) + ' · ' + s_.buys + ' buys</small></td><td>' + s_.wallets +
+        '</small></td><td>' + (s_.prior_share != null ? pct(s_.prior_share) : '—') + '</td><td><strong>' + usd(s_.usd) + '</strong><small>' + pct(s_.share) + ' · ' + plural(s_.buys, 'buy') + '</small></td><td>' + s_.wallets +
         '<small>largest ' + (s_.top_wallet_share != null ? pct(s_.top_wallet_share) : '—') + '</small></td><td>' + num(s_.avg_odds, 2) + '</td></tr>';
       const imb = m.imbalance;
-      const flag = imb ? '<p class="flow-flag' + (imb.single_wallet ? ' is-weak' : '') + '">' + esc((imb.side === 'a' ? A : B)) + ' took ' + pct(imb.share) + ' of the last hour\'s buys (' + usd(imb.usd) + ', ' + imb.wallets + ' wallets' +
+      const flag = imb ? '<p class="flow-flag' + (imb.single_wallet ? ' is-weak' : '') + '">' + esc((imb.side === 'a' ? A : B)) + ' took ' + pct(imb.share) + ' of the last hour\'s buys (' + usd(imb.usd) + ', ' + plural(imb.wallets, 'wallet') +
         (imb.delta_pp != null ? ', ' + (imb.delta_pp >= 0 ? '+' : '') + num(imb.delta_pp, 0) + ' pp vs earlier' : '') + ').' + (imb.single_wallet ? ' Mostly one wallet, so it says little about the wider market.' : '') + '</p>' : '';
       return '<h4 class="card-subhead">' + esc(label) + ' · ' + usd(m.total_usd) + ' bought in ' + (F?.baseline_hours || 6) + ' h' + (m.rate_vs_prior != null ? ' · last hour ' + num(m.rate_vs_prior, 1) + '× the usual pace' : '') + '</h4>' + flag +
         '<div class="table-scroll"><table class="map-table compare-table"><thead><tr><th>TEAM</th><th>LAST ' + (F?.window_minutes || 60) + ' MIN</th><th>SHARE BEFORE</th><th>' + (F?.baseline_hours || 6) + ' H TOTAL</th><th>WALLETS</th><th>AVG ODDS</th></tr></thead><tbody>' +
