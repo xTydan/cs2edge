@@ -96,7 +96,8 @@ def normalize_market(market: dict[str, Any]) -> dict[str, Any] | None:
     out: dict[str, Any] = {"outcomes": outcomes, "bid_a": bid, "ask_a": ask, "mid_a": None, "spread": None,
                            "liquidity": round(liquidity, 2), "displayed_a": prices[0] if prices else None,
                            "accepting_orders": bool(market.get("acceptingOrders", True)), "reliable": False,
-                           "condition_id": str(market.get("conditionId") or "").lower() or None}
+                           "condition_id": str(market.get("conditionId") or "").lower() or None,
+                           "token_ids": [str(t) for t in _list(market.get("clobTokenIds"))][:2] or None}
     if bid is not None and ask is not None and 0 < bid < ask < 1:
         out["mid_a"] = round((bid + ask) / 2, 4)
         out["spread"] = round(ask - bid, 4)
@@ -137,6 +138,8 @@ def normalize_event(event: dict[str, Any], now: datetime) -> dict[str, Any] | No
             m["ask_a"] = round(1 - bid, 4) if bid is not None else None
             m["mid_a"] = round(1 - m["mid_a"], 4) if m["mid_a"] is not None else None
             m["displayed_a"] = round(1 - m["displayed_a"], 4) if m["displayed_a"] is not None else None
+            if m.get("token_ids") and len(m["token_ids"]) == 2:
+                m["token_ids"] = m["token_ids"][::-1]
         elif m["outcomes"] != [team_a, team_b]:
             del markets[key]
     best_of = re.search(r"\(BO(\d)\)", title, re.I)

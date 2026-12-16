@@ -15,7 +15,7 @@ NOW = datetime(2026, 12, 16, 20, 0, tzinfo=timezone.utc)
 
 
 def gamma_market(kind, title, outcomes, bid, ask, liquidity=500.0, prices=None):
-    return {"sportsMarketType": kind, "groupItemTitle": title, "question": title,
+    return {"clobTokenIds": json.dumps(["tok-" + outcomes[0], "tok-" + outcomes[1]]),"sportsMarketType": kind, "groupItemTitle": title, "question": title,
             "outcomes": json.dumps(outcomes), "outcomePrices": json.dumps(prices or ["0.5", "0.5"]),
             "bestBid": bid, "bestAsk": ask, "liquidityNum": liquidity, "acceptingOrders": True, "closed": False,
             "gameStartTime": "2026-12-17 12:00:00+00"}
@@ -49,6 +49,7 @@ class PolymarketTests(unittest.TestCase):
         self.assertAlmostEqual(map1["bid_a"], 0.64)
         self.assertAlmostEqual(map1["ask_a"], 0.70)
         self.assertFalse(ev["markets"]["map2"]["reliable"])  # placeholder book 0.04 / 0.96
+        self.assertEqual(map1["token_ids"], ["tok-Luminosity", "tok-Hype Tech"])  # follows the flip
 
     def test_old_closed_or_non_cs_events_are_skipped(self):
         self.assertIsNone(pm.normalize_event(gamma_event(startTime="2026-03-10T11:40:00Z"), NOW))
@@ -97,6 +98,8 @@ class MarketTests(unittest.TestCase):
         self.assertEqual(info["matched_fixtures"], 2)
         match = f["market"]["markets"]["match"]
         self.assertAlmostEqual(match["ask_a"], 0.27)
+        self.assertEqual(match["token_a"], "tok-Hype Tech")
+        self.assertEqual(f["market"]["markets"]["map1"]["token_a"], "tok-Hype Tech")
         self.assertEqual(match["model_a"], 0.35)
         self.assertIsNone(f["market"]["markets"]["map2"]["value"])  # unreliable book, no value shown
         opps = opportunities([f, live], NOW)               # the live fixture is never listed

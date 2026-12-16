@@ -72,6 +72,69 @@
       '</b><i>·</i><b class="' + (best === 'b' ? 'is-value' : '') + '">' + decOdds(1 - m.bid_a) + '</b></span>' +
       (h.open && Math.abs(moved) >= 0.02 ? '<small class="odds-move">open ' + decOdds(h.open.mid_a) + ' · ' + decOdds(1 - h.open.mid_a) + '</small>' : '') + '</span>';
   }
+  // ---------------------------------------------------------------- live prices (Polymarket CLOB, on load and every 60 s)
+  const CLOB_PRICES = 'https://clob.polymarket.com/prices';
+  const LIVE = { at: null, ok: null, error: null, busy: false };
+  const MAX_SPREAD = MARKET?.max_spread ?? 0.12, MIN_LIQ = MARKET?.min_liquidity ?? 50;
+  const priceAge = () => LIVE.at ? 'live prices, updated ' + LIVE.at.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit', second: '2-digit' })
+    : (MARKET?.collected_at ? 'prices ' + ago(MARKET.collected_at) + (LIVE.ok === false ? ' (live refresh failed)' : '') : 'no prices yet');
+  function valueOf(p, m) {
+    if (!m.reliable || m.ask_a == null || m.bid_a == null) return null;
+    const out = {};
+    [['a', p, m.ask_a], ['b', 1 - p, 1 - m.bid_a]].forEach(([k, q, c]) => { out[k] = { price: c, decimal_odds: c > 0 ? 1 / c : null, edge: q - c, ev: c > 0 ? q / c - 1 : null }; });
+    out.pick = out.a.edge >= out.b.edge ? 'a' : 'b';
+    return out;
+  }
+  function computeOpportunities() {
+    const now = Date.now(), out = [];
+    fixtures.forEach(f => {
+      const t = parseDate(f.starts_at);
+      if (f.status === 'live' || !f.market || f.market.in_play || !f.prediction || (t && t.getTime() <= now)) return;
+      Object.entries(f.market.markets || {}).forEach(([key, m]) => {
+        const v = m.value; if (!v || v[v.pick].edge < VALUE_EDGE) return;
+        const sd = v.pick;
+        out.push({ fixture_id: f.id, market: key, team: sd === 'a' ? f.team_a : f.team_b, opponent: sd === 'a' ? f.team_b : f.team_a, side: sd,
+          model: sd === 'a' ? m.model_a : 1 - m.model_a, ...v[sd], liquidity: m.liquidity, starts_at: f.starts_at, event: f.event, best_of: f.best_of, url: f.market.url });
+      });
+    });
+    return out.sort((x, y) => (y.ev || 0) - (x.ev || 0)).slice(0, 40);
+  }
+  async function refreshPrices() {
+    if (LIVE.busy) return;
+    const refs = [];
+    fixtures.forEach(f => Object.values(f.market?.markets || {}).forEach(m => { if (m.token_a) refs.push(m); }));
+    if (!refs.length) return;
+    LIVE.busy = true;
+    const tokens = [...new Set(refs.map(m => m.token_a))], prices = {};
+    try {
+      for (let i = 0; i < tokens.length; i += 100) {
+        const body = tokens.slice(i, i + 100).flatMap(t => [{ token_id: t, side: 'BUY' }, { token_id: t, side: 'SELL' }]);
+        const r = await fetch(CLOB_PRICES, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        Object.assign(prices, await r.json());
+      }
+    } catch (e) {
+      LIVE.ok = false; LIVE.error = String(e && e.message || e); LIVE.busy = false; renderValue(); return;
+    }
+    refs.forEach(m => {
+      const p = prices[m.token_a]; if (!p) return;
+      const x = parseFloat(p.BUY), y = parseFloat(p.SELL);
+      if (!Number.isFinite(x) || !Number.isFinite(y)) return;
+      const bid = Math.min(x, y), ask = Math.max(x, y);
+      m.bid_a = bid; m.ask_a = ask; m.spread = ask - bid; m.mid_a = (bid + ask) / 2;
+      m.reliable = bid > 0 && ask < 1 && m.spread <= MAX_SPREAD && (m.liquidity ?? 0) >= MIN_LIQ;
+    });
+    fixtures.forEach(f => {
+      const mk = f.market; if (!mk) return;
+      Object.values(mk.markets || {}).forEach(m => { if (m.model_a != null) m.value = mk.in_play ? null : valueOf(m.model_a, m); });
+      const mm = mk.markets?.match;
+      if (mk.in_play && mm?.reliable && mk.history) mk.history.live = { t: new Date().toISOString(), mid_a: mm.mid_a };
+    });
+    LIVE.ok = true; LIVE.at = new Date(); LIVE.error = null; LIVE.busy = false;
+    renderDashboard(); renderValue(); renderMatches();
+    const activeTab = $('.detail-tab.active')?.dataset.tab;
+    if (current && $('#view-match-detail')?.classList.contains('active') && activeTab === 'overview') renderDetailTab('overview');
+  }
   function priceLine(points) {
     const pts = (points || []).filter(p => p[1] != null);
     if (pts.length < 2) return '';
@@ -146,9 +209,9 @@
 
   function renderValue() {
     const root = $('#valuePanel'); if (!root) return;
-    const opps = MODEL?.opportunities || [];
+    const opps = computeOpportunities();
     const intro = '<div class="panel-heading"><div><h3>Best opportunities</h3><p>Upcoming matches where the model gives a side at least ' + (VALUE_EDGE * 100) +
-      ' points more than its price to buy on Polymarket' + (MARKET?.collected_at ? ' · prices ' + esc(ago(MARKET.collected_at)) : '') + '</p></div><span class="soft-tag">MODEL VS MARKET</span></div>';
+      ' points more than its price to buy on Polymarket · ' + esc(priceAge()) + '</p></div><span class="soft-tag">MODEL VS MARKET</span></div>';
     if (!MARKET) { root.innerHTML = intro + '<div class="empty-list-note">Market prices have not been collected yet. They are fetched from Polymarket every 30 minutes.</div>'; return; }
     const rows = opps.slice(0, 10).map(o => '<tr><td><strong>' + esc(fmtTime(o.starts_at)) + '</strong><small>' + esc(fmtDay(o.starts_at)) + '</small></td><td><span class="table-match" data-open-match="' +
       esc(o.fixture_id) + '"><strong>' + esc(o.team) + '</strong> <span class="versus">vs</span> ' + esc(o.opponent) + '</span><small>' + esc((o.event || '') + (o.best_of ? ' · BO' + o.best_of : '')) +
@@ -256,7 +319,7 @@
     return '<article class="detail-card"><h3>' + (mk.in_play ? 'Market prices · live now' : 'Market prices · Polymarket') + '</h3><p class="card-sub">' +
       (mk.in_play ? 'The match has started: these are in-play prices that follow the score, so no edge is calculated from them. The model is compared with the last price before the start (below).'
         : 'Decimal odds = 1 / price to buy (ask). Map markets are compared with the model\'s average map chance, because the map order is not known before the veto.') +
-      ' Prices ' + esc(ago(mk.collected_at)) + '; fees not included.</p><div class="table-scroll"><table class="map-table compare-table"><thead><tr><th>MARKET</th><th>' + esc(A) + '</th><th>' + esc(B) +
+      ' ' + esc(priceAge().replace(/^./, c => c.toUpperCase())) + '; fees not included.</p><div class="table-scroll"><table class="map-table compare-table"><thead><tr><th>MARKET</th><th>' + esc(A) + '</th><th>' + esc(B) +
       '</th><th>MARKET %</th><th>MODEL %</th></tr></thead><tbody>' + rows + '</tbody></table></div>' + history +
       (mk.url ? '<a class="workspace-link" href="' + esc(mk.url) + '" target="_blank" rel="noopener">Open on Polymarket ↗</a>' : '') + '</article>' + flowCard();
   }
@@ -609,5 +672,8 @@
   $('#matchSearch').addEventListener('input', renderMatches);
   $('#mobileMenu').addEventListener('click', () => $('#sidebar').classList.toggle('open'));
 
+  refreshPrices();
+  setInterval(() => { if (document.visibilityState === 'visible') refreshPrices(); }, 60000);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && (!LIVE.at || Date.now() - LIVE.at > 60000)) refreshPrices(); });
   renderDashboard(); renderValue(); renderFlow(); renderMatches(); renderAnalytics(); renderTeams(); renderMaps(); renderRankings(); renderHistory();
 })();

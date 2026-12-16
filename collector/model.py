@@ -394,6 +394,9 @@ def match_market(fixture: dict[str, Any], events: list[dict[str, Any]]) -> tuple
 
 def orient_market(market: dict[str, Any], flipped: bool) -> dict[str, Any]:
     out = {k: market.get(k) for k in ("bid_a", "ask_a", "mid_a", "spread", "liquidity", "reliable")}
+    tokens = market.get("token_ids") or []
+    # CLOB token of the fixture's team A: the page refreshes prices with it on every load
+    out["token_a"] = (tokens[1] if flipped else tokens[0]) if len(tokens) == 2 else None
     if flipped:
         bid, ask, mid = out["bid_a"], out["ask_a"], out["mid_a"]
         out["bid_a"] = round(1 - ask, 4) if ask is not None else None
