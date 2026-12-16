@@ -43,3 +43,5 @@ body { font-size: 15.5px; line-height: 1.45; }
 #view-match-detail .map-table .map-badge.with-art, .detail-content .map-badge.with-art, .workspace-content .map-badge.with-art, .map-pool-table .map-badge.with-art { display: inline-flex; white-space: nowrap; }
 .value-table .table-match { font-weight: 500; }
 .value-table .table-match strong { font-weight: 800; }
+.odds-chip.is-live { opacity: .6; }
+.gap-warn { color: #b7791f !important; font-weight: 600; }

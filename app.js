@@ -56,8 +56,9 @@
   function oddsChip(f) {
     const m = matchMarket(f);
     if (!m) return f.market ? '<span class="odds-chip is-thin" title="Polymarket order book too thin for a fair price">no price</span>' : '<span class="odds-none">—</span>';
-    const v = m.value, best = v && v[v.pick].edge >= VALUE_EDGE ? v.pick : null;
-    return '<span class="odds-chip" title="Decimal odds to buy each side on Polymarket (1 / price)"><b class="' + (best === 'a' ? 'is-value' : '') + '">' + decOdds(m.ask_a) +
+    const live = f.status === 'live';
+    const v = m.value, best = !live && v && v[v.pick].edge >= VALUE_EDGE ? v.pick : null;
+    return '<span class="odds-chip' + (live ? ' is-live' : '') + '" title="' + (live ? 'In-play prices: they follow the live score, the pre-match model is not comparable' : 'Decimal odds to buy each side on Polymarket (1 / price)') + '"><b class="' + (best === 'a' ? 'is-value' : '') + '">' + decOdds(m.ask_a) +
       '</b><i>·</i><b class="' + (best === 'b' ? 'is-value' : '') + '">' + decOdds(1 - m.bid_a) + '</b></span>';
   }
   let currentFilter = 'all';
@@ -132,7 +133,7 @@
     const rows = opps.slice(0, 10).map(o => '<tr><td><strong>' + esc(fmtTime(o.starts_at)) + '</strong><small>' + esc(fmtDay(o.starts_at)) + '</small></td><td><span class="table-match" data-open-match="' +
       esc(o.fixture_id) + '"><strong>' + esc(o.team) + '</strong> <span class="versus">vs</span> ' + esc(o.opponent) + '</span><small>' + esc((o.event || '') + (o.best_of ? ' · BO' + o.best_of : '')) +
       '</small></td><td>' + esc(MARKET_LABEL[o.market] || o.market) + '</td><td><strong>' + pct(o.model, 1) + '</strong></td><td>' + pct(o.price, 1) + '<small>odds ' + esc(num(o.decimal_odds, 2)) +
-      '</small></td><td class="edge-pos">' + signedPct(o.edge) + '</td><td>' + (o.ev != null ? (o.ev > 0 ? '+' : '') + (o.ev * 100).toFixed(0) + '%' : '—') + '</td><td>' +
+      '</small></td><td class="edge-pos">' + signedPct(o.edge) + (o.edge > 0.15 ? '<small class="gap-warn">large gap · check lineups and news</small>' : '') + '</td><td>' + (o.ev != null ? (o.ev > 0 ? '+' : '') + (o.ev * 100).toFixed(0) + '%' : '—') + '</td><td>' +
       (o.url ? '<a class="table-link" href="' + esc(o.url) + '" target="_blank" rel="noopener">Polymarket ↗</a>' : '') + '</td></tr>').join('');
     root.innerHTML = intro + (rows
       ? '<div class="table-scroll"><table class="workspace-table value-table"><thead><tr><th>START</th><th>PICK</th><th>MARKET</th><th>MODEL</th><th>PRICE</th><th>EDGE</th><th>EV / 1 UNIT</th><th></th></tr></thead><tbody>' + rows + '</tbody></table></div>'
