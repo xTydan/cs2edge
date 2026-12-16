@@ -1,53 +1,11 @@
 {
  "schema_version": 1,
  "source": "Polymarket Gamma API",
- "collected_at": "2026-12-16T22:10:52Z",
+ "collected_at": "2026-12-16T22:36:38Z",
  "max_spread": 0.12,
  "min_liquidity": 50.0,
  "event_count": 57,
  "events": [
-  {
-   "id": "1560371",
-   "slug": "cs2-b8-ht1-2026-12-16",
-   "url": "https://polymarket.com/event/cs2-b8-ht1-2026-12-16",
-   "title": "Counter-Strike: B8 vs Hype Tech (BO3) - DraculaN Group G",
-   "starts_at": "2026-12-16T15:30:00Z",
-   "best_of": 3,
-   "team_a": "B8",
-   "team_b": "Hype Tech",
-   "markets": {
-    "map2": {
-     "outcomes": [
-      "B8",
-      "Hype Tech"
-     ],
-     "bid_a": null,
-     "ask_a": 0.001,
-     "mid_a": null,
-     "spread": null,
-     "liquidity": 25257.19,
-     "displayed_a": 0.0005,
-     "accepting_orders": true,
-     "reliable": false,
-     "condition_id": "0x01281cbff8def89ca942c0d074cc42e57c000000000000000000000000000000"
-    },
-    "match": {
-     "outcomes": [
-      "B8",
-      "Hype Tech"
-     ],
-     "bid_a": 0.999,
-     "ask_a": 1.0,
-     "mid_a": null,
-     "spread": null,
-     "liquidity": 111144.03,
-     "displayed_a": 0.9995,
-     "accepting_orders": true,
-     "reliable": false,
-     "condition_id": "0x0121904c5f792d08cd5be0b06278467785000000000000000000000000000000"
-    }
-   }
-  },
   {
    "id": "1554953",
    "slug": "cs2-zotix-nxt2-2026-12-16",
@@ -67,38 +25,15 @@
      "ask_a": 1.0,
      "mid_a": null,
      "spread": null,
-     "liquidity": 3802.27,
+     "liquidity": 3827.36,
      "displayed_a": 0.9995,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x010ce0d4130cb01ddc51c81dfad03e868f000000000000000000000000000000"
-    }
-   }
-  },
-  {
-   "id": "1555444",
-   "slug": "cs2-fcf-sfe-2026-12-16",
-   "url": "https://polymarket.com/event/cs2-fcf-sfe-2026-12-16",
-   "title": "Counter-Strike: FC Famalicão Esports vs SemperFi Esports (BO1) - Roman Imperium Cup Group B",
-   "starts_at": "2026-12-16T18:15:00Z",
-   "best_of": 1,
-   "team_a": "FC Famalicão Esports",
-   "team_b": "SemperFi Esports",
-   "markets": {
-    "match": {
-     "outcomes": [
-      "FC Famalicão Esports",
-      "SemperFi Esports"
-     ],
-     "bid_a": 0.999,
-     "ask_a": 1.0,
-     "mid_a": null,
-     "spread": null,
-     "liquidity": 24847.02,
-     "displayed_a": 0.9995,
-     "accepting_orders": true,
-     "reliable": false,
-     "condition_id": "0x0162ef831bc1b557be4dec7bd576b0f07b000000000000000000000000000000"
+     "condition_id": "0x010ce0d4130cb01ddc51c81dfad03e868f000000000000000000000000000000",
+     "token_ids": [
+      "475066722057134586460853094031428497257689241635721173361122864494544945152",
+      "475066722057134586460853094031428497257689241635721173361122864494544945153"
+     ]
     }
    }
   },
@@ -121,11 +56,15 @@
      "ask_a": 1.0,
      "mid_a": null,
      "spread": null,
-     "liquidity": 14895.67,
+     "liquidity": 14700.81,
      "displayed_a": 0.9995,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x011b2e4152bf69df9678266209479d1d1b000000000000000000000000000000"
+     "condition_id": "0x011b2e4152bf69df9678266209479d1d1b000000000000000000000000000000",
+     "token_ids": [
+      "500336960775119387409490303189505425684084664572921200250898911074266906624",
+      "500336960775119387409490303189505425684084664572921200250898911074266906625"
+     ]
     }
    }
   },
@@ -139,62 +78,24 @@
    "team_a": "Team Nemesis",
    "team_b": "Sökerorg",
    "markets": {
-    "map2": {
-     "outcomes": [
-      "Team Nemesis",
-      "Sökerorg"
-     ],
-     "bid_a": null,
-     "ask_a": 0.001,
-     "mid_a": null,
-     "spread": null,
-     "liquidity": 32723.58,
-     "displayed_a": 0.0005,
-     "accepting_orders": true,
-     "reliable": false,
-     "condition_id": "0x01d5754bb86bfc13f8313e6f2c275409ac000000000000000000000000000000"
-    },
     "match": {
      "outcomes": [
       "Team Nemesis",
       "Sökerorg"
      ],
-     "bid_a": 0.9,
-     "ask_a": 0.902,
-     "mid_a": 0.901,
-     "spread": 0.002,
-     "liquidity": 13645.63,
-     "displayed_a": 0.901,
+     "bid_a": 0.282,
+     "ask_a": 0.283,
+     "mid_a": 0.2825,
+     "spread": 0.001,
+     "liquidity": 10433.11,
+     "displayed_a": 0.2825,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x0123fb9809c8f045a4957d89377359069b000000000000000000000000000000"
-    }
-   }
-  },
-  {
-   "id": "1568013",
-   "slug": "cs2-defeat-fs5-2026-12-16",
-   "url": "https://polymarket.com/event/cs2-defeat-fs5-2026-12-16",
-   "title": "Counter-Strike: DEFEATERS vs Fever Squad (BO3) - ESEA European Finals Playoffs",
-   "starts_at": "2026-12-16T18:45:00Z",
-   "best_of": 3,
-   "team_a": "DEFEATERS",
-   "team_b": "Fever Squad",
-   "markets": {
-    "match": {
-     "outcomes": [
-      "DEFEATERS",
-      "Fever Squad"
-     ],
-     "bid_a": null,
-     "ask_a": 0.001,
-     "mid_a": null,
-     "spread": null,
-     "liquidity": 23333.63,
-     "displayed_a": 0.0005,
-     "accepting_orders": true,
-     "reliable": false,
-     "condition_id": "0x010232204551208889c3bbf7ff59fd3476000000000000000000000000000000"
+     "condition_id": "0x0123fb9809c8f045a4957d89377359069b000000000000000000000000000000",
+     "token_ids": [
+      "515888933125919633485938000111119223217920612442114168436465461967791849472",
+      "515888933125919633485938000111119223217920612442114168436465461967791849473"
+     ]
     }
    }
   },
@@ -208,21 +109,6 @@
    "team_a": "ryba67",
    "team_b": "SPARX",
    "markets": {
-    "map2": {
-     "outcomes": [
-      "ryba67",
-      "SPARX"
-     ],
-     "bid_a": 0.999,
-     "ask_a": 1.0,
-     "mid_a": null,
-     "spread": null,
-     "liquidity": 9961.01,
-     "displayed_a": 0.9995,
-     "accepting_orders": true,
-     "reliable": false,
-     "condition_id": "0x015fb3b49a7dae5ce72458e121ac2c9f47000000000000000000000000000000"
-    },
     "match": {
      "outcomes": [
       "ryba67",
@@ -232,38 +118,15 @@
      "ask_a": 1.0,
      "mid_a": null,
      "spread": null,
-     "liquidity": 32437.62,
+     "liquidity": 27192.41,
      "displayed_a": 0.9995,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x011962dd4f6de8c7cae0a961f81ffceec2000000000000000000000000000000"
-    }
-   }
-  },
-  {
-   "id": "1568006",
-   "slug": "cs2-bbv-gg1-2026-12-16",
-   "url": "https://polymarket.com/event/cs2-bbv-gg1-2026-12-16",
-   "title": "Counter-Strike: Bad Beavers vs Galaxy Gaming (BO3) - ESEA European Finals Playoffs",
-   "starts_at": "2026-12-16T18:45:00Z",
-   "best_of": 3,
-   "team_a": "Bad Beavers",
-   "team_b": "Galaxy Gaming",
-   "markets": {
-    "match": {
-     "outcomes": [
-      "Bad Beavers",
-      "Galaxy Gaming"
-     ],
-     "bid_a": null,
-     "ask_a": 0.001,
-     "mid_a": null,
-     "spread": null,
-     "liquidity": 22078.55,
-     "displayed_a": 0.0005,
-     "accepting_orders": true,
-     "reliable": false,
-     "condition_id": "0x01d9a4aebea1ecd5909d57f7b029be04db000000000000000000000000000000"
+     "condition_id": "0x011962dd4f6de8c7cae0a961f81ffceec2000000000000000000000000000000",
+     "token_ids": [
+      "497166362857810016902547765910956925861638073396058293610245033165915684864",
+      "497166362857810016902547765910956925861638073396058293610245033165915684865"
+     ]
     }
    }
   },
@@ -277,21 +140,6 @@
    "team_a": "Inner Circle Esports",
    "team_b": "PURE",
    "markets": {
-    "map2": {
-     "outcomes": [
-      "Inner Circle Esports",
-      "PURE"
-     ],
-     "bid_a": null,
-     "ask_a": 0.001,
-     "mid_a": null,
-     "spread": null,
-     "liquidity": 108341.36,
-     "displayed_a": 0.0005,
-     "accepting_orders": true,
-     "reliable": false,
-     "condition_id": "0x01d898ba9e8fb960739357f8334322b4b2000000000000000000000000000000"
-    },
     "match": {
      "outcomes": [
       "Inner Circle Esports",
@@ -301,11 +149,15 @@
      "ask_a": 1.0,
      "mid_a": null,
      "spread": null,
-     "liquidity": 66222.02,
+     "liquidity": 131248.11,
      "displayed_a": 0.9995,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x01637d21f4723a570f1d5ec62ba28268f3000000000000000000000000000000"
+     "condition_id": "0x01637d21f4723a570f1d5ec62ba28268f3000000000000000000000000000000",
+     "token_ids": [
+      "628094341711105069343251145006110193087136984119016004315991697957033345024",
+      "628094341711105069343251145006110193087136984119016004315991697957033345025"
+     ]
     }
    }
   },
@@ -319,77 +171,24 @@
    "team_a": "EYEBALLERS",
    "team_b": "Johnny Speeds",
    "markets": {
-    "map2": {
-     "outcomes": [
-      "EYEBALLERS",
-      "Johnny Speeds"
-     ],
-     "bid_a": 0.999,
-     "ask_a": 1.0,
-     "mid_a": null,
-     "spread": null,
-     "liquidity": 27853.06,
-     "displayed_a": 0.9995,
-     "accepting_orders": true,
-     "reliable": false,
-     "condition_id": "0x01b433552eee5147fb8ef37e4e1b1ed331000000000000000000000000000000"
-    },
     "match": {
      "outcomes": [
       "EYEBALLERS",
       "Johnny Speeds"
      ],
-     "bid_a": 0.16,
-     "ask_a": 0.22,
-     "mid_a": 0.19,
-     "spread": 0.06,
-     "liquidity": 3608.4,
-     "displayed_a": 0.19,
-     "accepting_orders": true,
-     "reliable": true,
-     "condition_id": "0x01b02869659e074c1a0fbef7ec6b1d3896000000000000000000000000000000"
-    }
-   }
-  },
-  {
-   "id": "1565489",
-   "slug": "cs2-masq-1wingl-2026-12-15",
-   "url": "https://polymarket.com/event/cs2-masq-1wingl-2026-12-15",
-   "title": "Counter-Strike: MASQ vs 1wing Lab (BO3) - CCT Europe Contenders #12 Playoffs",
-   "starts_at": "2026-12-16T19:15:00Z",
-   "best_of": 3,
-   "team_a": "MASQ",
-   "team_b": "1wing Lab",
-   "markets": {
-    "map2": {
-     "outcomes": [
-      "MASQ",
-      "1wing Lab"
-     ],
      "bid_a": null,
      "ask_a": 0.001,
      "mid_a": null,
      "spread": null,
-     "liquidity": 10509.57,
+     "liquidity": 49369.52,
      "displayed_a": 0.0005,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x011edaac3a55d43b3eb8ed61b915fdabbc000000000000000000000000000000"
-    },
-    "match": {
-     "outcomes": [
-      "MASQ",
-      "1wing Lab"
-     ],
-     "bid_a": null,
-     "ask_a": 0.001,
-     "mid_a": null,
-     "spread": null,
-     "liquidity": 21750.76,
-     "displayed_a": 0.0005,
-     "accepting_orders": true,
-     "reliable": false,
-     "condition_id": "0x01c1d36a1d6a3fb0988475d9eacc0c4d54000000000000000000000000000000"
+     "condition_id": "0x01b02869659e074c1a0fbef7ec6b1d3896000000000000000000000000000000",
+     "token_ids": [
+      "763556843334084318552191857416551219828066590340915953644959190334968954880",
+      "763556843334084318552191857416551219828066590340915953644959190334968954881"
+     ]
     }
    }
   },
@@ -412,11 +211,15 @@
      "ask_a": 0.001,
      "mid_a": null,
      "spread": null,
-     "liquidity": 36236.36,
+     "liquidity": 57394.04,
      "displayed_a": 0.0005,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x01cb58454efb79c158cfd9bf9b12cad96c000000000000000000000000000000"
+     "condition_id": "0x01cb58454efb79c158cfd9bf9b12cad96c000000000000000000000000000000",
+     "token_ids": [
+      "811592024965925824567192004386685794364237007360380469426171002368873725952",
+      "811592024965925824567192004386685794364237007360380469426171002368873725953"
+     ]
     }
    }
   },
@@ -439,11 +242,15 @@
      "ask_a": 1.0,
      "mid_a": null,
      "spread": null,
-     "liquidity": 20014.08,
+     "liquidity": 19292.32,
      "displayed_a": 0.9995,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x015c1a31a68558bb981921e67ee9a61078000000000000000000000000000000"
+     "condition_id": "0x015c1a31a68558bb981921e67ee9a61078000000000000000000000000000000",
+     "token_ids": [
+      "615043562521977023341589537108486750340463341047927316246257759715661447168",
+      "615043562521977023341589537108486750340463341047927316246257759715661447169"
+     ]
     }
    }
   },
@@ -466,11 +273,15 @@
      "ask_a": 1.0,
      "mid_a": null,
      "spread": null,
-     "liquidity": 60097.42,
+     "liquidity": 58752.51,
      "displayed_a": 0.9995,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x017dca4d2e278cddddad07e526bd84b877000000000000000000000000000000"
+     "condition_id": "0x017dca4d2e278cddddad07e526bd84b877000000000000000000000000000000",
+     "token_ids": [
+      "674564965219144944244231778391031043481009936413349156440215996902626295808",
+      "674564965219144944244231778391031043481009936413349156440215996902626295809"
+     ]
     },
     "match": {
      "outcomes": [
@@ -481,11 +292,15 @@
      "ask_a": 1.0,
      "mid_a": null,
      "spread": null,
-     "liquidity": 85371.72,
+     "liquidity": 80405.11,
      "displayed_a": 0.9995,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x01689c0c828f8d9e47f23fe2d729fda693000000000000000000000000000000"
+     "condition_id": "0x01689c0c828f8d9e47f23fe2d729fda693000000000000000000000000000000",
+     "token_ids": [
+      "637141953019329969055604385752335439802327049816011023120309439323516698624",
+      "637141953019329969055604385752335439802327049816011023120309439323516698625"
+     ]
     }
    }
   },
@@ -508,11 +323,15 @@
      "ask_a": 1.0,
      "mid_a": null,
      "spread": null,
-     "liquidity": 24751.31,
+     "liquidity": 23944.3,
      "displayed_a": 0.9995,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x01a513b311871e418b1ef29c5e95faeb56000000000000000000000000000000"
+     "condition_id": "0x01a513b311871e418b1ef29c5e95faeb56000000000000000000000000000000",
+     "token_ids": [
+      "743978575128635600170290484708246635844652780806227601960020300117565243392",
+      "743978575128635600170290484708246635844652780806227601960020300117565243393"
+     ]
     }
    }
   },
@@ -535,11 +354,15 @@
      "ask_a": 0.001,
      "mid_a": null,
      "spread": null,
-     "liquidity": 49967.05,
+     "liquidity": 28339.6,
      "displayed_a": 0.0005,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x010aaf90467659ddebab59b03744d0ce8b000000000000000000000000000000"
+     "condition_id": "0x010aaf90467659ddebab59b03744d0ce8b000000000000000000000000000000",
+     "token_ids": [
+      "471193014494605861768085203354361451408466610980158372457405790780821340160",
+      "471193014494605861768085203354361451408466610980158372457405790780821340161"
+     ]
     }
    }
   },
@@ -558,45 +381,57 @@
       "jouluposti2005",
       "Haze"
      ],
-     "bid_a": 0.29,
-     "ask_a": 0.3,
-     "mid_a": 0.295,
-     "spread": 0.01,
-     "liquidity": 3696.26,
-     "displayed_a": 0.295,
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 45022.0,
+     "displayed_a": 0.0005,
      "accepting_orders": true,
-     "reliable": true,
-     "condition_id": "0x0165b572b128eb8a70801aba59b3fefb5f000000000000000000000000000000"
+     "reliable": false,
+     "condition_id": "0x0165b572b128eb8a70801aba59b3fefb5f000000000000000000000000000000",
+     "token_ids": [
+      "632016710305681523226475916310669121395509919445876615743616470036535836672",
+      "632016710305681523226475916310669121395509919445876615743616470036535836673"
+     ]
     },
     "map2": {
      "outcomes": [
       "jouluposti2005",
       "Haze"
      ],
-     "bid_a": 0.36,
-     "ask_a": 0.44,
-     "mid_a": 0.4,
-     "spread": 0.08,
-     "liquidity": 964.64,
-     "displayed_a": 0.4,
+     "bid_a": 0.25,
+     "ask_a": 0.3,
+     "mid_a": 0.275,
+     "spread": 0.05,
+     "liquidity": 2875.03,
+     "displayed_a": 0.275,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x015b3cd6e95f4faa22cceae47f5e3943f3000000000000000000000000000000"
+     "condition_id": "0x015b3cd6e95f4faa22cceae47f5e3943f3000000000000000000000000000000",
+     "token_ids": [
+      "613515830264466274505865773055019294401488565555743252149931793017131237376",
+      "613515830264466274505865773055019294401488565555743252149931793017131237377"
+     ]
     },
     "match": {
      "outcomes": [
       "jouluposti2005",
       "Haze"
      ],
-     "bid_a": 0.27,
-     "ask_a": 0.28,
-     "mid_a": 0.275,
+     "bid_a": 0.11,
+     "ask_a": 0.12,
+     "mid_a": 0.115,
      "spread": 0.01,
-     "liquidity": 8919.01,
-     "displayed_a": 0.275,
+     "liquidity": 9795.23,
+     "displayed_a": 0.115,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01cb5aaa210d3d9ce4622382b3a62ea7a7000000000000000000000000000000"
+     "condition_id": "0x01cb5aaa210d3d9ce4622382b3a62ea7a7000000000000000000000000000000",
+     "token_ids": [
+      "811608546576175496550562928000539904218902586191533788417047803498256662528",
+      "811608546576175496550562928000539904218902586191533788417047803498256662529"
+     ]
     }
    }
   },
@@ -615,45 +450,57 @@
       "DNK",
       "yngods"
      ],
-     "bid_a": 0.4,
-     "ask_a": 0.41,
-     "mid_a": 0.405,
-     "spread": 0.01,
-     "liquidity": 2166.58,
-     "displayed_a": 0.405,
+     "bid_a": 0.999,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 21259.57,
+     "displayed_a": 0.9995,
      "accepting_orders": true,
-     "reliable": true,
-     "condition_id": "0x01248c219b1374ca7f8db81de7453ffaf1000000000000000000000000000000"
+     "reliable": false,
+     "condition_id": "0x01248c219b1374ca7f8db81de7453ffaf1000000000000000000000000000000",
+     "token_ids": [
+      "516886493413487950328606160178516734990662878139819250610841714909660577792",
+      "516886493413487950328606160178516734990662878139819250610841714909660577793"
+     ]
     },
     "map2": {
      "outcomes": [
       "DNK",
       "yngods"
      ],
-     "bid_a": 0.35,
-     "ask_a": 0.7,
-     "mid_a": 0.525,
-     "spread": 0.35,
-     "liquidity": 187.41,
-     "displayed_a": 0.525,
+     "bid_a": 0.43,
+     "ask_a": 0.51,
+     "mid_a": 0.47,
+     "spread": 0.08,
+     "liquidity": 468.52,
+     "displayed_a": 0.47,
      "accepting_orders": true,
-     "reliable": false,
-     "condition_id": "0x01a1897ab2d094f35f1ff8e4ff83ae8f0a000000000000000000000000000000"
+     "reliable": true,
+     "condition_id": "0x01a1897ab2d094f35f1ff8e4ff83ae8f0a000000000000000000000000000000",
+     "token_ids": [
+      "737724073206983473535778099408074888225406792070815491985698079322394329088",
+      "737724073206983473535778099408074888225406792070815491985698079322394329089"
+     ]
     },
     "match": {
      "outcomes": [
       "DNK",
       "yngods"
      ],
-     "bid_a": 0.41,
-     "ask_a": 0.42,
-     "mid_a": 0.415,
+     "bid_a": 0.7,
+     "ask_a": 0.71,
+     "mid_a": 0.705,
      "spread": 0.01,
-     "liquidity": 3094.03,
-     "displayed_a": 0.415,
+     "liquidity": 5395.47,
+     "displayed_a": 0.705,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x019943684c789c11e4764b41b91d9a4ae9000000000000000000000000000000"
+     "condition_id": "0x019943684c789c11e4764b41b91d9a4ae9000000000000000000000000000000",
+     "token_ids": [
+      "723105678387397640417355770757687114913012408325530517050370161751495802880",
+      "723105678387397640417355770757687114913012408325530517050370161751495802881"
+     ]
     }
    }
   },
@@ -672,45 +519,57 @@
       "DENDELE CS",
       "Turma do Pagode"
      ],
-     "bid_a": 0.81,
-     "ask_a": 0.82,
-     "mid_a": 0.815,
+     "bid_a": 0.88,
+     "ask_a": 0.89,
+     "mid_a": 0.885,
      "spread": 0.01,
-     "liquidity": 16415.48,
-     "displayed_a": 0.815,
+     "liquidity": 22764.77,
+     "displayed_a": 0.885,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x011e3fc3b94b3fef7fb76ba087d98134a4000000000000000000000000000000"
+     "condition_id": "0x011e3fc3b94b3fef7fb76ba087d98134a4000000000000000000000000000000",
+     "token_ids": [
+      "505758347249795727742745785965858387181314364934589759154469799523275243520",
+      "505758347249795727742745785965858387181314364934589759154469799523275243521"
+     ]
     },
     "map2": {
      "outcomes": [
       "DENDELE CS",
       "Turma do Pagode"
      ],
-     "bid_a": 0.75,
-     "ask_a": 0.76,
-     "mid_a": 0.755,
-     "spread": 0.01,
-     "liquidity": 4337.68,
-     "displayed_a": 0.755,
+     "bid_a": 0.76,
+     "ask_a": 0.78,
+     "mid_a": 0.77,
+     "spread": 0.02,
+     "liquidity": 10638.97,
+     "displayed_a": 0.77,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x0147bfddf48375f04fc42e28fdbbe52a4d000000000000000000000000000000"
+     "condition_id": "0x0147bfddf48375f04fc42e28fdbbe52a4d000000000000000000000000000000",
+     "token_ids": [
+      "579083207633261075340215493943161448480955324364306280395144855116044042240",
+      "579083207633261075340215493943161448480955324364306280395144855116044042241"
+     ]
     },
     "match": {
      "outcomes": [
       "DENDELE CS",
       "Turma do Pagode"
      ],
-     "bid_a": 0.86,
-     "ask_a": 0.87,
-     "mid_a": 0.865,
+     "bid_a": 0.9,
+     "ask_a": 0.91,
+     "mid_a": 0.905,
      "spread": 0.01,
-     "liquidity": 31359.72,
-     "displayed_a": 0.865,
+     "liquidity": 37723.39,
+     "displayed_a": 0.905,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x0184e3116c8772e7f87cb1f664375c2fd5000000000000000000000000000000"
+     "condition_id": "0x0184e3116c8772e7f87cb1f664375c2fd5000000000000000000000000000000",
+     "token_ids": [
+      "687103827303275845473142625982075976314443912738881136783450473860423483392",
+      "687103827303275845473142625982075976314443912738881136783450473860423483393"
+     ]
     }
    }
   },
@@ -729,15 +588,19 @@
       "BIG Academy",
       "SemperFi Esports"
      ],
-     "bid_a": 0.82,
-     "ask_a": 0.83,
-     "mid_a": 0.825,
+     "bid_a": 0.84,
+     "ask_a": 0.85,
+     "mid_a": 0.845,
      "spread": 0.01,
-     "liquidity": 9127.58,
-     "displayed_a": 0.825,
+     "liquidity": 16995.32,
+     "displayed_a": 0.845,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x0129a2d3e4a35397eaeea0784471a920f9000000000000000000000000000000"
+     "condition_id": "0x0129a2d3e4a35397eaeea0784471a920f9000000000000000000000000000000",
+     "token_ids": [
+      "525877373774498126607232930885585292363472274120341901355227464258151251968",
+      "525877373774498126607232930885585292363472274120341901355227464258151251969"
+     ]
     }
    }
   },
@@ -756,15 +619,19 @@
       "FC Famalicão Esports",
       "ABT Esports"
      ],
-     "bid_a": 0.72,
-     "ask_a": 0.73,
-     "mid_a": 0.725,
-     "spread": 0.01,
-     "liquidity": 10801.52,
-     "displayed_a": 0.725,
+     "bid_a": 0.85,
+     "ask_a": 0.88,
+     "mid_a": 0.865,
+     "spread": 0.03,
+     "liquidity": 8955.64,
+     "displayed_a": 0.865,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01400df896c9499c102faa71e073b54392000000000000000000000000000000"
+     "condition_id": "0x01400df896c9499c102faa71e073b54392000000000000000000000000000000",
+     "token_ids": [
+      "565487485378013356545515499497287247081351468908902630256796567138604154880",
+      "565487485378013356545515499497287247081351468908902630256796567138604154881"
+     ]
     }
    }
   },
@@ -783,15 +650,19 @@
       "ABT Esports",
       "SemperFi Esports"
      ],
-     "bid_a": 0.39,
-     "ask_a": 0.4,
-     "mid_a": 0.395,
+     "bid_a": 0.41,
+     "ask_a": 0.42,
+     "mid_a": 0.415,
      "spread": 0.01,
-     "liquidity": 15017.63,
-     "displayed_a": 0.395,
+     "liquidity": 15043.09,
+     "displayed_a": 0.415,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01b4d722265c23d814f0c0035e219cc9a8000000000000000000000000000000"
+     "condition_id": "0x01b4d722265c23d814f0c0035e219cc9a8000000000000000000000000000000",
+     "token_ids": [
+      "771830116385893509456911790026403775691200105473213415308416006009040928768",
+      "771830116385893509456911790026403775691200105473213415308416006009040928769"
+     ]
     }
    }
   },
@@ -810,15 +681,19 @@
       "Rebels Gaming",
       "FC Famalicão Esports"
      ],
-     "bid_a": 0.58,
-     "ask_a": 0.6,
-     "mid_a": 0.59,
-     "spread": 0.02,
-     "liquidity": 7840.12,
-     "displayed_a": 0.59,
+     "bid_a": 0.6,
+     "ask_a": 0.61,
+     "mid_a": 0.605,
+     "spread": 0.01,
+     "liquidity": 10479.62,
+     "displayed_a": 0.605,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01cf967e04f68667a0f93ad68edb85d164000000000000000000000000000000"
+     "condition_id": "0x01cf967e04f68667a0f93ad68edb85d164000000000000000000000000000000",
+     "token_ids": [
+      "819088850420354267281748512601092365244854658482137621240361512317443112960",
+      "819088850420354267281748512601092365244854658482137621240361512317443112961"
+     ]
     }
    }
   },
@@ -841,11 +716,15 @@
      "ask_a": 0.72,
      "mid_a": 0.69,
      "spread": 0.06,
-     "liquidity": 2863.79,
+     "liquidity": 4457.24,
      "displayed_a": 0.69,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01bac601cadc3e33560a17a18fcd460483000000000000000000000000000000"
+     "condition_id": "0x01bac601cadc3e33560a17a18fcd460483000000000000000000000000000000",
+     "token_ids": [
+      "782312996732342692558200494460755273130124295894406054237753275389558390784",
+      "782312996732342692558200494460755273130124295894406054237753275389558390785"
+     ]
     },
     "map2": {
      "outcomes": [
@@ -856,26 +735,34 @@
      "ask_a": 0.72,
      "mid_a": 0.715,
      "spread": 0.01,
-     "liquidity": 2438.97,
+     "liquidity": 3258.16,
      "displayed_a": 0.715,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01944948c88e8fcb64bd4e43643bbcf7af000000000000000000000000000000"
+     "condition_id": "0x01944948c88e8fcb64bd4e43643bbcf7af000000000000000000000000000000",
+     "token_ids": [
+      "714312003891047829512646367408311763218962418654992772781417723837315809280",
+      "714312003891047829512646367408311763218962418654992772781417723837315809281"
+     ]
     },
     "match": {
      "outcomes": [
       "Without a Roof",
       "Detonate"
      ],
-     "bid_a": 0.76,
-     "ask_a": 0.77,
-     "mid_a": 0.765,
+     "bid_a": 0.75,
+     "ask_a": 0.76,
+     "mid_a": 0.755,
      "spread": 0.01,
-     "liquidity": 10646.9,
-     "displayed_a": 0.765,
+     "liquidity": 14798.08,
+     "displayed_a": 0.755,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01922dfe752442c0dcd3b868c031ae1974000000000000000000000000000000"
+     "condition_id": "0x01922dfe752442c0dcd3b868c031ae1974000000000000000000000000000000",
+     "token_ids": [
+      "710589958789424466891627074830611138814172171289062069688079473222229164032",
+      "710589958789424466891627074830611138814172171289062069688079473222229164033"
+     ]
     }
    }
   },
@@ -902,22 +789,30 @@
      "displayed_a": 0.305,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x019d3a5beae418750acae75003f493fbe7000000000000000000000000000000"
+     "condition_id": "0x019d3a5beae418750acae75003f493fbe7000000000000000000000000000000",
+     "token_ids": [
+      "730110617133642602934083673114635926847797887835295795023992140119465263104",
+      "730110617133642602934083673114635926847797887835295795023992140119465263105"
+     ]
     },
     "map2": {
      "outcomes": [
       "minecraft hangover",
       "Milk"
      ],
-     "bid_a": 0.07,
-     "ask_a": 0.54,
-     "mid_a": 0.305,
-     "spread": 0.47,
-     "liquidity": 21.37,
-     "displayed_a": 0.305,
+     "bid_a": 0.03,
+     "ask_a": 0.57,
+     "mid_a": 0.3,
+     "spread": 0.54,
+     "liquidity": 20.41,
+     "displayed_a": 0.3,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x01c0d2b0acec1025d2e81b480be0c2d534000000000000000000000000000000"
+     "condition_id": "0x01c0d2b0acec1025d2e81b480be0c2d534000000000000000000000000000000",
+     "token_ids": [
+      "793001614914980500867958471986390171863100878183503419874889005292480102400",
+      "793001614914980500867958471986390171863100878183503419874889005292480102401"
+     ]
     },
     "match": {
      "outcomes": [
@@ -928,11 +823,15 @@
      "ask_a": 0.18,
      "mid_a": 0.14,
      "spread": 0.08,
-     "liquidity": 113.01,
+     "liquidity": 1116.67,
      "displayed_a": 0.14,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x014671f6e561f45c846f0cb6d9a8064f4e000000000000000000000000000000"
+     "condition_id": "0x014671f6e561f45c846f0cb6d9a8064f4e000000000000000000000000000000",
+     "token_ids": [
+      "576778696758631695447585477380129320433349841051934947561284664650379558912",
+      "576778696758631695447585477380129320433349841051934947561284664650379558913"
+     ]
     }
    }
   },
@@ -951,45 +850,57 @@
       "FarmVille",
       "Orbit Esports"
      ],
-     "bid_a": 0.51,
-     "ask_a": 0.75,
-     "mid_a": 0.63,
-     "spread": 0.24,
-     "liquidity": 76.44,
-     "displayed_a": 0.63,
+     "bid_a": 0.41,
+     "ask_a": 0.76,
+     "mid_a": 0.585,
+     "spread": 0.35,
+     "liquidity": 95.02,
+     "displayed_a": 0.585,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x013cb117fc4322c15ea99894f63db4a278000000000000000000000000000000"
+     "condition_id": "0x013cb117fc4322c15ea99894f63db4a278000000000000000000000000000000",
+     "token_ids": [
+      "559545928218440273910211589016361592751199509024730898763279090870726426624",
+      "559545928218440273910211589016361592751199509024730898763279090870726426625"
+     ]
     },
     "map2": {
      "outcomes": [
       "FarmVille",
       "Orbit Esports"
      ],
-     "bid_a": 0.51,
-     "ask_a": 0.75,
-     "mid_a": 0.63,
+     "bid_a": 0.52,
+     "ask_a": 0.76,
+     "mid_a": 0.64,
      "spread": 0.24,
-     "liquidity": 71.97,
-     "displayed_a": 0.63,
+     "liquidity": 110.24,
+     "displayed_a": 0.64,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x0153a3ad4f4cec88f83b1fd667ee5ea93c000000000000000000000000000000"
+     "condition_id": "0x0153a3ad4f4cec88f83b1fd667ee5ea93c000000000000000000000000000000",
+     "token_ids": [
+      "600090812036488292242781288875567047494438797012505671361579974395080736768",
+      "600090812036488292242781288875567047494438797012505671361579974395080736769"
+     ]
     },
     "match": {
      "outcomes": [
       "FarmVille",
       "Orbit Esports"
      ],
-     "bid_a": 0.67,
-     "ask_a": 0.72,
-     "mid_a": 0.695,
-     "spread": 0.05,
-     "liquidity": 536.87,
-     "displayed_a": 0.695,
+     "bid_a": 0.68,
+     "ask_a": 0.74,
+     "mid_a": 0.71,
+     "spread": 0.06,
+     "liquidity": 745.72,
+     "displayed_a": 0.71,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01de44dae2682bcb8116bd6efc8c9cd60e000000000000000000000000000000"
+     "condition_id": "0x01de44dae2682bcb8116bd6efc8c9cd60e000000000000000000000000000000",
+     "token_ids": [
+      "845028116827454318054916830284673043436052505021882886669851864359350829056",
+      "845028116827454318054916830284673043436052505021882886669851864359350829057"
+     ]
     }
    }
   },
@@ -1012,11 +923,15 @@
      "ask_a": 0.83,
      "mid_a": 0.69,
      "spread": 0.28,
-     "liquidity": 95.7,
+     "liquidity": 114.26,
      "displayed_a": 0.69,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x0188c07724166fedc7ee1ae21eb874402c000000000000000000000000000000"
+     "condition_id": "0x0188c07724166fedc7ee1ae21eb874402c000000000000000000000000000000",
+     "token_ids": [
+      "693932396725836474201596779229425636575749467404244590742015785831975878656",
+      "693932396725836474201596779229425636575749467404244590742015785831975878657"
+     ]
     },
     "map2": {
      "outcomes": [
@@ -1027,26 +942,34 @@
      "ask_a": 0.83,
      "mid_a": 0.69,
      "spread": 0.28,
-     "liquidity": 93.73,
+     "liquidity": 137.84,
      "displayed_a": 0.69,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x01c356faeb41e5b15f55cd9576f974bfbb000000000000000000000000000000"
+     "condition_id": "0x01c356faeb41e5b15f55cd9576f974bfbb000000000000000000000000000000",
+     "token_ids": [
+      "797448341163039202151897695730229047001468348688523721485240266300753707008",
+      "797448341163039202151897695730229047001468348688523721485240266300753707009"
+     ]
     },
     "match": {
      "outcomes": [
       "Swole Patrol",
       "Keep Talking"
      ],
-     "bid_a": 0.82,
+     "bid_a": 0.83,
      "ask_a": 0.84,
-     "mid_a": 0.83,
-     "spread": 0.02,
-     "liquidity": 1445.83,
-     "displayed_a": 0.83,
+     "mid_a": 0.835,
+     "spread": 0.01,
+     "liquidity": 3204.22,
+     "displayed_a": 0.835,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x013825fdf454d202f68cea13340e8c0c24000000000000000000000000000000"
+     "condition_id": "0x013825fdf454d202f68cea13340e8c0c24000000000000000000000000000000",
+     "token_ids": [
+      "551518495423286189222588059552511074278283530107172599686696224050894602240",
+      "551518495423286189222588059552511074278283530107172599686696224050894602241"
+     ]
     }
    }
   },
@@ -1069,11 +992,15 @@
      "ask_a": 0.8,
      "mid_a": 0.79,
      "spread": 0.02,
-     "liquidity": 2598.11,
+     "liquidity": 2613.36,
      "displayed_a": 0.79,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x014a43f418f6b29d92f847acc38c7147e9000000000000000000000000000000"
+     "condition_id": "0x014a43f418f6b29d92f847acc38c7147e9000000000000000000000000000000",
+     "token_ids": [
+      "583528529238069135693523492054671134957919573321053750687267903254067937280",
+      "583528529238069135693523492054671134957919573321053750687267903254067937281"
+     ]
     },
     "map2": {
      "outcomes": [
@@ -1084,11 +1011,15 @@
      "ask_a": 0.8,
      "mid_a": 0.795,
      "spread": 0.01,
-     "liquidity": 2435.08,
+     "liquidity": 2443.44,
      "displayed_a": 0.795,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x013df00b919a52c947e65864db384c486b000000000000000000000000000000"
+     "condition_id": "0x013df00b919a52c947e65864db384c486b000000000000000000000000000000",
+     "token_ids": [
+      "561747250551158156221641574160296797210798564904178023368177069519424978944",
+      "561747250551158156221641574160296797210798564904178023368177069519424978945"
+     ]
     },
     "match": {
      "outcomes": [
@@ -1099,11 +1030,15 @@
      "ask_a": 0.88,
      "mid_a": 0.875,
      "spread": 0.01,
-     "liquidity": 5191.45,
+     "liquidity": 5305.23,
      "displayed_a": 0.875,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x019f9a8c00a92b359e1859c984ac9c8a45000000000000000000000000000000"
+     "condition_id": "0x019f9a8c00a92b359e1859c984ac9c8a45000000000000000000000000000000",
+     "token_ids": [
+      "734308175282560647135501799943026328877432278667914586952116181885253582848",
+      "734308175282560647135501799943026328877432278667914586952116181885253582849"
+     ]
     }
    }
   },
@@ -1122,30 +1057,38 @@
       "Marsborne",
       "Iowa Stormboar"
      ],
-     "bid_a": 0.71,
-     "ask_a": 0.89,
+     "bid_a": 0.72,
+     "ask_a": 0.88,
      "mid_a": 0.8,
-     "spread": 0.18,
-     "liquidity": 1032.39,
+     "spread": 0.16,
+     "liquidity": 1185.03,
      "displayed_a": 0.8,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x01edf371bbd78b83488517adbd53c9258e000000000000000000000000000000"
+     "condition_id": "0x01edf371bbd78b83488517adbd53c9258e000000000000000000000000000000",
+     "token_ids": [
+      "872735793554055569950079774996721412786600311280176334707184066561849688064",
+      "872735793554055569950079774996721412786600311280176334707184066561849688065"
+     ]
     },
     "map2": {
      "outcomes": [
       "Marsborne",
       "Iowa Stormboar"
      ],
-     "bid_a": 0.71,
-     "ask_a": 0.92,
+     "bid_a": 0.72,
+     "ask_a": 0.91,
      "mid_a": 0.815,
-     "spread": 0.21,
-     "liquidity": 1039.62,
+     "spread": 0.19,
+     "liquidity": 1152.02,
      "displayed_a": 0.815,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x012211f0e54f0e5dcf689dedf0589077de000000000000000000000000000000"
+     "condition_id": "0x012211f0e54f0e5dcf689dedf0589077de000000000000000000000000000000",
+     "token_ids": [
+      "512509473009863604412509516914964231917080779107173868689325649815404544000",
+      "512509473009863604412509516914964231917080779107173868689325649815404544001"
+     ]
     },
     "match": {
      "outcomes": [
@@ -1156,11 +1099,15 @@
      "ask_a": 0.91,
      "mid_a": 0.905,
      "spread": 0.01,
-     "liquidity": 3669.96,
+     "liquidity": 3916.65,
      "displayed_a": 0.905,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x016c37477888947d46bd778f26b43fd8c5000000000000000000000000000000"
+     "condition_id": "0x016c37477888947d46bd778f26b43fd8c5000000000000000000000000000000",
+     "token_ids": [
+      "643513854478279513050647628028075684375841356076193867893290835024159965184",
+      "643513854478279513050647628028075684375841356076193867893290835024159965185"
+     ]
     }
    }
   },
@@ -1179,30 +1126,38 @@
       "The ESEA Clout Tokens",
       "The Milkmen"
      ],
-     "bid_a": 0.4,
-     "ask_a": 0.65,
-     "mid_a": 0.525,
-     "spread": 0.25,
-     "liquidity": 136.61,
-     "displayed_a": 0.525,
+     "bid_a": 0.19,
+     "ask_a": 0.91,
+     "mid_a": 0.55,
+     "spread": 0.72,
+     "liquidity": 86.97,
+     "displayed_a": 0.55,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x01018193925dc89cae601f6769a5330a7a000000000000000000000000000000"
+     "condition_id": "0x01018193925dc89cae601f6769a5330a7a000000000000000000000000000000",
+     "token_ids": [
+      "454973999453115762255000482632444730982878702432961733615517618197338521600",
+      "454973999453115762255000482632444730982878702432961733615517618197338521601"
+     ]
     },
     "map2": {
      "outcomes": [
       "The ESEA Clout Tokens",
       "The Milkmen"
      ],
-     "bid_a": 0.4,
-     "ask_a": 0.7,
-     "mid_a": 0.55,
-     "spread": 0.3,
-     "liquidity": 116.4,
-     "displayed_a": 0.55,
+     "bid_a": 0.35,
+     "ask_a": 0.93,
+     "mid_a": 0.64,
+     "spread": 0.58,
+     "liquidity": 114.84,
+     "displayed_a": 0.64,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x01437c4f994f34650481b5a194a068e574000000000000000000000000000000"
+     "condition_id": "0x01437c4f994f34650481b5a194a068e574000000000000000000000000000000",
+     "token_ids": [
+      "571549564451570408438014323027968094638540379370227839284188956243764707328",
+      "571549564451570408438014323027968094638540379370227839284188956243764707329"
+     ]
     },
     "match": {
      "outcomes": [
@@ -1210,14 +1165,18 @@
       "The Milkmen"
      ],
      "bid_a": 0.5,
-     "ask_a": 0.55,
-     "mid_a": 0.525,
-     "spread": 0.05,
-     "liquidity": 765.33,
-     "displayed_a": 0.525,
+     "ask_a": 0.56,
+     "mid_a": 0.53,
+     "spread": 0.06,
+     "liquidity": 541.88,
+     "displayed_a": 0.53,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x015c0d20f3dc37f445ac201d878c9aab03000000000000000000000000000000"
+     "condition_id": "0x015c0d20f3dc37f445ac201d878c9aab03000000000000000000000000000000",
+     "token_ids": [
+      "614953389645158913870379410116152679568471617363199965831407750468673208320",
+      "614953389645158913870379410116152679568471617363199965831407750468673208321"
+     ]
     }
    }
   },
@@ -1236,15 +1195,19 @@
       "6yuBoJlbl",
       "Maestro"
      ],
-     "bid_a": 0.77,
-     "ask_a": 0.88,
-     "mid_a": 0.825,
-     "spread": 0.11,
-     "liquidity": 853.35,
-     "displayed_a": 0.825,
+     "bid_a": 0.83,
+     "ask_a": 0.87,
+     "mid_a": 0.85,
+     "spread": 0.04,
+     "liquidity": 1211.78,
+     "displayed_a": 0.85,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x0181f6fdec11ffb7b2220e9b84ec0bab95000000000000000000000000000000"
+     "condition_id": "0x0181f6fdec11ffb7b2220e9b84ec0bab95000000000000000000000000000000",
+     "token_ids": [
+      "681940795268600385119970661877481164388226906483507306875087437342284185600",
+      "681940795268600385119970661877481164388226906483507306875087437342284185601"
+     ]
     }
    }
   },
@@ -1263,15 +1226,19 @@
       "Nora Gaming",
       "Stallions"
      ],
-     "bid_a": 0.54,
-     "ask_a": 0.62,
-     "mid_a": 0.58,
-     "spread": 0.08,
-     "liquidity": 395.46,
-     "displayed_a": 0.58,
+     "bid_a": 0.55,
+     "ask_a": 0.59,
+     "mid_a": 0.57,
+     "spread": 0.04,
+     "liquidity": 464.98,
+     "displayed_a": 0.57,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01d844eb95b5d95aa39ec16b16388f7483000000000000000000000000000000"
+     "condition_id": "0x01d844eb95b5d95aa39ec16b16388f7483000000000000000000000000000000",
+     "token_ids": [
+      "834427484680785756641733638010918028313114461881520786090991043907772481536",
+      "834427484680785756641733638010918028313114461881520786090991043907772481537"
+     ]
     }
    }
   },
@@ -1290,15 +1257,19 @@
       "Iraq",
       "Egypt"
      ],
-     "bid_a": 0.54,
+     "bid_a": 0.53,
      "ask_a": 0.69,
-     "mid_a": 0.615,
-     "spread": 0.15,
-     "liquidity": 438.97,
-     "displayed_a": 0.615,
+     "mid_a": 0.61,
+     "spread": 0.16,
+     "liquidity": 469.37,
+     "displayed_a": 0.61,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x016fe85f6b019edde767a51f2d8cfa0ebd000000000000000000000000000000"
+     "condition_id": "0x016fe85f6b019edde767a51f2d8cfa0ebd000000000000000000000000000000",
+     "token_ids": [
+      "650036650390137712865991997087294240963912364581955514708495964711182925824",
+      "650036650390137712865991997087294240963912364581955514708495964711182925825"
+     ]
     }
    }
   },
@@ -1317,15 +1288,19 @@
       "Lithuania",
       "Kazakhstan"
      ],
-     "bid_a": 0.57,
-     "ask_a": 0.6,
-     "mid_a": 0.585,
+     "bid_a": 0.58,
+     "ask_a": 0.61,
+     "mid_a": 0.595,
      "spread": 0.03,
-     "liquidity": 1326.77,
-     "displayed_a": 0.585,
+     "liquidity": 1409.7,
+     "displayed_a": 0.595,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01a4edb04dbe3aaf5516bd1b6e1e2b18e9000000000000000000000000000000"
+     "condition_id": "0x01a4edb04dbe3aaf5516bd1b6e1e2b18e9000000000000000000000000000000",
+     "token_ids": [
+      "743716234229026428492614096023931052353503099809849133578562669279692455936",
+      "743716234229026428492614096023931052353503099809849133578562669279692455937"
+     ]
     }
    }
   },
@@ -1344,15 +1319,19 @@
       "Indonesia",
       "United States"
      ],
-     "bid_a": 0.14,
+     "bid_a": 0.13,
      "ask_a": 0.17,
-     "mid_a": 0.155,
-     "spread": 0.03,
-     "liquidity": 841.46,
-     "displayed_a": 0.155,
+     "mid_a": 0.15,
+     "spread": 0.04,
+     "liquidity": 817.13,
+     "displayed_a": 0.15,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x0101bb75799d699a06fe5009d89d7d1bbf000000000000000000000000000000"
+     "condition_id": "0x0101bb75799d699a06fe5009d89d7d1bbf000000000000000000000000000000",
+     "token_ids": [
+      "455373489336197705866082988786447181364923566501146031476179713042885378048",
+      "455373489336197705866082988786447181364923566501146031476179713042885378049"
+     ]
     }
    }
   },
@@ -1375,11 +1354,15 @@
      "ask_a": 0.8,
      "mid_a": 0.795,
      "spread": 0.01,
-     "liquidity": 1341.96,
+     "liquidity": 1347.36,
      "displayed_a": 0.795,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x013978a06a8e4006a167db193b74f1185c000000000000000000000000000000"
+     "condition_id": "0x013978a06a8e4006a167db193b74f1185c000000000000000000000000000000",
+     "token_ids": [
+      "553855665650337121223494955151580726629876864677573587931547957965835206656",
+      "553855665650337121223494955151580726629876864677573587931547957965835206657"
+     ]
     }
    }
   },
@@ -1398,15 +1381,19 @@
       "Mongolia",
       "Iran"
      ],
-     "bid_a": 0.66,
-     "ask_a": 0.77,
-     "mid_a": 0.715,
-     "spread": 0.11,
-     "liquidity": 465.26,
-     "displayed_a": 0.715,
+     "bid_a": 0.73,
+     "ask_a": 0.75,
+     "mid_a": 0.74,
+     "spread": 0.02,
+     "liquidity": 1605.54,
+     "displayed_a": 0.74,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01b72a67288d15bcbe94525d3d45021714000000000000000000000000000000"
+     "condition_id": "0x01b72a67288d15bcbe94525d3d45021714000000000000000000000000000000",
+     "token_ids": [
+      "775938515929313273736947229766486673857366071269029961767799021379143073792",
+      "775938515929313273736947229766486673857366071269029961767799021379143073793"
+     ]
     }
    }
   },
@@ -1429,11 +1416,15 @@
      "ask_a": 0.76,
      "mid_a": 0.755,
      "spread": 0.01,
-     "liquidity": 1576.32,
+     "liquidity": 1767.03,
      "displayed_a": 0.755,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x0150af78670c3019bc116694bd1a7ed2ff000000000000000000000000000000"
+     "condition_id": "0x0150af78670c3019bc116694bd1a7ed2ff000000000000000000000000000000",
+     "token_ids": [
+      "594871665422005391577999310328946537540479596778629823114998957544675737600",
+      "594871665422005391577999310328946537540479596778629823114998957544675737601"
+     ]
     }
    }
   },
@@ -1453,29 +1444,37 @@
       "Sökerorg"
      ],
      "bid_a": 0.34,
-     "ask_a": 0.39,
-     "mid_a": 0.365,
-     "spread": 0.05,
-     "liquidity": 358.26,
-     "displayed_a": 0.365,
+     "ask_a": 0.38,
+     "mid_a": 0.36,
+     "spread": 0.04,
+     "liquidity": 454.81,
+     "displayed_a": 0.36,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x0194ca69423235a5986aca703f408ed1e9000000000000000000000000000000"
+     "condition_id": "0x0194ca69423235a5986aca703f408ed1e9000000000000000000000000000000",
+     "token_ids": [
+      "715203204698185278120571593463397236952175651696533526979152135067678015488",
+      "715203204698185278120571593463397236952175651696533526979152135067678015489"
+     ]
     },
     "map2": {
      "outcomes": [
       "Coinstep United",
       "Sökerorg"
      ],
-     "bid_a": 0.26,
+     "bid_a": 0.25,
      "ask_a": 0.31,
-     "mid_a": 0.285,
-     "spread": 0.05,
-     "liquidity": 309.81,
-     "displayed_a": 0.285,
+     "mid_a": 0.28,
+     "spread": 0.06,
+     "liquidity": 343.29,
+     "displayed_a": 0.28,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01356d72280edbc9829d9d7c1a7bf117bc000000000000000000000000000000"
+     "condition_id": "0x01356d72280edbc9829d9d7c1a7bf117bc000000000000000000000000000000",
+     "token_ids": [
+      "546711111020845101491746388362714403908762635840475005151168377386119987200",
+      "546711111020845101491746388362714403908762635840475005151168377386119987201"
+     ]
     },
     "match": {
      "outcomes": [
@@ -1483,14 +1482,18 @@
       "Sökerorg"
      ],
      "bid_a": 0.26,
-     "ask_a": 0.35,
-     "mid_a": 0.305,
-     "spread": 0.09,
-     "liquidity": 1766.88,
-     "displayed_a": 0.305,
+     "ask_a": 0.3,
+     "mid_a": 0.28,
+     "spread": 0.04,
+     "liquidity": 1930.0,
+     "displayed_a": 0.28,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01d725d2ff52097da58eb9e060d61e4414000000000000000000000000000000"
+     "condition_id": "0x01d725d2ff52097da58eb9e060d61e4414000000000000000000000000000000",
+     "token_ids": [
+      "832446020602632841774966345428716643104185865060274590137707230598212354048",
+      "832446020602632841774966345428716643104185865060274590137707230598212354049"
+     ]
     }
    }
   },
@@ -1513,11 +1516,15 @@
      "ask_a": 0.76,
      "mid_a": 0.74,
      "spread": 0.04,
-     "liquidity": 2840.35,
+     "liquidity": 2491.7,
      "displayed_a": 0.74,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x011cff832b0c43de09733f503d64cb0192000000000000000000000000000000"
+     "condition_id": "0x011cff832b0c43de09733f503d64cb0192000000000000000000000000000000",
+     "token_ids": [
+      "503548048001980254118456566617072507423990068609286086782514077259049992192",
+      "503548048001980254118456566617072507423990068609286086782514077259049992193"
+     ]
     },
     "map2": {
      "outcomes": [
@@ -1528,26 +1535,34 @@
      "ask_a": 0.77,
      "mid_a": 0.75,
      "spread": 0.04,
-     "liquidity": 2870.73,
+     "liquidity": 2378.67,
      "displayed_a": 0.75,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01e9b525178ba91763c6c285f9815f5dc0000000000000000000000000000000"
+     "condition_id": "0x01e9b525178ba91763c6c285f9815f5dc0000000000000000000000000000000",
+     "token_ids": [
+      "865238430763061424878487807492382790076724396850788140628238078364004384768",
+      "865238430763061424878487807492382790076724396850788140628238078364004384769"
+     ]
     },
     "match": {
      "outcomes": [
       "Phantom",
       "Donstu Esports"
      ],
-     "bid_a": 0.82,
+     "bid_a": 0.81,
      "ask_a": 0.83,
-     "mid_a": 0.825,
-     "spread": 0.01,
-     "liquidity": 5805.1,
-     "displayed_a": 0.825,
+     "mid_a": 0.82,
+     "spread": 0.02,
+     "liquidity": 5587.17,
+     "displayed_a": 0.82,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x0119a6a107177c1d94a16e239baf1f9ed9000000000000000000000000000000"
+     "condition_id": "0x0119a6a107177c1d94a16e239baf1f9ed9000000000000000000000000000000",
+     "token_ids": [
+      "497634056394553780336974776284905042914843382126283096902947733428015988736",
+      "497634056394553780336974776284905042914843382126283096902947733428015988737"
+     ]
     }
    }
   },
@@ -1566,45 +1581,57 @@
       "NEXVOID",
       "TYLOO"
      ],
-     "bid_a": 0.25,
+     "bid_a": 0.22,
      "ask_a": 0.27,
-     "mid_a": 0.26,
-     "spread": 0.02,
-     "liquidity": 1021.57,
-     "displayed_a": 0.26,
+     "mid_a": 0.245,
+     "spread": 0.05,
+     "liquidity": 2328.06,
+     "displayed_a": 0.245,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01d463dcf5fc8c6290326999df7adc8a5d000000000000000000000000000000"
+     "condition_id": "0x01d463dcf5fc8c6290326999df7adc8a5d000000000000000000000000000000",
+     "token_ids": [
+      "827573656298286741126305430870161650078479521861945847012336629292004802560",
+      "827573656298286741126305430870161650078479521861945847012336629292004802561"
+     ]
     },
     "map2": {
      "outcomes": [
       "NEXVOID",
       "TYLOO"
      ],
-     "bid_a": 0.24,
+     "bid_a": 0.22,
      "ask_a": 0.25,
-     "mid_a": 0.245,
-     "spread": 0.01,
-     "liquidity": 1234.31,
-     "displayed_a": 0.245,
+     "mid_a": 0.235,
+     "spread": 0.03,
+     "liquidity": 1626.04,
+     "displayed_a": 0.235,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01d244d9a9f2143ee26bbdc831087ee7d8000000000000000000000000000000"
+     "condition_id": "0x01d244d9a9f2143ee26bbdc831087ee7d8000000000000000000000000000000",
+     "token_ids": [
+      "823825919144098478809311378341422097435800273220039684525606679290677559296",
+      "823825919144098478809311378341422097435800273220039684525606679290677559297"
+     ]
     },
     "match": {
      "outcomes": [
       "NEXVOID",
       "TYLOO"
      ],
-     "bid_a": 0.21,
-     "ask_a": 0.22,
-     "mid_a": 0.215,
+     "bid_a": 0.2,
+     "ask_a": 0.21,
+     "mid_a": 0.205,
      "spread": 0.01,
-     "liquidity": 7679.69,
-     "displayed_a": 0.215,
+     "liquidity": 10490.74,
+     "displayed_a": 0.205,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x017ce9265f51148aea9cf54c87ca6e512d000000000000000000000000000000"
+     "condition_id": "0x017ce9265f51148aea9cf54c87ca6e512d000000000000000000000000000000",
+     "token_ids": [
+      "673011026030583784880746281325476142174852898783450162965596494644583071744",
+      "673011026030583784880746281325476142174852898783450162965596494644583071745"
+     ]
     }
    }
   },
@@ -1623,15 +1650,19 @@
       "Butterfly",
       "GLITCH"
      ],
-     "bid_a": 0.61,
-     "ask_a": 0.64,
+     "bid_a": 0.6,
+     "ask_a": 0.65,
      "mid_a": 0.625,
-     "spread": 0.03,
-     "liquidity": 1102.32,
+     "spread": 0.05,
+     "liquidity": 1797.42,
      "displayed_a": 0.625,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x015cd3af99f58054b2330dfcad87d3cd4e000000000000000000000000000000"
+     "condition_id": "0x015cd3af99f58054b2330dfcad87d3cd4e000000000000000000000000000000",
+     "token_ids": [
+      "616323781226491306156922051662127544182403757441276644533883555749937807360",
+      "616323781226491306156922051662127544182403757441276644533883555749937807361"
+     ]
     },
     "map2": {
      "outcomes": [
@@ -1642,11 +1673,15 @@
      "ask_a": 0.74,
      "mid_a": 0.675,
      "spread": 0.13,
-     "liquidity": 849.58,
+     "liquidity": 600.54,
      "displayed_a": 0.675,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x012b34a7a7ebcffca4a4c4e35b0f42d6d8000000000000000000000000000000"
+     "condition_id": "0x012b34a7a7ebcffca4a4c4e35b0f42d6d8000000000000000000000000000000",
+     "token_ids": [
+      "528650683174023761452718274490847917726143945645673291966957177464990728192",
+      "528650683174023761452718274490847917726143945645673291966957177464990728193"
+     ]
     },
     "match": {
      "outcomes": [
@@ -1654,14 +1689,18 @@
       "GLITCH"
      ],
      "bid_a": 0.58,
-     "ask_a": 0.62,
-     "mid_a": 0.6,
-     "spread": 0.04,
-     "liquidity": 7025.78,
-     "displayed_a": 0.6,
+     "ask_a": 0.61,
+     "mid_a": 0.595,
+     "spread": 0.03,
+     "liquidity": 6818.87,
+     "displayed_a": 0.595,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x015d73352cb2d89b557debcb62a3f4bf08000000000000000000000000000000"
+     "condition_id": "0x015d73352cb2d89b557debcb62a3f4bf08000000000000000000000000000000",
+     "token_ids": [
+      "617424760022024264725928530631660083832414960537815820877556894239568166912",
+      "617424760022024264725928530631660083832414960537815820877556894239568166913"
+     ]
     }
    }
   },
@@ -1680,45 +1719,57 @@
       "Luminosity",
       "Hype Tech"
      ],
-     "bid_a": 0.62,
-     "ask_a": 0.66,
-     "mid_a": 0.64,
-     "spread": 0.04,
-     "liquidity": 259.74,
-     "displayed_a": 0.64,
+     "bid_a": 0.66,
+     "ask_a": 0.77,
+     "mid_a": 0.715,
+     "spread": 0.11,
+     "liquidity": 1913.53,
+     "displayed_a": 0.715,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x011cacffc497612d641c1448931c1aa531000000000000000000000000000000"
+     "condition_id": "0x011cacffc497612d641c1448931c1aa531000000000000000000000000000000",
+     "token_ids": [
+      "502978562258592371976880565187080038684328519406301703572866749146427555840",
+      "502978562258592371976880565187080038684328519406301703572866749146427555841"
+     ]
     },
     "map2": {
      "outcomes": [
       "Luminosity",
       "Hype Tech"
      ],
-     "bid_a": 0.69,
+     "bid_a": 0.72,
      "ask_a": 0.74,
-     "mid_a": 0.715,
-     "spread": 0.05,
-     "liquidity": 230.89,
-     "displayed_a": 0.715,
+     "mid_a": 0.73,
+     "spread": 0.02,
+     "liquidity": 1380.06,
+     "displayed_a": 0.73,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x0172bd45df39825a91cc0405624b0f95a6000000000000000000000000000000"
+     "condition_id": "0x0172bd45df39825a91cc0405624b0f95a6000000000000000000000000000000",
+     "token_ids": [
+      "655039727772164604385711226831650954496376298251466651212165946434738192384",
+      "655039727772164604385711226831650954496376298251466651212165946434738192385"
+     ]
     },
     "match": {
      "outcomes": [
       "Luminosity",
       "Hype Tech"
      ],
-     "bid_a": 0.78,
-     "ask_a": 0.81,
-     "mid_a": 0.795,
-     "spread": 0.03,
-     "liquidity": 5533.75,
-     "displayed_a": 0.795,
+     "bid_a": 0.76,
+     "ask_a": 0.77,
+     "mid_a": 0.765,
+     "spread": 0.01,
+     "liquidity": 7826.32,
+     "displayed_a": 0.765,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01c899cf4034759ce332703855dc6ac44f000000000000000000000000000000"
+     "condition_id": "0x01c899cf4034759ce332703855dc6ac44f000000000000000000000000000000",
+     "token_ids": [
+      "806743816200529533314638162956359338836499464867126228578637260003660005376",
+      "806743816200529533314638162956359338836499464867126228578637260003660005377"
+     ]
     }
    }
   },
@@ -1737,30 +1788,38 @@
       "B8",
       "Monte"
      ],
-     "bid_a": 0.51,
-     "ask_a": 0.61,
-     "mid_a": 0.56,
-     "spread": 0.1,
-     "liquidity": 1524.19,
-     "displayed_a": 0.56,
+     "bid_a": 0.56,
+     "ask_a": 0.62,
+     "mid_a": 0.59,
+     "spread": 0.06,
+     "liquidity": 2055.39,
+     "displayed_a": 0.59,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x017278ae3aef40ff5443767de90287b64c000000000000000000000000000000"
+     "condition_id": "0x017278ae3aef40ff5443767de90287b64c000000000000000000000000000000",
+     "token_ids": [
+      "654566320766873414649806171578759680126676327668495602614520364663656415232",
+      "654566320766873414649806171578759680126676327668495602614520364663656415233"
+     ]
     },
     "map2": {
      "outcomes": [
       "B8",
       "Monte"
      ],
-     "bid_a": 0.65,
-     "ask_a": 0.7,
-     "mid_a": 0.675,
-     "spread": 0.05,
-     "liquidity": 1123.14,
-     "displayed_a": 0.675,
+     "bid_a": 0.51,
+     "ask_a": 0.65,
+     "mid_a": 0.58,
+     "spread": 0.14,
+     "liquidity": 2019.86,
+     "displayed_a": 0.58,
      "accepting_orders": true,
-     "reliable": true,
-     "condition_id": "0x01611d7014eea30055aab0b725184159a7000000000000000000000000000000"
+     "reliable": false,
+     "condition_id": "0x01611d7014eea30055aab0b725184159a7000000000000000000000000000000",
+     "token_ids": [
+      "623900186229268603097909155053094274295951059659746756086084278103977230336",
+      "623900186229268603097909155053094274295951059659746756086084278103977230337"
+     ]
     },
     "match": {
      "outcomes": [
@@ -1768,14 +1827,18 @@
       "Monte"
      ],
      "bid_a": 0.65,
-     "ask_a": 0.67,
-     "mid_a": 0.66,
-     "spread": 0.02,
-     "liquidity": 3335.17,
-     "displayed_a": 0.66,
+     "ask_a": 0.66,
+     "mid_a": 0.655,
+     "spread": 0.01,
+     "liquidity": 4920.29,
+     "displayed_a": 0.655,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01ccbfa689a203a964a90b0fc2665e3def000000000000000000000000000000"
+     "condition_id": "0x01ccbfa689a203a964a90b0fc2665e3def000000000000000000000000000000",
+     "token_ids": [
+      "814072373195873313574276271234644136497653215307527924075663157965795360768",
+      "814072373195873313574276271234644136497653215307527924075663157965795360769"
+     ]
     }
    }
   },
@@ -1798,11 +1861,15 @@
      "ask_a": 0.69,
      "mid_a": 0.685,
      "spread": 0.01,
-     "liquidity": 989.58,
+     "liquidity": 2001.7,
      "displayed_a": 0.685,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x0107231857211a12b2497376c9ec1884fd000000000000000000000000000000"
+     "condition_id": "0x0107231857211a12b2497376c9ec1884fd000000000000000000000000000000",
+     "token_ids": [
+      "464922995373359445539262205942414668418799468686805857772001770011787001856",
+      "464922995373359445539262205942414668418799468686805857772001770011787001857"
+     ]
     },
     "map2": {
      "outcomes": [
@@ -1813,11 +1880,15 @@
      "ask_a": 0.73,
      "mid_a": 0.715,
      "spread": 0.03,
-     "liquidity": 864.47,
+     "liquidity": 807.48,
      "displayed_a": 0.715,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x010ff7c945ec2c260fc54d8aaf8d198000000000000000000000000000000000"
+     "condition_id": "0x010ff7c945ec2c260fc54d8aaf8d198000000000000000000000000000000000",
+     "token_ids": [
+      "480525712215583358054075907343271410385896335800863549226922960912407068672",
+      "480525712215583358054075907343271410385896335800863549226922960912407068673"
+     ]
     },
     "match": {
      "outcomes": [
@@ -1828,11 +1899,15 @@
      "ask_a": 0.84,
      "mid_a": 0.835,
      "spread": 0.01,
-     "liquidity": 6074.36,
+     "liquidity": 6187.11,
      "displayed_a": 0.835,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01a878eb454a552b2341fb9315392e5cad000000000000000000000000000000"
+     "condition_id": "0x01a878eb454a552b2341fb9315392e5cad000000000000000000000000000000",
+     "token_ids": [
+      "749977707912243423752704278734699338818820749590365744850337251813104812032",
+      "749977707912243423752704278734699338818820749590365744850337251813104812033"
+     ]
     }
    }
   },
@@ -1851,15 +1926,19 @@
       "Envy",
       "Eternal Fire"
      ],
-     "bid_a": 0.45,
-     "ask_a": 0.46,
-     "mid_a": 0.455,
-     "spread": 0.01,
-     "liquidity": 1104.52,
-     "displayed_a": 0.455,
+     "bid_a": 0.34,
+     "ask_a": 0.47,
+     "mid_a": 0.405,
+     "spread": 0.13,
+     "liquidity": 1941.0,
+     "displayed_a": 0.405,
      "accepting_orders": true,
-     "reliable": true,
-     "condition_id": "0x0135c1e273cab2f0544f9f6fc7ec09d7d3000000000000000000000000000000"
+     "reliable": false,
+     "condition_id": "0x0135c1e273cab2f0544f9f6fc7ec09d7d3000000000000000000000000000000",
+     "token_ids": [
+      "547293885203697178269199754805680480309607943790009869896579712365002489856",
+      "547293885203697178269199754805680480309607943790009869896579712365002489857"
+     ]
     },
     "map2": {
      "outcomes": [
@@ -1870,26 +1949,34 @@
      "ask_a": 0.44,
      "mid_a": 0.415,
      "spread": 0.05,
-     "liquidity": 2012.41,
+     "liquidity": 2266.09,
      "displayed_a": 0.415,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x017acf4f617e7f348aa928c8e2987914fb000000000000000000000000000000"
+     "condition_id": "0x017acf4f617e7f348aa928c8e2987914fb000000000000000000000000000000",
+     "token_ids": [
+      "669298992083131724533557858089834641165987338636229724210374681123637690368",
+      "669298992083131724533557858089834641165987338636229724210374681123637690369"
+     ]
     },
     "match": {
      "outcomes": [
       "Envy",
       "Eternal Fire"
      ],
-     "bid_a": 0.4,
-     "ask_a": 0.41,
-     "mid_a": 0.405,
+     "bid_a": 0.41,
+     "ask_a": 0.42,
+     "mid_a": 0.415,
      "spread": 0.01,
-     "liquidity": 4518.52,
-     "displayed_a": 0.405,
+     "liquidity": 4805.03,
+     "displayed_a": 0.415,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x0128e0b26ed4ec21c7a6c5682a800783be000000000000000000000000000000"
+     "condition_id": "0x0128e0b26ed4ec21c7a6c5682a800783be000000000000000000000000000000",
+     "token_ids": [
+      "524537532898532875156481044775279584198552015580071975865796576166163775488",
+      "524537532898532875156481044775279584198552015580071975865796576166163775489"
+     ]
     }
    }
   },
@@ -1912,41 +1999,53 @@
      "ask_a": 0.62,
      "mid_a": 0.58,
      "spread": 0.08,
-     "liquidity": 284.43,
+     "liquidity": 329.5,
      "displayed_a": 0.58,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01d4bb21c41c1a94130d48dbf6eb749036000000000000000000000000000000"
+     "condition_id": "0x01d4bb21c41c1a94130d48dbf6eb749036000000000000000000000000000000",
+     "token_ids": [
+      "828175963214144126450162416695249054953832266256782589912977414684697165824",
+      "828175963214144126450162416695249054953832266256782589912977414684697165825"
+     ]
     },
     "map2": {
      "outcomes": [
       "BRB SHOOTERS",
       "Lilmix"
      ],
-     "bid_a": 0.51,
+     "bid_a": 0.38,
      "ask_a": 0.6,
-     "mid_a": 0.555,
-     "spread": 0.09,
-     "liquidity": 305.8,
-     "displayed_a": 0.555,
+     "mid_a": 0.49,
+     "spread": 0.22,
+     "liquidity": 292.2,
+     "displayed_a": 0.49,
      "accepting_orders": true,
-     "reliable": true,
-     "condition_id": "0x0183850aa95b1e4c0d01d9cdbd3162c5cd000000000000000000000000000000"
+     "reliable": false,
+     "condition_id": "0x0183850aa95b1e4c0d01d9cdbd3162c5cd000000000000000000000000000000",
+     "token_ids": [
+      "684688033768085758224080893988821974291735053368593911895822350455500963840",
+      "684688033768085758224080893988821974291735053368593911895822350455500963841"
+     ]
     },
     "match": {
      "outcomes": [
       "BRB SHOOTERS",
       "Lilmix"
      ],
-     "bid_a": 0.57,
-     "ask_a": 0.62,
-     "mid_a": 0.595,
-     "spread": 0.05,
-     "liquidity": 1287.07,
-     "displayed_a": 0.595,
+     "bid_a": 0.58,
+     "ask_a": 0.6,
+     "mid_a": 0.59,
+     "spread": 0.02,
+     "liquidity": 1245.59,
+     "displayed_a": 0.59,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01a19af3f93c4cd90d7a8374ddd0c381d6000000000000000000000000000000"
+     "condition_id": "0x01a19af3f93c4cd90d7a8374ddd0c381d6000000000000000000000000000000",
+     "token_ids": [
+      "737844672464598813448461489600483492306134308753335884490383771956989132800",
+      "737844672464598813448461489600483492306134308753335884490383771956989132801"
+     ]
     }
    }
   },
@@ -1973,37 +2072,187 @@
      "displayed_a": 0.555,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x01cd44ab22ee227e0f45bd45c5a7b45209000000000000000000000000000000"
+     "condition_id": "0x01cd44ab22ee227e0f45bd45c5a7b45209000000000000000000000000000000",
+     "token_ids": [
+      "814990429443877882109208803024320611885451159278664354356649744456822554624",
+      "814990429443877882109208803024320611885451159278664354356649744456822554625"
+     ]
     },
     "map2": {
      "outcomes": [
       "fnatic",
       "magic"
      ],
-     "bid_a": 0.51,
+     "bid_a": 0.45,
      "ask_a": 0.63,
-     "mid_a": 0.57,
-     "spread": 0.12,
-     "liquidity": 2014.34,
-     "displayed_a": 0.57,
+     "mid_a": 0.54,
+     "spread": 0.18,
+     "liquidity": 1997.78,
+     "displayed_a": 0.54,
      "accepting_orders": true,
-     "reliable": true,
-     "condition_id": "0x018ab4a85fd9dfee3c05f971e22010f879000000000000000000000000000000"
+     "reliable": false,
+     "condition_id": "0x018ab4a85fd9dfee3c05f971e22010f879000000000000000000000000000000",
+     "token_ids": [
+      "697384597230441981998501868845817687842202230576088309753395815974352977920",
+      "697384597230441981998501868845817687842202230576088309753395815974352977921"
+     ]
     },
     "match": {
      "outcomes": [
       "fnatic",
       "magic"
      ],
-     "bid_a": 0.54,
+     "bid_a": 0.55,
      "ask_a": 0.56,
-     "mid_a": 0.55,
-     "spread": 0.02,
-     "liquidity": 9902.45,
-     "displayed_a": 0.55,
+     "mid_a": 0.555,
+     "spread": 0.01,
+     "liquidity": 10137.17,
+     "displayed_a": 0.555,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x017b78622ab779e0d67751fa86932638c8000000000000000000000000000000"
+     "condition_id": "0x017b78622ab779e0d67751fa86932638c8000000000000000000000000000000",
+     "token_ids": [
+      "670465893685989843738946222385137396077641469596355190284584483353647906816",
+      "670465893685989843738946222385137396077641469596355190284584483353647906817"
+     ]
+    }
+   }
+  },
+  {
+   "id": "1573996",
+   "slug": "cs2-ill4-9ine-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-ill4-9ine-2026-12-17",
+   "title": "Counter-Strike: ILLYRIANS vs 9INE (BO3) - DraculaN Playoffs",
+   "starts_at": "2026-12-17T15:30:00Z",
+   "best_of": 3,
+   "team_a": "ILLYRIANS",
+   "team_b": "9INE",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "ILLYRIANS",
+      "9INE"
+     ],
+     "bid_a": 0.03,
+     "ask_a": 0.97,
+     "mid_a": 0.5,
+     "spread": 0.94,
+     "liquidity": 69.5,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01e1f441648b401e8a03d3c238eed2218e000000000000000000000000000000",
+     "token_ids": [
+      "851539227252066610839918773853049631892783006854202881233882412537304055808",
+      "851539227252066610839918773853049631892783006854202881233882412537304055809"
+     ]
+    },
+    "map2": {
+     "outcomes": [
+      "ILLYRIANS",
+      "9INE"
+     ],
+     "bid_a": 0.03,
+     "ask_a": 0.97,
+     "mid_a": 0.5,
+     "spread": 0.94,
+     "liquidity": 69.5,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x010e8ddf0f19ce3ac7659252751dd09393000000000000000000000000000000",
+     "token_ids": [
+      "478027867383468189784020604993672385315104175562995891295859364666544226304",
+      "478027867383468189784020604993672385315104175562995891295859364666544226305"
+     ]
+    },
+    "match": {
+     "outcomes": [
+      "ILLYRIANS",
+      "9INE"
+     ],
+     "bid_a": 0.03,
+     "ask_a": 0.97,
+     "mid_a": 0.5,
+     "spread": 0.94,
+     "liquidity": 92.5,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x012cfdf515bfe204e33f0f5689c42b47b8000000000000000000000000000000",
+     "token_ids": [
+      "531806868736680929750221663651904244554308048574910125778980408753381179392",
+      "531806868736680929750221663651904244554308048574910125778980408753381179393"
+     ]
+    }
+   }
+  },
+  {
+   "id": "1573995",
+   "slug": "cs2-pure-hotu-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-pure-hotu-2026-12-17",
+   "title": "Counter-Strike: PURE vs HOTU (BO3) - DraculaN Playoffs",
+   "starts_at": "2026-12-17T15:30:00Z",
+   "best_of": 3,
+   "team_a": "PURE",
+   "team_b": "HOTU",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "PURE",
+      "HOTU"
+     ],
+     "bid_a": 0.03,
+     "ask_a": 0.97,
+     "mid_a": 0.5,
+     "spread": 0.94,
+     "liquidity": 69.5,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x014183f63094dbe33372adde10ab80032c000000000000000000000000000000",
+     "token_ids": [
+      "568068673828398067016698619157103605976429853220368390171514094073237471232",
+      "568068673828398067016698619157103605976429853220368390171514094073237471233"
+     ]
+    },
+    "map2": {
+     "outcomes": [
+      "PURE",
+      "HOTU"
+     ],
+     "bid_a": 0.03,
+     "ask_a": 0.97,
+     "mid_a": 0.5,
+     "spread": 0.94,
+     "liquidity": 69.5,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x0134de83944c7c3d067166cafcc510d9e8000000000000000000000000000000",
+     "token_ids": [
+      "545724631011426672320521047961362895873240465660637084136166919488889946112",
+      "545724631011426672320521047961362895873240465660637084136166919488889946113"
+     ]
+    },
+    "match": {
+     "outcomes": [
+      "PURE",
+      "HOTU"
+     ],
+     "bid_a": 0.03,
+     "ask_a": 0.97,
+     "mid_a": 0.5,
+     "spread": 0.94,
+     "liquidity": 92.5,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x0109cca6ef0f8b64d2e7e9b92b07209e2c000000000000000000000000000000",
+     "token_ids": [
+      "469626928948196217503261992347898636455840376705180694691889768289487814656",
+      "469626928948196217503261992347898636455840376705180694691889768289487814657"
+     ]
     }
    }
   },
@@ -2022,15 +2271,19 @@
       "KUUSAMO.gg",
       "Västerås"
      ],
-     "bid_a": 0.73,
-     "ask_a": 0.78,
+     "bid_a": 0.72,
+     "ask_a": 0.79,
      "mid_a": 0.755,
-     "spread": 0.05,
-     "liquidity": 208.39,
+     "spread": 0.07,
+     "liquidity": 226.39,
      "displayed_a": 0.755,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x015c265ef76f443f07880e1eb962f4ae40000000000000000000000000000000"
+     "condition_id": "0x015c265ef76f443f07880e1eb962f4ae40000000000000000000000000000000",
+     "token_ids": [
+      "615127605196950961307429268035525559719180283978857645168901913948733833216",
+      "615127605196950961307429268035525559719180283978857645168901913948733833217"
+     ]
     },
     "map2": {
      "outcomes": [
@@ -2041,11 +2294,15 @@
      "ask_a": 0.78,
      "mid_a": 0.75,
      "spread": 0.06,
-     "liquidity": 188.12,
+     "liquidity": 185.89,
      "displayed_a": 0.75,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01dc469b90c6f27df83d82d00dcfe2397a000000000000000000000000000000"
+     "condition_id": "0x01dc469b90c6f27df83d82d00dcfe2397a000000000000000000000000000000",
+     "token_ids": [
+      "841506519117331834286834287471052658370487959895322046109522850164666007552",
+      "841506519117331834286834287471052658370487959895322046109522850164666007553"
+     ]
     },
     "match": {
      "outcomes": [
@@ -2056,11 +2313,84 @@
      "ask_a": 0.78,
      "mid_a": 0.775,
      "spread": 0.01,
-     "liquidity": 785.19,
+     "liquidity": 1102.44,
      "displayed_a": 0.775,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x011e53c059d2457869ea0ddcbf3b43458d000000000000000000000000000000"
+     "condition_id": "0x011e53c059d2457869ea0ddcbf3b43458d000000000000000000000000000000",
+     "token_ids": [
+      "505896291242456210313246238513889796041531044254860086333743867506907414528",
+      "505896291242456210313246238513889796041531044254860086333743867506907414529"
+     ]
+    }
+   }
+  },
+  {
+   "id": "1573934",
+   "slug": "cs2-vpp-r67-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-vpp-r67-2026-12-17",
+   "title": "Counter-Strike: VP.Prodigy vs ryba67 (BO3) - ESEA European Finals Playoffs",
+   "starts_at": "2026-12-17T18:30:00Z",
+   "best_of": 3,
+   "team_a": "VP.Prodigy",
+   "team_b": "ryba67",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "VP.Prodigy",
+      "ryba67"
+     ],
+     "bid_a": 0.04,
+     "ask_a": 0.96,
+     "mid_a": 0.5,
+     "spread": 0.92,
+     "liquidity": 75.9,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x013d8303a745fdc7bc186e1aa50d87f37f000000000000000000000000000000",
+     "token_ids": [
+      "560994746801962869129349019086504240162649729181734210398278800359869644800",
+      "560994746801962869129349019086504240162649729181734210398278800359869644801"
+     ]
+    },
+    "map2": {
+     "outcomes": [
+      "VP.Prodigy",
+      "ryba67"
+     ],
+     "bid_a": 0.04,
+     "ask_a": 0.96,
+     "mid_a": 0.5,
+     "spread": 0.92,
+     "liquidity": 75.9,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01931eda99bd2a9c49d1a6e7ed2093fc96000000000000000000000000000000",
+     "token_ids": [
+      "712252312955065228633608782739740318441992605964005354237184994107686125568",
+      "712252312955065228633608782739740318441992605964005354237184994107686125569"
+     ]
+    },
+    "match": {
+     "outcomes": [
+      "VP.Prodigy",
+      "ryba67"
+     ],
+     "bid_a": 0.04,
+     "ask_a": 0.92,
+     "mid_a": 0.48,
+     "spread": 0.88,
+     "liquidity": 98.6,
+     "displayed_a": 0.48,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x019fbbc176e42ddce1aa7852f91ade8d34000000000000000000000000000000",
+     "token_ids": [
+      "734537374240303967643541078112267658831944161915843225027872582117430919168",
+      "734537374240303967643541078112267658831944161915843225027872582117430919169"
+     ]
     }
    }
   },
@@ -2087,7 +2417,11 @@
      "displayed_a": 0.5,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x01dd289f1b902b1bc6d6e9663cf1e71d73000000000000000000000000000000"
+     "condition_id": "0x01dd289f1b902b1bc6d6e9663cf1e71d73000000000000000000000000000000",
+     "token_ids": [
+      "843066409287420336522245426920838362167061651002592552566865911186928435200",
+      "843066409287420336522245426920838362167061651002592552566865911186928435201"
+     ]
     },
     "map2": {
      "outcomes": [
@@ -2102,22 +2436,30 @@
      "displayed_a": 0.5,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x0184e6ef10bf1011d7f06451d6b9dfa8b7000000000000000000000000000000"
+     "condition_id": "0x0184e6ef10bf1011d7f06451d6b9dfa8b7000000000000000000000000000000",
+     "token_ids": [
+      "687130507984623730875590198391815222509006902758960702550524909675920490496",
+      "687130507984623730875590198391815222509006902758960702550524909675920490497"
+     ]
     },
     "match": {
      "outcomes": [
       "fish123",
       "Fever Squad"
      ],
-     "bid_a": 0.1,
-     "ask_a": 0.9,
-     "mid_a": 0.5,
-     "spread": 0.8,
-     "liquidity": 100.9,
-     "displayed_a": 0.5,
+     "bid_a": 0.47,
+     "ask_a": 0.74,
+     "mid_a": 0.605,
+     "spread": 0.27,
+     "liquidity": 233.76,
+     "displayed_a": 0.605,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x01b5c65b4c8af85d99f045de3b1dea0925000000000000000000000000000000"
+     "condition_id": "0x01b5c65b4c8af85d99f045de3b1dea0925000000000000000000000000000000",
+     "token_ids": [
+      "773481174500868376583962480137988268469283907796804389868092897958148702208",
+      "773481174500868376583962480137988268469283907796804389868092897958148702209"
+     ]
     }
    }
   },
@@ -2140,11 +2482,15 @@
      "ask_a": 0.96,
      "mid_a": 0.5,
      "spread": 0.92,
-     "liquidity": 75.9,
+     "liquidity": 76.91,
      "displayed_a": 0.5,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x0107f2ecea25fa19aed67a76c16aafdb59000000000000000000000000000000"
+     "condition_id": "0x0107f2ecea25fa19aed67a76c16aafdb59000000000000000000000000000000",
+     "token_ids": [
+      "466357387858750905991179503278536261797207617428115855800310095457321746432",
+      "466357387858750905991179503278536261797207617428115855800310095457321746433"
+     ]
     },
     "map2": {
      "outcomes": [
@@ -2155,26 +2501,172 @@
      "ask_a": 0.96,
      "mid_a": 0.5,
      "spread": 0.92,
-     "liquidity": 75.9,
+     "liquidity": 76.83,
      "displayed_a": 0.5,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x0172569bee9ba7e27a427155858d24dc8b000000000000000000000000000000"
+     "condition_id": "0x0172569bee9ba7e27a427155858d24dc8b000000000000000000000000000000",
+     "token_ids": [
+      "654331168073918097769693497855972055407652947993175496779209798151214989312",
+      "654331168073918097769693497855972055407652947993175496779209798151214989313"
+     ]
     },
     "match": {
      "outcomes": [
       "Borealis",
       "Galaxy Gaming"
      ],
-     "bid_a": 0.09,
-     "ask_a": 0.92,
-     "mid_a": 0.505,
-     "spread": 0.83,
-     "liquidity": 98.72,
-     "displayed_a": 0.505,
+     "bid_a": 0.11,
+     "ask_a": 0.89,
+     "mid_a": 0.5,
+     "spread": 0.78,
+     "liquidity": 132.14,
+     "displayed_a": 0.5,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x011425bf44fa80cffacadbc703279dcacf000000000000000000000000000000"
+     "condition_id": "0x011425bf44fa80cffacadbc703279dcacf000000000000000000000000000000",
+     "token_ids": [
+      "487910311107765613470926574614749198492581934440326850044353583976231731200",
+      "487910311107765613470926574614749198492581934440326850044353583976231731201"
+     ]
+    }
+   }
+  },
+  {
+   "id": "1573998",
+   "slug": "cs2-hero-bbl1-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-hero-bbl1-2026-12-17",
+   "title": "Counter-Strike: Heroic vs BBL (BO3) - DraculaN Playoffs",
+   "starts_at": "2026-12-17T19:00:00Z",
+   "best_of": 3,
+   "team_a": "Heroic",
+   "team_b": "BBL",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "Heroic",
+      "BBL"
+     ],
+     "bid_a": 0.0,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 0.0,
+     "displayed_a": null,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x015ea6c62485986f9d51d7bb14bc03a64d000000000000000000000000000000",
+     "token_ids": [
+      "619547504481642326567024227072339504351381235083914067964027331323384299520",
+      "619547504481642326567024227072339504351381235083914067964027331323384299521"
+     ]
+    },
+    "map2": {
+     "outcomes": [
+      "Heroic",
+      "BBL"
+     ],
+     "bid_a": 0.0,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 0.0,
+     "displayed_a": null,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x0118b9331b62e173482e6bea78357878eb000000000000000000000000000000",
+     "token_ids": [
+      "495995379053492912668580853105173772595442096892389368799165533943085662208",
+      "495995379053492912668580853105173772595442096892389368799165533943085662209"
+     ]
+    },
+    "match": {
+     "outcomes": [
+      "Heroic",
+      "BBL"
+     ],
+     "bid_a": 0.0,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 0.0,
+     "displayed_a": null,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01a0da00ff9ebe07dbc8fe4637e2b8f127000000000000000000000000000000",
+     "token_ids": [
+      "736512986571345397065819844341896315570279742433939612010192624910086438912",
+      "736512986571345397065819844341896315570279742433939612010192624910086438913"
+     ]
+    }
+   }
+  },
+  {
+   "id": "1573997",
+   "slug": "cs2-ice-wbt-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-ice-wbt-2026-12-17",
+   "title": "Counter-Strike: Inner Circle Esports vs WBT (BO3) - DraculaN Playoffs",
+   "starts_at": "2026-12-17T19:00:00Z",
+   "best_of": 3,
+   "team_a": "Inner Circle Esports",
+   "team_b": "WBT",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "Inner Circle Esports",
+      "WBT"
+     ],
+     "bid_a": 0.0,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 0.0,
+     "displayed_a": null,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01487bee6fa9f7964c3e578e35888f3605000000000000000000000000000000",
+     "token_ids": [
+      "580381180274856881189793899631547212437197376858115594690435244664505237504",
+      "580381180274856881189793899631547212437197376858115594690435244664505237505"
+     ]
+    },
+    "map2": {
+     "outcomes": [
+      "Inner Circle Esports",
+      "WBT"
+     ],
+     "bid_a": 0.0,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 0.0,
+     "displayed_a": null,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01e0d602ad509d0ad618747dd1f1a16b59000000000000000000000000000000",
+     "token_ids": [
+      "849563636983919900252163922243140985879821150863997705246314849455793242112",
+      "849563636983919900252163922243140985879821150863997705246314849455793242113"
+     ]
+    },
+    "match": {
+     "outcomes": [
+      "Inner Circle Esports",
+      "WBT"
+     ],
+     "bid_a": 0.03,
+     "ask_a": 0.97,
+     "mid_a": 0.5,
+     "spread": 0.94,
+     "liquidity": 92.5,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01f29bc1dee39cf67042736c727dfb779b000000000000000000000000000000",
+     "token_ids": [
+      "880964835686058056895216849140846177336953905943335430585543683159707615232",
+      "880964835686058056895216849140846177336953905943335430585543683159707615233"
+     ]
     }
    }
   },
@@ -2193,45 +2685,57 @@
       "BARCA",
       "Imperial"
      ],
-     "bid_a": 0.29,
+     "bid_a": 0.3,
      "ask_a": 0.35,
-     "mid_a": 0.32,
-     "spread": 0.06,
-     "liquidity": 3833.7,
-     "displayed_a": 0.32,
+     "mid_a": 0.325,
+     "spread": 0.05,
+     "liquidity": 4460.52,
+     "displayed_a": 0.325,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x015177cc7537a7fdc800e9e8042c2bfa1f000000000000000000000000000000"
+     "condition_id": "0x015177cc7537a7fdc800e9e8042c2bfa1f000000000000000000000000000000",
+     "token_ids": [
+      "596254280819137459439355082224049829266686466479183973430147815066193362944",
+      "596254280819137459439355082224049829266686466479183973430147815066193362945"
+     ]
     },
     "map2": {
      "outcomes": [
       "BARCA",
       "Imperial"
      ],
-     "bid_a": 0.29,
+     "bid_a": 0.3,
      "ask_a": 0.34,
-     "mid_a": 0.315,
-     "spread": 0.05,
-     "liquidity": 3925.88,
-     "displayed_a": 0.315,
+     "mid_a": 0.32,
+     "spread": 0.04,
+     "liquidity": 4016.71,
+     "displayed_a": 0.32,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x011d63c135e78f62c154d38192c4e89853000000000000000000000000000000"
+     "condition_id": "0x011d63c135e78f62c154d38192c4e89853000000000000000000000000000000",
+     "token_ids": [
+      "504239895296688318475276812331699144671371264466090120133843542575339798528",
+      "504239895296688318475276812331699144671371264466090120133843542575339798529"
+     ]
     },
     "match": {
      "outcomes": [
       "BARCA",
       "Imperial"
      ],
-     "bid_a": 0.26,
-     "ask_a": 0.27,
-     "mid_a": 0.265,
+     "bid_a": 0.27,
+     "ask_a": 0.28,
+     "mid_a": 0.275,
      "spread": 0.01,
-     "liquidity": 6432.11,
-     "displayed_a": 0.265,
+     "liquidity": 8270.51,
+     "displayed_a": 0.275,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x011f7cbe6d28266a2463ca038b5b89fe0b000000000000000000000000000000"
+     "condition_id": "0x011f7cbe6d28266a2463ca038b5b89fe0b000000000000000000000000000000",
+     "token_ids": [
+      "507946058023821658478295812336878112584268660004496441066592825409961721856",
+      "507946058023821658478295812336878112584268660004496441066592825409961721857"
+     ]
     }
    }
   },
@@ -2254,11 +2758,15 @@
      "ask_a": 0.38,
      "mid_a": 0.365,
      "spread": 0.03,
-     "liquidity": 1198.82,
+     "liquidity": 1015.34,
      "displayed_a": 0.365,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x011e29326f528df54b424eb60219b62257000000000000000000000000000000"
+     "condition_id": "0x011e29326f528df54b424eb60219b62257000000000000000000000000000000",
+     "token_ids": [
+      "505602591847795025542541420667420907662457288640071469093061906686575378432",
+      "505602591847795025542541420667420907662457288640071469093061906686575378433"
+     ]
     },
     "map2": {
      "outcomes": [
@@ -2269,26 +2777,34 @@
      "ask_a": 0.58,
      "mid_a": 0.47,
      "spread": 0.22,
-     "liquidity": 824.25,
+     "liquidity": 819.87,
      "displayed_a": 0.47,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x01d9927ce9e19b4d8dd5120c598fb6604f000000000000000000000000000000"
+     "condition_id": "0x01d9927ce9e19b4d8dd5120c598fb6604f000000000000000000000000000000",
+     "token_ids": [
+      "836729684270767089219753879400500931460497341821497244083230715806341922816",
+      "836729684270767089219753879400500931460497341821497244083230715806341922817"
+     ]
     },
     "match": {
      "outcomes": [
       "LAG Gaming",
       "Marsborne"
      ],
-     "bid_a": 0.33,
+     "bid_a": 0.32,
      "ask_a": 0.34,
-     "mid_a": 0.335,
-     "spread": 0.01,
-     "liquidity": 5597.57,
-     "displayed_a": 0.335,
+     "mid_a": 0.33,
+     "spread": 0.02,
+     "liquidity": 6262.45,
+     "displayed_a": 0.33,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x0116dafb8a58f82e003a92322e91a796ec000000000000000000000000000000"
+     "condition_id": "0x0116dafb8a58f82e003a92322e91a796ec000000000000000000000000000000",
+     "token_ids": [
+      "492694846228300801249630292782820642387622101665245333310908593011666452480",
+      "492694846228300801249630292782820642387622101665245333310908593011666452481"
+     ]
     }
    }
   },
@@ -2311,11 +2827,15 @@
      "ask_a": 0.64,
      "mid_a": 0.51,
      "spread": 0.26,
-     "liquidity": 940.82,
+     "liquidity": 939.48,
      "displayed_a": 0.51,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x017ee9853b15977ffd50dc53c8ad073f0f000000000000000000000000000000"
+     "condition_id": "0x017ee9853b15977ffd50dc53c8ad073f0f000000000000000000000000000000",
+     "token_ids": [
+      "676547277539359304717085344003207790725100115033356764736248414009861079040",
+      "676547277539359304717085344003207790725100115033356764736248414009861079041"
+     ]
     },
     "map2": {
      "outcomes": [
@@ -2326,26 +2846,34 @@
      "ask_a": 0.68,
      "mid_a": 0.645,
      "spread": 0.07,
-     "liquidity": 1029.74,
+     "liquidity": 1178.47,
      "displayed_a": 0.645,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x016ed5cf191df6fe3ffbc1e0aa7223fc59000000000000000000000000000000"
+     "condition_id": "0x016ed5cf191df6fe3ffbc1e0aa7223fc59000000000000000000000000000000",
+     "token_ids": [
+      "648141681034849257362753962633455210764808890346738644250186436199355252736",
+      "648141681034849257362753962633455210764808890346738644250186436199355252737"
+     ]
     },
     "match": {
      "outcomes": [
       "Acend",
       "NAVI Junior"
      ],
-     "bid_a": 0.62,
+     "bid_a": 0.64,
      "ask_a": 0.68,
-     "mid_a": 0.65,
-     "spread": 0.06,
-     "liquidity": 4877.46,
-     "displayed_a": 0.65,
+     "mid_a": 0.66,
+     "spread": 0.04,
+     "liquidity": 4023.58,
+     "displayed_a": 0.66,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x01d64ca1808d504cf28ece2d8685060d57000000000000000000000000000000"
+     "condition_id": "0x01d64ca1808d504cf28ece2d8685060d57000000000000000000000000000000",
+     "token_ids": [
+      "830947007257716536276667599557183057399391563276885806255427459372715868160",
+      "830947007257716536276667599557183057399391563276885806255427459372715868161"
+     ]
     }
    }
   },
@@ -2364,15 +2892,19 @@
       "QUAZAR",
       "Spectre Esports"
      ],
-     "bid_a": 0.48,
-     "ask_a": 0.64,
-     "mid_a": 0.56,
-     "spread": 0.16,
-     "liquidity": 1136.48,
-     "displayed_a": 0.56,
+     "bid_a": 0.37,
+     "ask_a": 0.65,
+     "mid_a": 0.51,
+     "spread": 0.28,
+     "liquidity": 1158.87,
+     "displayed_a": 0.51,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x0157e4efdfcdf73c3367a4c7cc9a9e3e41000000000000000000000000000000"
+     "condition_id": "0x0157e4efdfcdf73c3367a4c7cc9a9e3e41000000000000000000000000000000",
+     "token_ids": [
+      "607608608382677964827961082685632263630073493898051740582000063521646182400",
+      "607608608382677964827961082685632263630073493898051740582000063521646182401"
+     ]
     },
     "map2": {
      "outcomes": [
@@ -2383,11 +2915,15 @@
      "ask_a": 0.64,
      "mid_a": 0.515,
      "spread": 0.25,
-     "liquidity": 854.42,
+     "liquidity": 873.08,
      "displayed_a": 0.515,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x01f9fdd63bf36c3a680bd310421c382524000000000000000000000000000000"
+     "condition_id": "0x01f9fdd63bf36c3a680bd310421c382524000000000000000000000000000000",
+     "token_ids": [
+      "894009685280972395548725334383954730603119025241593941525468440605963059200",
+      "894009685280972395548725334383954730603119025241593941525468440605963059201"
+     ]
     },
     "match": {
      "outcomes": [
@@ -2398,11 +2934,15 @@
      "ask_a": 0.67,
      "mid_a": 0.66,
      "spread": 0.02,
-     "liquidity": 4096.63,
+     "liquidity": 4982.6,
      "displayed_a": 0.66,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x012020a718174ba9804fd1922fe81e8358000000000000000000000000000000"
+     "condition_id": "0x012020a718174ba9804fd1922fe81e8358000000000000000000000000000000",
+     "token_ids": [
+      "509077315387443634697711396167918910539169868567220630307220673036789219328",
+      "509077315387443634697711396167918910539169868567220630307220673036789219329"
+     ]
     }
    }
   },
@@ -2421,15 +2961,19 @@
       "GenOne",
       "Nice Try"
      ],
-     "bid_a": 0.05,
-     "ask_a": 0.95,
+     "bid_a": 0.06,
+     "ask_a": 0.94,
      "mid_a": 0.5,
-     "spread": 0.9,
-     "liquidity": 101.8,
+     "spread": 0.88,
+     "liquidity": 102.82,
      "displayed_a": 0.5,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x01ed0eef75eaaf8dbf3d40b5cda83ca3f0000000000000000000000000000000"
+     "condition_id": "0x01ed0eef75eaaf8dbf3d40b5cda83ca3f0000000000000000000000000000000",
+     "token_ids": [
+      "871158683229934237123245312892043839289405274474759796131356808465640062976",
+      "871158683229934237123245312892043839289405274474759796131356808465640062977"
+     ]
     },
     "map2": {
      "outcomes": [
@@ -2437,29 +2981,37 @@
       "Nice Try"
      ],
      "bid_a": 0.06,
-     "ask_a": 0.93,
-     "mid_a": 0.495,
-     "spread": 0.87,
-     "liquidity": 100.23,
-     "displayed_a": 0.495,
+     "ask_a": 0.95,
+     "mid_a": 0.505,
+     "spread": 0.89,
+     "liquidity": 100.52,
+     "displayed_a": 0.505,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x01b37c1f7f739fb32cb88e1a64076a0f16000000000000000000000000000000"
+     "condition_id": "0x01b37c1f7f739fb32cb88e1a64076a0f16000000000000000000000000000000",
+     "token_ids": [
+      "769435138906171820724758881811943104629584710614626312996277952054648897536",
+      "769435138906171820724758881811943104629584710614626312996277952054648897537"
+     ]
     },
     "match": {
      "outcomes": [
       "GenOne",
       "Nice Try"
      ],
-     "bid_a": 0.41,
-     "ask_a": 0.58,
-     "mid_a": 0.495,
-     "spread": 0.17,
-     "liquidity": 1276.54,
-     "displayed_a": 0.495,
+     "bid_a": 0.43,
+     "ask_a": 0.63,
+     "mid_a": 0.53,
+     "spread": 0.2,
+     "liquidity": 1208.91,
+     "displayed_a": 0.53,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x018578cf94b02b58e463d69c907393f052000000000000000000000000000000"
+     "condition_id": "0x018578cf94b02b58e463d69c907393f052000000000000000000000000000000",
+     "token_ids": [
+      "688137314128057495834391287283531168297851105838669841108995414185870360576",
+      "688137314128057495834391287283531168297851105838669841108995414185870360577"
+     ]
     }
    }
   },
@@ -2478,15 +3030,19 @@
       "FORZE Reload",
       "Fire Flux Esports"
      ],
-     "bid_a": 0.05,
-     "ask_a": 0.95,
-     "mid_a": 0.5,
-     "spread": 0.9,
-     "liquidity": 98.36,
-     "displayed_a": 0.5,
+     "bid_a": 0.06,
+     "ask_a": 0.93,
+     "mid_a": 0.495,
+     "spread": 0.87,
+     "liquidity": 99.38,
+     "displayed_a": 0.495,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x01598527a5bdbc3b88f47e024e3a9211f4000000000000000000000000000000"
+     "condition_id": "0x01598527a5bdbc3b88f47e024e3a9211f4000000000000000000000000000000",
+     "token_ids": [
+      "610481238505166451269732320422645371970361967928064229535200781036813287424",
+      "610481238505166451269732320422645371970361967928064229535200781036813287425"
+     ]
     },
     "map2": {
      "outcomes": [
@@ -2501,22 +3057,30 @@
      "displayed_a": 0.5,
      "accepting_orders": true,
      "reliable": false,
-     "condition_id": "0x01fc615e8c7974686c571801d22bc32f52000000000000000000000000000000"
+     "condition_id": "0x01fc615e8c7974686c571801d22bc32f52000000000000000000000000000000",
+     "token_ids": [
+      "898230327331729043021018365213075270589112152544705986518661732571128266752",
+      "898230327331729043021018365213075270589112152544705986518661732571128266753"
+     ]
     },
     "match": {
      "outcomes": [
       "FORZE Reload",
       "Fire Flux Esports"
      ],
-     "bid_a": 0.69,
-     "ask_a": 0.78,
-     "mid_a": 0.735,
-     "spread": 0.09,
-     "liquidity": 1207.04,
-     "displayed_a": 0.735,
+     "bid_a": 0.68,
+     "ask_a": 0.74,
+     "mid_a": 0.71,
+     "spread": 0.06,
+     "liquidity": 1172.38,
+     "displayed_a": 0.71,
      "accepting_orders": true,
      "reliable": true,
-     "condition_id": "0x013601c3862e5408c97d4118343fa43355000000000000000000000000000000"
+     "condition_id": "0x013601c3862e5408c97d4118343fa43355000000000000000000000000000000",
+     "token_ids": [
+      "547734763148151451058260780935783054738495880719892156014820079383061987328",
+      "547734763148151451058260780935783054738495880719892156014820079383061987329"
+     ]
     }
    }
   }
