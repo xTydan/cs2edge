@@ -109,7 +109,7 @@ def chronological(results: list[dict[str, Any]], half_life: float, prior_sd: flo
         if i >= record_from and fit and games[ka] >= min_games and games[kb] >= min_games:
             pm = fit.p_map(ka, kb)
             ps = p_series(pm, row.get("best_of")) if p_series else pm
-            evaluations.append({"i": i, "p": ps, "y": 1 if row["winner"] == "a" else 0, "row": row})
+            evaluations.append({"i": i, "p": ps, "pm": pm, "y": 1 if row["winner"] == "a" else 0, "row": row})
         games[ka] += 1
         games[kb] += 1
     return evaluations

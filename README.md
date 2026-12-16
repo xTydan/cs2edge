@@ -71,6 +71,13 @@ HLTV CSV exports produced elsewhere (see `data/hltv/README.md`) can still be com
 - A probability is shown only when both teams have at least 8 rated matches.
 - Not modelled yet: rosters, maps and vetoes, LAN/online, player form (shown on the site from HLTV data, but not used in the probability).
 
+### Experiments (`python -m collector.experiments`)
+
+Candidate improvements are only adopted when the out-of-sample log loss improves with a bootstrap
+interval that excludes zero. Tested on 16 Dec 2026 and **not** adopted: lineup form from HLTV player
+ratings (`collector/form.py`, gain −0.0004 on 154 test matches) and a probability scale factor (gain
+0.0007, interval includes zero). Re-run when more HLTV data has been collected.
+
 ### Prediction log
 
 `data/prediction-log.json` keeps the latest prediction made **before** each match starts. Once the
