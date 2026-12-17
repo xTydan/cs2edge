@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "source": "Polymarket Gamma API",
- "collected_at": "2026-12-17T21:04:31Z",
+ "collected_at": "2026-12-17T21:06:32Z",
  "max_spread": 0.12,
  "min_liquidity": 50.0,
  "event_count": 51,
@@ -25,7 +25,7 @@
      "ask_a": 0.001,
      "mid_a": null,
      "spread": null,
-     "liquidity": 35922.48,
+     "liquidity": 35905.77,
      "displayed_a": 0.0005,
      "accepting_orders": true,
      "reliable": false,
@@ -33,6 +33,25 @@
      "token_ids": [
       "505896291242456210313246238513889796041531044254860086333743867506907414528",
       "505896291242456210313246238513889796041531044254860086333743867506907414529"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.999,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 2801.36,
+     "displayed_a": 0.9995,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01ea58ca9a1ec7f78351ecf0e836675475000000000000000000000000000000",
+     "token_ids": [
+      "866367877559908191010958095487027732099950966192512269766958090641356095488",
+      "866367877559908191010958095487027732099950966192512269766958090641356095489"
      ]
     }
    }
@@ -75,7 +94,7 @@
      "ask_a": 1.0,
      "mid_a": null,
      "spread": null,
-     "liquidity": 27866.71,
+     "liquidity": 27829.71,
      "displayed_a": 0.9995,
      "accepting_orders": true,
      "reliable": false,
@@ -83,6 +102,25 @@
      "token_ids": [
       "863933748600201659222657713505205359118081243868112889907950910973543448576",
       "863933748600201659222657713505205359118081243868112889907950910973543448577"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 3256.56,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x011bf5a3f77be3a2027b13e750ed491c15000000000000000000000000000000",
+     "token_ids": [
+      "501713067721654298112889725827780974485028726949773898924220153496195825664",
+      "501713067721654298112889725827780974485028726949773898924220153496195825665"
      ]
     }
    }
@@ -115,6 +153,25 @@
       "780802601764938615574374548168877478938524530497641254945929083138617638912",
       "780802601764938615574374548168877478938524530497641254945929083138617638913"
      ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.999,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 5138.43,
+     "displayed_a": 0.9995,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01277cefd8804973f19e90a29f1ddc8327000000000000000000000000000000",
+     "token_ids": [
+      "522082166884108036650677307233281876701122898537088605304019009798404046848",
+      "522082166884108036650677307233281876701122898537088605304019009798404046849"
+     ]
     }
    }
   },
@@ -137,7 +194,7 @@
      "ask_a": 1.0,
      "mid_a": null,
      "spread": null,
-     "liquidity": 27447.41,
+     "liquidity": 24975.85,
      "displayed_a": 0.9995,
      "accepting_orders": true,
      "reliable": false,
@@ -164,6 +221,25 @@
      "token_ids": [
       "773481174500868376583962480137988268469283907796804389868092897958148702208",
       "773481174500868376583962480137988268469283907796804389868092897958148702209"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 2543.79,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01d6c305941ed083b1077eec4b941c77eb000000000000000000000000000000",
+     "token_ids": [
+      "831764111382093651476549784391917841151459940248416064929400938489276530688",
+      "831764111382093651476549784391917841151459940248416064929400938489276530689"
      ]
     }
    }
@@ -215,6 +291,25 @@
       "487910311107765613470926574614749198492581934440326850044353583976231731200",
       "487910311107765613470926574614749198492581934440326850044353583976231731201"
      ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 2864.26,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01bb6441b29b54cd3dbdacce316a5b314d000000000000000000000000000000",
+     "token_ids": [
+      "783405195537524168890563303240067809138855838779978268580400653623990681600",
+      "783405195537524168890563303240067809138855838779978268580400653623990681601"
+     ]
     }
    }
   },
@@ -264,6 +359,25 @@
      "token_ids": [
       "491146632491242645030463687857072374485693089741719881356721288093693378560",
       "491146632491242645030463687857072374485693089741719881356721288093693378561"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.999,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 4392.43,
+     "displayed_a": 0.9995,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x012f5544cdede436076e27a2bce0f73b19000000000000000000000000000000",
+     "token_ids": [
+      "535943164030583674124456862959238254564940834012105699682260858784853262336",
+      "535943164030583674124456862959238254564940834012105699682260858784853262337"
      ]
     }
    }
@@ -315,6 +429,25 @@
       "880964835686058056895216849140846177336953905943335430585543683159707615232",
       "880964835686058056895216849140846177336953905943335430585543683159707615233"
      ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": null,
+     "ask_a": 0.001,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 3157.42,
+     "displayed_a": 0.0005,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x0151d88cd6a1c0a6ba3d80d9867ef815b2000000000000000000000000000000",
+     "token_ids": [
+      "596922035037127236110628292537613919440607071024910150107536773754629652480",
+      "596922035037127236110628292537613919440607071024910150107536773754629652481"
+     ]
     }
    }
   },
@@ -337,7 +470,7 @@
      "ask_a": 0.001,
      "mid_a": null,
      "spread": null,
-     "liquidity": 44898.94,
+     "liquidity": 44875.64,
      "displayed_a": 0.0005,
      "accepting_orders": true,
      "reliable": false,
@@ -352,14 +485,14 @@
       "TravaMonaco",
       "BoysBand"
      ],
-     "bid_a": 0.83,
-     "ask_a": 0.86,
-     "mid_a": 0.845,
-     "spread": 0.03,
-     "liquidity": 5085.42,
-     "displayed_a": 0.845,
+     "bid_a": 0.99,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 46980.73,
+     "displayed_a": 0.995,
      "accepting_orders": true,
-     "reliable": true,
+     "reliable": false,
      "condition_id": "0x01d1f7daaaba8645f1a59c6ed5fcde1b4f000000000000000000000000000000",
      "token_ids": [
       "823294511717800735664478420297164246444242778844676933671089254588863217664",
@@ -371,18 +504,37 @@
       "TravaMonaco",
       "BoysBand"
      ],
-     "bid_a": 0.3,
-     "ask_a": 0.33,
-     "mid_a": 0.315,
-     "spread": 0.03,
-     "liquidity": 16104.85,
-     "displayed_a": 0.315,
+     "bid_a": 0.22,
+     "ask_a": 0.26,
+     "mid_a": 0.24,
+     "spread": 0.04,
+     "liquidity": 14206.14,
+     "displayed_a": 0.24,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x012f0535244d5a1189b8b12a0615959f35000000000000000000000000000000",
      "token_ids": [
       "535390602059820960974710391269100121980142359894071955392630277846140452864",
       "535390602059820960974710391269100121980142359894071955392630277846140452865"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.99,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 297.12,
+     "displayed_a": 0.995,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01d9f9a8fae5b7e066df1f29b942522dd7000000000000000000000000000000",
+     "token_ids": [
+      "837441752174140250884683857099588473528979596584883794966886571080434057216",
+      "837441752174140250884683857099588473528979596584883794966886571080434057217"
      ]
     }
    }
@@ -406,7 +558,7 @@
      "ask_a": 0.001,
      "mid_a": null,
      "spread": null,
-     "liquidity": 54568.13,
+     "liquidity": 54303.93,
      "displayed_a": 0.0005,
      "accepting_orders": true,
      "reliable": false,
@@ -433,6 +585,25 @@
      "token_ids": [
       "524278078487618992225807807624704501353410369272092571562655010878140710912",
       "524278078487618992225807807624704501353410369272092571562655010878140710913"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.999,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 1070.97,
+     "displayed_a": 0.9995,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01684cb4dde734e597c25d41e1e6c098a3000000000000000000000000000000",
+     "token_ids": [
+      "636594352202103877505157588877499329150470352397923748872782784504742805504",
+      "636594352202103877505157588877499329150470352397923748872782784504742805505"
      ]
     }
    }
@@ -471,12 +642,12 @@
       "Envy",
       "B8"
      ],
-     "bid_a": 0.19,
-     "ask_a": 0.2,
-     "mid_a": 0.195,
+     "bid_a": 0.06,
+     "ask_a": 0.07,
+     "mid_a": 0.065,
      "spread": 0.01,
-     "liquidity": 24318.74,
-     "displayed_a": 0.195,
+     "liquidity": 34199.11,
+     "displayed_a": 0.065,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x01e73e865cab565f74c2762d3816dd982a000000000000000000000000000000",
@@ -490,18 +661,37 @@
       "Envy",
       "B8"
      ],
-     "bid_a": 0.55,
-     "ask_a": 0.56,
-     "mid_a": 0.555,
+     "bid_a": 0.47,
+     "ask_a": 0.48,
+     "mid_a": 0.475,
      "spread": 0.01,
-     "liquidity": 36297.32,
-     "displayed_a": 0.555,
+     "liquidity": 47346.34,
+     "displayed_a": 0.475,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x01862af736e73490150649c6571c4b20a4000000000000000000000000000000",
      "token_ids": [
       "689366893498937981908447451563060648302376160878316118206593571404931661824",
       "689366893498937981908447451563060648302376160878316118206593571404931661825"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.9,
+     "ask_a": 0.98,
+     "mid_a": 0.94,
+     "spread": 0.08,
+     "liquidity": 3346.46,
+     "displayed_a": 0.94,
+     "accepting_orders": true,
+     "reliable": true,
+     "condition_id": "0x0121a7502c6ce8a231c7cfb258773c2586000000000000000000000000000000",
+     "token_ids": [
+      "511773554835143751654810777413180996262793223168262741835174846215307132928",
+      "511773554835143751654810777413180996262793223168262741835174846215307132929"
      ]
     }
    }
@@ -525,7 +715,7 @@
      "ask_a": 0.001,
      "mid_a": null,
      "spread": null,
-     "liquidity": 90331.34,
+     "liquidity": 88688.53,
      "displayed_a": 0.0005,
      "accepting_orders": true,
      "reliable": false,
@@ -540,14 +730,14 @@
       "Heroic",
       "BBL"
      ],
-     "bid_a": 0.97,
-     "ask_a": 0.98,
-     "mid_a": 0.975,
-     "spread": 0.01,
-     "liquidity": 66071.6,
-     "displayed_a": 0.975,
+     "bid_a": 0.999,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 104541.83,
+     "displayed_a": 0.9995,
      "accepting_orders": true,
-     "reliable": true,
+     "reliable": false,
      "condition_id": "0x0118b9331b62e173482e6bea78357878eb000000000000000000000000000000",
      "token_ids": [
       "495995379053492912668580853105173772595442096892389368799165533943085662208",
@@ -559,18 +749,125 @@
       "Heroic",
       "BBL"
      ],
-     "bid_a": 0.64,
-     "ask_a": 0.65,
-     "mid_a": 0.645,
+     "bid_a": 0.66,
+     "ask_a": 0.67,
+     "mid_a": 0.665,
      "spread": 0.01,
-     "liquidity": 54500.78,
-     "displayed_a": 0.645,
+     "liquidity": 60964.61,
+     "displayed_a": 0.665,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x01a0da00ff9ebe07dbc8fe4637e2b8f127000000000000000000000000000000",
      "token_ids": [
       "736512986571345397065819844341896315570279742433939612010192624910086438912",
       "736512986571345397065819844341896315570279742433939612010192624910086438913"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.999,
+     "ask_a": 1.0,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 7686.0,
+     "displayed_a": 0.9995,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x017c0e5796dce4df9416b3564b5ffa6881000000000000000000000000000000",
+     "token_ids": [
+      "671500870467715441475485371023154813171712192197592500659107124311689789440",
+      "671500870467715441475485371023154813171712192197592500659107124311689789441"
+     ]
+    }
+   }
+  },
+  {
+   "id": "1579091",
+   "slug": "cs2-dusty-vsters-2026-12-17",
+   "url": "https://polymarket.com/event/cs2-dusty-vsters-2026-12-17",
+   "title": "Counter-Strike: DUSTY vs Västerås (BO3) - Epicbet Open Group B",
+   "starts_at": "2026-12-17T21:00:00Z",
+   "best_of": 3,
+   "team_a": "DUSTY",
+   "team_b": "Västerås",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "DUSTY",
+      "Västerås"
+     ],
+     "bid_a": 0.5,
+     "ask_a": 0.61,
+     "mid_a": 0.555,
+     "spread": 0.11,
+     "liquidity": 359.34,
+     "displayed_a": 0.555,
+     "accepting_orders": true,
+     "reliable": true,
+     "condition_id": "0x016742a5ee613ef3557cc5de7023ede35a000000000000000000000000000000",
+     "token_ids": [
+      "634758085009858291608200861261830255203883347699046255762132285490278170624",
+      "634758085009858291608200861261830255203883347699046255762132285490278170625"
+     ]
+    },
+    "map2": {
+     "outcomes": [
+      "DUSTY",
+      "Västerås"
+     ],
+     "bid_a": 0.3,
+     "ask_a": 0.99,
+     "mid_a": 0.645,
+     "spread": 0.69,
+     "liquidity": 56.56,
+     "displayed_a": 0.645,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x015dcdc164c4de3c21f33fee5d6b1b5034000000000000000000000000000000",
+     "token_ids": [
+      "618049697490670964543319049417580813627456073237727656797082962697006350336",
+      "618049697490670964543319049417580813627456073237727656797082962697006350337"
+     ]
+    },
+    "match": {
+     "outcomes": [
+      "DUSTY",
+      "Västerås"
+     ],
+     "bid_a": 0.55,
+     "ask_a": 0.64,
+     "mid_a": 0.595,
+     "spread": 0.09,
+     "liquidity": 461.75,
+     "displayed_a": 0.595,
+     "accepting_orders": true,
+     "reliable": true,
+     "condition_id": "0x01898945454242285e92f1d2b62642c3ac000000000000000000000000000000",
+     "token_ids": [
+      "695318303237540643799444394079405408458402393632831426120182868413643751424",
+      "695318303237540643799444394079405408458402393632831426120182868413643751425"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": null,
+     "ask_a": 0.99,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 0.56,
+     "displayed_a": 0.495,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01e867a150d1ba75c4d9fbb773aca41d8e000000000000000000000000000000",
+     "token_ids": [
+      "862936596548244968488289730867540314521875305619993328058493633373644259328",
+      "862936596548244968488289730867540314521875305619993328058493633373644259329"
      ]
     }
    }
@@ -660,11 +957,11 @@
       "ENCELADE"
      ],
      "bid_a": 0.41,
-     "ask_a": 0.49,
-     "mid_a": 0.45,
-     "spread": 0.08,
-     "liquidity": 1313.07,
-     "displayed_a": 0.45,
+     "ask_a": 0.48,
+     "mid_a": 0.445,
+     "spread": 0.07,
+     "liquidity": 3455.04,
+     "displayed_a": 0.445,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x01ea85d14d6393f0d234816c5e29f1f957000000000000000000000000000000",
@@ -679,11 +976,11 @@
       "ENCELADE"
      ],
      "bid_a": 0.44,
-     "ask_a": 0.77,
-     "mid_a": 0.605,
-     "spread": 0.33,
-     "liquidity": 3220.23,
-     "displayed_a": 0.605,
+     "ask_a": 0.76,
+     "mid_a": 0.6,
+     "spread": 0.32,
+     "liquidity": 3263.96,
+     "displayed_a": 0.6,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x013b1723c0a8b0bb0257c6bd88ff533b39000000000000000000000000000000",
@@ -697,18 +994,37 @@
       "yngods",
       "ENCELADE"
      ],
-     "bid_a": 0.48,
-     "ask_a": 0.5,
-     "mid_a": 0.49,
+     "bid_a": 0.46,
+     "ask_a": 0.48,
+     "mid_a": 0.47,
      "spread": 0.02,
-     "liquidity": 9652.28,
-     "displayed_a": 0.49,
+     "liquidity": 10650.57,
+     "displayed_a": 0.47,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x01b7449238517273d8c11da7f831a23634000000000000000000000000000000",
      "token_ids": [
       "776119122272499601861526571775798308109927364397179756239086768221799317504",
       "776119122272499601861526571775798308109927364397179756239086768221799317505"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.01,
+     "ask_a": 0.99,
+     "mid_a": 0.5,
+     "spread": 0.98,
+     "liquidity": 2.5,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x010191c3b48ef728db5dc12c50adbab654000000000000000000000000000000",
+     "token_ids": [
+      "455085725072954581111887543710858385197548169595733879608045671623887421440",
+      "455085725072954581111887543710858385197548169595733879608045671623887421441"
      ]
     }
    }
@@ -729,11 +1045,11 @@
       "Imperial"
      ],
      "bid_a": 0.31,
-     "ask_a": 0.34,
-     "mid_a": 0.325,
-     "spread": 0.03,
-     "liquidity": 19606.34,
-     "displayed_a": 0.325,
+     "ask_a": 0.33,
+     "mid_a": 0.32,
+     "spread": 0.02,
+     "liquidity": 20047.1,
+     "displayed_a": 0.32,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x015177cc7537a7fdc800e9e8042c2bfa1f000000000000000000000000000000",
@@ -748,11 +1064,11 @@
       "Imperial"
      ],
      "bid_a": 0.31,
-     "ask_a": 0.34,
-     "mid_a": 0.325,
-     "spread": 0.03,
-     "liquidity": 19078.56,
-     "displayed_a": 0.325,
+     "ask_a": 0.33,
+     "mid_a": 0.32,
+     "spread": 0.02,
+     "liquidity": 19728.81,
+     "displayed_a": 0.32,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x011d63c135e78f62c154d38192c4e89853000000000000000000000000000000",
@@ -766,18 +1082,37 @@
       "BARCA",
       "Imperial"
      ],
-     "bid_a": 0.25,
-     "ask_a": 0.26,
-     "mid_a": 0.255,
+     "bid_a": 0.24,
+     "ask_a": 0.25,
+     "mid_a": 0.245,
      "spread": 0.01,
-     "liquidity": 71133.29,
-     "displayed_a": 0.255,
+     "liquidity": 80373.74,
+     "displayed_a": 0.245,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x011f7cbe6d28266a2463ca038b5b89fe0b000000000000000000000000000000",
      "token_ids": [
       "507946058023821658478295812336878112584268660004496441066592825409961721856",
       "507946058023821658478295812336878112584268660004496441066592825409961721857"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.41,
+     "ask_a": 0.42,
+     "mid_a": 0.415,
+     "spread": 0.01,
+     "liquidity": 12401.25,
+     "displayed_a": 0.415,
+     "accepting_orders": true,
+     "reliable": true,
+     "condition_id": "0x018c58a82640d37c97c4d333de48c69867000000000000000000000000000000",
+     "token_ids": [
+      "700283324630332847767393116346168453451585001678930340701097303744205291520",
+      "700283324630332847767393116346168453451585001678930340701097303744205291521"
      ]
     }
    }
@@ -798,11 +1133,11 @@
       "Milk"
      ],
      "bid_a": 0.37,
-     "ask_a": 0.55,
-     "mid_a": 0.46,
-     "spread": 0.18,
-     "liquidity": 266.53,
-     "displayed_a": 0.46,
+     "ask_a": 0.56,
+     "mid_a": 0.465,
+     "spread": 0.19,
+     "liquidity": 328.58,
+     "displayed_a": 0.465,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x01ca0d8b887bc597e21a5253103ab15c23000000000000000000000000000000",
@@ -820,7 +1155,7 @@
      "ask_a": 0.58,
      "mid_a": 0.475,
      "spread": 0.21,
-     "liquidity": 307.52,
+     "liquidity": 326.63,
      "displayed_a": 0.475,
      "accepting_orders": true,
      "reliable": false,
@@ -835,18 +1170,37 @@
       "kairo",
       "Milk"
      ],
-     "bid_a": 0.42,
-     "ask_a": 0.53,
-     "mid_a": 0.475,
-     "spread": 0.11,
-     "liquidity": 472.85,
-     "displayed_a": 0.475,
+     "bid_a": 0.38,
+     "ask_a": 0.54,
+     "mid_a": 0.46,
+     "spread": 0.16,
+     "liquidity": 485.66,
+     "displayed_a": 0.46,
      "accepting_orders": true,
-     "reliable": true,
+     "reliable": false,
      "condition_id": "0x01db49a61da27a2c26ae1f2d4ae88c932d000000000000000000000000000000",
      "token_ids": [
       "839760661725090731256733020055401586885880154432642480510087934298619379712",
       "839760661725090731256733020055401586885880154432642480510087934298619379713"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.32,
+     "ask_a": 0.55,
+     "mid_a": 0.435,
+     "spread": 0.23,
+     "liquidity": 40.4,
+     "displayed_a": 0.435,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01cab9da4639c8e2d970e64d0b05e69b98000000000000000000000000000000",
+     "token_ids": [
+      "810498663406661384395613325471388115501094880244522399988057592352837992448",
+      "810498663406661384395613325471388115501094880244522399988057592352837992449"
      ]
     }
    }
@@ -867,11 +1221,11 @@
       "FarmVille"
      ],
      "bid_a": 0.25,
-     "ask_a": 0.45,
-     "mid_a": 0.35,
-     "spread": 0.2,
-     "liquidity": 353.45,
-     "displayed_a": 0.35,
+     "ask_a": 0.5,
+     "mid_a": 0.375,
+     "spread": 0.25,
+     "liquidity": 338.93,
+     "displayed_a": 0.375,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x01b97fac93d5a168e4dbd4af5c7d5428dc000000000000000000000000000000",
@@ -885,12 +1239,12 @@
       "Sedated",
       "FarmVille"
      ],
-     "bid_a": 0.27,
-     "ask_a": 0.45,
-     "mid_a": 0.36,
-     "spread": 0.18,
-     "liquidity": 330.12,
-     "displayed_a": 0.36,
+     "bid_a": 0.26,
+     "ask_a": 0.5,
+     "mid_a": 0.38,
+     "spread": 0.24,
+     "liquidity": 213.45,
+     "displayed_a": 0.38,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x019b69d22520cb18563659efe511bcee9a000000000000000000000000000000",
@@ -916,6 +1270,25 @@
      "token_ids": [
       "845067390373520398919682812773875158484680494154762127371091882538942070784",
       "845067390373520398919682812773875158484680494154762127371091882538942070785"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.29,
+     "ask_a": 0.49,
+     "mid_a": 0.39,
+     "spread": 0.2,
+     "liquidity": 199.4,
+     "displayed_a": 0.39,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01a47fe7a27fd40390ea61b140d3ac9d6b000000000000000000000000000000",
+     "token_ids": [
+      "742958533853820645075001405891333470397999335709428740926266138823334297600",
+      "742958533853820645075001405891333470397999335709428740926266138823334297601"
      ]
     }
    }
@@ -958,7 +1331,7 @@
      "ask_a": 0.68,
      "mid_a": 0.575,
      "spread": 0.21,
-     "liquidity": 311.77,
+     "liquidity": 351.62,
      "displayed_a": 0.575,
      "accepting_orders": true,
      "reliable": false,
@@ -973,18 +1346,37 @@
       "feet67",
       "The Milkmen"
      ],
-     "bid_a": 0.59,
+     "bid_a": 0.58,
      "ask_a": 0.61,
-     "mid_a": 0.6,
-     "spread": 0.02,
-     "liquidity": 841.42,
-     "displayed_a": 0.6,
+     "mid_a": 0.595,
+     "spread": 0.03,
+     "liquidity": 1108.03,
+     "displayed_a": 0.595,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x011b7ffb73414a2686851e2a22fe5906ba000000000000000000000000000000",
      "token_ids": [
       "500901020202710767867773641260727241390976319114513462574033971482854424576",
       "500901020202710767867773641260727241390976319114513462574033971482854424577"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.32,
+     "ask_a": 0.53,
+     "mid_a": 0.425,
+     "spread": 0.21,
+     "liquidity": 166.5,
+     "displayed_a": 0.425,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x0110192e70b6dc64b4a13091c7474898f6000000000000000000000000000000",
+     "token_ids": [
+      "480756197306138273416229711456149272723892146031332287077407913267718782976",
+      "480756197306138273416229711456149272723892146031332287077407913267718782977"
      ]
     }
    }
@@ -1005,11 +1397,11 @@
       "Swole Patrol"
      ],
      "bid_a": 0.3,
-     "ask_a": 0.49,
-     "mid_a": 0.395,
-     "spread": 0.19,
-     "liquidity": 544.7,
-     "displayed_a": 0.395,
+     "ask_a": 0.5,
+     "mid_a": 0.4,
+     "spread": 0.2,
+     "liquidity": 598.21,
+     "displayed_a": 0.4,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x01c7adf5f4a794a642f3c2df3d5e270c58000000000000000000000000000000",
@@ -1055,6 +1447,25 @@
       "837544955918909597480401536581931691817292486110690348084161133142624698368",
       "837544955918909597480401536581931691817292486110690348084161133142624698369"
      ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.3,
+     "ask_a": 0.99,
+     "mid_a": 0.645,
+     "spread": 0.69,
+     "liquidity": 38.7,
+     "displayed_a": 0.645,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01ffa30a20fd60bb0d93e7bad3a19fdf1e000000000000000000000000000000",
+     "token_ids": [
+      "903984107829974862668410047320908318905312240537488746696553606151571243008",
+      "903984107829974862668410047320908318905312240537488746696553606151571243009"
+     ]
     }
    }
   },
@@ -1074,11 +1485,11 @@
       "Marsborne"
      ],
      "bid_a": 0.23,
-     "ask_a": 0.26,
-     "mid_a": 0.245,
-     "spread": 0.03,
-     "liquidity": 7183.73,
-     "displayed_a": 0.245,
+     "ask_a": 0.27,
+     "mid_a": 0.25,
+     "spread": 0.04,
+     "liquidity": 7172.62,
+     "displayed_a": 0.25,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x011e29326f528df54b424eb60219b62257000000000000000000000000000000",
@@ -1093,11 +1504,11 @@
       "Marsborne"
      ],
      "bid_a": 0.24,
-     "ask_a": 0.35,
-     "mid_a": 0.295,
-     "spread": 0.11,
-     "liquidity": 3683.84,
-     "displayed_a": 0.295,
+     "ask_a": 0.36,
+     "mid_a": 0.3,
+     "spread": 0.12,
+     "liquidity": 3752.07,
+     "displayed_a": 0.3,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x01d9927ce9e19b4d8dd5120c598fb6604f000000000000000000000000000000",
@@ -1115,7 +1526,7 @@
      "ask_a": 0.19,
      "mid_a": 0.185,
      "spread": 0.01,
-     "liquidity": 15058.34,
+     "liquidity": 14687.79,
      "displayed_a": 0.185,
      "accepting_orders": true,
      "reliable": true,
@@ -1123,6 +1534,25 @@
      "token_ids": [
       "492694846228300801249630292782820642387622101665245333310908593011666452480",
       "492694846228300801249630292782820642387622101665245333310908593011666452481"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.34,
+     "ask_a": 0.43,
+     "mid_a": 0.385,
+     "spread": 0.09,
+     "liquidity": 3042.67,
+     "displayed_a": 0.385,
+     "accepting_orders": true,
+     "reliable": true,
+     "condition_id": "0x01d1614e9e301512ad0cc5a81487edf605000000000000000000000000000000",
+     "token_ids": [
+      "822255474052549436943340120596712768932112700104560697773481388279613882368",
+      "822255474052549436943340120596712768932112700104560697773481388279613882369"
      ]
     }
    }
@@ -1142,12 +1572,12 @@
       "Kazakhstan",
       "Iraq"
      ],
-     "bid_a": 0.84,
+     "bid_a": 0.86,
      "ask_a": 0.9,
-     "mid_a": 0.87,
-     "spread": 0.06,
-     "liquidity": 870.37,
-     "displayed_a": 0.87,
+     "mid_a": 0.88,
+     "spread": 0.04,
+     "liquidity": 505.6,
+     "displayed_a": 0.88,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x01ddc16466e19f5769457ec0f8f601a63b000000000000000000000000000000",
@@ -1204,12 +1634,12 @@
       "Indonesia",
       "Egypt"
      ],
-     "bid_a": 0.64,
-     "ask_a": 0.74,
-     "mid_a": 0.69,
-     "spread": 0.1,
-     "liquidity": 1036.62,
-     "displayed_a": 0.69,
+     "bid_a": 0.63,
+     "ask_a": 0.67,
+     "mid_a": 0.65,
+     "spread": 0.04,
+     "liquidity": 1175.56,
+     "displayed_a": 0.65,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x016152507d219a2be72f59ace3bb67a181000000000000000000000000000000",
@@ -1298,11 +1728,11 @@
       "Argentina"
      ],
      "bid_a": 0.69,
-     "ask_a": 0.76,
-     "mid_a": 0.725,
-     "spread": 0.07,
-     "liquidity": 2812.33,
-     "displayed_a": 0.725,
+     "ask_a": 0.75,
+     "mid_a": 0.72,
+     "spread": 0.06,
+     "liquidity": 1159.18,
+     "displayed_a": 0.72,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x014b72b2350bf0939afab1092220e3cb8a000000000000000000000000000000",
@@ -1332,7 +1762,7 @@
      "ask_a": 0.94,
      "mid_a": 0.915,
      "spread": 0.05,
-     "liquidity": 3083.72,
+     "liquidity": 3242.41,
      "displayed_a": 0.915,
      "accepting_orders": true,
      "reliable": true,
@@ -1363,7 +1793,7 @@
      "ask_a": 0.28,
      "mid_a": 0.275,
      "spread": 0.01,
-     "liquidity": 6954.96,
+     "liquidity": 7012.83,
      "displayed_a": 0.275,
      "accepting_orders": true,
      "reliable": true,
@@ -1394,7 +1824,7 @@
      "ask_a": 0.67,
      "mid_a": 0.645,
      "spread": 0.05,
-     "liquidity": 4238.66,
+     "liquidity": 4246.79,
      "displayed_a": 0.645,
      "accepting_orders": true,
      "reliable": true,
@@ -1410,11 +1840,11 @@
       "NAVI Junior"
      ],
      "bid_a": 0.52,
-     "ask_a": 0.66,
-     "mid_a": 0.59,
-     "spread": 0.14,
-     "liquidity": 3463.16,
-     "displayed_a": 0.59,
+     "ask_a": 0.67,
+     "mid_a": 0.595,
+     "spread": 0.15,
+     "liquidity": 3989.99,
+     "displayed_a": 0.595,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x016ed5cf191df6fe3ffbc1e0aa7223fc59000000000000000000000000000000",
@@ -1432,7 +1862,7 @@
      "ask_a": 0.66,
      "mid_a": 0.65,
      "spread": 0.02,
-     "liquidity": 8723.6,
+     "liquidity": 8559.67,
      "displayed_a": 0.65,
      "accepting_orders": true,
      "reliable": true,
@@ -1440,6 +1870,25 @@
      "token_ids": [
       "830947007257716536276667599557183057399391563276885806255427459372715868160",
       "830947007257716536276667599557183057399391563276885806255427459372715868161"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.38,
+     "ask_a": 0.49,
+     "mid_a": 0.435,
+     "spread": 0.11,
+     "liquidity": 2600.74,
+     "displayed_a": 0.435,
+     "accepting_orders": true,
+     "reliable": true,
+     "condition_id": "0x01b50a958544e21b639e02a2526a186ad7000000000000000000000000000000",
+     "token_ids": [
+      "772185215838546972426027797271136807020584931493854041436010949888729677824",
+      "772185215838546972426027797271136807020584931493854041436010949888729677825"
      ]
     }
    }
@@ -1463,7 +1912,7 @@
      "ask_a": 0.29,
      "mid_a": 0.26,
      "spread": 0.06,
-     "liquidity": 269.57,
+     "liquidity": 278.4,
      "displayed_a": 0.26,
      "accepting_orders": true,
      "reliable": true,
@@ -1482,7 +1931,7 @@
      "ask_a": 0.29,
      "mid_a": 0.265,
      "spread": 0.05,
-     "liquidity": 497.94,
+     "liquidity": 506.41,
      "displayed_a": 0.265,
      "accepting_orders": true,
      "reliable": true,
@@ -1516,12 +1965,12 @@
       "ex-Alter Ego",
       "TYLOO"
      ],
-     "bid_a": 0.05,
-     "ask_a": 0.96,
-     "mid_a": 0.505,
-     "spread": 0.91,
-     "liquidity": 13.1,
-     "displayed_a": 0.505,
+     "bid_a": 0.29,
+     "ask_a": 0.56,
+     "mid_a": 0.425,
+     "spread": 0.27,
+     "liquidity": 22.1,
+     "displayed_a": 0.425,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x01abffba37ce13a54452a6c7b1d4841374000000000000000000000000000000",
@@ -1535,18 +1984,56 @@
       "ex-Alter Ego",
       "TYLOO"
      ],
-     "bid_a": 0.18,
+     "bid_a": 0.19,
      "ask_a": 0.21,
-     "mid_a": 0.195,
-     "spread": 0.03,
-     "liquidity": 5861.18,
-     "displayed_a": 0.195,
+     "mid_a": 0.2,
+     "spread": 0.02,
+     "liquidity": 5857.45,
+     "displayed_a": 0.2,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x0151699154f2e62a7125a4ea22b51013c3000000000000000000000000000000",
      "token_ids": [
       "596156062335150653149568771710594720276577130741008178224293903588474748928",
       "596156062335150653149568771710594720276577130741008178224293903588474748929"
+     ]
+    },
+    "total3.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.48,
+     "ask_a": 0.65,
+     "mid_a": 0.565,
+     "spread": 0.17,
+     "liquidity": 501.34,
+     "displayed_a": 0.565,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01b391d68b0f6e620eb003fac522067d9c000000000000000000000000000000",
+     "token_ids": [
+      "769585010472225148075208482695720456657625956461913727560717034055398326272",
+      "769585010472225148075208482695720456657625956461913727560717034055398326273"
+     ]
+    },
+    "total4.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.19,
+     "ask_a": 0.63,
+     "mid_a": 0.41,
+     "spread": 0.44,
+     "liquidity": 242.72,
+     "displayed_a": 0.41,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01ebd2d7f1b414f3fc7f0b6354af7da173000000000000000000000000000000",
+     "token_ids": [
+      "868977097381889829097849834755878100584326082170947381123635212542420189184",
+      "868977097381889829097849834755878100584326082170947381123635212542420189185"
      ]
     }
    }
@@ -1570,7 +2057,7 @@
      "ask_a": 0.72,
      "mid_a": 0.685,
      "spread": 0.07,
-     "liquidity": 519.71,
+     "liquidity": 518.21,
      "displayed_a": 0.685,
      "accepting_orders": true,
      "reliable": true,
@@ -1608,7 +2095,7 @@
      "ask_a": 0.74,
      "mid_a": 0.725,
      "spread": 0.03,
-     "liquidity": 2513.31,
+     "liquidity": 2575.31,
      "displayed_a": 0.725,
      "accepting_orders": true,
      "reliable": true,
@@ -1616,6 +2103,25 @@
      "token_ids": [
       "826335690188447203800834061368712092245400605514231678358940671200016203776",
       "826335690188447203800834061368712092245400605514231678358940671200016203777"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.33,
+     "ask_a": 0.52,
+     "mid_a": 0.425,
+     "spread": 0.19,
+     "liquidity": 242.77,
+     "displayed_a": 0.425,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01eb3ed207b56a2962c9b922e5e0ea1671000000000000000000000000000000",
+     "token_ids": [
+      "867955479480303540529398642948275520373728874109830348646520078688078266368",
+      "867955479480303540529398642948275520373728874109830348646520078688078266369"
      ]
     }
    }
@@ -1639,7 +2145,7 @@
      "ask_a": 0.79,
      "mid_a": 0.665,
      "spread": 0.25,
-     "liquidity": 452.42,
+     "liquidity": 464.42,
      "displayed_a": 0.665,
      "accepting_orders": true,
      "reliable": false,
@@ -1658,7 +2164,7 @@
      "ask_a": 0.68,
      "mid_a": 0.585,
      "spread": 0.19,
-     "liquidity": 575.38,
+     "liquidity": 590.37,
      "displayed_a": 0.585,
      "accepting_orders": true,
      "reliable": false,
@@ -1677,7 +2183,7 @@
      "ask_a": 0.58,
      "mid_a": 0.56,
      "spread": 0.04,
-     "liquidity": 1747.76,
+     "liquidity": 1742.5,
      "displayed_a": 0.56,
      "accepting_orders": true,
      "reliable": true,
@@ -1685,6 +2191,25 @@
      "token_ids": [
       "879765040524790317050240674721090267325607955059323647821002375512771788800",
       "879765040524790317050240674721090267325607955059323647821002375512771788801"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": null,
+     "ask_a": 0.93,
+     "mid_a": null,
+     "spread": null,
+     "liquidity": 0.71,
+     "displayed_a": 0.465,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x0140f9bf745776db1403b6f53ed2b77972000000000000000000000000000000",
+     "token_ids": [
+      "567114757171453813161554103460126571235472827152649312302247393369889177600",
+      "567114757171453813161554103460126571235472827152649312302247393369889177601"
      ]
     }
    }
@@ -1704,12 +2229,12 @@
       "The Chosen Few",
       "Prestige Academy"
      ],
-     "bid_a": 0.24,
+     "bid_a": 0.12,
      "ask_a": 0.86,
-     "mid_a": 0.55,
-     "spread": 0.62,
-     "liquidity": 127.96,
-     "displayed_a": 0.55,
+     "mid_a": 0.49,
+     "spread": 0.74,
+     "liquidity": 124.04,
+     "displayed_a": 0.49,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x01337934ae39bcd72dea87317b30a1c3d4000000000000000000000000000000",
@@ -1724,11 +2249,11 @@
       "Prestige Academy"
      ],
      "bid_a": 0.3,
-     "ask_a": 0.89,
-     "mid_a": 0.595,
-     "spread": 0.59,
-     "liquidity": 108.14,
-     "displayed_a": 0.595,
+     "ask_a": 0.88,
+     "mid_a": 0.59,
+     "spread": 0.58,
+     "liquidity": 102.58,
+     "displayed_a": 0.59,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x01e0ef6b2c0c970e9c6bbb64fa74e4ea58000000000000000000000000000000",
@@ -1755,6 +2280,25 @@
       "706179966723285921752192447405332370622635809193058479954504944749446692864",
       "706179966723285921752192447405332370622635809193058479954504944749446692865"
      ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.08,
+     "ask_a": 0.53,
+     "mid_a": 0.305,
+     "spread": 0.45,
+     "liquidity": 22.79,
+     "displayed_a": 0.305,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x0116ff15af9b5b67b697e0a0f8e6a17c73000000000000000000000000000000",
+     "token_ids": [
+      "492944013979263673527772960450597918273352130827321182129585582642349211648",
+      "492944013979263673527772960450597918273352130827321182129585582642349211649"
+     ]
     }
    }
   },
@@ -1777,7 +2321,7 @@
      "ask_a": 0.64,
      "mid_a": 0.615,
      "spread": 0.05,
-     "liquidity": 4676.1,
+     "liquidity": 4651.88,
      "displayed_a": 0.615,
      "accepting_orders": true,
      "reliable": true,
@@ -1796,7 +2340,7 @@
      "ask_a": 0.64,
      "mid_a": 0.615,
      "spread": 0.05,
-     "liquidity": 4631.88,
+     "liquidity": 4635.16,
      "displayed_a": 0.615,
      "accepting_orders": true,
      "reliable": true,
@@ -1824,6 +2368,25 @@
       "509077315387443634697711396167918910539169868567220630307220673036789219328",
       "509077315387443634697711396167918910539169868567220630307220673036789219329"
      ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.39,
+     "ask_a": 0.54,
+     "mid_a": 0.465,
+     "spread": 0.15,
+     "liquidity": 2361.94,
+     "displayed_a": 0.465,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x019bb93fc6ac3aa22c3961c522d737a847000000000000000000000000000000",
+     "token_ids": [
+      "727452686097396910970273702997816008741037137301253983236201686736591388672",
+      "727452686097396910970273702997816008741037137301253983236201686736591388673"
+     ]
     }
    }
   },
@@ -1842,12 +2405,12 @@
       "Lazer Cats",
       "BIG Academy"
      ],
-     "bid_a": 0.06,
-     "ask_a": 0.96,
-     "mid_a": 0.51,
+     "bid_a": 0.05,
+     "ask_a": 0.95,
+     "mid_a": 0.5,
      "spread": 0.9,
-     "liquidity": 77.94,
-     "displayed_a": 0.51,
+     "liquidity": 78.94,
+     "displayed_a": 0.5,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x01c6f411229c55ad91ab897c1e7630f58d000000000000000000000000000000",
@@ -1861,12 +2424,12 @@
       "Lazer Cats",
       "BIG Academy"
      ],
-     "bid_a": 0.06,
-     "ask_a": 0.96,
-     "mid_a": 0.51,
+     "bid_a": 0.05,
+     "ask_a": 0.95,
+     "mid_a": 0.5,
      "spread": 0.9,
-     "liquidity": 77.94,
-     "displayed_a": 0.51,
+     "liquidity": 78.94,
+     "displayed_a": 0.5,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x018c41a333609a01696694bab7cbe66efb000000000000000000000000000000",
@@ -1880,18 +2443,37 @@
       "Lazer Cats",
       "BIG Academy"
      ],
-     "bid_a": 0.53,
-     "ask_a": 0.66,
+     "bid_a": 0.54,
+     "ask_a": 0.65,
      "mid_a": 0.595,
-     "spread": 0.13,
-     "liquidity": 482.9,
+     "spread": 0.11,
+     "liquidity": 562.07,
      "displayed_a": 0.595,
      "accepting_orders": true,
-     "reliable": false,
+     "reliable": true,
      "condition_id": "0x01dafc0970509ec642f4b6dc299ced7189000000000000000000000000000000",
      "token_ids": [
       "839225003252007297396394548073616719656364164039215819386137440550433849344",
       "839225003252007297396394548073616719656364164039215819386137440550433849345"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.05,
+     "ask_a": 0.98,
+     "mid_a": 0.515,
+     "spread": 0.93,
+     "liquidity": 3.32,
+     "displayed_a": 0.515,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01040bc7e37095ad32866d4757e9d6ffc3000000000000000000000000000000",
+     "token_ids": [
+      "459461545033786242184180201155869733187639448527100862996087461179172061184",
+      "459461545033786242184180201155869733187639448527100862996087461179172061185"
      ]
     }
    }
@@ -1912,11 +2494,11 @@
       "SAW"
      ],
      "bid_a": 0.06,
-     "ask_a": 0.94,
-     "mid_a": 0.5,
-     "spread": 0.88,
-     "liquidity": 77.9,
-     "displayed_a": 0.5,
+     "ask_a": 0.95,
+     "mid_a": 0.505,
+     "spread": 0.89,
+     "liquidity": 77.62,
+     "displayed_a": 0.505,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x01c8d0325aafdbc77b19d6a30d586d47ee000000000000000000000000000000",
@@ -1931,11 +2513,11 @@
       "SAW"
      ],
      "bid_a": 0.06,
-     "ask_a": 0.96,
-     "mid_a": 0.51,
-     "spread": 0.9,
-     "liquidity": 76.9,
-     "displayed_a": 0.51,
+     "ask_a": 0.95,
+     "mid_a": 0.505,
+     "spread": 0.89,
+     "liquidity": 77.32,
+     "displayed_a": 0.505,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x011217218fef3548f99662edf839bd0b96000000000000000000000000000000",
@@ -1953,7 +2535,7 @@
      "ask_a": 0.49,
      "mid_a": 0.42,
      "spread": 0.14,
-     "liquidity": 1420.06,
+     "liquidity": 1445.08,
      "displayed_a": 0.42,
      "accepting_orders": true,
      "reliable": false,
@@ -1961,6 +2543,25 @@
      "token_ids": [
       "471077938313790658796580813407846914176842428914517416087752549218354462720",
       "471077938313790658796580813407846914176842428914517416087752549218354462721"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.01,
+     "ask_a": 0.82,
+     "mid_a": 0.415,
+     "spread": 0.81,
+     "liquidity": 4.5,
+     "displayed_a": 0.415,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x0107393e707c3e59e394234fa3a1eb7d36000000000000000000000000000000",
+     "token_ids": [
+      "465075860941263006712331697045161552740196015568749888658441369097124970496",
+      "465075860941263006712331697045161552740196015568749888658441369097124970497"
      ]
     }
    }
@@ -1981,11 +2582,11 @@
       "fnatic"
      ],
      "bid_a": 0.04,
-     "ask_a": 0.96,
-     "mid_a": 0.5,
-     "spread": 0.92,
-     "liquidity": 75.9,
-     "displayed_a": 0.5,
+     "ask_a": 0.94,
+     "mid_a": 0.49,
+     "spread": 0.9,
+     "liquidity": 75.28,
+     "displayed_a": 0.49,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x015189feec9361608616803ad9358a0f8d000000000000000000000000000000",
@@ -2000,11 +2601,11 @@
       "fnatic"
      ],
      "bid_a": 0.04,
-     "ask_a": 0.96,
-     "mid_a": 0.5,
-     "spread": 0.92,
-     "liquidity": 75.9,
-     "displayed_a": 0.5,
+     "ask_a": 0.95,
+     "mid_a": 0.495,
+     "spread": 0.91,
+     "liquidity": 76.9,
+     "displayed_a": 0.495,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x01e218e75924353ade31681f9c8ee7a5ff000000000000000000000000000000",
@@ -2018,12 +2619,12 @@
       "magic",
       "fnatic"
      ],
-     "bid_a": 0.04,
-     "ask_a": 0.96,
-     "mid_a": 0.5,
-     "spread": 0.92,
-     "liquidity": 12.1,
-     "displayed_a": 0.5,
+     "bid_a": 0.08,
+     "ask_a": 0.93,
+     "mid_a": 0.505,
+     "spread": 0.85,
+     "liquidity": 15.15,
+     "displayed_a": 0.505,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x018d03cb7a4e9bf1d078d9ac76bcb9b775000000000000000000000000000000",
@@ -2038,17 +2639,319 @@
       "fnatic"
      ],
      "bid_a": 0.46,
-     "ask_a": 0.5,
-     "mid_a": 0.48,
-     "spread": 0.04,
-     "liquidity": 5141.41,
-     "displayed_a": 0.48,
+     "ask_a": 0.49,
+     "mid_a": 0.475,
+     "spread": 0.03,
+     "liquidity": 4784.83,
+     "displayed_a": 0.475,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x014e519d05e3d156e11e54838a47fef11a000000000000000000000000000000",
      "token_ids": [
       "590690194421977381770704088432059858543844510675185883301792808772246175744",
       "590690194421977381770704088432059858543844510675185883301792808772246175745"
+     ]
+    },
+    "total3.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.05,
+     "ask_a": 0.97,
+     "mid_a": 0.51,
+     "spread": 0.92,
+     "liquidity": 12.5,
+     "displayed_a": 0.51,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01a9a57af7b348a4631884c825dca010d8000000000000000000000000000000",
+     "token_ids": [
+      "752052105877416277963324817019204397088123250667339342061264970124055543808",
+      "752052105877416277963324817019204397088123250667339342061264970124055543809"
+     ]
+    },
+    "total4.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.03,
+     "ask_a": 0.91,
+     "mid_a": 0.47,
+     "spread": 0.88,
+     "liquidity": 23.4,
+     "displayed_a": 0.47,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01ba845a7b1a412ba0377bb4fcac1f0ce3000000000000000000000000000000",
+     "token_ids": [
+      "781859872509234651325216484561413233044596134802735520088452358998115483648",
+      "781859872509234651325216484561413233044596134802735520088452358998115483649"
+     ]
+    }
+   }
+  },
+  {
+   "id": "1579115",
+   "slug": "cs2-ttgesp-f123-2026-12-18",
+   "url": "https://polymarket.com/event/cs2-ttgesp-f123-2026-12-18",
+   "title": "Counter-Strike: TTG Esports vs fish123 (BO3) - ESEA European Finals Playoffs",
+   "starts_at": "2026-12-18T18:30:00Z",
+   "best_of": 3,
+   "team_a": "TTG Esports",
+   "team_b": "fish123",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "TTG Esports",
+      "fish123"
+     ],
+     "bid_a": 0.09,
+     "ask_a": 0.91,
+     "mid_a": 0.5,
+     "spread": 0.82,
+     "liquidity": 76.06,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x0108bcc2855214be9fb81840f2fd44a4f0000000000000000000000000000000",
+     "token_ids": [
+      "467750397684644486895855326733463331599733361938158452001746877588212547584",
+      "467750397684644486895855326733463331599733361938158452001746877588212547585"
+     ]
+    },
+    "map2": {
+     "outcomes": [
+      "TTG Esports",
+      "fish123"
+     ],
+     "bid_a": 0.09,
+     "ask_a": 0.91,
+     "mid_a": 0.5,
+     "spread": 0.82,
+     "liquidity": 76.06,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x019f173b17268e795aca6db0431fc64dcb000000000000000000000000000000",
+     "token_ids": [
+      "733401865123902990261071231806618950595648095461144841122984959643530297344",
+      "733401865123902990261071231806618950595648095461144841122984959643530297345"
+     ]
+    },
+    "match": {
+     "outcomes": [
+      "TTG Esports",
+      "fish123"
+     ],
+     "bid_a": 0.07,
+     "ask_a": 0.9,
+     "mid_a": 0.485,
+     "spread": 0.83,
+     "liquidity": 98.95,
+     "displayed_a": 0.485,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01015f03fa0309b29ffa93a73d093da810000000000000000000000000000000",
+     "token_ids": [
+      "454735468760152506961097094689365379918490036855742739447797199791485616128",
+      "454735468760152506961097094689365379918490036855742739447797199791485616129"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.01,
+     "ask_a": 0.99,
+     "mid_a": 0.5,
+     "spread": 0.98,
+     "liquidity": 2.5,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01b6409ce51da07040a4186117d88fe3a9000000000000000000000000000000",
+     "token_ids": [
+      "774324956019509522787331031644522161440728592402548498161166278747037368320",
+      "774324956019509522787331031644522161440728592402548498161166278747037368321"
+     ]
+    }
+   }
+  },
+  {
+   "id": "1579112",
+   "slug": "cs2-old-vpp-2026-12-18",
+   "url": "https://polymarket.com/event/cs2-old-vpp-2026-12-18",
+   "title": "Counter-Strike: OLDBOYS- vs VP.Prodigy (BO3) - ESEA European Finals Playoffs",
+   "starts_at": "2026-12-18T18:30:00Z",
+   "best_of": 3,
+   "team_a": "OLDBOYS-",
+   "team_b": "VP.Prodigy",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "OLDBOYS-",
+      "VP.Prodigy"
+     ],
+     "bid_a": 0.06,
+     "ask_a": 0.91,
+     "mid_a": 0.485,
+     "spread": 0.85,
+     "liquidity": 74.98,
+     "displayed_a": 0.485,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01efc1d300234ec1a1cc55d4628acb8ebc000000000000000000000000000000",
+     "token_ids": [
+      "875927022673502312231631473322204713503196087681530034314599959707617591296",
+      "875927022673502312231631473322204713503196087681530034314599959707617591297"
+     ]
+    },
+    "map2": {
+     "outcomes": [
+      "OLDBOYS-",
+      "VP.Prodigy"
+     ],
+     "bid_a": 0.09,
+     "ask_a": 0.91,
+     "mid_a": 0.5,
+     "spread": 0.82,
+     "liquidity": 76.06,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x018f62c537eff9c9d7eef8956cfab6487e000000000000000000000000000000",
+     "token_ids": [
+      "705653666988950585066674026929488854833351438352568212912627391864311382016",
+      "705653666988950585066674026929488854833351438352568212912627391864311382017"
+     ]
+    },
+    "match": {
+     "outcomes": [
+      "OLDBOYS-",
+      "VP.Prodigy"
+     ],
+     "bid_a": 0.06,
+     "ask_a": 0.91,
+     "mid_a": 0.485,
+     "spread": 0.85,
+     "liquidity": 97.98,
+     "displayed_a": 0.485,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x012b46a7ebf5590a152d8fbbbfba276464000000000000000000000000000000",
+     "token_ids": [
+      "528774921773424445190473665605008968140717301190406389928506216068899930112",
+      "528774921773424445190473665605008968140717301190406389928506216068899930113"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.01,
+     "ask_a": 0.99,
+     "mid_a": 0.5,
+     "spread": 0.98,
+     "liquidity": 2.5,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01912f1e450848d75d444bfed7b79c1ad1000000000000000000000000000000",
+     "token_ids": [
+      "708830871122787472828148525152249985146581771409271854391506088545669349376",
+      "708830871122787472828148525152249985146581771409271854391506088545669349377"
+     ]
+    }
+   }
+  },
+  {
+   "id": "1579108",
+   "slug": "cs2-fal-boreal-2026-12-18",
+   "url": "https://polymarket.com/event/cs2-fal-boreal-2026-12-18",
+   "title": "Counter-Strike: Falcons Force vs Borealis (BO3) - ESEA European Finals Playoffs",
+   "starts_at": "2026-12-18T18:30:00Z",
+   "best_of": 3,
+   "team_a": "Falcons Force",
+   "team_b": "Borealis",
+   "markets": {
+    "map1": {
+     "outcomes": [
+      "Falcons Force",
+      "Borealis"
+     ],
+     "bid_a": 0.06,
+     "ask_a": 0.91,
+     "mid_a": 0.485,
+     "spread": 0.85,
+     "liquidity": 74.98,
+     "displayed_a": 0.485,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01692cec986d688845f303275fb7102902000000000000000000000000000000",
+     "token_ids": [
+      "638141845824145285102494291872297553887020835392576158762062164652697059328",
+      "638141845824145285102494291872297553887020835392576158762062164652697059329"
+     ]
+    },
+    "map2": {
+     "outcomes": [
+      "Falcons Force",
+      "Borealis"
+     ],
+     "bid_a": 0.09,
+     "ask_a": 0.91,
+     "mid_a": 0.5,
+     "spread": 0.82,
+     "liquidity": 76.06,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x0194f61fda80bb788a9d742e071ee0f0e1000000000000000000000000000000",
+     "token_ids": [
+      "715504902541161413158255980747012164615225993783654961237439047835657961472",
+      "715504902541161413158255980747012164615225993783654961237439047835657961473"
+     ]
+    },
+    "match": {
+     "outcomes": [
+      "Falcons Force",
+      "Borealis"
+     ],
+     "bid_a": 0.1,
+     "ask_a": 0.93,
+     "mid_a": 0.515,
+     "spread": 0.83,
+     "liquidity": 98.38,
+     "displayed_a": 0.515,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01da95de631d0bcf70566033e254a8848b000000000000000000000000000000",
+     "token_ids": [
+      "838519864456651835329636677345198706207928632899932640694261593387523112960",
+      "838519864456651835329636677345198706207928632899932640694261593387523112961"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.01,
+     "ask_a": 0.99,
+     "mid_a": 0.5,
+     "spread": 0.98,
+     "liquidity": 2.5,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x018758ea92f5053b41e2b841fc633b28c2000000000000000000000000000000",
+     "token_ids": [
+      "691450880110776100130083145158323516584536327690743266978864381692615852032",
+      "691450880110776100130083145158323516584536327690743266978864381692615852033"
      ]
     }
    }
@@ -2275,12 +3178,12 @@
       "MASONIC",
       "KOMANDA"
      ],
-     "bid_a": 0.29,
+     "bid_a": 0.3,
      "ask_a": 0.76,
-     "mid_a": 0.525,
-     "spread": 0.47,
-     "liquidity": 144.75,
-     "displayed_a": 0.525,
+     "mid_a": 0.53,
+     "spread": 0.46,
+     "liquidity": 155.43,
+     "displayed_a": 0.53,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x016ba93d48ce9f6c634a7d235ebff7ce5f000000000000000000000000000000",
@@ -2294,12 +3197,12 @@
       "MASONIC",
       "KOMANDA"
      ],
-     "bid_a": 0.36,
+     "bid_a": 0.37,
      "ask_a": 0.78,
-     "mid_a": 0.57,
-     "spread": 0.42,
-     "liquidity": 152.69,
-     "displayed_a": 0.57,
+     "mid_a": 0.575,
+     "spread": 0.41,
+     "liquidity": 137.09,
+     "displayed_a": 0.575,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x010b838786f88311402ca221369e2710df000000000000000000000000000000",
@@ -2314,17 +3217,36 @@
       "KOMANDA"
      ],
      "bid_a": 0.68,
-     "ask_a": 0.7,
-     "mid_a": 0.69,
-     "spread": 0.02,
-     "liquidity": 1385.32,
-     "displayed_a": 0.69,
+     "ask_a": 0.69,
+     "mid_a": 0.685,
+     "spread": 0.01,
+     "liquidity": 1385.02,
+     "displayed_a": 0.685,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x01810fc8e68ebf3508ebb8048164daeed7000000000000000000000000000000",
      "token_ids": [
       "680345062404763009098977996826473815542090974269459875671440545281193541632",
       "680345062404763009098977996826473815542090974269459875671440545281193541633"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.11,
+     "ask_a": 0.68,
+     "mid_a": 0.395,
+     "spread": 0.57,
+     "liquidity": 13.9,
+     "displayed_a": 0.395,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x0155e997dffaed6bda276e243880c9fadb000000000000000000000000000000",
+     "token_ids": [
+      "604107050528044595733309932172897521273075239782802741321601327646117986304",
+      "604107050528044595733309932172897521273075239782802741321601327646117986305"
      ]
     }
    }
@@ -2386,7 +3308,7 @@
      "ask_a": 0.75,
      "mid_a": 0.505,
      "spread": 0.49,
-     "liquidity": 157.57,
+     "liquidity": 155.02,
      "displayed_a": 0.505,
      "accepting_orders": true,
      "reliable": false,
@@ -2394,6 +3316,25 @@
      "token_ids": [
       "534658681906589689902396375314376898345673905176894117774917909377443692544",
       "534658681906589689902396375314376898345673905176894117774917909377443692545"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.01,
+     "ask_a": 0.99,
+     "mid_a": 0.5,
+     "spread": 0.98,
+     "liquidity": 2.5,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x015f72078e1a847353a446022e08a14827000000000000000000000000000000",
+     "token_ids": [
+      "620950322505627730307122005020122240164086001763064053903611495451210022912",
+      "620950322505627730307122005020122240164086001763064053903611495451210022913"
      ]
     }
    }
@@ -2455,7 +3396,7 @@
      "ask_a": 0.57,
      "mid_a": 0.51,
      "spread": 0.12,
-     "liquidity": 763.72,
+     "liquidity": 792.73,
      "displayed_a": 0.51,
      "accepting_orders": true,
      "reliable": true,
@@ -2463,6 +3404,25 @@
      "token_ids": [
       "678317232850114878663247795559862323589385951700477451302966559352685592576",
       "678317232850114878663247795559862323589385951700477451302966559352685592577"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.03,
+     "ask_a": 0.97,
+     "mid_a": 0.5,
+     "spread": 0.94,
+     "liquidity": 12.5,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x0177767dd2c4a2ced25b6fcd1fac80ee4b000000000000000000000000000000",
+     "token_ids": [
+      "663385447550621399860446861573732489707773309879059217524056729326974926848",
+      "663385447550621399860446861573732489707773309879059217524056729326974926849"
      ]
     }
    }
@@ -2505,7 +3465,7 @@
      "ask_a": 0.61,
      "mid_a": 0.45,
      "spread": 0.32,
-     "liquidity": 113.94,
+     "liquidity": 143.93,
      "displayed_a": 0.45,
      "accepting_orders": true,
      "reliable": false,
@@ -2520,18 +3480,37 @@
       "Iowa Stormboar",
       "Detonate"
      ],
-     "bid_a": 0.33,
+     "bid_a": 0.36,
      "ask_a": 0.4,
-     "mid_a": 0.365,
-     "spread": 0.07,
-     "liquidity": 2614.03,
-     "displayed_a": 0.365,
+     "mid_a": 0.38,
+     "spread": 0.04,
+     "liquidity": 2767.13,
+     "displayed_a": 0.38,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x01eebeb26d9a822efd4f5c2adcd97d183d000000000000000000000000000000",
      "token_ids": [
       "874138592219519732980821429017289532484967825585547165764364432530036752384",
       "874138592219519732980821429017289532484967825585547165764364432530036752385"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.16,
+     "ask_a": 0.55,
+     "mid_a": 0.355,
+     "spread": 0.39,
+     "liquidity": 41.16,
+     "displayed_a": 0.355,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x0131594b902e0bb211e5d178729595020b000000000000000000000000000000",
+     "token_ids": [
+      "539504647362183713760847534493775160897534958802234696436291985784635916288",
+      "539504647362183713760847534493775160897534958802234696436291985784635916289"
      ]
     }
    }
@@ -2570,11 +3549,11 @@
       "Without a Roof",
       "Marsborne"
      ],
-     "bid_a": 0.34,
-     "ask_a": 0.53,
+     "bid_a": 0.35,
+     "ask_a": 0.52,
      "mid_a": 0.435,
-     "spread": 0.19,
-     "liquidity": 439.98,
+     "spread": 0.17,
+     "liquidity": 451.46,
      "displayed_a": 0.435,
      "accepting_orders": true,
      "reliable": false,
@@ -2593,7 +3572,7 @@
      "ask_a": 0.37,
      "mid_a": 0.36,
      "spread": 0.02,
-     "liquidity": 4427.39,
+     "liquidity": 4483.02,
      "displayed_a": 0.36,
      "accepting_orders": true,
      "reliable": true,
@@ -2601,6 +3580,25 @@
      "token_ids": [
       "777975126095946909195833738141457812179032493360984260691200988005678448640",
       "777975126095946909195833738141457812179032493360984260691200988005678448641"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.37,
+     "ask_a": 0.62,
+     "mid_a": 0.495,
+     "spread": 0.25,
+     "liquidity": 220.46,
+     "displayed_a": 0.495,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x015e4f8e82714ab14677453b67c15676fc000000000000000000000000000000",
+     "token_ids": [
+      "618945552683461152131071827973232115452736129582589332290941972650617995264",
+      "618945552683461152131071827973232115452736129582589332290941972650617995265"
      ]
     }
    }
@@ -2624,7 +3622,7 @@
      "ask_a": 0.83,
      "mid_a": 0.82,
      "spread": 0.02,
-     "liquidity": 2173.26,
+     "liquidity": 2153.73,
      "displayed_a": 0.82,
      "accepting_orders": true,
      "reliable": true,
@@ -2682,12 +3680,12 @@
       "GenOne",
       "Nice Try"
      ],
-     "bid_a": 0.37,
+     "bid_a": 0.31,
      "ask_a": 0.63,
-     "mid_a": 0.5,
-     "spread": 0.26,
-     "liquidity": 499.39,
-     "displayed_a": 0.5,
+     "mid_a": 0.47,
+     "spread": 0.32,
+     "liquidity": 737.29,
+     "displayed_a": 0.47,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x01ed0eef75eaaf8dbf3d40b5cda83ca3f0000000000000000000000000000000",
@@ -2705,7 +3703,7 @@
      "ask_a": 0.61,
      "mid_a": 0.46,
      "spread": 0.3,
-     "liquidity": 515.55,
+     "liquidity": 819.0,
      "displayed_a": 0.46,
      "accepting_orders": true,
      "reliable": false,
@@ -2732,6 +3730,25 @@
      "token_ids": [
       "688137314128057495834391287283531168297851105838669841108995414185870360576",
       "688137314128057495834391287283531168297851105838669841108995414185870360577"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.44,
+     "ask_a": 0.5,
+     "mid_a": 0.47,
+     "spread": 0.06,
+     "liquidity": 718.94,
+     "displayed_a": 0.47,
+     "accepting_orders": true,
+     "reliable": true,
+     "condition_id": "0x0109ae0d48326b1928b3043795f5bd5756000000000000000000000000000000",
+     "token_ids": [
+      "469415734113145985795759948125635416586850146523491959075570879093224243200",
+      "469415734113145985795759948125635416586850146523491959075570879093224243201"
      ]
     }
    }
@@ -2774,7 +3791,7 @@
      "ask_a": 0.64,
      "mid_a": 0.61,
      "spread": 0.06,
-     "liquidity": 3330.01,
+     "liquidity": 3652.79,
      "displayed_a": 0.61,
      "accepting_orders": true,
      "reliable": true,
@@ -2793,7 +3810,7 @@
      "ask_a": 0.69,
      "mid_a": 0.685,
      "spread": 0.01,
-     "liquidity": 6169.68,
+     "liquidity": 7075.28,
      "displayed_a": 0.685,
      "accepting_orders": true,
      "reliable": true,
@@ -2801,6 +3818,25 @@
      "token_ids": [
       "547734763148151451058260780935783054738495880719892156014820079383061987328",
       "547734763148151451058260780935783054738495880719892156014820079383061987329"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.41,
+     "ask_a": 0.5,
+     "mid_a": 0.455,
+     "spread": 0.09,
+     "liquidity": 2134.31,
+     "displayed_a": 0.455,
+     "accepting_orders": true,
+     "reliable": true,
+     "condition_id": "0x01db1c42cbc4eb19d6dd8b4cb0bd1c7bdf000000000000000000000000000000",
+     "token_ids": [
+      "839447405483325448942617621905150820418982771339247084928595709815834017792",
+      "839447405483325448942617621905150820418982771339247084928595709815834017793"
      ]
     }
    }
@@ -2839,14 +3875,14 @@
       "9z",
       "LA FALCONETA"
      ],
-     "bid_a": 0.85,
+     "bid_a": 0.82,
      "ask_a": 0.96,
-     "mid_a": 0.905,
-     "spread": 0.11,
-     "liquidity": 2690.81,
-     "displayed_a": 0.905,
+     "mid_a": 0.89,
+     "spread": 0.14,
+     "liquidity": 2933.86,
+     "displayed_a": 0.89,
      "accepting_orders": true,
-     "reliable": true,
+     "reliable": false,
      "condition_id": "0x01e725a4fc024a781f5be6188659461a8e000000000000000000000000000000",
      "token_ids": [
       "860714333132797752263602302515278657377265430173512402452992889548175310848",
@@ -2862,7 +3898,7 @@
      "ask_a": 0.972,
      "mid_a": 0.961,
      "spread": 0.022,
-     "liquidity": 4306.74,
+     "liquidity": 4353.55,
      "displayed_a": 0.961,
      "accepting_orders": true,
      "reliable": true,
@@ -2870,6 +3906,25 @@
      "token_ids": [
       "871020135338995125109733999238677110931206994677659360023987747419347484672",
       "871020135338995125109733999238677110931206994677659360023987747419347484673"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.11,
+     "ask_a": 0.28,
+     "mid_a": 0.195,
+     "spread": 0.17,
+     "liquidity": 1691.42,
+     "displayed_a": 0.195,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01dd039380047a16bcbd01cc4bc626f06f000000000000000000000000000000",
+     "token_ids": [
+      "842810731732304795344773770093850609206664825294146106710902524357474516992",
+      "842810731732304795344773770093850609206664825294146106710902524357474516993"
      ]
     }
    }
@@ -2890,11 +3945,11 @@
       "PAPAGAIO"
      ],
      "bid_a": 0.33,
-     "ask_a": 0.93,
-     "mid_a": 0.63,
-     "spread": 0.6,
-     "liquidity": 225.19,
-     "displayed_a": 0.63,
+     "ask_a": 0.92,
+     "mid_a": 0.625,
+     "spread": 0.59,
+     "liquidity": 226.69,
+     "displayed_a": 0.625,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x0136c5934a47ef37b7a05ab05d3f328d9f000000000000000000000000000000",
@@ -2912,7 +3967,7 @@
      "ask_a": 0.93,
      "mid_a": 0.665,
      "spread": 0.53,
-     "liquidity": 166.7,
+     "liquidity": 163.24,
      "displayed_a": 0.665,
      "accepting_orders": true,
      "reliable": false,
@@ -2927,18 +3982,37 @@
       "ShindeN",
       "PAPAGAIO"
      ],
-     "bid_a": 0.86,
+     "bid_a": 0.83,
      "ask_a": 0.94,
-     "mid_a": 0.9,
-     "spread": 0.08,
-     "liquidity": 1325.58,
-     "displayed_a": 0.9,
+     "mid_a": 0.885,
+     "spread": 0.11,
+     "liquidity": 1384.62,
+     "displayed_a": 0.885,
      "accepting_orders": true,
      "reliable": true,
      "condition_id": "0x01e8ab98bb9da23d3d1cbec38bf4455c16000000000000000000000000000000",
      "token_ids": [
       "863405683907291450401445265991783970123694121869298238709116368579385622528",
       "863405683907291450401445265991783970123694121869298238709116368579385622529"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.13,
+     "ask_a": 0.57,
+     "mid_a": 0.35,
+     "spread": 0.44,
+     "liquidity": 194.92,
+     "displayed_a": 0.35,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x017fe07cc3eb538d96c882f0c368b070f8000000000000000000000000000000",
+     "token_ids": [
+      "678251780657893543935607796582464207858654455499363147415971654323488686080",
+      "678251780657893543935607796582464207858654455499363147415971654323488686081"
      ]
     }
    }
@@ -2959,10 +4033,10 @@
       "GLITCH"
      ],
      "bid_a": 0.05,
-     "ask_a": 0.96,
-     "mid_a": 0.505,
-     "spread": 0.91,
-     "liquidity": 99.43,
+     "ask_a": 0.93,
+     "mid_a": 0.49,
+     "spread": 0.88,
+     "liquidity": 113.28,
      "displayed_a": 0.49,
      "accepting_orders": true,
      "reliable": false,
@@ -2977,12 +4051,12 @@
       "Phantom",
       "GLITCH"
      ],
-     "bid_a": 0.07,
-     "ask_a": 0.95,
-     "mid_a": 0.51,
-     "spread": 0.88,
-     "liquidity": 117.42,
-     "displayed_a": 0.51,
+     "bid_a": 0.05,
+     "ask_a": 0.92,
+     "mid_a": 0.485,
+     "spread": 0.87,
+     "liquidity": 125.46,
+     "displayed_a": 0.485,
      "accepting_orders": true,
      "reliable": false,
      "condition_id": "0x01233d3cb2b35f5cd33ca352280daf0327000000000000000000000000000000",
@@ -3008,6 +4082,25 @@
      "token_ids": [
       "617561891513886055896333328252672931456679241840632606096170598786488336384",
       "617561891513886055896333328252672931456679241840632606096170598786488336385"
+     ]
+    },
+    "total2.5": {
+     "outcomes": [
+      "Over",
+      "Under"
+     ],
+     "bid_a": 0.03,
+     "ask_a": 0.97,
+     "mid_a": 0.5,
+     "spread": 0.94,
+     "liquidity": 6.5,
+     "displayed_a": 0.5,
+     "accepting_orders": true,
+     "reliable": false,
+     "condition_id": "0x01d4e2d636576b3ac901299fc77d32e3e2000000000000000000000000000000",
+     "token_ids": [
+      "828449996142071089492937235240030099426218037455564211769588501475730915328",
+      "828449996142071089492937235240030099426218037455564211769588501475730915329"
      ]
     }
    }
