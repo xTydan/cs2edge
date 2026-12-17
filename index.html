@@ -48,7 +48,7 @@
           <button class="button button-primary" data-goto="matches">Explore matches <span>→</span></button>
         </div>
         <div class="metric-grid">
-          <article class="metric-card"><div class="metric-top"><span>Matches scheduled</span><span class="metric-icon blue">◷</span></div><strong id="matchesScheduledCount">09</strong><small id="matchesDataNote">PandaScore + HLTV fixtures</small></article>
+          <article class="metric-card"><div class="metric-top"><span>Matches scheduled</span><span class="metric-icon blue">◷</span></div><strong id="matchesScheduledCount">09</strong><small id="matchesDataNote">Upcoming fixtures</small></article>
           <article class="metric-card"><div class="metric-top"><span>Matches with prediction</span><span class="metric-icon violet">⌁</span></div><strong id="dashboardAnalyzedCount">—</strong><small id="dashboardAnalyzedNote">Both teams need enough rated matches</small></article>
           <article class="metric-card"><div class="metric-top"><span>Backtest accuracy</span><span class="metric-icon orange">◇</span></div><strong id="dashboardEdgeCount">—</strong><small id="dashboardEdgeNote">Out-of-sample, chronological</small></article>
           <article class="metric-card"><div class="metric-top"><span>Rated matches</span><span class="metric-icon green">▤</span></div><strong id="dashboardCoverageCount">—</strong><small id="dashboardCoverageNote">Finished matches in the model</small></article>
@@ -62,7 +62,7 @@
             <div class="focus-item"><span class="focus-number">02</span><div><strong>Series format</strong><p>Map win chance is converted into a BO1, BO3 or BO5 series probability.</p></div></div>
             <div class="focus-item"><span class="focus-number">03</span><div><strong>Opponent strength</strong><p>Each team is anchored to the tier of its events; wins over weak opponents count for little.</p></div></div>
             <div class="focus-item"><span class="focus-number">04</span><div><strong>Tracked in public</strong><p>Each prediction is stored before the match starts and graded afterwards.</p></div></div>
-          </div><div class="note-box"><span>i</span><p id="modelNote">Experimental model. Probabilities describe team strength from past results only. Map pools, lineups and player form from HLTV are shown in each match analysis but are not modelled yet.</p></div></section>
+          </div><div class="note-box"><span>i</span><p id="modelNote">Experimental model. Probabilities describe team strength from past results only. Map pools, lineups and player form are shown in each match analysis but are not modelled yet.</p></div></section>
         </div>
         <footer class="page-footer">CS2EDGE · Independent match research platform <span>Experimental model · not betting advice</span></footer>
       </section>
@@ -75,7 +75,7 @@
             <label class="filter-check"><input type="checkbox" data-flag="odds"> With odds</label>
             <label class="filter-check"><input type="checkbox" data-flag="value"> Value only</label>
             <label class="filter-check"><input type="checkbox" data-flag="unusual"> Unusual market</label>
-            <label class="filter-check" title="By default only matches listed on HLTV are shown"><input type="checkbox" data-flag="offhltv"> Include matches not on HLTV</label>
+            <label class="filter-check" title="By default only the main matches are shown"><input type="checkbox" data-flag="offhltv"> Include smaller matches</label>
             <select id="filterTier" aria-label="Tier"><option value="">All tiers</option><option value="s">Tier S</option><option value="a">Tier A</option><option value="b">Tier B</option><option value="c">Tier C</option><option value="d">Tier D</option></select>
             <select id="filterDay" aria-label="Day"><option value="">Any day</option><option value="today">Today</option><option value="tomorrow">Tomorrow</option></select>
             <select id="filterSort" aria-label="Sort"><option value="time">Sort: start time</option><option value="value">Sort: best value</option><option value="fav">Sort: clearest favourite</option></select>
@@ -83,7 +83,7 @@
           </div>
           <div class="table-wrap sticky-head"><table class="match-table"><thead><tr><th>TIME</th><th>MATCH</th><th>TOURNAMENT</th><th>FORMAT</th><th>PREDICTION</th><th>ODDS</th><th></th></tr></thead><tbody id="matchesTable"></tbody></table></div>
         </section>
-        <div class="source-note"><b>Data note</b><span id="matchesSourceNote">Fixtures from PandaScore and HLTV.</span></div>
+        <div class="source-note"><b>Data note</b><span id="matchesSourceNote">Fixtures from several sources.</span></div>
       </section>
 
       <section class="view" id="view-match-detail">
@@ -115,11 +115,11 @@
         <div id="teamsWorkspace" class="workspace-content"></div>
       </section>
       <section class="view" id="view-maps">
-        <div class="page-heading"><p class="eyebrow">MAP POOL</p><h1>Maps<span class="heading-period">.</span></h1><p class="page-subtitle">Map pool usage, picks and the strongest teams on each map, from HLTV match data.</p></div>
+        <div class="page-heading"><p class="eyebrow">MAP POOL</p><h1>Maps<span class="heading-period">.</span></h1><p class="page-subtitle">Map pool usage, picks and the strongest teams on each map.</p></div>
         <div id="mapsWorkspace" class="workspace-content"></div>
       </section>
       <section class="view" id="view-rankings">
-        <div class="page-heading"><p class="eyebrow">COMPETITIVE LANDSCAPE</p><h1>Rankings<span class="heading-period">.</span></h1><p class="page-subtitle">Teams ordered by model rating, plus the top players by HLTV rating.</p></div>
+        <div class="page-heading"><p class="eyebrow">COMPETITIVE LANDSCAPE</p><h1>Rankings<span class="heading-period">.</span></h1><p class="page-subtitle">Teams ordered by model rating, plus the top players by rating.</p></div>
         <div id="rankingsWorkspace" class="workspace-content"></div>
       </section>
       <section class="view" id="view-history"><div class="page-heading"><p class="eyebrow">MODEL TRANSPARENCY</p><h1>Prediction history<span class="heading-period">.</span></h1><p class="page-subtitle">Every prediction is stored before the match starts and graded when the result arrives.</p></div><div id="historyWorkspace" class="workspace-content"></div></section>
