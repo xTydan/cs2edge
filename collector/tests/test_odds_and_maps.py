@@ -94,7 +94,7 @@ class MarketTests(unittest.TestCase):
     def test_attach_and_opportunities(self):
         f = fixture("Hype Tech", "Luminosity", p_series=0.35, p_map=0.45)
         live = fixture("Hype Tech", "Luminosity", p_series=0.35, status="live", fid="ps-2")
-        info = attach_markets([f, live], self.odds)
+        info = attach_markets([f, live], self.odds, None, None, NOW)
         self.assertEqual(info["matched_fixtures"], 2)
         match = f["market"]["markets"]["match"]
         self.assertAlmostEqual(match["ask_a"], 0.27)
@@ -112,7 +112,7 @@ class MarketTests(unittest.TestCase):
 
     def test_market_price_is_logged_and_compared_after_the_result(self):
         f = fixture("Hype Tech", "Luminosity", p_series=0.35)
-        attach_markets([f], self.odds)
+        attach_markets([f], self.odds, None, None, NOW)
         log = update_prediction_log([], [f], [], NOW)
         self.assertAlmostEqual(log[0]["market_a"], 0.215)
         played = parse_time("2026-12-17T13:00:00Z")
@@ -251,7 +251,7 @@ class FlowTests(unittest.TestCase):
         self.assertEqual(fm["imbalance"]["side"], "a")
 
 
-from collector.model import attach_bookmaker, read_bookmaker_odds  # noqa: E402
+from collector.model import attach_bookmaker, read_bookmaker_odds, settle_value_bets  # noqa: E402
 
 
 class BookmakerTests(unittest.TestCase):
@@ -330,11 +330,11 @@ class HistoryOddsTests(unittest.TestCase):
         ev = pm.normalize_event(gamma_event(), NOW)              # Luminosity 0.73 / 0.84
         f = fixture("Hype Tech", "Luminosity", p_series=0.35)
         attach_markets([f], {"events": [ev]}, None, None, NOW)
-        f["bookmaker"] = {"fresh": True, "close": {"a": 4.5, "b": 1.2}}
+        f["bookmaker"] = {"fresh": True, "close": {"a": 3.6, "b": 1.25}}
         log = update_prediction_log([], [f], [], NOW)
         e = log[0]
         self.assertEqual(e["pm_odds"], [round(1 / 0.27, 3), round(1 / 0.84, 3)])   # Hype Tech buys at 0.27
-        self.assertEqual(e["bk_odds"], [4.5, 1.2])
+        self.assertEqual(e["bk_odds"], [3.6, 1.25])
         played = parse_time("2026-12-17T13:00:00Z")
         res = {"id": "x", "_ka": team_key("Luminosity"), "_kb": team_key("Hype Tech"), "_t": played,
                "_winner_key": team_key("Hype Tech"), "score_a": 1, "score_b": 2, "source": "PandaScore"}
@@ -342,8 +342,15 @@ class HistoryOddsTests(unittest.TestCase):
         bets = {b["source"]: b for b in log[0]["value_bets"]}
         self.assertEqual(set(bets), {"polymarket", "bookmaker"})
         self.assertTrue(bets["bookmaker"]["won"])
-        self.assertAlmostEqual(bets["bookmaker"]["profit"], 3.5)
+        self.assertAlmostEqual(bets["bookmaker"]["profit"], 2.6)
         self.assertAlmostEqual(bets["polymarket"]["profit"], round(1 / 0.27 - 1, 3), places=2)
         vb = log_summary(log)["value_bets"]
         self.assertEqual((vb["bookmaker"]["bets"], vb["bookmaker"]["wins"]), (1, 1))
-        self.assertAlmostEqual(vb["bookmaker"]["roi"], 3.5)
+        self.assertAlmostEqual(vb["bookmaker"]["roi"], 2.6)
+
+    def test_long_odds_and_thinly_rated_teams_are_not_value_bets(self):
+        base = {"prob_a": 0.3, "pm_odds": [8.0, 1.08], "bk_odds": [3.8, 1.3], "games_a": 40, "games_b": 40}
+        self.assertEqual([b["source"] for b in settle_value_bets(base, 0.3, 1)], ["bookmaker"])    # 8.00 skipped
+        self.assertEqual(settle_value_bets({**base, "games_a": 12}, 0.3, 1), [])                   # too few matches
+        old = {k: v for k, v in base.items() if not k.startswith("games")}                         # logged before games
+        self.assertEqual([b["source"] for b in settle_value_bets(old, 0.3, 1)], ["bookmaker"])

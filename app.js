@@ -48,7 +48,11 @@
   const mapBadge = m => '<span class="map-badge with-art">' + mapArt(m, 'thumb') + '<span>' + esc(m) + '</span></span>';
   const MM = MODEL?.map_model || null;
   const MARKET = MODEL?.market || null;
-  const VALUE_EDGE = 0.03;
+  const VALUE_EDGE = MODEL?.parameters?.value_min_edge ?? 0.03;
+  const VALUE_MAX_ODDS = MODEL?.parameters?.value_max_odds ?? 4;
+  const VALUE_MIN_GAMES = MODEL?.parameters?.value_min_games ?? 20;
+  // value picks only at odds up to VALUE_MAX_ODDS and between teams with enough rated matches
+  const valueAllowed = (odds, f) => odds != null && odds <= VALUE_MAX_ODDS && !(f && f.games_a != null && f.games_b != null && Math.min(f.games_a, f.games_b) < VALUE_MIN_GAMES);
   const MARKET_LABEL = { match: 'Match winner', map1: 'Map 1 winner', map2: 'Map 2 winner', map3: 'Map 3 winner' };
   const decOdds = price => (price > 0 && price < 1) ? (1 / price).toFixed(2) : '—';
   const signedPct = v => (v === null || v === undefined) ? '—' : (v > 0 ? '+' : '') + (v * 100).toFixed(1) + ' pp';
@@ -103,7 +107,7 @@
       const t = parseDate(f.starts_at);
       if (f.status === 'live' || !f.market || f.market.in_play || !f.prediction || (t && t.getTime() <= now)) return;
       Object.entries(f.market.markets || {}).forEach(([key, m]) => {
-        const v = m.value; if (!v || v[v.pick].edge < VALUE_EDGE) return;
+        const v = m.value; if (!v || v[v.pick].edge < VALUE_EDGE || !valueAllowed(v[v.pick].decimal_odds, f)) return;
         const sd = v.pick;
         out.push({ fixture_id: f.id, market: key, team: sd === 'a' ? f.team_a : f.team_b, opponent: sd === 'a' ? f.team_b : f.team_a, side: sd,
           model: sd === 'a' ? m.model_a : 1 - m.model_a, ...v[sd], liquidity: m.liquidity, starts_at: f.starts_at, event: f.event, best_of: f.best_of, url: f.market.url, source: 'polymarket' });
@@ -111,7 +115,7 @@
     });
     fixtures.forEach(f => {
       const t = parseDate(f.starts_at), bk = f.bookmaker, v = bk?.value;
-      if (f.status === 'live' || !f.prediction || !v || !bk.fresh || (t && t.getTime() <= now) || v[v.pick].edge < VALUE_EDGE) return;
+      if (f.status === 'live' || !f.prediction || !v || !bk.fresh || (t && t.getTime() <= now) || v[v.pick].edge < VALUE_EDGE || !valueAllowed(v[v.pick].odds, f)) return;
       const sd = v.pick;
       out.push({ fixture_id: f.id, market: 'match', source: 'bookmaker', team: sd === 'a' ? f.team_a : f.team_b, opponent: sd === 'a' ? f.team_b : f.team_a, side: sd,
         model: sd === 'a' ? f.prediction.series_a : 1 - f.prediction.series_a, price: v[sd].price, decimal_odds: v[sd].odds, edge: v[sd].edge, ev: v[sd].ev,
@@ -239,7 +243,7 @@
     return '<div class="table-scroll sticky-head"><table class="workspace-table value-table"><thead><tr><th>START</th><th>PICK</th><th>MARKET</th><th>ODDS</th><th>MODEL ODDS</th><th>VALUE</th><th></th></tr></thead><tbody>' + rows + '</tbody></table></div>';
   }
   const VALUE_NOTE = '<p class="value-note"><b>How to read it:</b> model odds = 1 ÷ model chance (the odds at which a bet would break even if the model is right). Value = model chance × odds − 1: +20% means 1.20 back per 1 staked on average, <i>if</i> the model is right. ' +
-    'Listed when the model gives the pick at least ' + (VALUE_EDGE * 100) + ' percentage points more than the odds imply. The model has not yet been shown to beat the market (see Analytics), and a big gap often means news it cannot see, such as a stand-in. Not betting advice.</p>';
+    'Listed when the model gives the pick at least ' + (VALUE_EDGE * 100) + ' percentage points more than the odds imply, the odds are ' + num(VALUE_MAX_ODDS, 2) + ' or lower and both teams have ' + VALUE_MIN_GAMES + '+ rated matches (long odds and thinly rated teams make the value too uncertain). The model has not yet been shown to beat the market (see Analytics), and a big gap often means news it cannot see, such as a stand-in. Not betting advice.</p>';
   function renderValue() {
     const root = $('#valuePanel'); if (!root) return;
     const opps = computeOpportunities();
@@ -779,7 +783,7 @@
           if (!o) return null;
           const opts = [['a', e.prob_a, o[0]], ['b', 1 - e.prob_a, o[1]]].map(([sd, q, x]) => ({ sd, edge: q - 1 / x, x }));
           const best = opts.sort((u, v) => v.edge - u.edge)[0];
-          return best.edge >= VALUE_EDGE ? esc(best.sd === 'a' ? e.team_a : e.team_b) + ' @ ' + num(best.x, 2) + ' <small>' + n + '</small>' : null;
+          return best.edge >= VALUE_EDGE && valueAllowed(best.x, e) ? esc(best.sd === 'a' ? e.team_a : e.team_b) + ' @ ' + num(best.x, 2) + ' <small>' + n + '</small>' : null;
         }).filter(Boolean);
         return pending.length ? pending.join('<br>') : '<span class="workspace-muted">no value</span>';
       }
@@ -796,7 +800,7 @@
         '</strong><small>' + esc((e.event || '') + (e.best_of ? ' · BO' + e.best_of : '')) + '</small></td><td>' + oddsCell([1 / e.prob_a, 1 / (1 - e.prob_a)], e, pct(e.prob_a) + ' · ' + pct(1 - e.prob_a)) +
         '</td><td>' + pmCell(e) + '</td><td>' + oddsCell(e.bk_odds, e) + '</td><td>' + esc(e.status === 'settled' ? e.winner + (e.score && !e.score.includes('null') ? ' ' + e.score : '') : '—') +
         '</td><td>' + betCell(e) + '</td><td><span class="state-pill ' + state(e) + '">' + label[state(e)] + '</span></td></tr>').join('') + '</tbody></table></div>' +
-      '<p class="value-note">Value bet = a 1-unit bet on the side whose odds were above the model\'s fair odds by at least ' + (VALUE_EDGE * 100) + ' points of chance, at the last odds before the start (Polymarket: price to buy, fees not included). Older entries logged before odds were recorded show "—". Hypothetical results, not betting advice.</p></section>';
+      '<p class="value-note">Value bet = a 1-unit bet on the side whose odds were above the model\'s fair odds by at least ' + (VALUE_EDGE * 100) + ' points of chance, at odds up to ' + num(VALUE_MAX_ODDS, 2) + ' and with ' + VALUE_MIN_GAMES + '+ rated matches for both teams, at the last odds before the start (Polymarket: price to buy, fees not included). Older entries logged before odds were recorded show "—". Hypothetical results, not betting advice.</p></section>';
   }
 
 

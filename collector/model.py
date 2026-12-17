@@ -57,6 +57,8 @@ INACTIVITY_REGRESSION = 0.10
 TEAM_RESULTS_KEPT = 15
 DROP_WORDS = {"team", "esports", "esport", "gaming", "clan", "club", "gg", "e-sports"}
 VALUE_MIN_EDGE = 0.03    # model probability minus the price to buy, listed as an opportunity above this
+VALUE_MAX_ODDS = 4.0     # longer odds are never listed: the edge there rests on a few points of probability
+VALUE_MIN_GAMES = 20     # both teams need this many rated matches before a value pick is listed
 ODDS_MATCH_HOURS = 12
 ALIASES = {"navi": "natusvincere", "na'vi": "natusvincere", "vp": "virtuspro", "mouz": "mouz",
            "mousesports": "mouz", "faze": "faze", "nip": "ninjasinpyjamas", "g2": "g2"}
@@ -659,6 +661,12 @@ def market_anomaly(f: dict[str, Any], now: datetime) -> dict[str, Any] | None:
             "reasons": [r["text"] for r in sorted(reasons, key=lambda r: -r["score"])]}
 
 
+def value_allowed(odds: float | None, f: dict[str, Any]) -> bool:
+    """Value picks only at odds up to VALUE_MAX_ODDS and between teams with VALUE_MIN_GAMES+ rated matches."""
+    games = [g for g in (f.get("games_a"), f.get("games_b")) if g is not None]
+    return bool(odds) and odds <= VALUE_MAX_ODDS and (len(games) < 2 or min(games) >= VALUE_MIN_GAMES)
+
+
 def opportunities(fixtures: list[dict[str, Any]], now: datetime) -> list[dict[str, Any]]:
     """Upcoming matches where the model's chance is above the price to buy by at least VALUE_MIN_EDGE."""
     out = []
@@ -671,7 +679,7 @@ def opportunities(fixtures: list[dict[str, Any]], now: datetime) -> list[dict[st
             if not v:
                 continue
             side = v["pick"]
-            if v[side]["edge"] < VALUE_MIN_EDGE:
+            if v[side]["edge"] < VALUE_MIN_EDGE or not value_allowed(v[side]["decimal_odds"], f):
                 continue
             out.append({"fixture_id": f["id"], "market": key, "source": "polymarket", "team": f["team_a"] if side == "a" else f["team_b"],
                         "opponent": f["team_b"] if side == "a" else f["team_a"], "side": side,
@@ -681,7 +689,7 @@ def opportunities(fixtures: list[dict[str, Any]], now: datetime) -> list[dict[st
                         "event": f.get("event"), "best_of": f.get("best_of"), "url": f["market"].get("url")})
         bk = f.get("bookmaker") or {}
         v = bk.get("value")
-        if v and bk.get("fresh") and v[v["pick"]]["edge"] >= VALUE_MIN_EDGE:
+        if v and bk.get("fresh") and v[v["pick"]]["edge"] >= VALUE_MIN_EDGE and value_allowed(v[v["pick"]]["odds"], f):
             side = v["pick"]
             out.append({"fixture_id": f["id"], "market": "match", "source": "bookmaker",
                         "team": f["team_a"] if side == "a" else f["team_b"], "opponent": f["team_b"] if side == "a" else f["team_a"],
@@ -718,6 +726,7 @@ def update_prediction_log(log: list[dict[str, Any]], fixtures: list[dict[str, An
             "prob_a": pred["series_a"], "model_version": MODEL_VERSION, "predicted_at": iso(now),
             "first_predicted_at": (entry or {}).get("first_predicted_at") or iso(now), "status": "pending",
             "market_a": market_a if market_a is not None else (entry or {}).get("market_a"),
+            "games_a": fixture.get("games_a"), "games_b": fixture.get("games_b"),
             "pm_odds": pm_odds or (entry or {}).get("pm_odds"),
             "bk_odds": bk_odds or (entry or {}).get("bk_odds"),
         }
@@ -752,6 +761,10 @@ def update_prediction_log(log: list[dict[str, Any]], fixtures: list[dict[str, An
             })
         elif now - start > timedelta(days=7):
             entry.update({"status": "void", "settled_at": iso(now), "note": "No result found within 7 days."})
+    # the value-bet rules apply to every graded entry, so changing them re-grades the history consistently
+    for entry in by_id.values():
+        if entry.get("status") == "settled" and entry.get("winner"):
+            entry["value_bets"] = settle_value_bets(entry, entry["prob_a"], 1 if entry["winner"] == entry["team_a"] else 0)
     entries = sorted(by_id.values(), key=lambda e: e.get("starts_at") or "", reverse=True)
     return entries[:3000]
 
@@ -764,7 +777,7 @@ def settle_value_bets(entry: dict[str, Any], p: float, y: int) -> list[dict[str,
             continue
         side, q, o = max((("a", p, odds[0]), ("b", 1 - p, odds[1])), key=lambda x: x[1] - 1 / x[2])
         edge = q - 1 / o
-        if edge < VALUE_MIN_EDGE:
+        if edge < VALUE_MIN_EDGE or not value_allowed(o, entry):
             continue
         won = (side == "a") == bool(y)
         bets.append({"source": source, "side": side, "odds": o, "edge": round(edge, 4), "won": won,
@@ -939,6 +952,7 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
     payload = {
         "schema_version": 1, "project": "CS2EDGE", "model_version": MODEL_VERSION, "generated_at": iso(now),
         "parameters": {"half_life_days": half_life, "prior_sd": prior_sd, "min_games": MIN_GAMES,
+                       "value_min_edge": VALUE_MIN_EDGE, "value_max_odds": VALUE_MAX_ODDS, "value_min_games": VALUE_MIN_GAMES,
                        "prior_source": "hltv_ranking" if rank_slope else "event_tier", "rank_slope": rank_slope,
                        "rank_anchor": {"rank": RankPrior.ANCHOR_RANK, "rating": RankPrior.ANCHOR_RATING},
                        "tier_prior": TIER_PRIOR, "unknown_tier_prior": UNKNOWN_TIER_PRIOR},
