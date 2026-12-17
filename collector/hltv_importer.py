@@ -181,8 +181,25 @@ def normalize_match(row: dict[str, Any], retrieved_at: str) -> dict[str, Any] | 
         "maps": normalized_maps, "lineups": normalize_lineups(row.get("lineups")),
         "lan": {"true": True, "false": False}.get(str(clean_scalar(row.get("lan"))).lower()),
         "veto": normalize_veto(row.get("veto")),
+        "closing_odds": normalize_closing_odds(row.get("closing_odds")),
         "retrieved_at": retrieved_at,
     }
+
+
+def normalize_closing_odds(value: Any) -> list[dict[str, Any]]:
+    """[{bookmaker, odds_a, odds_b}] from the scraper's closing_odds column (last odds before the start)."""
+    raw = parse_cell(value)
+    out = []
+    for v in raw if isinstance(raw, list) else []:
+        if not isinstance(v, dict):
+            continue
+        try:
+            a, b = float(v.get("odds_1")), float(v.get("odds_2"))
+        except (TypeError, ValueError):
+            continue
+        if a > 1 and b > 1:
+            out.append({"bookmaker": clean_scalar(v.get("bookmaker")) or "?", "odds_a": a, "odds_b": b})
+    return out
 
 
 def normalize_veto(value: Any) -> list[dict[str, Any]]:

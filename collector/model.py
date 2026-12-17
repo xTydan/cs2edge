@@ -809,8 +809,37 @@ def opportunities(fixtures: list[dict[str, Any]], now: datetime) -> list[dict[st
 
 
 # ---------------------------------------------------------------- prediction log
+def closing_odds_index(payload: Any) -> list[dict[str, Any]]:
+    """Bookmakers' closing odds (last before the start) from finished matches in the scraper export."""
+    out = []
+    for item in (payload or {}).get("matches", []) or []:
+        books = [b for b in item.get("closing_odds") or [] if b.get("odds_a", 0) > 1 and b.get("odds_b", 0) > 1]
+        played = parse_time(item.get("played_at")) or parse_time(item.get("date"))
+        ka, kb = team_key(item.get("team_a")), team_key(item.get("team_b"))
+        if not books or not played or not ka or not kb:
+            continue
+        out.append({"_ka": ka, "_kb": kb, "_t": played, "books": len(books),
+                    "odds": [round(sum(b["odds_a"] for b in books) / len(books), 3), round(sum(b["odds_b"] for b in books) / len(books), 3)]})
+    return out
+
+
+def attach_closing_odds(entry: dict[str, Any], closing: list[dict[str, Any]]) -> None:
+    """Bookmaker odds of a logged prediction = average closing odds of the bookmakers listed for that match.
+    They are the last odds before the start, so they replace the odds the scraper happened to see earlier."""
+    start = parse_time(entry.get("starts_at"))
+    ka, kb = team_key(entry.get("team_a")), team_key(entry.get("team_b"))
+    if not start or not ka or not kb:
+        return
+    hits = [c for c in closing if {c["_ka"], c["_kb"]} == {ka, kb} and abs((c["_t"] - start).total_seconds()) <= 36 * 3600]
+    if not hits:
+        return
+    c = min(hits, key=lambda h: abs((h["_t"] - start).total_seconds()))
+    entry["bk_odds"] = c["odds"] if c["_ka"] == ka else [c["odds"][1], c["odds"][0]]
+    entry["bk_source"], entry["bk_books"] = "closing", c["books"]
+
+
 def update_prediction_log(log: list[dict[str, Any]], fixtures: list[dict[str, Any]], results: list[dict[str, Any]],
-                          now: datetime) -> list[dict[str, Any]]:
+                          now: datetime, closing: list[dict[str, Any]] | None = None) -> list[dict[str, Any]]:
     by_id = {entry["id"]: entry for entry in log}
     for fixture in fixtures:
         pred = fixture.get("prediction")
@@ -869,6 +898,10 @@ def update_prediction_log(log: list[dict[str, Any]], fixtures: list[dict[str, An
             })
         elif now - start > timedelta(days=7):
             entry.update({"status": "void", "settled_at": iso(now), "note": "No result found within 7 days."})
+    for entry in by_id.values():
+        start = parse_time(entry.get("starts_at"))
+        if closing and start and start <= now:
+            attach_closing_odds(entry, closing)
     # the value-bet rules apply to every graded entry, so changing them re-grades the history consistently
     for entry in by_id.values():
         if entry.get("status") == "settled" and entry.get("winner"):
@@ -1038,7 +1071,8 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
         del fixture["_ka"], fixture["_kb"]
 
     old_log = read_json(root / "data/prediction-log.json") or {}
-    log_entries = update_prediction_log(old_log.get("entries", []) if isinstance(old_log, dict) else [], fixtures, results, now)
+    log_entries = update_prediction_log(old_log.get("entries", []) if isinstance(old_log, dict) else [], fixtures, results, now,
+                                        closing_odds_index(csv_import))
 
     recent_cut = now - timedelta(days=180)
     teams = {}
