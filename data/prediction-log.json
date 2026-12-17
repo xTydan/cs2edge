@@ -12,10 +12,15 @@
    "event": "Playoffs",
    "prob_a": 0.7326,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T19:21:12Z",
    "status": "pending",
-   "market_a": 0.665
+   "market_a": 0.665,
+   "pm_odds": [
+    1.493,
+    2.941
+   ],
+   "bk_odds": null
   },
   {
    "id": "pandascore-1856461",
@@ -25,12 +30,17 @@
    "starts_at": "2026-12-18T09:00:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.6265,
+   "prob_a": 0.6262,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T18:45:41Z",
    "status": "pending",
-   "market_a": 0.66
+   "market_a": 0.66,
+   "pm_odds": [
+    1.471,
+    2.778
+   ],
+   "bk_odds": null
   },
   {
    "id": "pandascore-1871169",
@@ -42,10 +52,18 @@
    "event": "Playoffs",
    "prob_a": 0.3781,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T15:33:26Z",
    "status": "pending",
-   "market_a": 0.345
+   "market_a": 0.345,
+   "pm_odds": [
+    2.857,
+    1.515
+   ],
+   "bk_odds": [
+    2.44,
+    1.52
+   ]
   },
   {
    "id": "pandascore-1871166",
@@ -57,10 +75,18 @@
    "event": "Playoffs",
    "prob_a": 0.2721,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T15:06:15Z",
    "status": "pending",
-   "market_a": 0.295
+   "market_a": 0.295,
+   "pm_odds": [
+    3.333,
+    1.408
+   ],
+   "bk_odds": [
+    3.4,
+    1.29
+   ]
   },
   {
    "id": "pandascore-1873585",
@@ -70,12 +96,14 @@
    "starts_at": "2026-12-17T21:45:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.4282,
+   "prob_a": 0.4281,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T20:47:26Z",
    "status": "pending",
-   "market_a": null
+   "market_a": null,
+   "pm_odds": null,
+   "bk_odds": null
   },
   {
    "id": "pandascore-1865414",
@@ -87,10 +115,15 @@
    "event": "Playoffs",
    "prob_a": 0.6893,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T22:02:31Z",
    "status": "pending",
-   "market_a": 0.635
+   "market_a": 0.635,
+   "pm_odds": [
+    1.562,
+    2.703
+   ],
+   "bk_odds": null
   },
   {
    "id": "pandascore-1865412",
@@ -100,12 +133,17 @@
    "starts_at": "2026-12-17T19:00:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.6943,
+   "prob_a": 0.6945,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T22:10:55Z",
    "status": "pending",
-   "market_a": 0.68
+   "market_a": 0.665,
+   "pm_odds": [
+    1.449,
+    2.778
+   ],
+   "bk_odds": null
   },
   {
    "id": "pandascore-1875133",
@@ -115,12 +153,14 @@
    "starts_at": "2026-12-17T18:30:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.6562,
+   "prob_a": 0.6565,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T21:14:41Z",
    "status": "pending",
-   "market_a": null
+   "market_a": null,
+   "pm_odds": null,
+   "bk_odds": null
   },
   {
    "id": "pandascore-1865421",
@@ -130,12 +170,17 @@
    "starts_at": "2026-12-17T15:30:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.4283,
+   "prob_a": 0.4275,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T22:02:31Z",
    "status": "pending",
-   "market_a": 0.215
+   "market_a": 0.215,
+   "pm_odds": [
+    4.348,
+    1.25
+   ],
+   "bk_odds": null
   },
   {
    "id": "pandascore-1865419",
@@ -145,12 +190,17 @@
    "starts_at": "2026-12-17T15:30:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.1475,
+   "prob_a": 0.1477,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T22:10:55Z",
    "status": "pending",
-   "market_a": 0.2
+   "market_a": 0.18,
+   "pm_odds": [
+    5.263,
+    1.205
+   ],
+   "bk_odds": null
   },
   {
    "id": "pandascore-1871197",
@@ -162,10 +212,18 @@
    "event": "Playoffs",
    "prob_a": 0.4602,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T17:23:28Z",
    "status": "pending",
-   "market_a": 0.555
+   "market_a": 0.555,
+   "pm_odds": [
+    1.786,
+    2.222
+   ],
+   "bk_odds": [
+    1.62,
+    2.22
+   ]
   },
   {
    "id": "pandascore-1871198",
@@ -177,10 +235,15 @@
    "event": "Playoffs",
    "prob_a": 0.5418,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T22:54:30Z",
    "status": "pending",
-   "market_a": 0.615
+   "market_a": 0.625,
+   "pm_odds": [
+    1.562,
+    2.564
+   ],
+   "bk_odds": null
   },
   {
    "id": "pandascore-1865408",
@@ -190,12 +253,20 @@
    "starts_at": "2026-12-17T12:00:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.3758,
+   "prob_a": 0.3759,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T19:21:12Z",
    "status": "pending",
-   "market_a": 0.445
+   "market_a": 0.43,
+   "pm_odds": [
+    2.273,
+    1.724
+   ],
+   "bk_odds": [
+    2.12,
+    1.68
+   ]
   },
   {
    "id": "pandascore-1865410",
@@ -205,12 +276,20 @@
    "starts_at": "2026-12-17T12:00:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.7592,
+   "prob_a": 0.7594,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T19:21:12Z",
    "status": "pending",
-   "market_a": 0.815
+   "market_a": 0.815,
+   "pm_odds": [
+    1.22,
+    5.263
+   ],
+   "bk_odds": [
+    1.12,
+    5.6
+   ]
   },
   {
    "id": "pandascore-1865409",
@@ -222,10 +301,18 @@
    "event": "Playoffs",
    "prob_a": 0.4715,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T19:48:33Z",
    "status": "pending",
-   "market_a": 0.655
+   "market_a": 0.655,
+   "pm_odds": [
+    1.515,
+    2.857
+   ],
+   "bk_odds": [
+    1.52,
+    2.44
+   ]
   },
   {
    "id": "pandascore-1865411",
@@ -237,10 +324,15 @@
    "event": "Playoffs",
    "prob_a": 0.7152,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T19:48:33Z",
    "status": "pending",
-   "market_a": 0.765
+   "market_a": 0.76,
+   "pm_odds": [
+    1.299,
+    4.0
+   ],
+   "bk_odds": null
   },
   {
    "id": "pandascore-1856460",
@@ -252,10 +344,12 @@
    "event": "Playoffs",
    "prob_a": 0.428,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T09:09:24Z",
    "status": "pending",
-   "market_a": null
+   "market_a": null,
+   "pm_odds": null,
+   "bk_odds": null
   },
   {
    "id": "pandascore-1872496",
@@ -265,12 +359,17 @@
    "starts_at": "2026-12-17T10:00:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.3595,
+   "prob_a": 0.3599,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T06:18:03Z",
    "status": "pending",
-   "market_a": 0.185
+   "market_a": 0.175,
+   "pm_odds": [
+    5.556,
+    1.205
+   ],
+   "bk_odds": null
   },
   {
    "id": "pandascore-1856459",
@@ -280,12 +379,17 @@
    "starts_at": "2026-12-17T09:00:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.6776,
+   "prob_a": 0.6775,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-14T22:25:56Z",
    "status": "pending",
-   "market_a": 0.815
+   "market_a": 0.815,
+   "pm_odds": [
+    1.22,
+    5.263
+   ],
+   "bk_odds": null
   },
   {
    "id": "pandascore-1865077",
@@ -295,12 +399,17 @@
    "starts_at": "2026-12-17T09:00:00Z",
    "best_of": 3,
    "event": "Group A",
-   "prob_a": 0.3251,
+   "prob_a": 0.3252,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T11:53:46Z",
    "status": "pending",
-   "market_a": 0.26
+   "market_a": 0.265,
+   "pm_odds": [
+    3.448,
+    1.316
+   ],
+   "bk_odds": null
   },
   {
    "id": "pandascore-1875954",
@@ -312,10 +421,15 @@
    "event": "Playoffs",
    "prob_a": 0.7921,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T04:01:57Z",
    "status": "pending",
-   "market_a": 0.905
+   "market_a": 0.915,
+   "pm_odds": [
+    1.087,
+    11.111
+   ],
+   "bk_odds": null
   },
   {
    "id": "pandascore-1871168",
@@ -327,10 +441,18 @@
    "event": "Playoffs",
    "prob_a": 0.8174,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-16T23:53:02Z",
+   "predicted_at": "2026-12-17T00:08:26Z",
    "first_predicted_at": "2026-12-16T01:07:36Z",
    "status": "pending",
-   "market_a": 0.885
+   "market_a": 0.885,
+   "pm_odds": [
+    1.124,
+    8.333
+   ],
+   "bk_odds": [
+    1.1,
+    6.4
+   ]
   },
   {
    "id": "pandascore-1875953",
@@ -394,8 +516,16 @@
    "model_version": "bt-map-v2",
    "predicted_at": "2026-12-16T22:54:30Z",
    "first_predicted_at": "2026-12-16T01:07:36Z",
-   "status": "pending",
-   "market_a": 0.57
+   "status": "settled",
+   "market_a": 0.57,
+   "market_brier": 0.3249,
+   "value_bets": [],
+   "winner": "FC Famalicão Esports",
+   "correct": false,
+   "brier": 0.4739,
+   "score": "0-1",
+   "settled_at": "2026-12-17T00:08:26Z",
+   "result_source": "PandaScore"
   },
   {
    "id": "pandascore-1865595",
@@ -409,8 +539,16 @@
    "model_version": "bt-map-v2",
    "predicted_at": "2026-12-16T22:54:30Z",
    "first_predicted_at": "2026-12-16T03:34:57Z",
-   "status": "pending",
-   "market_a": 0.435
+   "status": "settled",
+   "market_a": 0.435,
+   "market_brier": 0.3192,
+   "value_bets": [],
+   "winner": "ABT Esports",
+   "correct": true,
+   "brier": 0.2434,
+   "score": "1-0",
+   "settled_at": "2026-12-17T00:08:26Z",
+   "result_source": "PandaScore"
   },
   {
    "id": "pandascore-1871165",
