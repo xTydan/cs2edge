@@ -236,7 +236,7 @@
       '</small></td><td class="odds-cell"><strong>' + fairOdds(o.model) + '</strong><small>model ' + pct(o.model) + '</small></td><td class="edge-pos"><strong>' + valuePct(o.ev) + '</strong>' +
       (o.edge > 0.15 ? '<small class="gap-warn">big gap · check lineups and news</small>' : '') + '</td><td>' +
       (o.url ? '<a class="table-link" href="' + esc(o.url) + '" target="_blank" rel="noopener">' + (o.source === 'bookmaker' ? 'HLTV' : 'Polymarket') + ' ↗</a>' : '') + '</td></tr>').join('');
-    return '<div class="table-scroll"><table class="workspace-table value-table"><thead><tr><th>START</th><th>PICK</th><th>MARKET</th><th>ODDS</th><th>MODEL ODDS</th><th>VALUE</th><th></th></tr></thead><tbody>' + rows + '</tbody></table></div>';
+    return '<div class="table-scroll sticky-head"><table class="workspace-table value-table"><thead><tr><th>START</th><th>PICK</th><th>MARKET</th><th>ODDS</th><th>MODEL ODDS</th><th>VALUE</th><th></th></tr></thead><tbody>' + rows + '</tbody></table></div>';
   }
   const VALUE_NOTE = '<p class="value-note"><b>How to read it:</b> model odds = 1 ÷ model chance (the odds at which a bet would break even if the model is right). Value = model chance × odds − 1: +20% means 1.20 back per 1 staked on average, <i>if</i> the model is right. ' +
     'Listed when the model gives the pick at least ' + (VALUE_EDGE * 100) + ' percentage points more than the odds imply. The model has not yet been shown to beat the market (see Analytics), and a big gap often means news it cannot see, such as a stand-in. Not betting advice.</p>';
@@ -771,7 +771,7 @@
       const w = winnerSide(e);
       return pair('<b class="' + (w === 'a' ? 'won' : '') + '">' + num(odds[0], 2) + '</b>', '<b class="' + (w === 'b' ? 'won' : '') + '">' + num(odds[1], 2) + '</b>') + (note ? '<small>' + note + '</small>' : '');
     };
-    const pmCell = e => e.pm_odds ? oddsCell(e.pm_odds, e) : (e.market_a != null ? oddsCell([1 / e.market_a, 1 / (1 - e.market_a)], e, 'mid price') : oddsCell(null, e));
+    const pmCell = e => e.pm_odds ? oddsCell(e.pm_odds, e) : (e.market_a != null ? oddsCell([1 / e.market_a, 1 / (1 - e.market_a)], e) : oddsCell(null, e));
     const betCell = e => {
       const bets = e.value_bets;
       if (e.status !== 'settled') {
@@ -791,7 +791,7 @@
       metric('Model vs market', vm ? num(vm.model_brier, 3) + ' vs ' + num(vm.market_brier, 3) : '—', vm ? 'Brier on ' + vm.matches + (vm.matches === 1 ? ' match' : ' matches') + ', lower is better' + (vm.matches < 100 ? ' · too early to judge' : '') : 'needs settled matches with a Polymarket price') +
       roiCard('polymarket', 'Polymarket') + roiCard('bookmaker', 'bookmaker') + '</div>' +
       '<section class="panel workspace-panel">' + heading('Prediction log', 'Model odds and the market odds as they stood at the last update before the start; never changed afterwards. The winner\'s odds are in green.', MODEL?.model_version) +
-      '<div class="table-scroll"><table class="workspace-table history-table"><thead><tr><th>START</th><th>MATCH</th><th>MODEL ODDS</th><th>POLYMARKET</th><th>BOOKMAKER</th><th>RESULT</th><th>VALUE BET (1 UNIT)</th><th>STATUS</th></tr></thead><tbody>' +
+      '<div class="table-scroll sticky-head"><table class="workspace-table history-table"><thead><tr><th>START</th><th>MATCH</th><th>MODEL ODDS</th><th>POLYMARKET<small>before start</small></th><th>BOOKMAKER<small>before start</small></th><th>RESULT</th><th>VALUE BET (1 UNIT)</th><th>STATUS</th></tr></thead><tbody>' +
       log.map(e => '<tr><td><strong>' + esc(fmtDay(e.starts_at)) + '</strong><small>' + esc(fmtTime(e.starts_at)) + '</small></td><td><strong>' + esc(e.team_a) + '</strong> <span class="versus">vs</span> <strong>' + esc(e.team_b) +
         '</strong><small>' + esc((e.event || '') + (e.best_of ? ' · BO' + e.best_of : '')) + '</small></td><td>' + oddsCell([1 / e.prob_a, 1 / (1 - e.prob_a)], e, pct(e.prob_a) + ' · ' + pct(1 - e.prob_a)) +
         '</td><td>' + pmCell(e) + '</td><td>' + oddsCell(e.bk_odds, e) + '</td><td>' + esc(e.status === 'settled' ? e.winner + (e.score && !e.score.includes('null') ? ' ' + e.score : '') : '—') +

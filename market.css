@@ -111,3 +111,7 @@ body { font-size: 15.5px; line-height: 1.45; }
 .odds-pair b { font-weight: 700; color: #2b4565; }
 .odds-pair b.won { color: #0f8a62; }
 .history-table td small { display: block; }
+/* tables keep their column labels visible while scrolling */
+.sticky-head { max-height: 78vh; overflow: auto; }
+.sticky-head thead th { position: sticky; top: 0; z-index: 2; background: #f6f9fd; box-shadow: inset 0 -1px 0 #e3eaf3; }
+.sticky-head thead th small { display: block; font-size: 10.5px; font-weight: 600; letter-spacing: .3px; color: #9aa7b7; text-transform: none; }
