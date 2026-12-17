@@ -2,12 +2,12 @@ window.CS2EDGE_HLTV_DATA = {
   "schema_version": 3,
   "project": "CS2EDGE",
   "source": "HLTV owner-supplied exports",
-  "collected_at": "2026-12-16T23:51:39+00:00",
+  "collected_at": "2026-12-17T20:35:15+00:00",
   "data_status": "imported_snapshot",
-  "match_count": 803,
+  "match_count": 850,
   "team_count": 222,
   "player_count": 0,
-  "player_form_count": 1402,
+  "player_form_count": 1458,
   "ranking_weeks": 26,
   "coverage": {
     "matches": "recent_match_data.csv",
@@ -274,7 +274,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400165",
@@ -477,7 +477,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400166",
@@ -680,7 +680,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400167",
@@ -877,7 +877,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400257",
@@ -1074,7 +1074,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400258",
@@ -1271,7 +1271,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400259",
@@ -1340,7 +1340,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400260",
@@ -1543,7 +1543,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400261",
@@ -1740,7 +1740,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400262",
@@ -1937,7 +1937,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400263",
@@ -2134,7 +2134,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400264",
@@ -2331,7 +2331,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400265",
@@ -2534,7 +2534,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400266",
@@ -2737,7 +2737,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400267",
@@ -2934,7 +2934,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400268",
@@ -3137,7 +3137,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400269",
@@ -3334,7 +3334,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400270",
@@ -3542,7 +3542,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400271",
@@ -3739,7 +3739,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400272",
@@ -3942,7 +3942,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400273",
@@ -4139,7 +4139,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400274",
@@ -4342,7 +4342,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400275",
@@ -4539,7 +4539,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400276",
@@ -4742,7 +4742,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400277",
@@ -4939,7 +4939,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400278",
@@ -5136,7 +5136,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400279",
@@ -5339,7 +5339,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400280",
@@ -5536,7 +5536,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400283",
@@ -5733,7 +5733,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400284",
@@ -5930,7 +5930,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400285",
@@ -6127,7 +6127,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400286",
@@ -6330,7 +6330,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400351",
@@ -6533,7 +6533,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400352",
@@ -6736,7 +6736,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400353",
@@ -6939,7 +6939,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400354",
@@ -7136,7 +7136,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400355",
@@ -7339,7 +7339,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400356",
@@ -7542,7 +7542,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400357",
@@ -7739,7 +7739,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400358",
@@ -7936,7 +7936,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400359",
@@ -8139,7 +8139,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400360",
@@ -8347,7 +8347,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400361",
@@ -8550,7 +8550,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400362",
@@ -8753,7 +8753,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400363",
@@ -8950,7 +8950,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400364",
@@ -9147,7 +9147,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400365",
@@ -9344,7 +9344,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400366",
@@ -9535,7 +9535,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400367",
@@ -9732,7 +9732,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400368",
@@ -9935,7 +9935,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400369",
@@ -10132,7 +10132,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400370",
@@ -10329,7 +10329,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400371",
@@ -10355,7 +10355,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400372",
@@ -10558,7 +10558,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400373",
@@ -10755,7 +10755,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400374",
@@ -10952,7 +10952,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400399",
@@ -11155,7 +11155,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400400",
@@ -11358,7 +11358,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400401",
@@ -11555,7 +11555,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400402",
@@ -11758,7 +11758,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400403",
@@ -11972,7 +11972,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400404",
@@ -12175,7 +12175,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400405",
@@ -12372,7 +12372,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400406",
@@ -12575,7 +12575,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400407",
@@ -12772,7 +12772,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400408",
@@ -12975,7 +12975,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400409",
@@ -13172,7 +13172,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400410",
@@ -13375,7 +13375,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400419",
@@ -13572,7 +13572,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400420",
@@ -13769,7 +13769,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400421",
@@ -13972,7 +13972,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400422",
@@ -14169,7 +14169,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400423",
@@ -14366,7 +14366,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400440",
@@ -14563,7 +14563,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400441",
@@ -14766,7 +14766,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400442",
@@ -14963,7 +14963,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400443",
@@ -15160,7 +15160,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400444",
@@ -15363,7 +15363,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400445",
@@ -15566,7 +15566,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400446",
@@ -15763,7 +15763,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400447",
@@ -15966,7 +15966,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400448",
@@ -16169,7 +16169,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400449",
@@ -16378,7 +16378,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400494",
@@ -16569,7 +16569,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400495",
@@ -16760,7 +16760,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400496",
@@ -16951,7 +16951,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400497",
@@ -17142,7 +17142,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400498",
@@ -17333,7 +17333,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400499",
@@ -17524,7 +17524,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400500",
@@ -17715,7 +17715,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400501",
@@ -17906,7 +17906,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400502",
@@ -18109,7 +18109,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400518",
@@ -18306,7 +18306,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400519",
@@ -18503,7 +18503,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400520",
@@ -18706,7 +18706,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400521",
@@ -18909,7 +18909,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400522",
@@ -19106,7 +19106,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400523",
@@ -19309,7 +19309,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400524",
@@ -19512,7 +19512,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400525",
@@ -19715,7 +19715,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400526",
@@ -19918,7 +19918,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400527",
@@ -20115,7 +20115,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400528",
@@ -20318,7 +20318,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400529",
@@ -20521,7 +20521,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400530",
@@ -20724,7 +20724,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400539",
@@ -20927,7 +20927,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400544",
@@ -21124,7 +21124,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400545",
@@ -21321,7 +21321,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400546",
@@ -21518,7 +21518,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400547",
@@ -21721,7 +21721,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400548",
@@ -21918,7 +21918,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400549",
@@ -22133,7 +22133,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400550",
@@ -22330,7 +22330,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400551",
@@ -22533,7 +22533,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400552",
@@ -22730,7 +22730,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400553",
@@ -22933,7 +22933,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400554",
@@ -23136,7 +23136,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400555",
@@ -23333,7 +23333,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400556",
@@ -23530,7 +23530,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400557",
@@ -23721,7 +23721,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400558",
@@ -23912,7 +23912,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400559",
@@ -24103,7 +24103,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400560",
@@ -24294,7 +24294,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400561",
@@ -24485,7 +24485,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400562",
@@ -24676,7 +24676,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400563",
@@ -24867,7 +24867,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400564",
@@ -25058,7 +25058,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400565",
@@ -25249,7 +25249,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400566",
@@ -25440,7 +25440,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400567",
@@ -25631,7 +25631,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400568",
@@ -25822,7 +25822,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400569",
@@ -26019,7 +26019,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400570",
@@ -26216,7 +26216,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400571",
@@ -26413,7 +26413,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400572",
@@ -26616,7 +26616,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400573",
@@ -26819,7 +26819,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400574",
@@ -27022,7 +27022,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400575",
@@ -27219,7 +27219,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400576",
@@ -27422,7 +27422,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400577",
@@ -27619,7 +27619,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400578",
@@ -27822,7 +27822,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400579",
@@ -28019,7 +28019,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400580",
@@ -28222,7 +28222,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400581",
@@ -28425,7 +28425,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400582",
@@ -28616,7 +28616,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400583",
@@ -28807,7 +28807,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400584",
@@ -28998,7 +28998,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400585",
@@ -29189,7 +29189,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400586",
@@ -29380,7 +29380,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400587",
@@ -29571,7 +29571,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400588",
@@ -29762,7 +29762,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400589",
@@ -29953,7 +29953,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400590",
@@ -30144,7 +30144,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400591",
@@ -30335,7 +30335,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400592",
@@ -30526,7 +30526,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400593",
@@ -30717,7 +30717,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400594",
@@ -30908,7 +30908,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400595",
@@ -31099,7 +31099,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400596",
@@ -31290,7 +31290,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400597",
@@ -31481,7 +31481,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400598",
@@ -31672,7 +31672,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400599",
@@ -31863,7 +31863,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400600",
@@ -32054,7 +32054,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400601",
@@ -32245,7 +32245,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400602",
@@ -32442,7 +32442,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400603",
@@ -32639,7 +32639,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400604",
@@ -32836,7 +32836,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400605",
@@ -33039,7 +33039,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400606",
@@ -33242,7 +33242,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400607",
@@ -33439,7 +33439,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400608",
@@ -33642,7 +33642,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400609",
@@ -33845,7 +33845,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400610",
@@ -34048,7 +34048,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400611",
@@ -34245,7 +34245,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400612",
@@ -34442,7 +34442,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400613",
@@ -34645,7 +34645,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400614",
@@ -34848,7 +34848,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400615",
@@ -35051,7 +35051,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400616",
@@ -35077,7 +35077,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": true,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400617",
@@ -35274,7 +35274,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400618",
@@ -35300,7 +35300,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": true,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400619",
@@ -35497,7 +35497,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400620",
@@ -35694,7 +35694,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400621",
@@ -35891,7 +35891,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400622",
@@ -36088,7 +36088,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400623",
@@ -36285,7 +36285,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400624",
@@ -36482,7 +36482,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400625",
@@ -36679,7 +36679,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400626",
@@ -36882,7 +36882,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400627",
@@ -37079,7 +37079,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400628",
@@ -37276,7 +37276,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400629",
@@ -37479,7 +37479,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400630",
@@ -37676,7 +37676,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400631",
@@ -37873,7 +37873,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400632",
@@ -38070,7 +38070,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400633",
@@ -38096,7 +38096,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400634",
@@ -38122,7 +38122,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400635",
@@ -38319,7 +38319,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400636",
@@ -38510,7 +38510,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400637",
@@ -38707,7 +38707,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400638",
@@ -38910,7 +38910,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400639",
@@ -39101,7 +39101,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400640",
@@ -39304,7 +39304,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400641",
@@ -39330,7 +39330,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400642",
@@ -39399,7 +39399,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400643",
@@ -39468,7 +39468,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400644",
@@ -39665,7 +39665,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400645",
@@ -39691,7 +39691,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400646",
@@ -39894,7 +39894,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400647",
@@ -40102,7 +40102,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400648",
@@ -40299,7 +40299,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400649",
@@ -40502,7 +40502,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400650",
@@ -40705,7 +40705,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400651",
@@ -40908,7 +40908,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400652",
@@ -41105,7 +41105,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400653",
@@ -41131,7 +41131,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400654",
@@ -41334,7 +41334,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400655",
@@ -41531,7 +41531,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400656",
@@ -41734,7 +41734,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400657",
@@ -41937,7 +41937,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400658",
@@ -42140,7 +42140,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400659",
@@ -42337,7 +42337,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400660",
@@ -42540,7 +42540,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400661",
@@ -42566,7 +42566,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400662",
@@ -42763,7 +42763,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400663",
@@ -42966,7 +42966,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400664",
@@ -43163,7 +43163,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400665",
@@ -43366,7 +43366,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400666",
@@ -43563,7 +43563,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400667",
@@ -43760,7 +43760,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400668",
@@ -43963,7 +43963,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400669",
@@ -43989,7 +43989,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400670",
@@ -44192,7 +44192,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400671",
@@ -44395,7 +44395,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400672",
@@ -44592,7 +44592,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400673",
@@ -44789,7 +44789,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400674",
@@ -44992,7 +44992,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400675",
@@ -45195,7 +45195,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400676",
@@ -45392,7 +45392,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400677",
@@ -45589,7 +45589,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400678",
@@ -45792,7 +45792,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400679",
@@ -45995,7 +45995,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400680",
@@ -46198,7 +46198,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400681",
@@ -46395,7 +46395,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400682",
@@ -46592,7 +46592,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400683",
@@ -46795,7 +46795,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400684",
@@ -46998,7 +46998,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400685",
@@ -47195,7 +47195,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400686",
@@ -47392,7 +47392,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400687",
@@ -47589,7 +47589,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400688",
@@ -47792,7 +47792,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400689",
@@ -47989,7 +47989,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400690",
@@ -48186,7 +48186,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400691",
@@ -48389,7 +48389,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400692",
@@ -48592,7 +48592,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400693",
@@ -48795,7 +48795,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400694",
@@ -48998,7 +48998,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400695",
@@ -49201,7 +49201,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400696",
@@ -49398,7 +49398,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400697",
@@ -49601,7 +49601,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400698",
@@ -49792,7 +49792,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400699",
@@ -49989,7 +49989,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400700",
@@ -50192,7 +50192,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400701",
@@ -50218,7 +50218,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": true,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400702",
@@ -50421,7 +50421,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400703",
@@ -50624,7 +50624,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400704",
@@ -50650,7 +50650,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": true,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400705",
@@ -50853,7 +50853,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400706",
@@ -51056,7 +51056,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400707",
@@ -51253,7 +51253,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400708",
@@ -51456,7 +51456,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400709",
@@ -51659,7 +51659,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400710",
@@ -51856,7 +51856,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400711",
@@ -52059,7 +52059,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400712",
@@ -52256,7 +52256,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400713",
@@ -52459,7 +52459,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400714",
@@ -52656,7 +52656,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400715",
@@ -52853,7 +52853,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400716",
@@ -53050,7 +53050,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400717",
@@ -53247,7 +53247,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400718",
@@ -53450,7 +53450,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400719",
@@ -53653,7 +53653,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400720",
@@ -53850,7 +53850,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400721",
@@ -54053,7 +54053,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400722",
@@ -54250,7 +54250,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400723",
@@ -54453,7 +54453,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400724",
@@ -54650,7 +54650,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400725",
@@ -54847,7 +54847,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400726",
@@ -55044,7 +55044,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400727",
@@ -55247,7 +55247,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400728",
@@ -55456,7 +55456,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400729",
@@ -55659,7 +55659,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400730",
@@ -55856,7 +55856,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400731",
@@ -56059,7 +56059,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400732",
@@ -56256,7 +56256,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400733",
@@ -56282,7 +56282,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400734",
@@ -56479,7 +56479,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400735",
@@ -56682,7 +56682,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400736",
@@ -56885,7 +56885,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400737",
@@ -57082,7 +57082,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400738",
@@ -57279,7 +57279,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400739",
@@ -57482,7 +57482,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400740",
@@ -57685,7 +57685,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400741",
@@ -57888,7 +57888,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400742",
@@ -58091,7 +58091,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400743",
@@ -58282,7 +58282,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400744",
@@ -58479,7 +58479,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400745",
@@ -58676,7 +58676,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400746",
@@ -58873,7 +58873,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400747",
@@ -59076,7 +59076,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400748",
@@ -59273,7 +59273,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400749",
@@ -59470,7 +59470,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400750",
@@ -59673,7 +59673,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400751",
@@ -59870,7 +59870,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400752",
@@ -60067,7 +60067,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400753",
@@ -60270,7 +60270,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400754",
@@ -60473,7 +60473,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400755",
@@ -60670,7 +60670,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400756",
@@ -60873,7 +60873,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400757",
@@ -61076,7 +61076,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400758",
@@ -61273,7 +61273,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400759",
@@ -61470,7 +61470,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400760",
@@ -61673,7 +61673,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400761",
@@ -61870,7 +61870,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400762",
@@ -62067,7 +62067,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400763",
@@ -62264,7 +62264,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400764",
@@ -62461,7 +62461,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400765",
@@ -62664,7 +62664,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400766",
@@ -62861,7 +62861,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400767",
@@ -63064,7 +63064,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400768",
@@ -63261,7 +63261,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400769",
@@ -63458,7 +63458,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400770",
@@ -63661,7 +63661,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400771",
@@ -63864,7 +63864,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400772",
@@ -64067,7 +64067,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400773",
@@ -64270,7 +64270,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400774",
@@ -64473,7 +64473,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400775",
@@ -64670,7 +64670,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400776",
@@ -64873,7 +64873,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400777",
@@ -65076,7 +65076,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400778",
@@ -65273,7 +65273,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400779",
@@ -65470,7 +65470,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400780",
@@ -65667,7 +65667,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400781",
@@ -65864,7 +65864,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400782",
@@ -66067,7 +66067,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400783",
@@ -66264,7 +66264,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400784",
@@ -66461,7 +66461,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400785",
@@ -66664,7 +66664,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400786",
@@ -66867,7 +66867,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400787",
@@ -67064,7 +67064,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400788",
@@ -67267,7 +67267,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400789",
@@ -67464,7 +67464,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400790",
@@ -67661,7 +67661,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400791",
@@ -67858,7 +67858,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400792",
@@ -68061,7 +68061,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400793",
@@ -68258,7 +68258,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400794",
@@ -68455,7 +68455,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400795",
@@ -68658,7 +68658,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400796",
@@ -68867,7 +68867,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400797",
@@ -69070,7 +69070,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400798",
@@ -69267,7 +69267,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400799",
@@ -69470,7 +69470,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400800",
@@ -69667,7 +69667,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400801",
@@ -69864,7 +69864,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400802",
@@ -70061,7 +70061,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400803",
@@ -70258,7 +70258,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400804",
@@ -70461,7 +70461,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400805",
@@ -70664,7 +70664,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400806",
@@ -70867,7 +70867,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400807",
@@ -71064,7 +71064,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400808",
@@ -71090,7 +71090,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400809",
@@ -71293,7 +71293,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400810",
@@ -71319,7 +71319,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400811",
@@ -71345,7 +71345,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400812",
@@ -71548,7 +71548,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400813",
@@ -71751,7 +71751,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400814",
@@ -71954,7 +71954,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400815",
@@ -72151,7 +72151,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400816",
@@ -72354,7 +72354,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400817",
@@ -72557,7 +72557,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400818",
@@ -72760,7 +72760,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400819",
@@ -72963,7 +72963,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400820",
@@ -73032,7 +73032,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400821",
@@ -73229,7 +73229,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400822",
@@ -73426,7 +73426,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400823",
@@ -73629,7 +73629,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400824",
@@ -73826,7 +73826,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400825",
@@ -74023,7 +74023,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400826",
@@ -74226,7 +74226,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400827",
@@ -74429,7 +74429,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400828",
@@ -74626,7 +74626,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400829",
@@ -74829,7 +74829,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400830",
@@ -75026,7 +75026,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400831",
@@ -75223,7 +75223,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400832",
@@ -75420,7 +75420,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400833",
@@ -75617,7 +75617,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400834",
@@ -75814,7 +75814,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400835",
@@ -76011,7 +76011,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400836",
@@ -76208,7 +76208,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400837",
@@ -76234,7 +76234,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400838",
@@ -76431,7 +76431,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400839",
@@ -76628,7 +76628,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400840",
@@ -76825,7 +76825,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400841",
@@ -77028,7 +77028,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400842",
@@ -77225,7 +77225,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400843",
@@ -77422,7 +77422,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400844",
@@ -77619,7 +77619,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400845",
@@ -77822,7 +77822,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400846",
@@ -78019,7 +78019,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400847",
@@ -78222,7 +78222,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400848",
@@ -78425,7 +78425,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400849",
@@ -78622,7 +78622,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400850",
@@ -78819,7 +78819,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400851",
@@ -79022,7 +79022,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400852",
@@ -79225,7 +79225,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400853",
@@ -79428,7 +79428,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400854",
@@ -79625,7 +79625,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400855",
@@ -79828,7 +79828,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400856",
@@ -80025,7 +80025,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400857",
@@ -80222,7 +80222,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400858",
@@ -80425,7 +80425,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400859",
@@ -80622,7 +80622,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400860",
@@ -80825,7 +80825,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400861",
@@ -81022,7 +81022,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400862",
@@ -81219,7 +81219,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400863",
@@ -81422,7 +81422,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400864",
@@ -81619,7 +81619,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400865",
@@ -81816,7 +81816,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400866",
@@ -82013,7 +82013,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400867",
@@ -82216,7 +82216,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400868",
@@ -82419,7 +82419,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400869",
@@ -82622,7 +82622,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400870",
@@ -82825,7 +82825,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400871",
@@ -83028,7 +83028,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400872",
@@ -83225,7 +83225,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400873",
@@ -83428,7 +83428,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400874",
@@ -83631,7 +83631,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400875",
@@ -83834,7 +83834,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400876",
@@ -84031,7 +84031,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400877",
@@ -84234,7 +84234,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400878",
@@ -84431,7 +84431,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400879",
@@ -84628,7 +84628,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400880",
@@ -84825,7 +84825,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400881",
@@ -85022,7 +85022,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400882",
@@ -85219,7 +85219,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400883",
@@ -85410,7 +85410,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400884",
@@ -85613,7 +85613,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400885",
@@ -85816,7 +85816,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400886",
@@ -85842,7 +85842,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400887",
@@ -86045,7 +86045,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400888",
@@ -86248,7 +86248,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400889",
@@ -86451,7 +86451,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400890",
@@ -86654,7 +86654,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400891",
@@ -86851,7 +86851,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400892",
@@ -87048,7 +87048,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400893",
@@ -87245,7 +87245,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400894",
@@ -87442,7 +87442,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400895",
@@ -87639,7 +87639,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400896",
@@ -87836,7 +87836,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400897",
@@ -88033,7 +88033,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400898",
@@ -88230,7 +88230,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400899",
@@ -88427,7 +88427,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400900",
@@ -88624,7 +88624,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400901",
@@ -88827,7 +88827,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400902",
@@ -89030,7 +89030,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400903",
@@ -89227,7 +89227,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400904",
@@ -89430,7 +89430,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400905",
@@ -89627,7 +89627,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400906",
@@ -89830,7 +89830,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400907",
@@ -90033,7 +90033,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400908",
@@ -90230,7 +90230,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400909",
@@ -90427,7 +90427,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400910",
@@ -90624,7 +90624,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400911",
@@ -90827,7 +90827,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400912",
@@ -91030,7 +91030,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400913",
@@ -91227,7 +91227,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400914",
@@ -91424,7 +91424,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400915",
@@ -91621,7 +91621,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400916",
@@ -91835,7 +91835,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400917",
@@ -92038,7 +92038,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400918",
@@ -92235,7 +92235,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400919",
@@ -92432,7 +92432,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400920",
@@ -92629,7 +92629,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400921",
@@ -92826,7 +92826,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400922",
@@ -93023,7 +93023,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400923",
@@ -93226,7 +93226,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400924",
@@ -93423,7 +93423,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400925",
@@ -93626,7 +93626,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400926",
@@ -93823,7 +93823,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400927",
@@ -94026,7 +94026,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400928",
@@ -94229,7 +94229,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400929",
@@ -94432,7 +94432,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400930",
@@ -94629,7 +94629,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400931",
@@ -94826,7 +94826,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400932",
@@ -95023,7 +95023,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400933",
@@ -95092,7 +95092,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400934",
@@ -95295,7 +95295,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400935",
@@ -95492,7 +95492,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400936",
@@ -95689,7 +95689,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400937",
@@ -95892,7 +95892,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400938",
@@ -96089,7 +96089,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400939",
@@ -96286,7 +96286,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400940",
@@ -96489,7 +96489,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400941",
@@ -96686,7 +96686,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400942",
@@ -96883,7 +96883,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400943",
@@ -97080,7 +97080,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400944",
@@ -97283,7 +97283,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400945",
@@ -97486,7 +97486,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400946",
@@ -97689,7 +97689,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400947",
@@ -97903,7 +97903,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400948",
@@ -98100,7 +98100,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400949",
@@ -98303,7 +98303,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400950",
@@ -98500,7 +98500,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400951",
@@ -98697,7 +98697,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400952",
@@ -98900,7 +98900,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400953",
@@ -99103,7 +99103,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400954",
@@ -99300,7 +99300,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400955",
@@ -99503,7 +99503,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400956",
@@ -99700,7 +99700,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400957",
@@ -99897,7 +99897,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400958",
@@ -100100,7 +100100,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400959",
@@ -100303,7 +100303,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400960",
@@ -100506,7 +100506,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400961",
@@ -100532,7 +100532,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400962",
@@ -100729,7 +100729,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400963",
@@ -100926,7 +100926,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400964",
@@ -101129,7 +101129,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400965",
@@ -101332,7 +101332,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400966",
@@ -101529,7 +101529,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400967",
@@ -101732,7 +101732,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400968",
@@ -101929,7 +101929,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400969",
@@ -101955,7 +101955,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400970",
@@ -102152,7 +102152,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400971",
@@ -102349,7 +102349,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400972",
@@ -102552,7 +102552,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400973",
@@ -102749,7 +102749,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400974",
@@ -102952,7 +102952,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400975",
@@ -103155,7 +103155,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400976",
@@ -103352,7 +103352,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400977",
@@ -103555,7 +103555,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400978",
@@ -103758,7 +103758,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400979",
@@ -103955,7 +103955,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400980",
@@ -104152,7 +104152,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400981",
@@ -104349,7 +104349,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400982",
@@ -104552,7 +104552,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400983",
@@ -104755,7 +104755,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400984",
@@ -104952,7 +104952,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400985",
@@ -105149,7 +105149,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400986",
@@ -105352,7 +105352,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400987",
@@ -105549,7 +105549,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400988",
@@ -105752,7 +105752,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400989",
@@ -105949,7 +105949,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400990",
@@ -106146,7 +106146,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400991",
@@ -106343,7 +106343,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400992",
@@ -106540,7 +106540,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400993",
@@ -106743,7 +106743,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400994",
@@ -106940,7 +106940,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400995",
@@ -107137,7 +107137,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400996",
@@ -107334,7 +107334,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400997",
@@ -107537,7 +107537,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400998",
@@ -107734,7 +107734,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2400999",
@@ -107931,7 +107931,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401000",
@@ -108128,7 +108128,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401001",
@@ -108325,7 +108325,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401002",
@@ -108522,7 +108522,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401003",
@@ -108719,7 +108719,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401004",
@@ -108922,7 +108922,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401005",
@@ -109125,7 +109125,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401006",
@@ -109322,7 +109322,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401007",
@@ -109525,7 +109525,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401008",
@@ -109722,7 +109722,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401009",
@@ -109925,7 +109925,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401010",
@@ -110128,7 +110128,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401011",
@@ -110331,7 +110331,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401012",
@@ -110528,7 +110528,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401013",
@@ -110731,7 +110731,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401014",
@@ -110800,7 +110800,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401015",
@@ -110997,7 +110997,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401016",
@@ -111200,7 +111200,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401017",
@@ -111397,7 +111397,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401018",
@@ -111600,7 +111600,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401019",
@@ -111797,7 +111797,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401020",
@@ -111994,7 +111994,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401021",
@@ -112063,7 +112063,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401022",
@@ -112260,7 +112260,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401023",
@@ -112463,7 +112463,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401024",
@@ -112660,7 +112660,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401025",
@@ -112857,7 +112857,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401026",
@@ -113054,7 +113054,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401027",
@@ -113257,7 +113257,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401028",
@@ -113460,7 +113460,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401029",
@@ -113663,7 +113663,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401030",
@@ -113860,7 +113860,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401031",
@@ -114057,7 +114057,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401032",
@@ -114260,7 +114260,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401033",
@@ -114463,7 +114463,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401034",
@@ -114660,7 +114660,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401035",
@@ -114857,7 +114857,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401036",
@@ -115054,7 +115054,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401037",
@@ -115251,7 +115251,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401038",
@@ -115459,7 +115459,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401039",
@@ -115656,7 +115656,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401040",
@@ -115853,7 +115853,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401041",
@@ -116050,7 +116050,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401042",
@@ -116253,7 +116253,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401043",
@@ -116456,7 +116456,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401044",
@@ -116659,7 +116659,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401045",
@@ -116856,7 +116856,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401046",
@@ -117053,7 +117053,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401047",
@@ -117256,7 +117256,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401048",
@@ -117459,7 +117459,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401049",
@@ -117485,7 +117485,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401050",
@@ -117688,7 +117688,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401051",
@@ -117885,7 +117885,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401052",
@@ -118088,7 +118088,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401053",
@@ -118291,7 +118291,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401054",
@@ -118317,7 +118317,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401055",
@@ -118520,7 +118520,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401056",
@@ -118717,7 +118717,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401057",
@@ -118920,7 +118920,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401058",
@@ -119123,7 +119123,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401059",
@@ -119320,7 +119320,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401060",
@@ -119517,7 +119517,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401061",
@@ -119714,7 +119714,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401062",
@@ -119911,7 +119911,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401063",
@@ -120114,7 +120114,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401064",
@@ -120311,7 +120311,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401065",
@@ -120508,7 +120508,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401066",
@@ -120711,7 +120711,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401067",
@@ -120914,7 +120914,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401068",
@@ -121111,7 +121111,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401069",
@@ -121308,7 +121308,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401070",
@@ -121511,7 +121511,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401071",
@@ -121714,7 +121714,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401072",
@@ -121911,7 +121911,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401073",
@@ -122108,7 +122108,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401074",
@@ -122305,7 +122305,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401075",
@@ -122502,7 +122502,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401076",
@@ -122705,7 +122705,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401077",
@@ -122731,7 +122731,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401078",
@@ -122928,7 +122928,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401079",
@@ -123131,7 +123131,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401080",
@@ -123328,7 +123328,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401081",
@@ -123531,7 +123531,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401082",
@@ -123734,7 +123734,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401083",
@@ -123760,7 +123760,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401084",
@@ -123957,7 +123957,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401085",
@@ -124160,7 +124160,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401086",
@@ -124363,7 +124363,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401087",
@@ -124560,7 +124560,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401088",
@@ -124586,7 +124586,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401089",
@@ -124612,7 +124612,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401090",
@@ -124815,7 +124815,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401091",
@@ -125012,7 +125012,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401092",
@@ -125038,7 +125038,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401093",
@@ -125235,7 +125235,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401094",
@@ -125432,7 +125432,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401095",
@@ -125458,7 +125458,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401096",
@@ -125655,7 +125655,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401097",
@@ -125852,7 +125852,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401098",
@@ -125878,7 +125878,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401099",
@@ -126075,7 +126075,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401100",
@@ -126272,7 +126272,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401101",
@@ -126469,7 +126469,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401102",
@@ -126495,7 +126495,413 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401103",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401103,
+      "hltv_url": "https://www.hltv.org/matches/2401103/phantom-vs-donstu-european-pro-league-series-11",
+      "team_a": "Phantom",
+      "team_b": "DONSTU",
+      "team_a_id": 13173,
+      "team_b_id": 13714,
+      "score_team_a": 2,
+      "score_team_b": 1,
+      "winner": "Phantom",
+      "date": "2026-12-17",
+      "hour": 10,
+      "played_at": "2026-12-17T09:25Z",
+      "event": "European Pro League Series 11",
+      "event_id": 9523,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Dust2",
+          "picked_by": "DONSTU",
+          "winner": "DONSTU",
+          "score": "10:13"
+        },
+        {
+          "map": "Ancient",
+          "picked_by": "Phantom",
+          "winner": "Phantom",
+          "score": "13:9"
+        },
+        {
+          "map": "Inferno",
+          "picked_by": "N/A",
+          "winner": "Phantom",
+          "score": "13:4"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 19114,
+            "nick": "Kylar",
+            "country": "Poland",
+            "kills": 46,
+            "deaths": 37,
+            "adr": 77.8,
+            "kast": 77.4,
+            "swing": 1.65,
+            "rating": 1.19
+          },
+          {
+            "player_id": 17504,
+            "nick": "KEi",
+            "country": "Poland",
+            "kills": 50,
+            "deaths": 43,
+            "adr": 82.6,
+            "kast": 79,
+            "swing": 0.42,
+            "rating": 1.19
+          },
+          {
+            "player_id": 13602,
+            "nick": "nicoodoz",
+            "country": "Denmark",
+            "kills": 49,
+            "deaths": 37,
+            "adr": 79.9,
+            "kast": 77.4,
+            "swing": 2.21,
+            "rating": 1.17
+          },
+          {
+            "player_id": 11995,
+            "nick": "TMB",
+            "country": "Denmark",
+            "kills": 42,
+            "deaths": 45,
+            "adr": 84.2,
+            "kast": 69.4,
+            "swing": 1.1,
+            "rating": 1.13
+          },
+          {
+            "player_id": 25104,
+            "nick": "Kunai",
+            "country": "Poland",
+            "kills": 44,
+            "deaths": 40,
+            "adr": 65.6,
+            "kast": 80.6,
+            "swing": -1.64,
+            "rating": 1.01
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 25167,
+            "nick": "gleb86rus",
+            "country": "Russia",
+            "kills": 48,
+            "deaths": 48,
+            "adr": 90.8,
+            "kast": 61.3,
+            "swing": 1.74,
+            "rating": 1.22
+          },
+          {
+            "player_id": 20946,
+            "nick": "Due1yant",
+            "country": "Russia",
+            "kills": 37,
+            "deaths": 43,
+            "adr": 70.5,
+            "kast": 64.5,
+            "swing": -0.64,
+            "rating": 0.96
+          },
+          {
+            "player_id": 26413,
+            "nick": "phorate",
+            "country": "Russia",
+            "kills": 38,
+            "deaths": 41,
+            "adr": 58.5,
+            "kast": 66.1,
+            "swing": -1.68,
+            "rating": 0.91
+          },
+          {
+            "player_id": 21350,
+            "nick": "NeoLife",
+            "country": "Russia",
+            "kills": 38,
+            "deaths": 53,
+            "adr": 70,
+            "kast": 62.9,
+            "swing": -0.96,
+            "rating": 0.9
+          },
+          {
+            "player_id": 25111,
+            "nick": "redzed",
+            "country": "Russia",
+            "kills": 37,
+            "deaths": 46,
+            "adr": 70,
+            "kast": 72.6,
+            "swing": -2.41,
+            "rating": 0.87
+          }
+        ]
+      },
+      "lan": false,
+      "veto": [
+        {
+          "step": 1,
+          "team": "DONSTU",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 2,
+          "team": "Phantom",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 3,
+          "team": "DONSTU",
+          "action": "pick",
+          "map": "Dust2"
+        },
+        {
+          "step": 4,
+          "team": "Phantom",
+          "action": "pick",
+          "map": "Ancient"
+        },
+        {
+          "step": 5,
+          "team": "DONSTU",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 6,
+          "team": "Phantom",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Inferno"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401104",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401104,
+      "hltv_url": "https://www.hltv.org/matches/2401104/butterfly-vs-glitch-european-pro-league-series-11",
+      "team_a": "Butterfly",
+      "team_b": "Glitch",
+      "team_a_id": 13908,
+      "team_b_id": 14077,
+      "score_team_a": 1,
+      "score_team_b": 2,
+      "winner": "Glitch",
+      "date": "2026-12-17",
+      "hour": 13,
+      "played_at": "2026-12-17T12:30Z",
+      "event": "European Pro League Series 11",
+      "event_id": 9523,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Nuke",
+          "picked_by": "Butterfly",
+          "winner": "Butterfly",
+          "score": "13:8"
+        },
+        {
+          "map": "Cache",
+          "picked_by": "Glitch",
+          "winner": "Glitch",
+          "score": "5:13"
+        },
+        {
+          "map": "Mirage",
+          "picked_by": "N/A",
+          "winner": "Glitch",
+          "score": "5:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 16948,
+            "nick": "TRAVIS",
+            "country": "Russia",
+            "kills": 50,
+            "deaths": 41,
+            "adr": 95.8,
+            "kast": 64.9,
+            "swing": 0.19,
+            "rating": 1.23
+          },
+          {
+            "player_id": 20621,
+            "nick": "nitzie",
+            "country": "Russia",
+            "kills": 40,
+            "deaths": 39,
+            "adr": 67,
+            "kast": 64.9,
+            "swing": 2.86,
+            "rating": 1.14
+          },
+          {
+            "player_id": 25608,
+            "nick": "ayano",
+            "country": "Russia",
+            "kills": 37,
+            "deaths": 41,
+            "adr": 65.1,
+            "kast": 63.2,
+            "swing": -1.22,
+            "rating": 0.91
+          },
+          {
+            "player_id": 13982,
+            "nick": "Forester",
+            "country": "Russia",
+            "kills": 24,
+            "deaths": 40,
+            "adr": 61,
+            "kast": 63.2,
+            "swing": -4.41,
+            "rating": 0.63
+          },
+          {
+            "player_id": 11498,
+            "nick": "NickelBack",
+            "country": "Russia",
+            "kills": 17,
+            "deaths": 41,
+            "adr": 50.2,
+            "kast": 61.4,
+            "swing": -6.17,
+            "rating": 0.57
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 19167,
+            "nick": "smekk",
+            "country": "Romania",
+            "kills": 52,
+            "deaths": 32,
+            "adr": 94.9,
+            "kast": 82.5,
+            "swing": 4.82,
+            "rating": 1.62
+          },
+          {
+            "player_id": 20114,
+            "nick": "shaiK",
+            "country": "Bulgaria",
+            "kills": 44,
+            "deaths": 37,
+            "adr": 71.2,
+            "kast": 68.4,
+            "swing": 1.81,
+            "rating": 1.23
+          },
+          {
+            "player_id": 21512,
+            "nick": "rud",
+            "country": "Latvia",
+            "kills": 39,
+            "deaths": 32,
+            "adr": 72.1,
+            "kast": 70.2,
+            "swing": 1.79,
+            "rating": 1.13
+          },
+          {
+            "player_id": 17113,
+            "nick": "szejn",
+            "country": "Poland",
+            "kills": 39,
+            "deaths": 34,
+            "adr": 66.4,
+            "kast": 71.9,
+            "swing": -0.02,
+            "rating": 1.04
+          },
+          {
+            "player_id": 20437,
+            "nick": "Brillo",
+            "country": "Sweden",
+            "kills": 26,
+            "deaths": 35,
+            "adr": 68.7,
+            "kast": 71.9,
+            "swing": 0.36,
+            "rating": 0.93
+          }
+        ]
+      },
+      "lan": false,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Butterfly",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 2,
+          "team": "Glitch",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 3,
+          "team": "Butterfly",
+          "action": "pick",
+          "map": "Nuke"
+        },
+        {
+          "step": 4,
+          "team": "Glitch",
+          "action": "pick",
+          "map": "Cache"
+        },
+        {
+          "step": 5,
+          "team": "Butterfly",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 6,
+          "team": "Glitch",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Mirage"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401115",
@@ -126698,7 +127104,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401116",
@@ -126901,7 +127307,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401117",
@@ -127098,7 +127504,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401118",
@@ -127301,7 +127707,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401119",
@@ -127498,7 +127904,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401120",
@@ -127701,7 +128107,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401121",
@@ -127904,7 +128310,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401122",
@@ -128101,7 +128507,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401123",
@@ -128298,7 +128704,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401124",
@@ -128495,7 +128901,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401125",
@@ -128692,7 +129098,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401126",
@@ -128889,7 +129295,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401127",
@@ -129092,7 +129498,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401128",
@@ -129289,7 +129695,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401129",
@@ -129492,7 +129898,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401130",
@@ -129695,7 +130101,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401131",
@@ -129892,7 +130298,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401132",
@@ -130095,7 +130501,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401133",
@@ -130298,7 +130704,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401134",
@@ -130501,7 +130907,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401135",
@@ -130698,7 +131104,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401136",
@@ -130895,7 +131301,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401137",
@@ -131092,7 +131498,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401138",
@@ -131289,7 +131695,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401139",
@@ -131486,7 +131892,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401140",
@@ -131689,7 +132095,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401141",
@@ -131886,7 +132292,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401142",
@@ -132089,7 +132495,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401143",
@@ -132292,7 +132698,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401144",
@@ -132489,7 +132895,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401145",
@@ -132686,7 +133092,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401146",
@@ -132883,7 +133289,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401147",
@@ -133080,7 +133486,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401148",
@@ -133106,7 +133512,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": true,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401149",
@@ -133303,7 +133709,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401150",
@@ -133500,7 +133906,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401151",
@@ -133703,7 +134109,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401152",
@@ -133729,7 +134135,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": true,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401153",
@@ -133926,7 +134332,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401154",
@@ -134129,7 +134535,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401155",
@@ -134332,7 +134738,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401156",
@@ -134529,7 +134935,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401157",
@@ -134732,7 +135138,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401158",
@@ -134935,7 +135341,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401159",
@@ -135138,7 +135544,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401160",
@@ -135341,7 +135747,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401161",
@@ -135532,7 +135938,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401162",
@@ -135723,7 +136129,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401163",
@@ -135914,7 +136320,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401164",
@@ -136105,7 +136511,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401165",
@@ -136296,7 +136702,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401166",
@@ -136487,7 +136893,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401167",
@@ -136684,7 +137090,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401168",
@@ -136881,7 +137287,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401169",
@@ -137078,7 +137484,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401170",
@@ -137275,7 +137681,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401171",
@@ -137472,7 +137878,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401172",
@@ -137669,7 +138075,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401173",
@@ -137872,7 +138278,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401174",
@@ -138075,7 +138481,210 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401175",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401175,
+      "hltv_url": "https://www.hltv.org/matches/2401175/inner-circle-vs-pure-digital-crusade-draculan-season-8",
+      "team_a": "Inner Circle",
+      "team_b": "PURE",
+      "team_a_id": 13117,
+      "team_b_id": 13777,
+      "score_team_a": 2,
+      "score_team_b": 1,
+      "winner": "Inner Circle",
+      "date": "2026-12-16",
+      "hour": 20,
+      "played_at": "2026-12-16T19:00Z",
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": 9488,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Dust2",
+          "picked_by": "Inner Circle",
+          "winner": "Inner Circle",
+          "score": "13:5"
+        },
+        {
+          "map": "Nuke",
+          "picked_by": "PURE",
+          "winner": "PURE",
+          "score": "14:16"
+        },
+        {
+          "map": "Ancient",
+          "picked_by": "N/A",
+          "winner": "Inner Circle",
+          "score": "13:10"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 24282,
+            "nick": "Dawy",
+            "country": "Ukraine",
+            "kills": 64,
+            "deaths": 47,
+            "adr": 93.5,
+            "kast": 81.7,
+            "swing": 4.22,
+            "rating": 1.53
+          },
+          {
+            "player_id": 19592,
+            "nick": "headtr1ck",
+            "country": "Ukraine",
+            "kills": 52,
+            "deaths": 35,
+            "adr": 74.4,
+            "kast": 85.9,
+            "swing": 1.22,
+            "rating": 1.16
+          },
+          {
+            "player_id": 16147,
+            "nick": "cptkurtka023",
+            "country": "Ukraine",
+            "kills": 41,
+            "deaths": 48,
+            "adr": 69.7,
+            "kast": 74.6,
+            "swing": 0.86,
+            "rating": 1.08
+          },
+          {
+            "player_id": 24245,
+            "nick": "3ippoch",
+            "country": "Ukraine",
+            "kills": 41,
+            "deaths": 45,
+            "adr": 66.9,
+            "kast": 71.8,
+            "swing": -0.22,
+            "rating": 0.98
+          },
+          {
+            "player_id": 23415,
+            "nick": "zeRRoFIX",
+            "country": "Ukraine",
+            "kills": 43,
+            "deaths": 42,
+            "adr": 60.3,
+            "kast": 77.5,
+            "swing": -2.84,
+            "rating": 0.94
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 14990,
+            "nick": "keen",
+            "country": "Latvia",
+            "kills": 49,
+            "deaths": 51,
+            "adr": 80,
+            "kast": 78.9,
+            "swing": 0.61,
+            "rating": 1.14
+          },
+          {
+            "player_id": 20926,
+            "nick": "aNdu",
+            "country": "Estonia",
+            "kills": 51,
+            "deaths": 53,
+            "adr": 78.4,
+            "kast": 76.1,
+            "swing": 1.4,
+            "rating": 1.11
+          },
+          {
+            "player_id": 22680,
+            "nick": "Polbandana",
+            "country": "Ukraine",
+            "kills": 44,
+            "deaths": 44,
+            "adr": 66.6,
+            "kast": 80.3,
+            "swing": 0.31,
+            "rating": 1.03
+          },
+          {
+            "player_id": 24734,
+            "nick": "tein",
+            "country": "Poland",
+            "kills": 34,
+            "deaths": 47,
+            "adr": 49.1,
+            "kast": 71.8,
+            "swing": -2.68,
+            "rating": 0.8
+          },
+          {
+            "player_id": 20413,
+            "nick": "mwlky",
+            "country": "Poland",
+            "kills": 37,
+            "deaths": 46,
+            "adr": 56.3,
+            "kast": 63.4,
+            "swing": -2.9,
+            "rating": 0.75
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Inner Circle",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 2,
+          "team": "PURE",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 3,
+          "team": "Inner Circle",
+          "action": "pick",
+          "map": "Dust2"
+        },
+        {
+          "step": 4,
+          "team": "PURE",
+          "action": "pick",
+          "map": "Nuke"
+        },
+        {
+          "step": 5,
+          "team": "PURE",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 6,
+          "team": "Inner Circle",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Ancient"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401176",
@@ -138272,7 +138881,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401177",
@@ -138469,7 +139078,1792 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401178",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401178,
+      "hltv_url": "https://www.hltv.org/matches/2401178/bbl-vs-9ine-digital-crusade-draculan-season-8",
+      "team_a": "BBL",
+      "team_b": "9INE",
+      "team_a_id": 13996,
+      "team_b_id": 10278,
+      "score_team_a": 2,
+      "score_team_b": 0,
+      "winner": "BBL",
+      "date": "2026-12-16",
+      "hour": 21,
+      "played_at": "2026-12-16T20:05Z",
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": 9488,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Anubis",
+          "picked_by": "9INE",
+          "winner": "BBL",
+          "score": "13:2"
+        },
+        {
+          "map": "Nuke",
+          "picked_by": "BBL",
+          "winner": "BBL",
+          "score": "13:7"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 21379,
+            "nick": "salazar",
+            "country": "Denmark",
+            "kills": 30,
+            "deaths": 12,
+            "adr": 87.4,
+            "kast": 85.7,
+            "swing": 7.39,
+            "rating": 1.72
+          },
+          {
+            "player_id": 21571,
+            "nick": "leakz",
+            "country": "Denmark",
+            "kills": 31,
+            "deaths": 20,
+            "adr": 88.1,
+            "kast": 91.4,
+            "swing": 6.43,
+            "rating": 1.7
+          },
+          {
+            "player_id": 24104,
+            "nick": "NickyB",
+            "country": "Denmark",
+            "kills": 28,
+            "deaths": 21,
+            "adr": 97.1,
+            "kast": 85.7,
+            "swing": 6.9,
+            "rating": 1.64
+          },
+          {
+            "player_id": 21199,
+            "nick": "MistR",
+            "country": "Denmark",
+            "kills": 34,
+            "deaths": 17,
+            "adr": 91.7,
+            "kast": 82.9,
+            "swing": 2.87,
+            "rating": 1.51
+          },
+          {
+            "player_id": 16731,
+            "nick": "IceBerg",
+            "country": "Denmark",
+            "kills": 24,
+            "deaths": 28,
+            "adr": 70.9,
+            "kast": 82.9,
+            "swing": -2.69,
+            "rating": 0.91
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 21715,
+            "nick": "flayy",
+            "country": "Poland",
+            "kills": 25,
+            "deaths": 27,
+            "adr": 63.1,
+            "kast": 65.7,
+            "swing": 0.15,
+            "rating": 0.95
+          },
+          {
+            "player_id": 20090,
+            "nick": "Zyphon",
+            "country": "Denmark",
+            "kills": 23,
+            "deaths": 32,
+            "adr": 74.9,
+            "kast": 60,
+            "swing": -2,
+            "rating": 0.88
+          },
+          {
+            "player_id": 23338,
+            "nick": "Beccie",
+            "country": "Denmark",
+            "kills": 18,
+            "deaths": 29,
+            "adr": 66.5,
+            "kast": 62.9,
+            "swing": -4.02,
+            "rating": 0.77
+          },
+          {
+            "player_id": 20637,
+            "nick": "b1elany",
+            "country": "Poland",
+            "kills": 18,
+            "deaths": 29,
+            "adr": 66.9,
+            "kast": 60,
+            "swing": -7.88,
+            "rating": 0.64
+          },
+          {
+            "player_id": 2898,
+            "nick": "raalz",
+            "country": "Denmark",
+            "kills": 13,
+            "deaths": 30,
+            "adr": 45.4,
+            "kast": 57.1,
+            "swing": -7.15,
+            "rating": 0.53
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "9INE",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 2,
+          "team": "BBL",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 3,
+          "team": "9INE",
+          "action": "pick",
+          "map": "Anubis"
+        },
+        {
+          "step": 4,
+          "team": "BBL",
+          "action": "pick",
+          "map": "Nuke"
+        },
+        {
+          "step": 5,
+          "team": "BBL",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 6,
+          "team": "9INE",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Ancient"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401179",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401179,
+      "hltv_url": "https://www.hltv.org/matches/2401179/envy-vs-eternal-fire-digital-crusade-draculan-season-8",
+      "team_a": "Envy",
+      "team_b": "Eternal Fire",
+      "team_a_id": 5991,
+      "team_b_id": 11251,
+      "score_team_a": 2,
+      "score_team_b": 1,
+      "winner": "Envy",
+      "date": "2026-12-17",
+      "hour": 13,
+      "played_at": "2026-12-17T12:30Z",
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": 9488,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Cache",
+          "picked_by": "Eternal Fire",
+          "winner": "Envy",
+          "score": "13:10"
+        },
+        {
+          "map": "Inferno",
+          "picked_by": "Envy",
+          "winner": "Eternal Fire",
+          "score": "2:13"
+        },
+        {
+          "map": "Ancient",
+          "picked_by": "N/A",
+          "winner": "Envy",
+          "score": "13:11"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 13138,
+            "nick": "Maka",
+            "country": "France",
+            "kills": 49,
+            "deaths": 41,
+            "adr": 82.4,
+            "kast": 72.6,
+            "swing": 2.76,
+            "rating": 1.23
+          },
+          {
+            "player_id": 21969,
+            "nick": "Graviti",
+            "country": "France",
+            "kills": 45,
+            "deaths": 45,
+            "adr": 75.6,
+            "kast": 67.7,
+            "swing": 0.43,
+            "rating": 1.14
+          },
+          {
+            "player_id": 13497,
+            "nick": "Lucky",
+            "country": "France",
+            "kills": 37,
+            "deaths": 39,
+            "adr": 65.4,
+            "kast": 66.1,
+            "swing": -1.3,
+            "rating": 0.91
+          },
+          {
+            "player_id": 14176,
+            "nick": "misutaaa",
+            "country": "France",
+            "kills": 33,
+            "deaths": 40,
+            "adr": 63.7,
+            "kast": 69.4,
+            "swing": -1.27,
+            "rating": 0.9
+          },
+          {
+            "player_id": 20482,
+            "nick": "Kursy",
+            "country": "France",
+            "kills": 37,
+            "deaths": 49,
+            "adr": 69.1,
+            "kast": 64.5,
+            "swing": -5.63,
+            "rating": 0.71
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 20968,
+            "nick": "soulfly",
+            "country": "Türkiye",
+            "kills": 53,
+            "deaths": 42,
+            "adr": 93.1,
+            "kast": 75.8,
+            "swing": 4.46,
+            "rating": 1.44
+          },
+          {
+            "player_id": 21452,
+            "nick": "Kvem",
+            "country": "Ukraine",
+            "kills": 42,
+            "deaths": 43,
+            "adr": 80,
+            "kast": 75.8,
+            "swing": 0.81,
+            "rating": 1.15
+          },
+          {
+            "player_id": 20123,
+            "nick": "regali",
+            "country": "Romania",
+            "kills": 43,
+            "deaths": 35,
+            "adr": 69.6,
+            "kast": 64.5,
+            "swing": 1.6,
+            "rating": 1.07
+          },
+          {
+            "player_id": 22361,
+            "nick": "jottAAA",
+            "country": "Türkiye",
+            "kills": 42,
+            "deaths": 41,
+            "adr": 67.2,
+            "kast": 69.4,
+            "swing": 0.24,
+            "rating": 1.02
+          },
+          {
+            "player_id": 16811,
+            "nick": "MisteM",
+            "country": "South Africa",
+            "kills": 34,
+            "deaths": 40,
+            "adr": 59.9,
+            "kast": 62.9,
+            "swing": -2.09,
+            "rating": 0.83
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Eternal Fire",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 2,
+          "team": "Envy",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 3,
+          "team": "Eternal Fire",
+          "action": "pick",
+          "map": "Cache"
+        },
+        {
+          "step": 4,
+          "team": "Envy",
+          "action": "pick",
+          "map": "Inferno"
+        },
+        {
+          "step": 5,
+          "team": "Envy",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 6,
+          "team": "Eternal Fire",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Ancient"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401180",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401180,
+      "hltv_url": "https://www.hltv.org/matches/2401180/b8-vs-monte-digital-crusade-draculan-season-8",
+      "team_a": "B8",
+      "team_b": "Monte",
+      "team_a_id": 11241,
+      "team_b_id": 11811,
+      "score_team_a": 2,
+      "score_team_b": 1,
+      "winner": "B8",
+      "date": "2026-12-17",
+      "hour": 13,
+      "played_at": "2026-12-17T12:30Z",
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": 9488,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Cache",
+          "picked_by": "Monte",
+          "winner": "Monte",
+          "score": "11:13"
+        },
+        {
+          "map": "Mirage",
+          "picked_by": "B8",
+          "winner": "B8",
+          "score": "13:11"
+        },
+        {
+          "map": "Dust2",
+          "picked_by": "N/A",
+          "winner": "B8",
+          "score": "13:10"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 21708,
+            "nick": "npl",
+            "country": "Ukraine",
+            "kills": 56,
+            "deaths": 45,
+            "adr": 84.6,
+            "kast": 66.2,
+            "swing": 1.8,
+            "rating": 1.2
+          },
+          {
+            "player_id": 23643,
+            "nick": "esenthial",
+            "country": "Ukraine",
+            "kills": 55,
+            "deaths": 41,
+            "adr": 84.2,
+            "kast": 80.3,
+            "swing": 0.93,
+            "rating": 1.2
+          },
+          {
+            "player_id": 22842,
+            "nick": "kensizor",
+            "country": "Ukraine",
+            "kills": 50,
+            "deaths": 52,
+            "adr": 75.2,
+            "kast": 73.2,
+            "swing": -0.15,
+            "rating": 1.02
+          },
+          {
+            "player_id": 20112,
+            "nick": "alex666",
+            "country": "Ukraine",
+            "kills": 43,
+            "deaths": 46,
+            "adr": 67.3,
+            "kast": 70.4,
+            "swing": -1.21,
+            "rating": 0.98
+          },
+          {
+            "player_id": 25619,
+            "nick": "s1zzi",
+            "country": "Ukraine",
+            "kills": 47,
+            "deaths": 44,
+            "adr": 66.4,
+            "kast": 69,
+            "swing": -1.38,
+            "rating": 0.93
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 12731,
+            "nick": "sdy",
+            "country": "Ukraine",
+            "kills": 57,
+            "deaths": 52,
+            "adr": 82.5,
+            "kast": 71.8,
+            "swing": 1.83,
+            "rating": 1.2
+          },
+          {
+            "player_id": 10981,
+            "nick": "mantuu",
+            "country": "Poland",
+            "kills": 49,
+            "deaths": 45,
+            "adr": 71.2,
+            "kast": 76.1,
+            "swing": 2.19,
+            "rating": 1.17
+          },
+          {
+            "player_id": 24281,
+            "nick": "St0m4k",
+            "country": "Ukraine",
+            "kills": 45,
+            "deaths": 51,
+            "adr": 69.4,
+            "kast": 73.2,
+            "swing": 1.35,
+            "rating": 1.1
+          },
+          {
+            "player_id": 18571,
+            "nick": "CYPHER",
+            "country": "United Kingdom",
+            "kills": 43,
+            "deaths": 54,
+            "adr": 79.4,
+            "kast": 62,
+            "swing": -1.23,
+            "rating": 0.95
+          },
+          {
+            "player_id": 16717,
+            "nick": "br0",
+            "country": "Denmark",
+            "kills": 34,
+            "deaths": 51,
+            "adr": 55.8,
+            "kast": 63.4,
+            "swing": -4.13,
+            "rating": 0.74
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Monte",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 2,
+          "team": "B8",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 3,
+          "team": "Monte",
+          "action": "pick",
+          "map": "Cache"
+        },
+        {
+          "step": 4,
+          "team": "B8",
+          "action": "pick",
+          "map": "Mirage"
+        },
+        {
+          "step": 5,
+          "team": "B8",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 6,
+          "team": "Monte",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Dust2"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401181",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401181,
+      "hltv_url": "https://www.hltv.org/matches/2401181/state-vs-balkan-outlaws-digital-crusade-draculan-season-8",
+      "team_a": "STATE",
+      "team_b": "Balkan Outlaws",
+      "team_a_id": 13623,
+      "team_b_id": 14130,
+      "score_team_a": 2,
+      "score_team_b": 0,
+      "winner": "STATE",
+      "date": "2026-12-17",
+      "hour": 13,
+      "played_at": "2026-12-17T12:30Z",
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": 9488,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Mirage",
+          "picked_by": "Balkan Outlaws",
+          "winner": "STATE",
+          "score": "13:7"
+        },
+        {
+          "map": "Anubis",
+          "picked_by": "STATE",
+          "winner": "STATE",
+          "score": "13:5"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 13170,
+            "nick": "kwezz",
+            "country": "Denmark",
+            "kills": 41,
+            "deaths": 20,
+            "adr": 105.1,
+            "kast": 78.9,
+            "swing": 4.94,
+            "rating": 1.7
+          },
+          {
+            "player_id": 13749,
+            "nick": "Queenix",
+            "country": "Denmark",
+            "kills": 35,
+            "deaths": 23,
+            "adr": 96.8,
+            "kast": 78.9,
+            "swing": 6.2,
+            "rating": 1.58
+          },
+          {
+            "player_id": 22950,
+            "nick": "sL1m3",
+            "country": "Denmark",
+            "kills": 30,
+            "deaths": 21,
+            "adr": 72.8,
+            "kast": 71.1,
+            "swing": 3.83,
+            "rating": 1.31
+          },
+          {
+            "player_id": 16705,
+            "nick": "Altekz",
+            "country": "Denmark",
+            "kills": 24,
+            "deaths": 23,
+            "adr": 80.8,
+            "kast": 71.1,
+            "swing": 2.82,
+            "rating": 1.18
+          },
+          {
+            "player_id": 21381,
+            "nick": "Zanto",
+            "country": "Denmark",
+            "kills": 17,
+            "deaths": 23,
+            "adr": 59.6,
+            "kast": 68.4,
+            "swing": -1.56,
+            "rating": 0.78
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 21117,
+            "nick": "d1maje",
+            "country": "Romania",
+            "kills": 28,
+            "deaths": 30,
+            "adr": 80.8,
+            "kast": 63.2,
+            "swing": -0.32,
+            "rating": 1.06
+          },
+          {
+            "player_id": 24691,
+            "nick": "bitu",
+            "country": "Romania",
+            "kills": 22,
+            "deaths": 28,
+            "adr": 61.4,
+            "kast": 55.3,
+            "swing": -0.45,
+            "rating": 0.87
+          },
+          {
+            "player_id": 21337,
+            "nick": "starplajerz",
+            "country": "Romania",
+            "kills": 23,
+            "deaths": 30,
+            "adr": 65.2,
+            "kast": 63.2,
+            "swing": -5,
+            "rating": 0.79
+          },
+          {
+            "player_id": 15573,
+            "nick": "Ciocardau",
+            "country": "Romania",
+            "kills": 17,
+            "deaths": 29,
+            "adr": 66,
+            "kast": 55.3,
+            "swing": -5.43,
+            "rating": 0.71
+          },
+          {
+            "player_id": 21716,
+            "nick": "waZz",
+            "country": "Romania",
+            "kills": 20,
+            "deaths": 31,
+            "adr": 62.3,
+            "kast": 52.6,
+            "swing": -5.03,
+            "rating": 0.68
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Balkan Outlaws",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 2,
+          "team": "STATE",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 3,
+          "team": "Balkan Outlaws",
+          "action": "pick",
+          "map": "Mirage"
+        },
+        {
+          "step": 4,
+          "team": "STATE",
+          "action": "pick",
+          "map": "Anubis"
+        },
+        {
+          "step": 5,
+          "team": "STATE",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 6,
+          "team": "Balkan Outlaws",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Cache"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401182",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401182,
+      "hltv_url": "https://www.hltv.org/matches/2401182/luminosity-vs-hype-tech-digital-crusade-draculan-season-8",
+      "team_a": "Luminosity",
+      "team_b": "Hype Tech",
+      "team_a_id": 6290,
+      "team_b_id": 14147,
+      "score_team_a": 2,
+      "score_team_b": 0,
+      "winner": "Luminosity",
+      "date": "2026-12-17",
+      "hour": 13,
+      "played_at": "2026-12-17T12:30Z",
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": 9488,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Dust2",
+          "picked_by": "Hype Tech",
+          "winner": "Luminosity",
+          "score": "13:8"
+        },
+        {
+          "map": "Inferno",
+          "picked_by": "Luminosity",
+          "winner": "Luminosity",
+          "score": "13:11"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 17145,
+            "nick": "Rainwaker",
+            "country": "Bulgaria",
+            "kills": 34,
+            "deaths": 24,
+            "adr": 80.2,
+            "kast": 77.8,
+            "swing": 2,
+            "rating": 1.26
+          },
+          {
+            "player_id": 22047,
+            "nick": "yxngstxr",
+            "country": "Sweden",
+            "kills": 32,
+            "deaths": 29,
+            "adr": 78.5,
+            "kast": 73.3,
+            "swing": 2.22,
+            "rating": 1.24
+          },
+          {
+            "player_id": 20563,
+            "nick": "lux",
+            "country": "Brazil",
+            "kills": 28,
+            "deaths": 28,
+            "adr": 69.8,
+            "kast": 73.3,
+            "swing": 2.04,
+            "rating": 1.13
+          },
+          {
+            "player_id": 22106,
+            "nick": "AZUWU",
+            "country": "United Kingdom",
+            "kills": 29,
+            "deaths": 23,
+            "adr": 74.1,
+            "kast": 73.3,
+            "swing": 0.55,
+            "rating": 1.09
+          },
+          {
+            "player_id": 19926,
+            "nick": "afro",
+            "country": "France",
+            "kills": 28,
+            "deaths": 29,
+            "adr": 68.5,
+            "kast": 66.7,
+            "swing": 1.27,
+            "rating": 1.08
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 21302,
+            "nick": "Cjoffo",
+            "country": "Montenegro",
+            "kills": 34,
+            "deaths": 28,
+            "adr": 83.6,
+            "kast": 73.3,
+            "swing": 1.71,
+            "rating": 1.25
+          },
+          {
+            "player_id": 21783,
+            "nick": "brutmonster",
+            "country": "Bosnia and Herzegovina",
+            "kills": 28,
+            "deaths": 31,
+            "adr": 61.5,
+            "kast": 66.7,
+            "swing": -0.59,
+            "rating": 0.94
+          },
+          {
+            "player_id": 20813,
+            "nick": "VLDN",
+            "country": "Serbia",
+            "kills": 27,
+            "deaths": 28,
+            "adr": 62.9,
+            "kast": 71.1,
+            "swing": -1.06,
+            "rating": 0.94
+          },
+          {
+            "player_id": 20252,
+            "nick": "Kind0",
+            "country": "Serbia",
+            "kills": 20,
+            "deaths": 29,
+            "adr": 59.5,
+            "kast": 68.9,
+            "swing": -2.45,
+            "rating": 0.8
+          },
+          {
+            "player_id": 20253,
+            "nick": "Dragon",
+            "country": "Serbia",
+            "kills": 22,
+            "deaths": 36,
+            "adr": 62,
+            "kast": 57.8,
+            "swing": -5.7,
+            "rating": 0.6
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Hype Tech",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 2,
+          "team": "Luminosity",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 3,
+          "team": "Hype Tech",
+          "action": "pick",
+          "map": "Dust2"
+        },
+        {
+          "step": 4,
+          "team": "Luminosity",
+          "action": "pick",
+          "map": "Inferno"
+        },
+        {
+          "step": 5,
+          "team": "Luminosity",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 6,
+          "team": "Hype Tech",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Mirage"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401183",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401183,
+      "hltv_url": "https://www.hltv.org/matches/2401183/hotu-vs-pure-digital-crusade-draculan-season-8",
+      "team_a": "HOTU",
+      "team_b": "PURE",
+      "team_a_id": 11581,
+      "team_b_id": 13777,
+      "score_team_a": 2,
+      "score_team_b": 0,
+      "winner": "HOTU",
+      "date": "2026-12-17",
+      "hour": 17,
+      "played_at": "2026-12-17T16:30Z",
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": 9488,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Nuke",
+          "picked_by": "PURE",
+          "winner": "HOTU",
+          "score": "13:11"
+        },
+        {
+          "map": "Dust2",
+          "picked_by": "HOTU",
+          "winner": "HOTU",
+          "score": "13:4"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 16612,
+            "nick": "n0rb3r7",
+            "country": "Russia",
+            "kills": 40,
+            "deaths": 28,
+            "adr": 101.4,
+            "kast": 87.8,
+            "swing": 2.34,
+            "rating": 1.64
+          },
+          {
+            "player_id": 22535,
+            "nick": "dwushka",
+            "country": "Russia",
+            "kills": 37,
+            "deaths": 27,
+            "adr": 94.7,
+            "kast": 87.8,
+            "swing": 6.49,
+            "rating": 1.64
+          },
+          {
+            "player_id": 24806,
+            "nick": "frontales",
+            "country": "Russia",
+            "kills": 30,
+            "deaths": 21,
+            "adr": 69.8,
+            "kast": 78,
+            "swing": 2.7,
+            "rating": 1.21
+          },
+          {
+            "player_id": 21385,
+            "nick": "mizu",
+            "country": "Russia",
+            "kills": 34,
+            "deaths": 27,
+            "adr": 87.7,
+            "kast": 87.8,
+            "swing": -0.14,
+            "rating": 1.2
+          },
+          {
+            "player_id": 18752,
+            "nick": "kade0",
+            "country": "Kazakhstan",
+            "kills": 20,
+            "deaths": 24,
+            "adr": 59.1,
+            "kast": 75.6,
+            "swing": -1.75,
+            "rating": 0.94
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 22680,
+            "nick": "Polbandana",
+            "country": "Ukraine",
+            "kills": 27,
+            "deaths": 31,
+            "adr": 61.1,
+            "kast": 63.4,
+            "swing": 0.1,
+            "rating": 1.01
+          },
+          {
+            "player_id": 20413,
+            "nick": "mwlky",
+            "country": "Poland",
+            "kills": 33,
+            "deaths": 31,
+            "adr": 76.1,
+            "kast": 73.2,
+            "swing": -1.25,
+            "rating": 0.96
+          },
+          {
+            "player_id": 24734,
+            "nick": "tein",
+            "country": "Poland",
+            "kills": 19,
+            "deaths": 31,
+            "adr": 50.8,
+            "kast": 68.3,
+            "swing": 0.02,
+            "rating": 0.83
+          },
+          {
+            "player_id": 14990,
+            "nick": "keen",
+            "country": "Latvia",
+            "kills": 24,
+            "deaths": 34,
+            "adr": 73.2,
+            "kast": 70.7,
+            "swing": -3.27,
+            "rating": 0.8
+          },
+          {
+            "player_id": 20926,
+            "nick": "aNdu",
+            "country": "Estonia",
+            "kills": 23,
+            "deaths": 35,
+            "adr": 67.6,
+            "kast": 70.7,
+            "swing": -5.23,
+            "rating": 0.76
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "PURE",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 2,
+          "team": "HOTU",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 3,
+          "team": "PURE",
+          "action": "pick",
+          "map": "Nuke"
+        },
+        {
+          "step": 4,
+          "team": "HOTU",
+          "action": "pick",
+          "map": "Dust2"
+        },
+        {
+          "step": 5,
+          "team": "HOTU",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 6,
+          "team": "PURE",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Ancient"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401184",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401184,
+      "hltv_url": "https://www.hltv.org/matches/2401184/eternal-fire-vs-monte-digital-crusade-draculan-season-8",
+      "team_a": "Eternal Fire",
+      "team_b": "Monte",
+      "team_a_id": 11251,
+      "team_b_id": 11811,
+      "score_team_a": 0,
+      "score_team_b": 2,
+      "winner": "Monte",
+      "date": "2026-12-17",
+      "hour": 17,
+      "played_at": "2026-12-17T16:40Z",
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": 9488,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Dust2",
+          "picked_by": "Monte",
+          "winner": "Monte",
+          "score": "7:13"
+        },
+        {
+          "map": "Ancient",
+          "picked_by": "Eternal Fire",
+          "winner": "Monte",
+          "score": "11:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 20123,
+            "nick": "regali",
+            "country": "Romania",
+            "kills": 37,
+            "deaths": 28,
+            "adr": 89.2,
+            "kast": 70.5,
+            "swing": 1.5,
+            "rating": 1.29
+          },
+          {
+            "player_id": 16811,
+            "nick": "MisteM",
+            "country": "South Africa",
+            "kills": 36,
+            "deaths": 28,
+            "adr": 73.9,
+            "kast": 68.2,
+            "swing": 2.66,
+            "rating": 1.16
+          },
+          {
+            "player_id": 20968,
+            "nick": "soulfly",
+            "country": "Türkiye",
+            "kills": 31,
+            "deaths": 32,
+            "adr": 88.3,
+            "kast": 75,
+            "swing": -4.09,
+            "rating": 0.97
+          },
+          {
+            "player_id": 22361,
+            "nick": "jottAAA",
+            "country": "Türkiye",
+            "kills": 23,
+            "deaths": 29,
+            "adr": 60.3,
+            "kast": 65.9,
+            "swing": -3.85,
+            "rating": 0.73
+          },
+          {
+            "player_id": 21452,
+            "nick": "Kvem",
+            "country": "Ukraine",
+            "kills": 13,
+            "deaths": 32,
+            "adr": 41.8,
+            "kast": 59.1,
+            "swing": -6.94,
+            "rating": 0.43
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 16717,
+            "nick": "br0",
+            "country": "Denmark",
+            "kills": 39,
+            "deaths": 26,
+            "adr": 96.2,
+            "kast": 75,
+            "swing": 6.52,
+            "rating": 1.62
+          },
+          {
+            "player_id": 10981,
+            "nick": "mantuu",
+            "country": "Poland",
+            "kills": 35,
+            "deaths": 24,
+            "adr": 77,
+            "kast": 79.5,
+            "swing": 4.91,
+            "rating": 1.42
+          },
+          {
+            "player_id": 24281,
+            "nick": "St0m4k",
+            "country": "Ukraine",
+            "kills": 30,
+            "deaths": 27,
+            "adr": 64.8,
+            "kast": 72.7,
+            "swing": 0.54,
+            "rating": 1.13
+          },
+          {
+            "player_id": 12731,
+            "nick": "sdy",
+            "country": "Ukraine",
+            "kills": 29,
+            "deaths": 32,
+            "adr": 74.8,
+            "kast": 75,
+            "swing": 0.97,
+            "rating": 1.11
+          },
+          {
+            "player_id": 18571,
+            "nick": "CYPHER",
+            "country": "United Kingdom",
+            "kills": 16,
+            "deaths": 32,
+            "adr": 51,
+            "kast": 68.2,
+            "swing": -2.21,
+            "rating": 0.74
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Monte",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 2,
+          "team": "Eternal Fire",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 3,
+          "team": "Monte",
+          "action": "pick",
+          "map": "Dust2"
+        },
+        {
+          "step": 4,
+          "team": "Eternal Fire",
+          "action": "pick",
+          "map": "Ancient"
+        },
+        {
+          "step": 5,
+          "team": "Eternal Fire",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 6,
+          "team": "Monte",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Cache"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401185",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401185,
+      "hltv_url": "https://www.hltv.org/matches/2401185/illyrians-vs-9ine-digital-crusade-draculan-season-8",
+      "team_a": "Illyrians",
+      "team_b": "9INE",
+      "team_a_id": 11719,
+      "team_b_id": 10278,
+      "score_team_a": 0,
+      "score_team_b": 2,
+      "winner": "9INE",
+      "date": "2026-12-17",
+      "hour": 16,
+      "played_at": "2026-12-17T15:30Z",
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": 9488,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Mirage",
+          "picked_by": "Illyrians",
+          "winner": "9INE",
+          "score": "8:13"
+        },
+        {
+          "map": "Ancient",
+          "picked_by": "9INE",
+          "winner": "9INE",
+          "score": "2:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 20434,
+            "nick": "BledarD",
+            "country": "Kosovo",
+            "kills": 28,
+            "deaths": 27,
+            "adr": 81.1,
+            "kast": 61.1,
+            "swing": 0.16,
+            "rating": 1.09
+          },
+          {
+            "player_id": 22199,
+            "nick": "Lewis",
+            "country": "Kosovo",
+            "kills": 25,
+            "deaths": 31,
+            "adr": 75.3,
+            "kast": 69.4,
+            "swing": -1.04,
+            "rating": 0.94
+          },
+          {
+            "player_id": 21109,
+            "nick": "ammar",
+            "country": "Kosovo",
+            "kills": 16,
+            "deaths": 29,
+            "adr": 54.1,
+            "kast": 66.7,
+            "swing": -4.71,
+            "rating": 0.69
+          },
+          {
+            "player_id": 23300,
+            "nick": "rosoneriii",
+            "country": "Kosovo",
+            "kills": 17,
+            "deaths": 29,
+            "adr": 52.1,
+            "kast": 47.2,
+            "swing": -3.96,
+            "rating": 0.66
+          },
+          {
+            "player_id": 18119,
+            "nick": "cerber",
+            "country": "Kosovo",
+            "kills": 12,
+            "deaths": 29,
+            "adr": 54.1,
+            "kast": 52.8,
+            "swing": -5.59,
+            "rating": 0.55
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 21715,
+            "nick": "flayy",
+            "country": "Poland",
+            "kills": 35,
+            "deaths": 19,
+            "adr": 91.5,
+            "kast": 77.8,
+            "swing": 6.12,
+            "rating": 1.6
+          },
+          {
+            "player_id": 20090,
+            "nick": "Zyphon",
+            "country": "Denmark",
+            "kills": 28,
+            "deaths": 20,
+            "adr": 97.6,
+            "kast": 86.1,
+            "swing": 3.49,
+            "rating": 1.46
+          },
+          {
+            "player_id": 23338,
+            "nick": "Beccie",
+            "country": "Denmark",
+            "kills": 28,
+            "deaths": 20,
+            "adr": 79.7,
+            "kast": 91.7,
+            "swing": 4.33,
+            "rating": 1.41
+          },
+          {
+            "player_id": 20637,
+            "nick": "b1elany",
+            "country": "Poland",
+            "kills": 27,
+            "deaths": 19,
+            "adr": 75.2,
+            "kast": 83.3,
+            "swing": 0.16,
+            "rating": 1.2
+          },
+          {
+            "player_id": 2898,
+            "nick": "raalz",
+            "country": "Denmark",
+            "kills": 27,
+            "deaths": 20,
+            "adr": 76.2,
+            "kast": 77.8,
+            "swing": 1.05,
+            "rating": 1.19
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Illyrians",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 2,
+          "team": "9INE",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 3,
+          "team": "Illyrians",
+          "action": "pick",
+          "map": "Mirage"
+        },
+        {
+          "step": 4,
+          "team": "9INE",
+          "action": "pick",
+          "map": "Ancient"
+        },
+        {
+          "step": 5,
+          "team": "9INE",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 6,
+          "team": "Illyrians",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Cache"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401186",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401186,
+      "hltv_url": "https://www.hltv.org/matches/2401186/balkan-outlaws-vs-hype-tech-digital-crusade-draculan-season-8",
+      "team_a": "Balkan Outlaws",
+      "team_b": "Hype Tech",
+      "team_a_id": 14130,
+      "team_b_id": 14147,
+      "score_team_a": 0,
+      "score_team_b": 2,
+      "winner": "Hype Tech",
+      "date": "2026-12-17",
+      "hour": 16,
+      "played_at": "2026-12-17T15:30Z",
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": 9488,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Cache",
+          "picked_by": "Balkan Outlaws",
+          "winner": "Hype Tech",
+          "score": "6:13"
+        },
+        {
+          "map": "Inferno",
+          "picked_by": "Hype Tech",
+          "winner": "Hype Tech",
+          "score": "2:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 15573,
+            "nick": "Ciocardau",
+            "country": "Romania",
+            "kills": 20,
+            "deaths": 27,
+            "adr": 61.8,
+            "kast": 55.9,
+            "swing": -1.7,
+            "rating": 0.9
+          },
+          {
+            "player_id": 21117,
+            "nick": "d1maje",
+            "country": "Romania",
+            "kills": 21,
+            "deaths": 28,
+            "adr": 71.6,
+            "kast": 52.9,
+            "swing": -2.9,
+            "rating": 0.84
+          },
+          {
+            "player_id": 21716,
+            "nick": "waZz",
+            "country": "Romania",
+            "kills": 16,
+            "deaths": 26,
+            "adr": 61.3,
+            "kast": 52.9,
+            "swing": -2.51,
+            "rating": 0.72
+          },
+          {
+            "player_id": 21337,
+            "nick": "starplajerz",
+            "country": "Romania",
+            "kills": 17,
+            "deaths": 28,
+            "adr": 62.1,
+            "kast": 61.8,
+            "swing": -5.14,
+            "rating": 0.69
+          },
+          {
+            "player_id": 24691,
+            "nick": "bitu",
+            "country": "Romania",
+            "kills": 13,
+            "deaths": 26,
+            "adr": 44.1,
+            "kast": 52.9,
+            "swing": -6.42,
+            "rating": 0.54
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 21783,
+            "nick": "brutmonster",
+            "country": "Bosnia and Herzegovina",
+            "kills": 39,
+            "deaths": 16,
+            "adr": 100.3,
+            "kast": 82.4,
+            "swing": 7.4,
+            "rating": 1.88
+          },
+          {
+            "player_id": 20813,
+            "nick": "VLDN",
+            "country": "Serbia",
+            "kills": 37,
+            "deaths": 20,
+            "adr": 113.4,
+            "kast": 85.3,
+            "swing": 4.42,
+            "rating": 1.68
+          },
+          {
+            "player_id": 20252,
+            "nick": "Kind0",
+            "country": "Serbia",
+            "kills": 25,
+            "deaths": 20,
+            "adr": 71.1,
+            "kast": 82.4,
+            "swing": 4.16,
+            "rating": 1.34
+          },
+          {
+            "player_id": 20253,
+            "nick": "Dragon",
+            "country": "Serbia",
+            "kills": 18,
+            "deaths": 18,
+            "adr": 83.7,
+            "kast": 85.3,
+            "swing": 1.98,
+            "rating": 1.13
+          },
+          {
+            "player_id": 21302,
+            "nick": "Cjoffo",
+            "country": "Montenegro",
+            "kills": 16,
+            "deaths": 14,
+            "adr": 55.7,
+            "kast": 79.4,
+            "swing": 0.7,
+            "rating": 1.08
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Balkan Outlaws",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 2,
+          "team": "Hype Tech",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 3,
+          "team": "Balkan Outlaws",
+          "action": "pick",
+          "map": "Cache"
+        },
+        {
+          "step": 4,
+          "team": "Hype Tech",
+          "action": "pick",
+          "map": "Inferno"
+        },
+        {
+          "step": 5,
+          "team": "Hype Tech",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 6,
+          "team": "Balkan Outlaws",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Dust2"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401205",
@@ -138660,7 +141054,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401206",
@@ -138851,7 +141245,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401207",
@@ -139042,7 +141436,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401208",
@@ -139233,7 +141627,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401209",
@@ -139424,7 +141818,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401210",
@@ -139615,7 +142009,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401211",
@@ -139806,7 +142200,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401212",
@@ -139997,7 +142391,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401213",
@@ -140188,7 +142582,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401214",
@@ -140379,7 +142773,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401215",
@@ -140570,7 +142964,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401216",
@@ -140761,7 +143155,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401217",
@@ -140952,7 +143346,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401218",
@@ -141143,7 +143537,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401219",
@@ -141334,7 +143728,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401220",
@@ -141525,7 +143919,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401221",
@@ -141716,7 +144110,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401222",
@@ -141907,7 +144301,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401223",
@@ -142098,7 +144492,2196 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401224",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401224,
+      "hltv_url": "https://www.hltv.org/matches/2401224/rbls-vs-abt-roman-imperium-cup-x",
+      "team_a": "RBLS",
+      "team_b": "ABT",
+      "team_a_id": 12642,
+      "team_b_id": 12693,
+      "score_team_a": 8,
+      "score_team_b": 13,
+      "winner": "ABT",
+      "date": "2026-12-16",
+      "hour": 21,
+      "played_at": "2026-12-16T20:55Z",
+      "event": "Roman Imperium Cup X",
+      "event_id": 9481,
+      "format": "Bo1",
+      "best_of": 1,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Inferno",
+          "picked_by": "N/A",
+          "winner": "ABT",
+          "score": "8:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 20465,
+            "nick": "arrozdoce",
+            "country": "Portugal",
+            "kills": 18,
+            "deaths": 12,
+            "adr": 70.8,
+            "kast": 85.7,
+            "swing": -0.37,
+            "rating": 1.29
+          },
+          {
+            "player_id": 20683,
+            "nick": "Icarus",
+            "country": "Portugal",
+            "kills": 15,
+            "deaths": 14,
+            "adr": 76.5,
+            "kast": 71.4,
+            "swing": -1.48,
+            "rating": 1.11
+          },
+          {
+            "player_id": 22807,
+            "nick": "aragornN",
+            "country": "Portugal",
+            "kills": 12,
+            "deaths": 15,
+            "adr": 83.5,
+            "kast": 66.7,
+            "swing": -2.7,
+            "rating": 0.83
+          },
+          {
+            "player_id": 11205,
+            "nick": "stadodo",
+            "country": "Portugal",
+            "kills": 9,
+            "deaths": 16,
+            "adr": 64.8,
+            "kast": 71.4,
+            "swing": -3.35,
+            "rating": 0.72
+          },
+          {
+            "player_id": 21136,
+            "nick": "Shr",
+            "country": "Portugal",
+            "kills": 10,
+            "deaths": 16,
+            "adr": 38.1,
+            "kast": 71.4,
+            "swing": -4.78,
+            "rating": 0.68
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 25040,
+            "nick": "hK",
+            "country": "Portugal",
+            "kills": 20,
+            "deaths": 10,
+            "adr": 93.7,
+            "kast": 71.4,
+            "swing": 7.45,
+            "rating": 1.63
+          },
+          {
+            "player_id": 23934,
+            "nick": "ThozoR",
+            "country": "Portugal",
+            "kills": 17,
+            "deaths": 11,
+            "adr": 71.7,
+            "kast": 76.2,
+            "swing": 3.56,
+            "rating": 1.32
+          },
+          {
+            "player_id": 25041,
+            "nick": "blaze",
+            "country": "Portugal",
+            "kills": 13,
+            "deaths": 12,
+            "adr": 64.8,
+            "kast": 61.9,
+            "swing": 0.91,
+            "rating": 1.11
+          },
+          {
+            "player_id": 23931,
+            "nick": "BeiranZz",
+            "country": "Portugal",
+            "kills": 10,
+            "deaths": 14,
+            "adr": 71.3,
+            "kast": 76.2,
+            "swing": 3.74,
+            "rating": 1.11
+          },
+          {
+            "player_id": 23933,
+            "nick": "Ruy2k",
+            "country": "Portugal",
+            "kills": 12,
+            "deaths": 17,
+            "adr": 61.8,
+            "kast": 61.9,
+            "swing": -2.98,
+            "rating": 0.8
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "ABT",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 2,
+          "team": "RBLS",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 3,
+          "team": "ABT",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 4,
+          "team": "RBLS",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 5,
+          "team": "ABT",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 6,
+          "team": "RBLS",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Inferno"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401225",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401225,
+      "hltv_url": "https://www.hltv.org/matches/2401225/famalico-vs-big-academy-roman-imperium-cup-x",
+      "team_a": "Famalicão",
+      "team_b": "BIG Academy",
+      "team_a_id": 13364,
+      "team_b_id": 10254,
+      "score_team_a": 13,
+      "score_team_b": 5,
+      "winner": "Famalicão",
+      "date": "2026-12-16",
+      "hour": 21,
+      "played_at": "2026-12-16T20:45Z",
+      "event": "Roman Imperium Cup X",
+      "event_id": 9481,
+      "format": "Bo1",
+      "best_of": 1,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Dust2",
+          "picked_by": "N/A",
+          "winner": "Famalicão",
+          "score": "13:5"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 21988,
+            "nick": "opdust",
+            "country": "Portugal",
+            "kills": 12,
+            "deaths": 8,
+            "adr": 71.2,
+            "kast": 66.7,
+            "swing": 5.76,
+            "rating": 1.44
+          },
+          {
+            "player_id": 23141,
+            "nick": "seabraez",
+            "country": "Portugal",
+            "kills": 15,
+            "deaths": 9,
+            "adr": 82.7,
+            "kast": 77.8,
+            "swing": 2.78,
+            "rating": 1.39
+          },
+          {
+            "player_id": 20054,
+            "nick": "rafaxF",
+            "country": "Portugal",
+            "kills": 13,
+            "deaths": 11,
+            "adr": 84.6,
+            "kast": 77.8,
+            "swing": 6.96,
+            "rating": 1.37
+          },
+          {
+            "player_id": 24139,
+            "nick": "Moretz",
+            "country": "Portugal",
+            "kills": 14,
+            "deaths": 10,
+            "adr": 82.7,
+            "kast": 61.1,
+            "swing": 4.59,
+            "rating": 1.32
+          },
+          {
+            "player_id": 17003,
+            "nick": "snapy",
+            "country": "Portugal",
+            "kills": 13,
+            "deaths": 12,
+            "adr": 70.1,
+            "kast": 77.8,
+            "swing": -2.32,
+            "rating": 0.97
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 19284,
+            "nick": "prosus",
+            "country": "Germany",
+            "kills": 11,
+            "deaths": 11,
+            "adr": 86.4,
+            "kast": 72.2,
+            "swing": -1.36,
+            "rating": 1.06
+          },
+          {
+            "player_id": 11777,
+            "nick": "Maden",
+            "country": "Montenegro",
+            "kills": 9,
+            "deaths": 15,
+            "adr": 77,
+            "kast": 66.7,
+            "swing": -1.94,
+            "rating": 0.87
+          },
+          {
+            "player_id": 25119,
+            "nick": "aZe",
+            "country": "Turkmenistan",
+            "kills": 14,
+            "deaths": 14,
+            "adr": 80.1,
+            "kast": 55.6,
+            "swing": -6.22,
+            "rating": 0.87
+          },
+          {
+            "player_id": 24810,
+            "nick": "doni",
+            "country": "Ukraine",
+            "kills": 10,
+            "deaths": 14,
+            "adr": 55.8,
+            "kast": 61.1,
+            "swing": -3.89,
+            "rating": 0.71
+          },
+          {
+            "player_id": 25676,
+            "nick": "Hrdina",
+            "country": "Slovakia",
+            "kills": 6,
+            "deaths": 13,
+            "adr": 28,
+            "kast": 72.2,
+            "swing": -4.35,
+            "rating": 0.68
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "BIG Academy",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 2,
+          "team": "Famalicão",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 3,
+          "team": "BIG Academy",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 4,
+          "team": "Famalicão",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 5,
+          "team": "BIG Academy",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 6,
+          "team": "Famalicão",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Dust2"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401226",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401226,
+      "hltv_url": "https://www.hltv.org/matches/2401226/famalico-vs-abt-roman-imperium-cup-x",
+      "team_a": "Famalicão",
+      "team_b": "ABT",
+      "team_a_id": 13364,
+      "team_b_id": 12693,
+      "score_team_a": 13,
+      "score_team_b": 7,
+      "winner": "Famalicão",
+      "date": "2026-12-16",
+      "hour": 23,
+      "played_at": "2026-12-16T22:05Z",
+      "event": "Roman Imperium Cup X",
+      "event_id": 9481,
+      "format": "Bo1",
+      "best_of": 1,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Nuke",
+          "picked_by": "N/A",
+          "winner": "Famalicão",
+          "score": "13:7"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 23141,
+            "nick": "seabraez",
+            "country": "Portugal",
+            "kills": 24,
+            "deaths": 10,
+            "adr": 106.2,
+            "kast": 80,
+            "swing": 9.68,
+            "rating": 1.97
+          },
+          {
+            "player_id": 20054,
+            "nick": "rafaxF",
+            "country": "Portugal",
+            "kills": 15,
+            "deaths": 9,
+            "adr": 81.8,
+            "kast": 85,
+            "swing": 1,
+            "rating": 1.36
+          },
+          {
+            "player_id": 17003,
+            "nick": "snapy",
+            "country": "Portugal",
+            "kills": 18,
+            "deaths": 15,
+            "adr": 89.3,
+            "kast": 70,
+            "swing": 2.38,
+            "rating": 1.28
+          },
+          {
+            "player_id": 21988,
+            "nick": "opdust",
+            "country": "Portugal",
+            "kills": 13,
+            "deaths": 14,
+            "adr": 77.7,
+            "kast": 75,
+            "swing": 0.16,
+            "rating": 1.1
+          },
+          {
+            "player_id": 24139,
+            "nick": "Moretz",
+            "country": "Portugal",
+            "kills": 11,
+            "deaths": 14,
+            "adr": 60.1,
+            "kast": 70,
+            "swing": -2.48,
+            "rating": 0.82
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 23933,
+            "nick": "Ruy2k",
+            "country": "Portugal",
+            "kills": 12,
+            "deaths": 15,
+            "adr": 72.8,
+            "kast": 75,
+            "swing": 7.51,
+            "rating": 1.41
+          },
+          {
+            "player_id": 23934,
+            "nick": "ThozoR",
+            "country": "Portugal",
+            "kills": 18,
+            "deaths": 15,
+            "adr": 72.8,
+            "kast": 70,
+            "swing": -2.33,
+            "rating": 1.15
+          },
+          {
+            "player_id": 25040,
+            "nick": "hK",
+            "country": "Portugal",
+            "kills": 12,
+            "deaths": 18,
+            "adr": 66.7,
+            "kast": 55,
+            "swing": -5.74,
+            "rating": 0.91
+          },
+          {
+            "player_id": 25041,
+            "nick": "blaze",
+            "country": "Portugal",
+            "kills": 12,
+            "deaths": 16,
+            "adr": 68,
+            "kast": 55,
+            "swing": -6.82,
+            "rating": 0.72
+          },
+          {
+            "player_id": 23931,
+            "nick": "BeiranZz",
+            "country": "Portugal",
+            "kills": 8,
+            "deaths": 18,
+            "adr": 63,
+            "kast": 65,
+            "swing": -3.35,
+            "rating": 0.69
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "ABT",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 2,
+          "team": "Famalicão",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 3,
+          "team": "ABT",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 4,
+          "team": "Famalicão",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 5,
+          "team": "ABT",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 6,
+          "team": "Famalicão",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Nuke"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401227",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401227,
+      "hltv_url": "https://www.hltv.org/matches/2401227/big-academy-vs-semperfi-roman-imperium-cup-x",
+      "team_a": "BIG Academy",
+      "team_b": "SemperFi",
+      "team_a_id": 10254,
+      "team_b_id": 12901,
+      "score_team_a": 16,
+      "score_team_b": 12,
+      "winner": "BIG Academy",
+      "date": "2026-12-16",
+      "hour": 22,
+      "played_at": "2026-12-16T21:55Z",
+      "event": "Roman Imperium Cup X",
+      "event_id": 9481,
+      "format": "Bo1",
+      "best_of": 1,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Mirage",
+          "picked_by": "N/A",
+          "winner": "BIG Academy",
+          "score": "16:12"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 19284,
+            "nick": "prosus",
+            "country": "Germany",
+            "kills": 31,
+            "deaths": 18,
+            "adr": 106.9,
+            "kast": 71.4,
+            "swing": 3.22,
+            "rating": 1.65
+          },
+          {
+            "player_id": 24810,
+            "nick": "doni",
+            "country": "Ukraine",
+            "kills": 26,
+            "deaths": 19,
+            "adr": 94.7,
+            "kast": 75,
+            "swing": 4.2,
+            "rating": 1.54
+          },
+          {
+            "player_id": 25676,
+            "nick": "Hrdina",
+            "country": "Slovakia",
+            "kills": 15,
+            "deaths": 17,
+            "adr": 68,
+            "kast": 75,
+            "swing": 3.47,
+            "rating": 1.17
+          },
+          {
+            "player_id": 25119,
+            "nick": "aZe",
+            "country": "Turkmenistan",
+            "kills": 12,
+            "deaths": 15,
+            "adr": 44.4,
+            "kast": 75,
+            "swing": 0.1,
+            "rating": 0.83
+          },
+          {
+            "player_id": 11777,
+            "nick": "Maden",
+            "country": "Montenegro",
+            "kills": 13,
+            "deaths": 20,
+            "adr": 57.1,
+            "kast": 67.9,
+            "swing": -3.91,
+            "rating": 0.75
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 20244,
+            "nick": "SaVage",
+            "country": "Australia",
+            "kills": 24,
+            "deaths": 20,
+            "adr": 88.5,
+            "kast": 67.9,
+            "swing": 1.26,
+            "rating": 1.29
+          },
+          {
+            "player_id": 24594,
+            "nick": "miwo",
+            "country": "Montenegro",
+            "kills": 21,
+            "deaths": 21,
+            "adr": 83.6,
+            "kast": 75,
+            "swing": 1.1,
+            "rating": 1.14
+          },
+          {
+            "player_id": 20889,
+            "nick": "7Kick",
+            "country": "Romania",
+            "kills": 19,
+            "deaths": 17,
+            "adr": 80.1,
+            "kast": 71.4,
+            "swing": 0.87,
+            "rating": 1.03
+          },
+          {
+            "player_id": 25138,
+            "nick": "zune",
+            "country": "Australia",
+            "kills": 10,
+            "deaths": 19,
+            "adr": 40.8,
+            "kast": 60.7,
+            "swing": -5.24,
+            "rating": 0.65
+          },
+          {
+            "player_id": 23824,
+            "nick": "74LOR",
+            "country": "Australia",
+            "kills": 13,
+            "deaths": 20,
+            "adr": 45.2,
+            "kast": 53.6,
+            "swing": -5.06,
+            "rating": 0.63
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "SemperFi",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 2,
+          "team": "BIG Academy",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 3,
+          "team": "SemperFi",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 4,
+          "team": "BIG Academy",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 5,
+          "team": "SemperFi",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 6,
+          "team": "BIG Academy",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Mirage"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401228",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401228,
+      "hltv_url": "https://www.hltv.org/matches/2401228/rbls-vs-famalico-roman-imperium-cup-x",
+      "team_a": "RBLS",
+      "team_b": "Famalicão",
+      "team_a_id": 12642,
+      "team_b_id": 13364,
+      "score_team_a": 7,
+      "score_team_b": 13,
+      "winner": "Famalicão",
+      "date": "2026-12-17",
+      "hour": "00",
+      "played_at": "2026-12-16T23:10Z",
+      "event": "Roman Imperium Cup X",
+      "event_id": 9481,
+      "format": "Bo1",
+      "best_of": 1,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Dust2",
+          "picked_by": "N/A",
+          "winner": "Famalicão",
+          "score": "7:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 21136,
+            "nick": "Shr",
+            "country": "Portugal",
+            "kills": 16,
+            "deaths": 15,
+            "adr": 83,
+            "kast": 70,
+            "swing": 1.54,
+            "rating": 1.25
+          },
+          {
+            "player_id": 11205,
+            "nick": "stadodo",
+            "country": "Portugal",
+            "kills": 14,
+            "deaths": 15,
+            "adr": 83.5,
+            "kast": 60,
+            "swing": 1.28,
+            "rating": 1.2
+          },
+          {
+            "player_id": 22807,
+            "nick": "aragornN",
+            "country": "Portugal",
+            "kills": 9,
+            "deaths": 15,
+            "adr": 48.6,
+            "kast": 70,
+            "swing": -1.52,
+            "rating": 0.84
+          },
+          {
+            "player_id": 20465,
+            "nick": "arrozdoce",
+            "country": "Portugal",
+            "kills": 11,
+            "deaths": 15,
+            "adr": 51.1,
+            "kast": 55,
+            "swing": -3.47,
+            "rating": 0.71
+          },
+          {
+            "player_id": 20683,
+            "nick": "Icarus",
+            "country": "Portugal",
+            "kills": 10,
+            "deaths": 15,
+            "adr": 66.5,
+            "kast": 55,
+            "swing": -9,
+            "rating": 0.68
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 24139,
+            "nick": "Moretz",
+            "country": "Portugal",
+            "kills": 18,
+            "deaths": 10,
+            "adr": 82,
+            "kast": 85,
+            "swing": 4.29,
+            "rating": 1.44
+          },
+          {
+            "player_id": 21988,
+            "nick": "opdust",
+            "country": "Portugal",
+            "kills": 18,
+            "deaths": 13,
+            "adr": 94.2,
+            "kast": 65,
+            "swing": 1.26,
+            "rating": 1.37
+          },
+          {
+            "player_id": 20054,
+            "nick": "rafaxF",
+            "country": "Portugal",
+            "kills": 14,
+            "deaths": 8,
+            "adr": 68.8,
+            "kast": 75,
+            "swing": 6.15,
+            "rating": 1.35
+          },
+          {
+            "player_id": 17003,
+            "nick": "snapy",
+            "country": "Portugal",
+            "kills": 16,
+            "deaths": 15,
+            "adr": 100.4,
+            "kast": 70,
+            "swing": 2.02,
+            "rating": 1.29
+          },
+          {
+            "player_id": 23141,
+            "nick": "seabraez",
+            "country": "Portugal",
+            "kills": 9,
+            "deaths": 14,
+            "adr": 53.3,
+            "kast": 80,
+            "swing": -2.55,
+            "rating": 0.87
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Famalicão",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 2,
+          "team": "RBLS",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 3,
+          "team": "Famalicão",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 4,
+          "team": "RBLS",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 5,
+          "team": "Famalicão",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 6,
+          "team": "RBLS",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Dust2"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401229",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401229,
+      "hltv_url": "https://www.hltv.org/matches/2401229/abt-vs-semperfi-roman-imperium-cup-x",
+      "team_a": "ABT",
+      "team_b": "SemperFi",
+      "team_a_id": 12693,
+      "team_b_id": 12901,
+      "score_team_a": 13,
+      "score_team_b": 10,
+      "winner": "ABT",
+      "date": "2026-12-17",
+      "hour": "00",
+      "played_at": "2026-12-16T23:10Z",
+      "event": "Roman Imperium Cup X",
+      "event_id": 9481,
+      "format": "Bo1",
+      "best_of": 1,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Anubis",
+          "picked_by": "N/A",
+          "winner": "ABT",
+          "score": "13:10"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 25040,
+            "nick": "hK",
+            "country": "Portugal",
+            "kills": 24,
+            "deaths": 13,
+            "adr": 94.7,
+            "kast": 87,
+            "swing": 6.78,
+            "rating": 1.82
+          },
+          {
+            "player_id": 23931,
+            "nick": "BeiranZz",
+            "country": "Portugal",
+            "kills": 16,
+            "deaths": 14,
+            "adr": 87.2,
+            "kast": 82.6,
+            "swing": 0.19,
+            "rating": 1.32
+          },
+          {
+            "player_id": 23933,
+            "nick": "Ruy2k",
+            "country": "Portugal",
+            "kills": 16,
+            "deaths": 11,
+            "adr": 69.8,
+            "kast": 78.3,
+            "swing": 2.18,
+            "rating": 1.27
+          },
+          {
+            "player_id": 23934,
+            "nick": "ThozoR",
+            "country": "Portugal",
+            "kills": 16,
+            "deaths": 13,
+            "adr": 82.1,
+            "kast": 91.3,
+            "swing": -2.05,
+            "rating": 1.18
+          },
+          {
+            "player_id": 25041,
+            "nick": "blaze",
+            "country": "Portugal",
+            "kills": 17,
+            "deaths": 14,
+            "adr": 70.3,
+            "kast": 78.3,
+            "swing": -2.29,
+            "rating": 1.08
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 20889,
+            "nick": "7Kick",
+            "country": "Romania",
+            "kills": 15,
+            "deaths": 15,
+            "adr": 73.4,
+            "kast": 69.6,
+            "swing": 6.23,
+            "rating": 1.26
+          },
+          {
+            "player_id": 24594,
+            "nick": "miwo",
+            "country": "Montenegro",
+            "kills": 13,
+            "deaths": 20,
+            "adr": 76.2,
+            "kast": 56.5,
+            "swing": 0.25,
+            "rating": 0.91
+          },
+          {
+            "player_id": 23824,
+            "nick": "74LOR",
+            "country": "Australia",
+            "kills": 15,
+            "deaths": 15,
+            "adr": 47.8,
+            "kast": 52.2,
+            "swing": -1.68,
+            "rating": 0.82
+          },
+          {
+            "player_id": 25138,
+            "nick": "zune",
+            "country": "Australia",
+            "kills": 10,
+            "deaths": 18,
+            "adr": 46.4,
+            "kast": 60.9,
+            "swing": -3.32,
+            "rating": 0.59
+          },
+          {
+            "player_id": 20244,
+            "nick": "SaVage",
+            "country": "Australia",
+            "kills": 10,
+            "deaths": 22,
+            "adr": 59.3,
+            "kast": 60.9,
+            "swing": -7.18,
+            "rating": 0.51
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "SemperFi",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 2,
+          "team": "ABT",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 3,
+          "team": "SemperFi",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 4,
+          "team": "ABT",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 5,
+          "team": "SemperFi",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 6,
+          "team": "ABT",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Anubis"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401230",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401230,
+      "hltv_url": "https://www.hltv.org/matches/2401230/m80-vs-zotix-roman-imperium-cup-x",
+      "team_a": "M80",
+      "team_b": "ZOTIX",
+      "team_a_id": 12376,
+      "team_b_id": 13797,
+      "score_team_a": 0,
+      "score_team_b": 1,
+      "winner": "ZOTIX",
+      "date": "2026-12-17",
+      "hour": 10,
+      "played_at": "2026-12-17T09:44Z",
+      "event": "Roman Imperium Cup X",
+      "event_id": 9481,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": true,
+      "maps": [],
+      "lineups": {},
+      "lan": true,
+      "veto": [],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401231",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401231,
+      "hltv_url": "https://www.hltv.org/matches/2401231/saw-vs-abt-roman-imperium-cup-x",
+      "team_a": "SAW",
+      "team_b": "ABT",
+      "team_a_id": 10567,
+      "team_b_id": 12693,
+      "score_team_a": 2,
+      "score_team_b": 0,
+      "winner": "SAW",
+      "date": "2026-12-17",
+      "hour": 12,
+      "played_at": "2026-12-17T11:00Z",
+      "event": "Roman Imperium Cup X",
+      "event_id": 9481,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Ancient",
+          "picked_by": "ABT",
+          "winner": "SAW",
+          "score": "13:6"
+        },
+        {
+          "map": "Nuke",
+          "picked_by": "SAW",
+          "winner": "SAW",
+          "score": "13:4"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 23140,
+            "nick": "krazy",
+            "country": "Portugal",
+            "kills": 35,
+            "deaths": 21,
+            "adr": 98.8,
+            "kast": 91.7,
+            "swing": 7.78,
+            "rating": 1.84
+          },
+          {
+            "player_id": 630,
+            "nick": "MUTiRiS",
+            "country": "Portugal",
+            "kills": 26,
+            "deaths": 18,
+            "adr": 83.4,
+            "kast": 86.1,
+            "swing": 5.77,
+            "rating": 1.52
+          },
+          {
+            "player_id": 20462,
+            "nick": "story",
+            "country": "Portugal",
+            "kills": 29,
+            "deaths": 17,
+            "adr": 73.3,
+            "kast": 77.8,
+            "swing": 5.02,
+            "rating": 1.43
+          },
+          {
+            "player_id": 24634,
+            "nick": "Jayy2s",
+            "country": "Portugal",
+            "kills": 23,
+            "deaths": 19,
+            "adr": 68.8,
+            "kast": 72.2,
+            "swing": 1.95,
+            "rating": 1.25
+          },
+          {
+            "player_id": 20464,
+            "nick": "ewjerkz",
+            "country": "Portugal",
+            "kills": 19,
+            "deaths": 21,
+            "adr": 55.1,
+            "kast": 69.4,
+            "swing": 0.64,
+            "rating": 1.05
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 23933,
+            "nick": "Ruy2k",
+            "country": "Portugal",
+            "kills": 19,
+            "deaths": 23,
+            "adr": 62.3,
+            "kast": 63.9,
+            "swing": -0.15,
+            "rating": 0.96
+          },
+          {
+            "player_id": 23934,
+            "nick": "ThozoR",
+            "country": "Portugal",
+            "kills": 24,
+            "deaths": 25,
+            "adr": 60.6,
+            "kast": 69.4,
+            "swing": -1.72,
+            "rating": 0.92
+          },
+          {
+            "player_id": 23931,
+            "nick": "BeiranZz",
+            "country": "Portugal",
+            "kills": 22,
+            "deaths": 29,
+            "adr": 81.6,
+            "kast": 61.1,
+            "swing": -2.51,
+            "rating": 0.91
+          },
+          {
+            "player_id": 25041,
+            "nick": "blaze",
+            "country": "Portugal",
+            "kills": 15,
+            "deaths": 28,
+            "adr": 54.1,
+            "kast": 61.1,
+            "swing": -7.41,
+            "rating": 0.58
+          },
+          {
+            "player_id": 25040,
+            "nick": "hK",
+            "country": "Portugal",
+            "kills": 14,
+            "deaths": 28,
+            "adr": 46.8,
+            "kast": 69.4,
+            "swing": -9.38,
+            "rating": 0.47
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "ABT",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 2,
+          "team": "SAW",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 3,
+          "team": "ABT",
+          "action": "pick",
+          "map": "Ancient"
+        },
+        {
+          "step": 4,
+          "team": "SAW",
+          "action": "pick",
+          "map": "Nuke"
+        },
+        {
+          "step": 5,
+          "team": "ABT",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 6,
+          "team": "SAW",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Inferno"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401232",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401232,
+      "hltv_url": "https://www.hltv.org/matches/2401232/wbt-academy-vs-big-academy-roman-imperium-cup-x",
+      "team_a": "WBT Academy",
+      "team_b": "BIG Academy",
+      "team_a_id": 13999,
+      "team_b_id": 10254,
+      "score_team_a": 2,
+      "score_team_b": 1,
+      "winner": "WBT Academy",
+      "date": "2026-12-17",
+      "hour": 15,
+      "played_at": "2026-12-17T14:00Z",
+      "event": "Roman Imperium Cup X",
+      "event_id": 9481,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Mirage",
+          "picked_by": "BIG Academy",
+          "winner": "WBT Academy",
+          "score": "13:11"
+        },
+        {
+          "map": "Dust2",
+          "picked_by": "WBT Academy",
+          "winner": "BIG Academy",
+          "score": "6:13"
+        },
+        {
+          "map": "Ancient",
+          "picked_by": "N/A",
+          "winner": "WBT Academy",
+          "score": "13:11"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 25902,
+            "nick": "tired73",
+            "country": "Ukraine",
+            "kills": 58,
+            "deaths": 45,
+            "adr": 89.7,
+            "kast": 74.6,
+            "swing": 2.02,
+            "rating": 1.32
+          },
+          {
+            "player_id": 26422,
+            "nick": "NxStep",
+            "country": "Ukraine",
+            "kills": 46,
+            "deaths": 44,
+            "adr": 78.4,
+            "kast": 65.7,
+            "swing": 0.55,
+            "rating": 1.13
+          },
+          {
+            "player_id": 21650,
+            "nick": "marat2k",
+            "country": "Ukraine",
+            "kills": 45,
+            "deaths": 44,
+            "adr": 70.1,
+            "kast": 71.6,
+            "swing": -0.62,
+            "rating": 1.06
+          },
+          {
+            "player_id": 19946,
+            "nick": "fl1peR",
+            "country": "Ukraine",
+            "kills": 32,
+            "deaths": 44,
+            "adr": 60.5,
+            "kast": 71.6,
+            "swing": 0.23,
+            "rating": 0.93
+          },
+          {
+            "player_id": 21651,
+            "nick": "kL1o",
+            "country": "Ukraine",
+            "kills": 31,
+            "deaths": 46,
+            "adr": 48.8,
+            "kast": 67.2,
+            "swing": -2.48,
+            "rating": 0.75
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 19284,
+            "nick": "prosus",
+            "country": "Germany",
+            "kills": 58,
+            "deaths": 43,
+            "adr": 90.9,
+            "kast": 77.6,
+            "swing": 4.4,
+            "rating": 1.5
+          },
+          {
+            "player_id": 11777,
+            "nick": "Maden",
+            "country": "Montenegro",
+            "kills": 50,
+            "deaths": 45,
+            "adr": 81.6,
+            "kast": 74.6,
+            "swing": 0.75,
+            "rating": 1.19
+          },
+          {
+            "player_id": 25676,
+            "nick": "Hrdina",
+            "country": "Slovakia",
+            "kills": 38,
+            "deaths": 38,
+            "adr": 61.5,
+            "kast": 73.1,
+            "swing": -0.9,
+            "rating": 0.98
+          },
+          {
+            "player_id": 25119,
+            "nick": "aZe",
+            "country": "Turkmenistan",
+            "kills": 42,
+            "deaths": 43,
+            "adr": 67.3,
+            "kast": 71.6,
+            "swing": -2.43,
+            "rating": 0.84
+          },
+          {
+            "player_id": 24810,
+            "nick": "doni",
+            "country": "Ukraine",
+            "kills": 33,
+            "deaths": 46,
+            "adr": 59,
+            "kast": 73.1,
+            "swing": -1.72,
+            "rating": 0.81
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "BIG Academy",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 2,
+          "team": "WBT Academy",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 3,
+          "team": "BIG Academy",
+          "action": "pick",
+          "map": "Mirage"
+        },
+        {
+          "step": 4,
+          "team": "WBT Academy",
+          "action": "pick",
+          "map": "Dust2"
+        },
+        {
+          "step": 5,
+          "team": "BIG Academy",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 6,
+          "team": "WBT Academy",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Ancient"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401233",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401233,
+      "hltv_url": "https://www.hltv.org/matches/2401233/famalico-vs-lazer-cats-roman-imperium-cup-x",
+      "team_a": "Famalicão",
+      "team_b": "Lazer Cats",
+      "team_a_id": 13364,
+      "team_b_id": 12087,
+      "score_team_a": 0,
+      "score_team_b": 2,
+      "winner": "Lazer Cats",
+      "date": "2026-12-17",
+      "hour": 15,
+      "played_at": "2026-12-17T14:00Z",
+      "event": "Roman Imperium Cup X",
+      "event_id": 9481,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Ancient",
+          "picked_by": "Lazer Cats",
+          "winner": "Lazer Cats",
+          "score": "8:13"
+        },
+        {
+          "map": "Nuke",
+          "picked_by": "Famalicão",
+          "winner": "Lazer Cats",
+          "score": "8:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 17003,
+            "nick": "snapy",
+            "country": "Portugal",
+            "kills": 25,
+            "deaths": 31,
+            "adr": 88.4,
+            "kast": 69,
+            "swing": -0.68,
+            "rating": 1.02
+          },
+          {
+            "player_id": 21988,
+            "nick": "opdust",
+            "country": "Portugal",
+            "kills": 34,
+            "deaths": 30,
+            "adr": 82,
+            "kast": 66.7,
+            "swing": -3.33,
+            "rating": 0.99
+          },
+          {
+            "player_id": 24139,
+            "nick": "Moretz",
+            "country": "Portugal",
+            "kills": 28,
+            "deaths": 28,
+            "adr": 67.2,
+            "kast": 66.7,
+            "swing": -2.72,
+            "rating": 0.94
+          },
+          {
+            "player_id": 20054,
+            "nick": "rafaxF",
+            "country": "Portugal",
+            "kills": 22,
+            "deaths": 28,
+            "adr": 58,
+            "kast": 66.7,
+            "swing": -0.82,
+            "rating": 0.86
+          },
+          {
+            "player_id": 23141,
+            "nick": "seabraez",
+            "country": "Portugal",
+            "kills": 16,
+            "deaths": 31,
+            "adr": 48,
+            "kast": 66.7,
+            "swing": -4.72,
+            "rating": 0.62
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 19617,
+            "nick": "amster",
+            "country": "Ukraine",
+            "kills": 34,
+            "deaths": 23,
+            "adr": 88.1,
+            "kast": 78.6,
+            "swing": 6.51,
+            "rating": 1.51
+          },
+          {
+            "player_id": 24325,
+            "nick": "tripex17",
+            "country": "Ukraine",
+            "kills": 30,
+            "deaths": 28,
+            "adr": 76.3,
+            "kast": 73.8,
+            "swing": 3.62,
+            "rating": 1.29
+          },
+          {
+            "player_id": 24204,
+            "nick": "Kiy0o",
+            "country": "Ukraine",
+            "kills": 31,
+            "deaths": 27,
+            "adr": 76.7,
+            "kast": 73.8,
+            "swing": 3.37,
+            "rating": 1.25
+          },
+          {
+            "player_id": 23589,
+            "nick": "Magic",
+            "country": "Ukraine",
+            "kills": 28,
+            "deaths": 22,
+            "adr": 65.7,
+            "kast": 69,
+            "swing": 0.64,
+            "rating": 0.98
+          },
+          {
+            "player_id": 23151,
+            "nick": "nikitea",
+            "country": "Ukraine",
+            "kills": 24,
+            "deaths": 27,
+            "adr": 64.1,
+            "kast": 73.8,
+            "swing": -1.88,
+            "rating": 0.9
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Lazer Cats",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 2,
+          "team": "Famalicão",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 3,
+          "team": "Lazer Cats",
+          "action": "pick",
+          "map": "Ancient"
+        },
+        {
+          "step": 4,
+          "team": "Famalicão",
+          "action": "pick",
+          "map": "Nuke"
+        },
+        {
+          "step": 5,
+          "team": "Lazer Cats",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 6,
+          "team": "Famalicão",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Dust2"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401234",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401234,
+      "hltv_url": "https://www.hltv.org/matches/2401234/zotix-vs-wbt-academy-roman-imperium-cup-x",
+      "team_a": "ZOTIX",
+      "team_b": "WBT Academy",
+      "team_a_id": 13797,
+      "team_b_id": 13999,
+      "score_team_a": 0,
+      "score_team_b": 2,
+      "winner": "WBT Academy",
+      "date": "2026-12-17",
+      "hour": 19,
+      "played_at": "2026-12-17T18:10Z",
+      "event": "Roman Imperium Cup X",
+      "event_id": 9481,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Cache",
+          "picked_by": "ZOTIX",
+          "winner": "WBT Academy",
+          "score": "0:13"
+        },
+        {
+          "map": "Anubis",
+          "picked_by": "WBT Academy",
+          "winner": "WBT Academy",
+          "score": "9:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 26176,
+            "nick": "EsD",
+            "country": "Ukraine",
+            "kills": 19,
+            "deaths": 30,
+            "adr": 63.4,
+            "kast": 62.9,
+            "swing": -2.3,
+            "rating": 0.92
+          },
+          {
+            "player_id": 26339,
+            "nick": "flee",
+            "country": "Ukraine",
+            "kills": 18,
+            "deaths": 31,
+            "adr": 64.7,
+            "kast": 68.6,
+            "swing": -1.5,
+            "rating": 0.86
+          },
+          {
+            "player_id": 19590,
+            "nick": "byr9",
+            "country": "Ukraine",
+            "kills": 20,
+            "deaths": 29,
+            "adr": 68.3,
+            "kast": 74.3,
+            "swing": -6.61,
+            "rating": 0.8
+          },
+          {
+            "player_id": 26699,
+            "nick": "certa1n",
+            "country": "Ukraine",
+            "kills": 19,
+            "deaths": 30,
+            "adr": 53.9,
+            "kast": 51.4,
+            "swing": -3.13,
+            "rating": 0.71
+          },
+          {
+            "player_id": 26335,
+            "nick": "n1neteenn",
+            "country": "Ukraine",
+            "kills": 14,
+            "deaths": 30,
+            "adr": 46.4,
+            "kast": 45.7,
+            "swing": -5.62,
+            "rating": 0.49
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 21651,
+            "nick": "kL1o",
+            "country": "Ukraine",
+            "kills": 30,
+            "deaths": 17,
+            "adr": 89.2,
+            "kast": 85.7,
+            "swing": 4.92,
+            "rating": 1.64
+          },
+          {
+            "player_id": 25902,
+            "nick": "tired73",
+            "country": "Ukraine",
+            "kills": 34,
+            "deaths": 18,
+            "adr": 98.1,
+            "kast": 85.7,
+            "swing": 5.4,
+            "rating": 1.59
+          },
+          {
+            "player_id": 21650,
+            "nick": "marat2k",
+            "country": "Ukraine",
+            "kills": 26,
+            "deaths": 14,
+            "adr": 81.7,
+            "kast": 88.6,
+            "swing": 5.72,
+            "rating": 1.5
+          },
+          {
+            "player_id": 26422,
+            "nick": "NxStep",
+            "country": "Ukraine",
+            "kills": 32,
+            "deaths": 23,
+            "adr": 90.9,
+            "kast": 74.3,
+            "swing": 3.25,
+            "rating": 1.36
+          },
+          {
+            "player_id": 19946,
+            "nick": "fl1peR",
+            "country": "Ukraine",
+            "kills": 28,
+            "deaths": 18,
+            "adr": 84.8,
+            "kast": 88.6,
+            "swing": -0.12,
+            "rating": 1.23
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "ZOTIX",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 2,
+          "team": "WBT Academy",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 3,
+          "team": "ZOTIX",
+          "action": "pick",
+          "map": "Cache"
+        },
+        {
+          "step": 4,
+          "team": "WBT Academy",
+          "action": "pick",
+          "map": "Anubis"
+        },
+        {
+          "step": 5,
+          "team": "ZOTIX",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 6,
+          "team": "WBT Academy",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Dust2"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401235",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401235,
+      "hltv_url": "https://www.hltv.org/matches/2401235/lazer-cats-vs-saw-roman-imperium-cup-x",
+      "team_a": "Lazer Cats",
+      "team_b": "SAW",
+      "team_a_id": 12087,
+      "team_b_id": 10567,
+      "score_team_a": 0,
+      "score_team_b": 2,
+      "winner": "SAW",
+      "date": "2026-12-17",
+      "hour": 18,
+      "played_at": "2026-12-17T17:00Z",
+      "event": "Roman Imperium Cup X",
+      "event_id": 9481,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Ancient",
+          "picked_by": "Lazer Cats",
+          "winner": "SAW",
+          "score": "10:13"
+        },
+        {
+          "map": "Nuke",
+          "picked_by": "SAW",
+          "winner": "SAW",
+          "score": "10:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 23589,
+            "nick": "Magic",
+            "country": "Ukraine",
+            "kills": 40,
+            "deaths": 30,
+            "adr": 90.5,
+            "kast": 67.4,
+            "swing": 2.17,
+            "rating": 1.35
+          },
+          {
+            "player_id": 19617,
+            "nick": "amster",
+            "country": "Ukraine",
+            "kills": 26,
+            "deaths": 34,
+            "adr": 77.8,
+            "kast": 67.4,
+            "swing": -0.07,
+            "rating": 1.01
+          },
+          {
+            "player_id": 23151,
+            "nick": "nikitea",
+            "country": "Ukraine",
+            "kills": 31,
+            "deaths": 33,
+            "adr": 75.2,
+            "kast": 73.9,
+            "swing": -4.89,
+            "rating": 0.92
+          },
+          {
+            "player_id": 24325,
+            "nick": "tripex17",
+            "country": "Ukraine",
+            "kills": 26,
+            "deaths": 36,
+            "adr": 53.8,
+            "kast": 54.3,
+            "swing": -1.03,
+            "rating": 0.81
+          },
+          {
+            "player_id": 24204,
+            "nick": "Kiy0o",
+            "country": "Ukraine",
+            "kills": 24,
+            "deaths": 36,
+            "adr": 71.1,
+            "kast": 54.3,
+            "swing": -2.38,
+            "rating": 0.75
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 20462,
+            "nick": "story",
+            "country": "Portugal",
+            "kills": 45,
+            "deaths": 26,
+            "adr": 87.3,
+            "kast": 76.1,
+            "swing": 4.3,
+            "rating": 1.48
+          },
+          {
+            "player_id": 24634,
+            "nick": "Jayy2s",
+            "country": "Portugal",
+            "kills": 37,
+            "deaths": 29,
+            "adr": 77.6,
+            "kast": 69.6,
+            "swing": 0.31,
+            "rating": 1.22
+          },
+          {
+            "player_id": 20464,
+            "nick": "ewjerkz",
+            "country": "Portugal",
+            "kills": 32,
+            "deaths": 28,
+            "adr": 78.2,
+            "kast": 78.3,
+            "swing": 1.4,
+            "rating": 1.2
+          },
+          {
+            "player_id": 23140,
+            "nick": "krazy",
+            "country": "Portugal",
+            "kills": 29,
+            "deaths": 35,
+            "adr": 78.1,
+            "kast": 78.3,
+            "swing": 0.4,
+            "rating": 0.98
+          },
+          {
+            "player_id": 630,
+            "nick": "MUTiRiS",
+            "country": "Portugal",
+            "kills": 24,
+            "deaths": 31,
+            "adr": 68.4,
+            "kast": 73.9,
+            "swing": -0.41,
+            "rating": 0.96
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Lazer Cats",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 2,
+          "team": "SAW",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 3,
+          "team": "Lazer Cats",
+          "action": "pick",
+          "map": "Ancient"
+        },
+        {
+          "step": 4,
+          "team": "SAW",
+          "action": "pick",
+          "map": "Nuke"
+        },
+        {
+          "step": 5,
+          "team": "Lazer Cats",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 6,
+          "team": "SAW",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Dust2"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401236",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401236,
+      "hltv_url": "https://www.hltv.org/matches/2401236/m80-vs-big-academy-roman-imperium-cup-x",
+      "team_a": "M80",
+      "team_b": "BIG Academy",
+      "team_a_id": 12376,
+      "team_b_id": 10254,
+      "score_team_a": 0,
+      "score_team_b": 1,
+      "winner": "BIG Academy",
+      "date": "2026-12-17",
+      "hour": 20,
+      "played_at": "2026-12-17T19:14Z",
+      "event": "Roman Imperium Cup X",
+      "event_id": 9481,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": true,
+      "maps": [],
+      "lineups": {},
+      "lan": true,
+      "veto": [],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401244",
@@ -142295,7 +146878,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401245",
@@ -142492,7 +147075,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401246",
@@ -142689,7 +147272,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401247",
@@ -142886,7 +147469,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401248",
@@ -143089,7 +147672,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401249",
@@ -143286,7 +147869,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401250",
@@ -143483,7 +148066,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401252",
@@ -143686,7 +148269,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401275",
@@ -143889,7 +148472,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401276",
@@ -144086,7 +148669,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401277",
@@ -144283,7 +148866,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401278",
@@ -144480,7 +149063,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401279",
@@ -144683,7 +149266,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401280",
@@ -144880,7 +149463,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401281",
@@ -145088,7 +149671,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401282",
@@ -145285,7 +149868,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401283",
@@ -145311,7 +149894,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401284",
@@ -145508,7 +150091,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401285",
@@ -145705,7 +150288,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401286",
@@ -145908,7 +150491,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401287",
@@ -146105,7 +150688,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401288",
@@ -146308,7 +150891,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401289",
@@ -146511,7 +151094,813 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401290",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401290,
+      "hltv_url": "https://www.hltv.org/matches/2401290/eyeballers-vs-johnny-speeds-svenska-cupen-2026",
+      "team_a": "EYEBALLERS",
+      "team_b": "Johnny Speeds",
+      "team_a_id": 11737,
+      "team_b_id": 12604,
+      "score_team_a": 1,
+      "score_team_b": 2,
+      "winner": "Johnny Speeds",
+      "date": "2026-12-16",
+      "hour": 20,
+      "played_at": "2026-12-16T19:00Z",
+      "event": "Svenska Cupen 2026",
+      "event_id": 9482,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Nuke",
+          "picked_by": "Johnny Speeds",
+          "winner": "Johnny Speeds",
+          "score": "8:13"
+        },
+        {
+          "map": "Dust2",
+          "picked_by": "EYEBALLERS",
+          "winner": "EYEBALLERS",
+          "score": "16:14"
+        },
+        {
+          "map": "Cache",
+          "picked_by": "N/A",
+          "winner": "Johnny Speeds",
+          "score": "11:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 7528,
+            "nick": "KRIMZ",
+            "country": "Sweden",
+            "kills": 52,
+            "deaths": 48,
+            "adr": 75.4,
+            "kast": 72,
+            "swing": 1.21,
+            "rating": 1.14
+          },
+          {
+            "player_id": 20879,
+            "nick": "maxster",
+            "country": "Sweden",
+            "kills": 53,
+            "deaths": 49,
+            "adr": 76.6,
+            "kast": 80,
+            "swing": -0.92,
+            "rating": 1.04
+          },
+          {
+            "player_id": 21012,
+            "nick": "Ro1f",
+            "country": "Sweden",
+            "kills": 44,
+            "deaths": 53,
+            "adr": 72.1,
+            "kast": 68,
+            "swing": -1.81,
+            "rating": 0.95
+          },
+          {
+            "player_id": 15569,
+            "nick": "Sapec",
+            "country": "Sweden",
+            "kills": 42,
+            "deaths": 50,
+            "adr": 59.8,
+            "kast": 65.3,
+            "swing": -0.59,
+            "rating": 0.92
+          },
+          {
+            "player_id": 3849,
+            "nick": "JW",
+            "country": "Sweden",
+            "kills": 48,
+            "deaths": 52,
+            "adr": 69.8,
+            "kast": 61.3,
+            "swing": -1.58,
+            "rating": 0.85
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 9255,
+            "nick": "draken",
+            "country": "Sweden",
+            "kills": 64,
+            "deaths": 42,
+            "adr": 86.2,
+            "kast": 78.7,
+            "swing": 4.51,
+            "rating": 1.39
+          },
+          {
+            "player_id": 9766,
+            "nick": "hampus",
+            "country": "Sweden",
+            "kills": 47,
+            "deaths": 45,
+            "adr": 70.5,
+            "kast": 72,
+            "swing": 1.03,
+            "rating": 1.09
+          },
+          {
+            "player_id": 22914,
+            "nick": "dex",
+            "country": "Sweden",
+            "kills": 46,
+            "deaths": 49,
+            "adr": 69.7,
+            "kast": 69.3,
+            "swing": -0.27,
+            "rating": 1.01
+          },
+          {
+            "player_id": 20133,
+            "nick": "Svedjehed",
+            "country": "Sweden",
+            "kills": 49,
+            "deaths": 49,
+            "adr": 67.8,
+            "kast": 65.3,
+            "swing": -0.8,
+            "rating": 0.92
+          },
+          {
+            "player_id": 22380,
+            "nick": "bsover",
+            "country": "Sweden",
+            "kills": 43,
+            "deaths": 54,
+            "adr": 67.7,
+            "kast": 61.3,
+            "swing": -1.05,
+            "rating": 0.89
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Johnny Speeds",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 2,
+          "team": "EYEBALLERS",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 3,
+          "team": "Johnny Speeds",
+          "action": "pick",
+          "map": "Nuke"
+        },
+        {
+          "step": 4,
+          "team": "EYEBALLERS",
+          "action": "pick",
+          "map": "Dust2"
+        },
+        {
+          "step": 5,
+          "team": "Johnny Speeds",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 6,
+          "team": "EYEBALLERS",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Cache"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401291",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401291,
+      "hltv_url": "https://www.hltv.org/matches/2401291/coinstep-vs-lfo-10-svenska-cupen-2026",
+      "team_a": "Coinstep",
+      "team_b": "LFO 10",
+      "team_a_id": 14136,
+      "team_b_id": 14084,
+      "score_team_a": 2,
+      "score_team_b": 1,
+      "winner": "Coinstep",
+      "date": "2026-12-17",
+      "hour": 10,
+      "played_at": "2026-12-17T09:00Z",
+      "event": "Svenska Cupen 2026",
+      "event_id": 9482,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Dust2",
+          "picked_by": "Coinstep",
+          "winner": "Coinstep",
+          "score": "13:9"
+        },
+        {
+          "map": "Mirage",
+          "picked_by": "LFO 10",
+          "winner": "LFO 10",
+          "score": "6:13"
+        },
+        {
+          "map": "Ancient",
+          "picked_by": "N/A",
+          "winner": "Coinstep",
+          "score": "13:8"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 23812,
+            "nick": "Majkn",
+            "country": "Sweden",
+            "kills": 51,
+            "deaths": 36,
+            "adr": 79.6,
+            "kast": 75.8,
+            "swing": 1.35,
+            "rating": 1.24
+          },
+          {
+            "player_id": 22797,
+            "nick": "TiiREX",
+            "country": "Sweden",
+            "kills": 48,
+            "deaths": 36,
+            "adr": 76.4,
+            "kast": 74.2,
+            "swing": 0.32,
+            "rating": 1.18
+          },
+          {
+            "player_id": 24136,
+            "nick": "Realyummy",
+            "country": "Sweden",
+            "kills": 47,
+            "deaths": 38,
+            "adr": 87.5,
+            "kast": 75.8,
+            "swing": -2.26,
+            "rating": 1.13
+          },
+          {
+            "player_id": 25846,
+            "nick": "Cocaz",
+            "country": "Sweden",
+            "kills": 38,
+            "deaths": 41,
+            "adr": 60.5,
+            "kast": 77.4,
+            "swing": 0.47,
+            "rating": 0.99
+          },
+          {
+            "player_id": 15635,
+            "nick": "PALM1",
+            "country": "Sweden",
+            "kills": 35,
+            "deaths": 44,
+            "adr": 70.7,
+            "kast": 61.3,
+            "swing": 0.77,
+            "rating": 0.93
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 18788,
+            "nick": "dan1",
+            "country": "North Macedonia",
+            "kills": 48,
+            "deaths": 47,
+            "adr": 81.5,
+            "kast": 62.9,
+            "swing": 1.89,
+            "rating": 1.17
+          },
+          {
+            "player_id": 13046,
+            "nick": "dottie",
+            "country": "Sweden",
+            "kills": 39,
+            "deaths": 51,
+            "adr": 78.5,
+            "kast": 66.1,
+            "swing": 0.63,
+            "rating": 1.04
+          },
+          {
+            "player_id": 20285,
+            "nick": "Mann3n",
+            "country": "Sweden",
+            "kills": 42,
+            "deaths": 40,
+            "adr": 73,
+            "kast": 71,
+            "swing": -2.2,
+            "rating": 1.01
+          },
+          {
+            "player_id": 24507,
+            "nick": "Toshas",
+            "country": "Sweden",
+            "kills": 31,
+            "deaths": 41,
+            "adr": 64.3,
+            "kast": 67.7,
+            "swing": -1.65,
+            "rating": 0.91
+          },
+          {
+            "player_id": 13174,
+            "nick": "flaw",
+            "country": "Sweden",
+            "kills": 32,
+            "deaths": 41,
+            "adr": 56.9,
+            "kast": 71,
+            "swing": -0.02,
+            "rating": 0.86
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Coinstep",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 2,
+          "team": "LFO 10",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 3,
+          "team": "Coinstep",
+          "action": "pick",
+          "map": "Dust2"
+        },
+        {
+          "step": 4,
+          "team": "LFO 10",
+          "action": "pick",
+          "map": "Mirage"
+        },
+        {
+          "step": 5,
+          "team": "Coinstep",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 6,
+          "team": "LFO 10",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Ancient"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401292",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401292,
+      "hltv_url": "https://www.hltv.org/matches/2401292/brandbergen-shooters-vs-lilmix-svenska-cupen-2026",
+      "team_a": "Brandbergen Shooters",
+      "team_b": "Lilmix",
+      "team_a_id": 11039,
+      "team_b_id": 9735,
+      "score_team_a": 1,
+      "score_team_b": 2,
+      "winner": "Lilmix",
+      "date": "2026-12-17",
+      "hour": 13,
+      "played_at": "2026-12-17T12:00Z",
+      "event": "Svenska Cupen 2026",
+      "event_id": 9482,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Mirage",
+          "picked_by": "Brandbergen Shooters",
+          "winner": "Brandbergen Shooters",
+          "score": "13:8"
+        },
+        {
+          "map": "Ancient",
+          "picked_by": "Lilmix",
+          "winner": "Lilmix",
+          "score": "7:13"
+        },
+        {
+          "map": "Dust2",
+          "picked_by": "N/A",
+          "winner": "Lilmix",
+          "score": "11:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 22060,
+            "nick": "delle",
+            "country": "Sweden",
+            "kills": 57,
+            "deaths": 47,
+            "adr": 97.4,
+            "kast": 83.1,
+            "swing": 3.7,
+            "rating": 1.46
+          },
+          {
+            "player_id": 20877,
+            "nick": "tvs",
+            "country": "Sweden",
+            "kills": 48,
+            "deaths": 42,
+            "adr": 73.3,
+            "kast": 66.2,
+            "swing": -0.92,
+            "rating": 1.01
+          },
+          {
+            "player_id": 20408,
+            "nick": "pupcake",
+            "country": "Sweden",
+            "kills": 41,
+            "deaths": 50,
+            "adr": 68.2,
+            "kast": 75.4,
+            "swing": -2.11,
+            "rating": 0.92
+          },
+          {
+            "player_id": 22762,
+            "nick": "TIMhehe",
+            "country": "Sweden",
+            "kills": 41,
+            "deaths": 55,
+            "adr": 72.2,
+            "kast": 75.4,
+            "swing": -1.97,
+            "rating": 0.87
+          },
+          {
+            "player_id": 12571,
+            "nick": "kurtaliz",
+            "country": "Sweden",
+            "kills": 37,
+            "deaths": 45,
+            "adr": 64.9,
+            "kast": 63.1,
+            "swing": -1.63,
+            "rating": 0.87
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 24515,
+            "nick": "macke",
+            "country": "Sweden",
+            "kills": 48,
+            "deaths": 38,
+            "adr": 83.4,
+            "kast": 80,
+            "swing": 4.94,
+            "rating": 1.4
+          },
+          {
+            "player_id": 25483,
+            "nick": "chucker",
+            "country": "Sweden",
+            "kills": 51,
+            "deaths": 45,
+            "adr": 80.7,
+            "kast": 70.8,
+            "swing": 2.66,
+            "rating": 1.21
+          },
+          {
+            "player_id": 24112,
+            "nick": "p1ke",
+            "country": "Sweden",
+            "kills": 46,
+            "deaths": 43,
+            "adr": 78.7,
+            "kast": 75.4,
+            "swing": -2.23,
+            "rating": 1.1
+          },
+          {
+            "player_id": 26254,
+            "nick": "Tqezo",
+            "country": "Sweden",
+            "kills": 50,
+            "deaths": 52,
+            "adr": 75.9,
+            "kast": 75.4,
+            "swing": -0.93,
+            "rating": 1.06
+          },
+          {
+            "player_id": 23696,
+            "nick": "Wonder",
+            "country": "Sweden",
+            "kills": 44,
+            "deaths": 48,
+            "adr": 77.2,
+            "kast": 70.8,
+            "swing": -1.51,
+            "rating": 1
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Brandbergen Shooters",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 2,
+          "team": "Lilmix",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 3,
+          "team": "Brandbergen Shooters",
+          "action": "pick",
+          "map": "Mirage"
+        },
+        {
+          "step": 4,
+          "team": "Lilmix",
+          "action": "pick",
+          "map": "Ancient"
+        },
+        {
+          "step": 5,
+          "team": "Brandbergen Shooters",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 6,
+          "team": "Lilmix",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Dust2"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401293",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401293,
+      "hltv_url": "https://www.hltv.org/matches/2401293/kappa-bar-vs-coinstep-svenska-cupen-2026",
+      "team_a": "Kappa Bar",
+      "team_b": "Coinstep",
+      "team_a_id": 11321,
+      "team_b_id": 14136,
+      "score_team_a": 2,
+      "score_team_b": 0,
+      "winner": "Kappa Bar",
+      "date": "2026-12-17",
+      "hour": 16,
+      "played_at": "2026-12-17T15:00Z",
+      "event": "Svenska Cupen 2026",
+      "event_id": 9482,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Dust2",
+          "picked_by": "Coinstep",
+          "winner": "Kappa Bar",
+          "score": "13:10"
+        },
+        {
+          "map": "Cache",
+          "picked_by": "Kappa Bar",
+          "winner": "Kappa Bar",
+          "score": "13:5"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 8555,
+            "nick": "jayzaR",
+            "country": "Sweden",
+            "kills": 43,
+            "deaths": 28,
+            "adr": 105.4,
+            "kast": 82.9,
+            "swing": 7.14,
+            "rating": 1.7
+          },
+          {
+            "player_id": 13665,
+            "nick": "Siz",
+            "country": "Sweden",
+            "kills": 30,
+            "deaths": 24,
+            "adr": 77.5,
+            "kast": 73.2,
+            "swing": 5.06,
+            "rating": 1.52
+          },
+          {
+            "player_id": 7700,
+            "nick": "robiin",
+            "country": "Sweden",
+            "kills": 33,
+            "deaths": 31,
+            "adr": 90.4,
+            "kast": 80.5,
+            "swing": 2.33,
+            "rating": 1.24
+          },
+          {
+            "player_id": 17769,
+            "nick": "Twinkey",
+            "country": "Sweden",
+            "kills": 24,
+            "deaths": 28,
+            "adr": 67.4,
+            "kast": 65.9,
+            "swing": -0.11,
+            "rating": 0.98
+          },
+          {
+            "player_id": 14316,
+            "nick": "zen",
+            "country": "Sweden",
+            "kills": 20,
+            "deaths": 25,
+            "adr": 48.8,
+            "kast": 75.6,
+            "swing": -3.43,
+            "rating": 0.74
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 25846,
+            "nick": "Cocaz",
+            "country": "Sweden",
+            "kills": 34,
+            "deaths": 26,
+            "adr": 90.5,
+            "kast": 78,
+            "swing": -2.13,
+            "rating": 1.16
+          },
+          {
+            "player_id": 22797,
+            "nick": "TiiREX",
+            "country": "Sweden",
+            "kills": 28,
+            "deaths": 30,
+            "adr": 68.7,
+            "kast": 65.9,
+            "swing": -1.98,
+            "rating": 0.97
+          },
+          {
+            "player_id": 24136,
+            "nick": "Realyummy",
+            "country": "Sweden",
+            "kills": 27,
+            "deaths": 31,
+            "adr": 78.5,
+            "kast": 65.9,
+            "swing": -1.98,
+            "rating": 0.93
+          },
+          {
+            "player_id": 15635,
+            "nick": "PALM1",
+            "country": "Sweden",
+            "kills": 25,
+            "deaths": 28,
+            "adr": 73.4,
+            "kast": 68.3,
+            "swing": -1.56,
+            "rating": 0.87
+          },
+          {
+            "player_id": 23812,
+            "nick": "Majkn",
+            "country": "Sweden",
+            "kills": 22,
+            "deaths": 35,
+            "adr": 61.1,
+            "kast": 63.4,
+            "swing": -3.36,
+            "rating": 0.76
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Coinstep",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 2,
+          "team": "Kappa Bar",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 3,
+          "team": "Coinstep",
+          "action": "pick",
+          "map": "Dust2"
+        },
+        {
+          "step": 4,
+          "team": "Kappa Bar",
+          "action": "pick",
+          "map": "Cache"
+        },
+        {
+          "step": 5,
+          "team": "Coinstep",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 6,
+          "team": "Kappa Bar",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Ancient"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401299",
@@ -146708,7 +152097,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401300",
@@ -146905,7 +152294,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401301",
@@ -147102,7 +152491,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401302",
@@ -147305,7 +152694,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401303",
@@ -147508,7 +152897,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401304",
@@ -147534,7 +152923,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401305",
@@ -147731,7 +153120,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401306",
@@ -147928,7 +153317,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401307",
@@ -148131,7 +153520,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401308",
@@ -148328,7 +153717,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401309",
@@ -148525,7 +153914,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401310",
@@ -148728,7 +154117,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401311",
@@ -148931,7 +154320,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401312",
@@ -149134,7 +154523,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401313",
@@ -149160,7 +154549,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401314",
@@ -149363,7 +154752,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401315",
@@ -149560,7 +154949,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401316",
@@ -149763,7 +155152,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401317",
@@ -149966,7 +155355,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401318",
@@ -150169,7 +155558,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401319",
@@ -150366,7 +155755,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401320",
@@ -150569,7 +155958,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401321",
@@ -150595,7 +155984,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401322",
@@ -150792,7 +156181,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401323",
@@ -150989,7 +156378,813 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401324",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401324,
+      "hltv_url": "https://www.hltv.org/matches/2401324/lfo-10-vs-nemesis-esl-challenger-league-season-52-europe-finals",
+      "team_a": "LFO 10",
+      "team_b": "Nemesis",
+      "team_a_id": 14084,
+      "team_b_id": 13355,
+      "score_team_a": 2,
+      "score_team_b": 1,
+      "winner": "LFO 10",
+      "date": "2026-12-16",
+      "hour": 19,
+      "played_at": "2026-12-16T18:35Z",
+      "event": "ESL Challenger League Season 52 Europe Finals",
+      "event_id": 9285,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Mirage",
+          "picked_by": "LFO 10",
+          "winner": "Nemesis",
+          "score": "9:13"
+        },
+        {
+          "map": "Ancient",
+          "picked_by": "Nemesis",
+          "winner": "LFO 10",
+          "score": "19:16"
+        },
+        {
+          "map": "Cache",
+          "picked_by": "N/A",
+          "winner": "LFO 10",
+          "score": "19:15"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 13046,
+            "nick": "dottie",
+            "country": "Sweden",
+            "kills": 72,
+            "deaths": 79,
+            "adr": 98.3,
+            "kast": 68.1,
+            "swing": 0.35,
+            "rating": 1.19
+          },
+          {
+            "player_id": 9911,
+            "nick": "kreaz",
+            "country": "Sweden",
+            "kills": 70,
+            "deaths": 64,
+            "adr": 89,
+            "kast": 79.1,
+            "swing": 1.08,
+            "rating": 1.18
+          },
+          {
+            "player_id": 18788,
+            "nick": "dan1",
+            "country": "North Macedonia",
+            "kills": 59,
+            "deaths": 61,
+            "adr": 60.7,
+            "kast": 69.2,
+            "swing": 2.98,
+            "rating": 1.12
+          },
+          {
+            "player_id": 13174,
+            "nick": "flaw",
+            "country": "Sweden",
+            "kills": 56,
+            "deaths": 62,
+            "adr": 63.7,
+            "kast": 67,
+            "swing": -0.22,
+            "rating": 0.98
+          },
+          {
+            "player_id": 24507,
+            "nick": "Toshas",
+            "country": "Sweden",
+            "kills": 48,
+            "deaths": 57,
+            "adr": 57,
+            "kast": 70.3,
+            "swing": -0.97,
+            "rating": 0.91
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 22930,
+            "nick": "tex1y",
+            "country": "Russia",
+            "kills": 79,
+            "deaths": 53,
+            "adr": 89.7,
+            "kast": 79.1,
+            "swing": 1.7,
+            "rating": 1.34
+          },
+          {
+            "player_id": 23047,
+            "nick": "Sdaim",
+            "country": "Russia",
+            "kills": 69,
+            "deaths": 63,
+            "adr": 79.9,
+            "kast": 73.6,
+            "swing": -0.55,
+            "rating": 1.05
+          },
+          {
+            "player_id": 22536,
+            "nick": "mag1k3Y",
+            "country": "Kazakhstan",
+            "kills": 64,
+            "deaths": 51,
+            "adr": 72.5,
+            "kast": 76.9,
+            "swing": 0.05,
+            "rating": 1.04
+          },
+          {
+            "player_id": 20709,
+            "nick": "r3salt",
+            "country": "Russia",
+            "kills": 61,
+            "deaths": 68,
+            "adr": 74,
+            "kast": 72.5,
+            "swing": -1.4,
+            "rating": 0.99
+          },
+          {
+            "player_id": 18670,
+            "nick": "SELLTER",
+            "country": "Russia",
+            "kills": 46,
+            "deaths": 73,
+            "adr": 61.5,
+            "kast": 69.2,
+            "swing": -3.11,
+            "rating": 0.74
+          }
+        ]
+      },
+      "lan": false,
+      "veto": [
+        {
+          "step": 1,
+          "team": "LFO 10",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 2,
+          "team": "Nemesis",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 3,
+          "team": "LFO 10",
+          "action": "pick",
+          "map": "Mirage"
+        },
+        {
+          "step": 4,
+          "team": "Nemesis",
+          "action": "pick",
+          "map": "Ancient"
+        },
+        {
+          "step": 5,
+          "team": "LFO 10",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 6,
+          "team": "Nemesis",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Cache"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401325",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401325,
+      "hltv_url": "https://www.hltv.org/matches/2401325/fnatic-vs-magic-esl-challenger-league-season-52-europe-finals",
+      "team_a": "fnatic",
+      "team_b": "magic",
+      "team_a_id": 4991,
+      "team_b_id": 13592,
+      "score_team_a": 1,
+      "score_team_b": 2,
+      "winner": "magic",
+      "date": "2026-12-17",
+      "hour": 15,
+      "played_at": "2026-12-17T14:00Z",
+      "event": "ESL Challenger League Season 52 Europe Finals",
+      "event_id": 9285,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Ancient",
+          "picked_by": "magic",
+          "winner": "fnatic",
+          "score": "13:10"
+        },
+        {
+          "map": "Anubis",
+          "picked_by": "fnatic",
+          "winner": "magic",
+          "score": "4:13"
+        },
+        {
+          "map": "Inferno",
+          "picked_by": "N/A",
+          "winner": "magic",
+          "score": "8:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 24283,
+            "nick": "cairne",
+            "country": "Ukraine",
+            "kills": 47,
+            "deaths": 45,
+            "adr": 78.1,
+            "kast": 80.3,
+            "swing": 1.93,
+            "rating": 1.23
+          },
+          {
+            "player_id": 23046,
+            "nick": "jambo",
+            "country": "Ukraine",
+            "kills": 41,
+            "deaths": 48,
+            "adr": 77.2,
+            "kast": 65.6,
+            "swing": -0.46,
+            "rating": 1.01
+          },
+          {
+            "player_id": 25228,
+            "nick": "mazay",
+            "country": "Ukraine",
+            "kills": 42,
+            "deaths": 48,
+            "adr": 74.2,
+            "kast": 70.5,
+            "swing": -1.76,
+            "rating": 0.99
+          },
+          {
+            "player_id": 23414,
+            "nick": "jackasmo",
+            "country": "Ukraine",
+            "kills": 35,
+            "deaths": 48,
+            "adr": 66,
+            "kast": 63.9,
+            "swing": -1.08,
+            "rating": 0.89
+          },
+          {
+            "player_id": 17803,
+            "nick": "fEAR",
+            "country": "Ukraine",
+            "kills": 21,
+            "deaths": 50,
+            "adr": 41.8,
+            "kast": 57.4,
+            "swing": -5.25,
+            "rating": 0.54
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 22076,
+            "nick": "AW",
+            "country": "Russia",
+            "kills": 56,
+            "deaths": 36,
+            "adr": 84.9,
+            "kast": 86.9,
+            "swing": 3.35,
+            "rating": 1.37
+          },
+          {
+            "player_id": 20700,
+            "nick": "lattykk",
+            "country": "Russia",
+            "kills": 47,
+            "deaths": 38,
+            "adr": 77,
+            "kast": 78.7,
+            "swing": 2.34,
+            "rating": 1.23
+          },
+          {
+            "player_id": 22075,
+            "nick": "sFade8",
+            "country": "Ukraine",
+            "kills": 49,
+            "deaths": 39,
+            "adr": 85.6,
+            "kast": 75.4,
+            "swing": 0.49,
+            "rating": 1.17
+          },
+          {
+            "player_id": 24173,
+            "nick": "tenzy",
+            "country": "Russia",
+            "kills": 44,
+            "deaths": 36,
+            "adr": 83,
+            "kast": 80.3,
+            "swing": 0.29,
+            "rating": 1.15
+          },
+          {
+            "player_id": 19874,
+            "nick": "MaSvAl",
+            "country": "Belarus",
+            "kills": 42,
+            "deaths": 38,
+            "adr": 78.8,
+            "kast": 80.3,
+            "swing": 0.17,
+            "rating": 1.1
+          }
+        ]
+      },
+      "lan": false,
+      "veto": [
+        {
+          "step": 1,
+          "team": "magic",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 2,
+          "team": "fnatic",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 3,
+          "team": "magic",
+          "action": "pick",
+          "map": "Ancient"
+        },
+        {
+          "step": 4,
+          "team": "fnatic",
+          "action": "pick",
+          "map": "Anubis"
+        },
+        {
+          "step": 5,
+          "team": "magic",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 6,
+          "team": "fnatic",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Inferno"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401326",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401326,
+      "hltv_url": "https://www.hltv.org/matches/2401326/inner-circle-academy-vs-lfo-10-esl-challenger-league-season-52-europe-finals",
+      "team_a": "Inner Circle Academy",
+      "team_b": "LFO 10",
+      "team_a_id": 13681,
+      "team_b_id": 14084,
+      "score_team_a": 1,
+      "score_team_b": 2,
+      "winner": "LFO 10",
+      "date": "2026-12-17",
+      "hour": 15,
+      "played_at": "2026-12-17T14:00Z",
+      "event": "ESL Challenger League Season 52 Europe Finals",
+      "event_id": 9285,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Mirage",
+          "picked_by": "LFO 10",
+          "winner": "Inner Circle Academy",
+          "score": "22:20"
+        },
+        {
+          "map": "Anubis",
+          "picked_by": "Inner Circle Academy",
+          "winner": "LFO 10",
+          "score": "4:13"
+        },
+        {
+          "map": "Ancient",
+          "picked_by": "N/A",
+          "winner": "LFO 10",
+          "score": "11:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 26197,
+            "nick": "Tamefear",
+            "country": "Ukraine",
+            "kills": 60,
+            "deaths": 62,
+            "adr": 83.1,
+            "kast": 67.5,
+            "swing": 0.4,
+            "rating": 1.1
+          },
+          {
+            "player_id": 24349,
+            "nick": "deeN",
+            "country": "Latvia",
+            "kills": 54,
+            "deaths": 50,
+            "adr": 68.3,
+            "kast": 74.7,
+            "swing": -0.52,
+            "rating": 1.05
+          },
+          {
+            "player_id": 23642,
+            "nick": "Flierax",
+            "country": "Ukraine",
+            "kills": 53,
+            "deaths": 54,
+            "adr": 65.5,
+            "kast": 69.9,
+            "swing": 1.31,
+            "rating": 1.01
+          },
+          {
+            "player_id": 25503,
+            "nick": "L1seYoung",
+            "country": "Ukraine",
+            "kills": 53,
+            "deaths": 71,
+            "adr": 70,
+            "kast": 63.9,
+            "swing": -2.41,
+            "rating": 0.91
+          },
+          {
+            "player_id": 25129,
+            "nick": "NaYz",
+            "country": "Ukraine",
+            "kills": 47,
+            "deaths": 61,
+            "adr": 66.5,
+            "kast": 66.3,
+            "swing": -2.7,
+            "rating": 0.89
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 18788,
+            "nick": "dan1",
+            "country": "North Macedonia",
+            "kills": 69,
+            "deaths": 53,
+            "adr": 81.3,
+            "kast": 78.3,
+            "swing": 2.34,
+            "rating": 1.32
+          },
+          {
+            "player_id": 9911,
+            "nick": "kreaz",
+            "country": "Sweden",
+            "kills": 67,
+            "deaths": 47,
+            "adr": 78.6,
+            "kast": 79.5,
+            "swing": 2.68,
+            "rating": 1.3
+          },
+          {
+            "player_id": 13046,
+            "nick": "dottie",
+            "country": "Sweden",
+            "kills": 73,
+            "deaths": 60,
+            "adr": 90.3,
+            "kast": 75.9,
+            "swing": 1.31,
+            "rating": 1.23
+          },
+          {
+            "player_id": 13174,
+            "nick": "flaw",
+            "country": "Sweden",
+            "kills": 45,
+            "deaths": 55,
+            "adr": 69.7,
+            "kast": 71.1,
+            "swing": -1.12,
+            "rating": 0.94
+          },
+          {
+            "player_id": 24507,
+            "nick": "Toshas",
+            "country": "Sweden",
+            "kills": 42,
+            "deaths": 54,
+            "adr": 67.1,
+            "kast": 67.5,
+            "swing": -1.61,
+            "rating": 0.88
+          }
+        ]
+      },
+      "lan": false,
+      "veto": [
+        {
+          "step": 1,
+          "team": "LFO 10",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 2,
+          "team": "Inner Circle Academy",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 3,
+          "team": "LFO 10",
+          "action": "pick",
+          "map": "Mirage"
+        },
+        {
+          "step": 4,
+          "team": "Inner Circle Academy",
+          "action": "pick",
+          "map": "Anubis"
+        },
+        {
+          "step": 5,
+          "team": "LFO 10",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 6,
+          "team": "Inner Circle Academy",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Ancient"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401327",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401327,
+      "hltv_url": "https://www.hltv.org/matches/2401327/fnatic-vs-lfo-10-esl-challenger-league-season-52-europe-finals",
+      "team_a": "fnatic",
+      "team_b": "LFO 10",
+      "team_a_id": 4991,
+      "team_b_id": 14084,
+      "score_team_a": 2,
+      "score_team_b": 0,
+      "winner": "fnatic",
+      "date": "2026-12-17",
+      "hour": 19,
+      "played_at": "2026-12-17T18:00Z",
+      "event": "ESL Challenger League Season 52 Europe Finals",
+      "event_id": 9285,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Anubis",
+          "picked_by": "fnatic",
+          "winner": "fnatic",
+          "score": "13:8"
+        },
+        {
+          "map": "Cache",
+          "picked_by": "LFO 10",
+          "winner": "fnatic",
+          "score": "13:7"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 23046,
+            "nick": "jambo",
+            "country": "Ukraine",
+            "kills": 31,
+            "deaths": 20,
+            "adr": 76.2,
+            "kast": 73.2,
+            "swing": 9.09,
+            "rating": 1.52
+          },
+          {
+            "player_id": 17803,
+            "nick": "fEAR",
+            "country": "Ukraine",
+            "kills": 32,
+            "deaths": 28,
+            "adr": 84.6,
+            "kast": 85.4,
+            "swing": 1.62,
+            "rating": 1.28
+          },
+          {
+            "player_id": 23414,
+            "nick": "jackasmo",
+            "country": "Ukraine",
+            "kills": 29,
+            "deaths": 22,
+            "adr": 79.2,
+            "kast": 78,
+            "swing": 0.93,
+            "rating": 1.23
+          },
+          {
+            "player_id": 25228,
+            "nick": "mazay",
+            "country": "Ukraine",
+            "kills": 30,
+            "deaths": 24,
+            "adr": 80,
+            "kast": 82.9,
+            "swing": 1.52,
+            "rating": 1.22
+          },
+          {
+            "player_id": 24283,
+            "nick": "cairne",
+            "country": "Ukraine",
+            "kills": 30,
+            "deaths": 26,
+            "adr": 74.7,
+            "kast": 78,
+            "swing": 0.83,
+            "rating": 1.14
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 18788,
+            "nick": "dan1",
+            "country": "North Macedonia",
+            "kills": 35,
+            "deaths": 33,
+            "adr": 83.2,
+            "kast": 75.6,
+            "swing": 0.19,
+            "rating": 1.25
+          },
+          {
+            "player_id": 9911,
+            "nick": "kreaz",
+            "country": "Sweden",
+            "kills": 25,
+            "deaths": 31,
+            "adr": 79,
+            "kast": 78,
+            "swing": 0.27,
+            "rating": 1.04
+          },
+          {
+            "player_id": 24507,
+            "nick": "Toshas",
+            "country": "Sweden",
+            "kills": 22,
+            "deaths": 27,
+            "adr": 46.9,
+            "kast": 68.3,
+            "swing": -5.45,
+            "rating": 0.67
+          },
+          {
+            "player_id": 13046,
+            "nick": "dottie",
+            "country": "Sweden",
+            "kills": 23,
+            "deaths": 34,
+            "adr": 64.6,
+            "kast": 58.5,
+            "swing": -4.92,
+            "rating": 0.66
+          },
+          {
+            "player_id": 13174,
+            "nick": "flaw",
+            "country": "Sweden",
+            "kills": 15,
+            "deaths": 27,
+            "adr": 57.1,
+            "kast": 63.4,
+            "swing": -4.07,
+            "rating": 0.65
+          }
+        ]
+      },
+      "lan": false,
+      "veto": [
+        {
+          "step": 1,
+          "team": "fnatic",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 2,
+          "team": "LFO 10",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 3,
+          "team": "fnatic",
+          "action": "pick",
+          "map": "Anubis"
+        },
+        {
+          "step": 4,
+          "team": "LFO 10",
+          "action": "pick",
+          "map": "Cache"
+        },
+        {
+          "step": 5,
+          "team": "fnatic",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 6,
+          "team": "LFO 10",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Ancient"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401329",
@@ -151186,7 +157381,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401330",
@@ -151389,7 +157584,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401331",
@@ -151597,7 +157792,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401332",
@@ -151794,7 +157989,1392 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401333",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401333,
+      "hltv_url": "https://www.hltv.org/matches/2401333/nexvoid-vs-tyloo-esl-challenger-league-season-52-asia-pacific-finals",
+      "team_a": "NEXVOID",
+      "team_b": "TYLOO",
+      "team_a_id": 13667,
+      "team_b_id": 4863,
+      "score_team_a": 0,
+      "score_team_b": 2,
+      "winner": "TYLOO",
+      "date": "2026-12-17",
+      "hour": 11,
+      "played_at": "2026-12-17T10:00Z",
+      "event": "ESL Challenger League Season 52 Asia-Pacific Finals",
+      "event_id": 9542,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Ancient",
+          "picked_by": "NEXVOID",
+          "winner": "TYLOO",
+          "score": "11:13"
+        },
+        {
+          "map": "Cache",
+          "picked_by": "TYLOO",
+          "winner": "TYLOO",
+          "score": "5:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 22333,
+            "nick": "MiQ",
+            "country": "Mongolia",
+            "kills": 30,
+            "deaths": 30,
+            "adr": 77.9,
+            "kast": 71.4,
+            "swing": 0.02,
+            "rating": 1
+          },
+          {
+            "player_id": 20703,
+            "nick": "xerolte",
+            "country": "Mongolia",
+            "kills": 33,
+            "deaths": 31,
+            "adr": 83.7,
+            "kast": 69,
+            "swing": -2.34,
+            "rating": 0.97
+          },
+          {
+            "player_id": 23457,
+            "nick": "Zesta",
+            "country": "Mongolia",
+            "kills": 26,
+            "deaths": 32,
+            "adr": 68.6,
+            "kast": 69,
+            "swing": -1.98,
+            "rating": 0.83
+          },
+          {
+            "player_id": 11141,
+            "nick": "erkaSt",
+            "country": "Mongolia",
+            "kills": 19,
+            "deaths": 30,
+            "adr": 51.6,
+            "kast": 64.3,
+            "swing": -1.36,
+            "rating": 0.81
+          },
+          {
+            "player_id": 15861,
+            "nick": "rate",
+            "country": "Mongolia",
+            "kills": 15,
+            "deaths": 30,
+            "adr": 53,
+            "kast": 64.3,
+            "swing": -3.64,
+            "rating": 0.66
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 19645,
+            "nick": "JamYoung",
+            "country": "China",
+            "kills": 48,
+            "deaths": 31,
+            "adr": 119.1,
+            "kast": 83.3,
+            "swing": 5.51,
+            "rating": 1.8
+          },
+          {
+            "player_id": 21825,
+            "nick": "L1haNg",
+            "country": "China",
+            "kills": 32,
+            "deaths": 19,
+            "adr": 85,
+            "kast": 81,
+            "swing": 6.1,
+            "rating": 1.52
+          },
+          {
+            "player_id": 20702,
+            "nick": "Jee",
+            "country": "China",
+            "kills": 30,
+            "deaths": 23,
+            "adr": 65.6,
+            "kast": 76.2,
+            "swing": 0.28,
+            "rating": 1.11
+          },
+          {
+            "player_id": 20895,
+            "nick": "Mercury",
+            "country": "China",
+            "kills": 20,
+            "deaths": 23,
+            "adr": 56.9,
+            "kast": 78.6,
+            "swing": -1.01,
+            "rating": 0.97
+          },
+          {
+            "player_id": 24857,
+            "nick": "Zero",
+            "country": "China",
+            "kills": 22,
+            "deaths": 27,
+            "adr": 65.7,
+            "kast": 73.8,
+            "swing": -1.56,
+            "rating": 0.94
+          }
+        ]
+      },
+      "lan": false,
+      "veto": [
+        {
+          "step": 1,
+          "team": "NEXVOID",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 2,
+          "team": "TYLOO",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 3,
+          "team": "NEXVOID",
+          "action": "pick",
+          "map": "Ancient"
+        },
+        {
+          "step": 4,
+          "team": "TYLOO",
+          "action": "pick",
+          "map": "Cache"
+        },
+        {
+          "step": 5,
+          "team": "NEXVOID",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 6,
+          "team": "TYLOO",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Inferno"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401335",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401335,
+      "hltv_url": "https://www.hltv.org/matches/2401335/voca-vs-chicken-coop-esl-challenger-league-season-52-north-america-finals",
+      "team_a": "Voca",
+      "team_b": "Chicken Coop",
+      "team_a_id": 13499,
+      "team_b_id": 13107,
+      "score_team_a": 2,
+      "score_team_b": 0,
+      "winner": "Voca",
+      "date": "2026-12-17",
+      "hour": "03",
+      "played_at": "2026-12-17T02:00Z",
+      "event": "ESL Challenger League Season 52 North America Finals",
+      "event_id": 9544,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Cache",
+          "picked_by": "Chicken Coop",
+          "winner": "Voca",
+          "score": "13:8"
+        },
+        {
+          "map": "Dust2",
+          "picked_by": "Voca",
+          "winner": "Voca",
+          "score": "13:10"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 14619,
+            "nick": "Infinite",
+            "country": "United States",
+            "kills": 33,
+            "deaths": 19,
+            "adr": 76.2,
+            "kast": 72.7,
+            "swing": 5.28,
+            "rating": 1.4
+          },
+          {
+            "player_id": 14494,
+            "nick": "junior",
+            "country": "United States",
+            "kills": 33,
+            "deaths": 24,
+            "adr": 75,
+            "kast": 81.8,
+            "swing": 5.32,
+            "rating": 1.36
+          },
+          {
+            "player_id": 10892,
+            "nick": "MarKE",
+            "country": "Mexico",
+            "kills": 27,
+            "deaths": 28,
+            "adr": 74.6,
+            "kast": 70.5,
+            "swing": 1.85,
+            "rating": 1.13
+          },
+          {
+            "player_id": 19710,
+            "nick": "dare",
+            "country": "United States",
+            "kills": 28,
+            "deaths": 25,
+            "adr": 63.5,
+            "kast": 63.6,
+            "swing": 0.79,
+            "rating": 1.02
+          },
+          {
+            "player_id": 19711,
+            "nick": "snav",
+            "country": "United States",
+            "kills": 22,
+            "deaths": 28,
+            "adr": 60,
+            "kast": 72.7,
+            "swing": -3.13,
+            "rating": 0.79
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 19079,
+            "nick": "Fruitcupx",
+            "country": "United States",
+            "kills": 36,
+            "deaths": 28,
+            "adr": 91.3,
+            "kast": 70.5,
+            "swing": 1.11,
+            "rating": 1.23
+          },
+          {
+            "player_id": 17622,
+            "nick": "Wolffe",
+            "country": "United States",
+            "kills": 26,
+            "deaths": 27,
+            "adr": 69.9,
+            "kast": 65.9,
+            "swing": 0.1,
+            "rating": 1.05
+          },
+          {
+            "player_id": 24527,
+            "nick": "jared",
+            "country": "United States",
+            "kills": 20,
+            "deaths": 25,
+            "adr": 51.3,
+            "kast": 63.6,
+            "swing": -0.16,
+            "rating": 0.87
+          },
+          {
+            "player_id": 24679,
+            "nick": "Crisp",
+            "country": "United States",
+            "kills": 20,
+            "deaths": 30,
+            "adr": 58.9,
+            "kast": 65.9,
+            "swing": -4.98,
+            "rating": 0.71
+          },
+          {
+            "player_id": 22794,
+            "nick": "Drop",
+            "country": "Canada",
+            "kills": 21,
+            "deaths": 33,
+            "adr": 59.2,
+            "kast": 61.4,
+            "swing": -6.18,
+            "rating": 0.62
+          }
+        ]
+      },
+      "lan": false,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Chicken Coop",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 2,
+          "team": "Voca",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 3,
+          "team": "Chicken Coop",
+          "action": "pick",
+          "map": "Cache"
+        },
+        {
+          "step": 4,
+          "team": "Voca",
+          "action": "pick",
+          "map": "Dust2"
+        },
+        {
+          "step": 5,
+          "team": "Chicken Coop",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 6,
+          "team": "Voca",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Nuke"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401338",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401338,
+      "hltv_url": "https://www.hltv.org/matches/2401338/dendele-vs-turma-do-pagode-esl-challenger-league-season-52-south-america-finals",
+      "team_a": "DENDELE",
+      "team_b": "Turma do Pagode",
+      "team_a_id": 13926,
+      "team_b_id": 9686,
+      "score_team_a": 2,
+      "score_team_b": 0,
+      "winner": "DENDELE",
+      "date": "2026-12-16",
+      "hour": 23,
+      "played_at": "2026-12-16T22:00Z",
+      "event": "ESL Challenger League Season 52 South America Finals",
+      "event_id": 9543,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Ancient",
+          "picked_by": "Turma do Pagode",
+          "winner": "DENDELE",
+          "score": "13:11"
+        },
+        {
+          "map": "Nuke",
+          "picked_by": "DENDELE",
+          "winner": "DENDELE",
+          "score": "13:5"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 21921,
+            "nick": "rdnzao",
+            "country": "Brazil",
+            "kills": 37,
+            "deaths": 29,
+            "adr": 93.2,
+            "kast": 88.1,
+            "swing": 4.43,
+            "rating": 1.49
+          },
+          {
+            "player_id": 22911,
+            "nick": "doc",
+            "country": "Brazil",
+            "kills": 32,
+            "deaths": 26,
+            "adr": 87.8,
+            "kast": 81,
+            "swing": 4.48,
+            "rating": 1.4
+          },
+          {
+            "player_id": 21170,
+            "nick": "koala",
+            "country": "Brazil",
+            "kills": 30,
+            "deaths": 24,
+            "adr": 84.3,
+            "kast": 69,
+            "swing": 1.99,
+            "rating": 1.26
+          },
+          {
+            "player_id": 21221,
+            "nick": "maxxkor",
+            "country": "Argentina",
+            "kills": 31,
+            "deaths": 22,
+            "adr": 77.7,
+            "kast": 81,
+            "swing": 0.08,
+            "rating": 1.17
+          },
+          {
+            "player_id": 20558,
+            "nick": "gafolo",
+            "country": "Brazil",
+            "kills": 25,
+            "deaths": 23,
+            "adr": 59,
+            "kast": 81,
+            "swing": -0.26,
+            "rating": 1.05
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 17553,
+            "nick": "pesadelo",
+            "country": "Brazil",
+            "kills": 32,
+            "deaths": 35,
+            "adr": 77.5,
+            "kast": 57.1,
+            "swing": -0.57,
+            "rating": 0.99
+          },
+          {
+            "player_id": 24772,
+            "nick": "nardes",
+            "country": "Brazil",
+            "kills": 27,
+            "deaths": 26,
+            "adr": 63.2,
+            "kast": 61.9,
+            "swing": -0.17,
+            "rating": 0.91
+          },
+          {
+            "player_id": 17181,
+            "nick": "naitte",
+            "country": "Brazil",
+            "kills": 23,
+            "deaths": 34,
+            "adr": 81,
+            "kast": 61.9,
+            "swing": -2.56,
+            "rating": 0.84
+          },
+          {
+            "player_id": 14394,
+            "nick": "Tuurtle",
+            "country": "Brazil",
+            "kills": 24,
+            "deaths": 30,
+            "adr": 60.6,
+            "kast": 59.5,
+            "swing": -2.24,
+            "rating": 0.81
+          },
+          {
+            "player_id": 20897,
+            "nick": "matios",
+            "country": "Brazil",
+            "kills": 18,
+            "deaths": 30,
+            "adr": 54,
+            "kast": 61.9,
+            "swing": -5.18,
+            "rating": 0.66
+          }
+        ]
+      },
+      "lan": false,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Turma do Pagode",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 2,
+          "team": "DENDELE",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 3,
+          "team": "Turma do Pagode",
+          "action": "pick",
+          "map": "Ancient"
+        },
+        {
+          "step": 4,
+          "team": "DENDELE",
+          "action": "pick",
+          "map": "Nuke"
+        },
+        {
+          "step": 5,
+          "team": "Turma do Pagode",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 6,
+          "team": "DENDELE",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Mirage"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401349",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401349,
+      "hltv_url": "https://www.hltv.org/matches/2401349/usa-fe-vs-kyrgyzstan-fe-iesf-women-world-championship-2026",
+      "team_a": "USA fe",
+      "team_b": "Kyrgyzstan fe",
+      "team_a_id": 12440,
+      "team_b_id": 14187,
+      "score_team_a": 2,
+      "score_team_b": 0,
+      "winner": "USA fe",
+      "date": "2026-12-17",
+      "hour": 10,
+      "played_at": "2026-12-17T09:10Z",
+      "event": "IESF Women World Championship 2026",
+      "event_id": 9546,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Ancient",
+          "picked_by": "USA fe",
+          "winner": "USA fe",
+          "score": "13:3"
+        },
+        {
+          "map": "Mirage",
+          "picked_by": "Kyrgyzstan fe",
+          "winner": "USA fe",
+          "score": "13:6"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 22066,
+            "nick": "madss",
+            "country": "United States",
+            "kills": 32,
+            "deaths": 24,
+            "adr": 102.7,
+            "kast": 82.9,
+            "swing": 3.73,
+            "rating": 1.59
+          },
+          {
+            "player_id": 22889,
+            "nick": "olya",
+            "country": "United States",
+            "kills": 26,
+            "deaths": 15,
+            "adr": 82.5,
+            "kast": 80,
+            "swing": 4.89,
+            "rating": 1.56
+          },
+          {
+            "player_id": 14401,
+            "nick": "Emy",
+            "country": "United States",
+            "kills": 35,
+            "deaths": 16,
+            "adr": 96.9,
+            "kast": 77.1,
+            "swing": 3.33,
+            "rating": 1.53
+          },
+          {
+            "player_id": 21732,
+            "nick": "uhKelsie",
+            "country": "United States",
+            "kills": 30,
+            "deaths": 21,
+            "adr": 79.7,
+            "kast": 85.7,
+            "swing": 6.11,
+            "rating": 1.49
+          },
+          {
+            "player_id": 22111,
+            "nick": "vanessa",
+            "country": "United States",
+            "kills": 22,
+            "deaths": 19,
+            "adr": 68.7,
+            "kast": 85.7,
+            "swing": 0.35,
+            "rating": 1.12
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 18229,
+            "nick": "Jammie",
+            "country": "Kyrgyzstan",
+            "kills": 23,
+            "deaths": 25,
+            "adr": 71.4,
+            "kast": 60,
+            "swing": -0.73,
+            "rating": 1.01
+          },
+          {
+            "player_id": 27081,
+            "nick": "kitosyy",
+            "country": "Kyrgyzstan",
+            "kills": 22,
+            "deaths": 29,
+            "adr": 69.4,
+            "kast": 60,
+            "swing": -0.95,
+            "rating": 0.92
+          },
+          {
+            "player_id": 27078,
+            "nick": "nomercyvec",
+            "country": "Kyrgyzstan",
+            "kills": 21,
+            "deaths": 29,
+            "adr": 63.7,
+            "kast": 62.9,
+            "swing": -5.21,
+            "rating": 0.74
+          },
+          {
+            "player_id": 27080,
+            "nick": "Destroy zloy",
+            "country": "Kyrgyzstan",
+            "kills": 14,
+            "deaths": 31,
+            "adr": 52.9,
+            "kast": 48.6,
+            "swing": -4.98,
+            "rating": 0.54
+          },
+          {
+            "player_id": 27079,
+            "nick": "rumethis",
+            "country": "Kyrgyzstan",
+            "kills": 13,
+            "deaths": 31,
+            "adr": 60,
+            "kast": 48.6,
+            "swing": -6.76,
+            "rating": 0.52
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "USA fe",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 2,
+          "team": "Kyrgyzstan fe",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 3,
+          "team": "USA fe",
+          "action": "pick",
+          "map": "Ancient"
+        },
+        {
+          "step": 4,
+          "team": "Kyrgyzstan fe",
+          "action": "pick",
+          "map": "Mirage"
+        },
+        {
+          "step": 5,
+          "team": "USA fe",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 6,
+          "team": "Kyrgyzstan fe",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Dust2"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401350",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401350,
+      "hltv_url": "https://www.hltv.org/matches/2401350/brazil-fe-vs-portugal-fe-iesf-women-world-championship-2026",
+      "team_a": "Brazil fe",
+      "team_b": "Portugal fe",
+      "team_a_id": 12441,
+      "team_b_id": 2934,
+      "score_team_a": 2,
+      "score_team_b": 1,
+      "winner": "Brazil fe",
+      "date": "2026-12-17",
+      "hour": 10,
+      "played_at": "2026-12-17T09:00Z",
+      "event": "IESF Women World Championship 2026",
+      "event_id": 9546,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Nuke",
+          "picked_by": "Brazil fe",
+          "winner": "Portugal fe",
+          "score": "11:13"
+        },
+        {
+          "map": "Dust2",
+          "picked_by": "Portugal fe",
+          "winner": "Brazil fe",
+          "score": "13:9"
+        },
+        {
+          "map": "Ancient",
+          "picked_by": "N/A",
+          "winner": "Brazil fe",
+          "score": "13:2"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 16341,
+            "nick": "GaBi",
+            "country": "Brazil",
+            "kills": 64,
+            "deaths": 37,
+            "adr": 105,
+            "kast": 85.2,
+            "swing": 5.06,
+            "rating": 1.58
+          },
+          {
+            "player_id": 23463,
+            "nick": "Dani",
+            "country": "Brazil",
+            "kills": 49,
+            "deaths": 37,
+            "adr": 84.3,
+            "kast": 83.6,
+            "swing": 3.13,
+            "rating": 1.33
+          },
+          {
+            "player_id": 11215,
+            "nick": "Olga",
+            "country": "Brazil",
+            "kills": 48,
+            "deaths": 38,
+            "adr": 86.9,
+            "kast": 82,
+            "swing": 1.49,
+            "rating": 1.28
+          },
+          {
+            "player_id": 21801,
+            "nick": "yungher",
+            "country": "Brazil",
+            "kills": 48,
+            "deaths": 35,
+            "adr": 76.4,
+            "kast": 85.2,
+            "swing": 0.19,
+            "rating": 1.12
+          },
+          {
+            "player_id": 21800,
+            "nick": "poppins",
+            "country": "Brazil",
+            "kills": 38,
+            "deaths": 38,
+            "adr": 65.9,
+            "kast": 83.6,
+            "swing": -2.47,
+            "rating": 0.96
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 15831,
+            "nick": "D7",
+            "country": "Portugal",
+            "kills": 41,
+            "deaths": 47,
+            "adr": 74.3,
+            "kast": 75.4,
+            "swing": -0.04,
+            "rating": 1.07
+          },
+          {
+            "player_id": 22605,
+            "nick": "CatyJones",
+            "country": "Portugal",
+            "kills": 45,
+            "deaths": 51,
+            "adr": 75.8,
+            "kast": 59,
+            "swing": -0.59,
+            "rating": 1
+          },
+          {
+            "player_id": 16764,
+            "nick": "Zana",
+            "country": "Portugal",
+            "kills": 40,
+            "deaths": 48,
+            "adr": 65.1,
+            "kast": 68.9,
+            "swing": 0.98,
+            "rating": 0.99
+          },
+          {
+            "player_id": 27077,
+            "nick": "lekas",
+            "country": "Portugal",
+            "kills": 33,
+            "deaths": 51,
+            "adr": 62.1,
+            "kast": 60.7,
+            "swing": -1.8,
+            "rating": 0.84
+          },
+          {
+            "player_id": 20166,
+            "nick": "Aida",
+            "country": "Portugal",
+            "kills": 26,
+            "deaths": 54,
+            "adr": 55,
+            "kast": 67.2,
+            "swing": -5.94,
+            "rating": 0.6
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Brazil fe",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 2,
+          "team": "Portugal fe",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 3,
+          "team": "Brazil fe",
+          "action": "pick",
+          "map": "Nuke"
+        },
+        {
+          "step": 4,
+          "team": "Portugal fe",
+          "action": "pick",
+          "map": "Dust2"
+        },
+        {
+          "step": 5,
+          "team": "Brazil fe",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 6,
+          "team": "Portugal fe",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Ancient"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401351",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401351,
+      "hltv_url": "https://www.hltv.org/matches/2401351/france-fe-vs-netherlands-fe-iesf-women-world-championship-2026",
+      "team_a": "France fe",
+      "team_b": "Netherlands fe",
+      "team_a_id": 9752,
+      "team_b_id": 2937,
+      "score_team_a": 0,
+      "score_team_b": 2,
+      "winner": "Netherlands fe",
+      "date": "2026-12-17",
+      "hour": 13,
+      "played_at": "2026-12-17T12:00Z",
+      "event": "IESF Women World Championship 2026",
+      "event_id": 9546,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Dust2",
+          "picked_by": "Netherlands fe",
+          "winner": "Netherlands fe",
+          "score": "1:13"
+        },
+        {
+          "map": "Anubis",
+          "picked_by": "France fe",
+          "winner": "Netherlands fe",
+          "score": "9:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 18677,
+            "nick": "Emerald",
+            "country": "France",
+            "kills": 27,
+            "deaths": 29,
+            "adr": 75.1,
+            "kast": 66.7,
+            "swing": -1.7,
+            "rating": 1
+          },
+          {
+            "player_id": 1656,
+            "nick": "Monkey D Julie",
+            "country": "France",
+            "kills": 27,
+            "deaths": 34,
+            "adr": 83.7,
+            "kast": 69.4,
+            "swing": -3.82,
+            "rating": 0.9
+          },
+          {
+            "player_id": 27087,
+            "nick": "SiA",
+            "country": "France",
+            "kills": 20,
+            "deaths": 32,
+            "adr": 67.3,
+            "kast": 52.8,
+            "swing": -3.76,
+            "rating": 0.77
+          },
+          {
+            "player_id": 21793,
+            "nick": "Kaoday",
+            "country": "France",
+            "kills": 20,
+            "deaths": 29,
+            "adr": 72.5,
+            "kast": 61.1,
+            "swing": -4.51,
+            "rating": 0.73
+          },
+          {
+            "player_id": 21849,
+            "nick": "ASTRA",
+            "country": "France",
+            "kills": 19,
+            "deaths": 30,
+            "adr": 69.7,
+            "kast": 52.8,
+            "swing": -4.17,
+            "rating": 0.7
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 22603,
+            "nick": "ManeschijnX",
+            "country": "Netherlands",
+            "kills": 43,
+            "deaths": 23,
+            "adr": 106.1,
+            "kast": 77.8,
+            "swing": 5.65,
+            "rating": 1.81
+          },
+          {
+            "player_id": 21798,
+            "nick": "Nayomy",
+            "country": "Netherlands",
+            "kills": 35,
+            "deaths": 22,
+            "adr": 105.7,
+            "kast": 83.3,
+            "swing": 6.48,
+            "rating": 1.7
+          },
+          {
+            "player_id": 25292,
+            "nick": "Lieszaaa",
+            "country": "Netherlands",
+            "kills": 32,
+            "deaths": 22,
+            "adr": 96,
+            "kast": 88.9,
+            "swing": 6.34,
+            "rating": 1.62
+          },
+          {
+            "player_id": 21796,
+            "nick": "Qiyarah",
+            "country": "Netherlands",
+            "kills": 25,
+            "deaths": 22,
+            "adr": 74.9,
+            "kast": 86.1,
+            "swing": 0.63,
+            "rating": 1.18
+          },
+          {
+            "player_id": 9984,
+            "nick": "Missy",
+            "country": "Netherlands",
+            "kills": 16,
+            "deaths": 25,
+            "adr": 55.1,
+            "kast": 66.7,
+            "swing": -1.71,
+            "rating": 0.8
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Netherlands fe",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 2,
+          "team": "France fe",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 3,
+          "team": "Netherlands fe",
+          "action": "pick",
+          "map": "Dust2"
+        },
+        {
+          "step": 4,
+          "team": "France fe",
+          "action": "pick",
+          "map": "Anubis"
+        },
+        {
+          "step": 5,
+          "team": "Netherlands fe",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 6,
+          "team": "France fe",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Inferno"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401352",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401352,
+      "hltv_url": "https://www.hltv.org/matches/2401352/poland-fe-vs-indonesia-fe-iesf-women-world-championship-2026",
+      "team_a": "Poland fe",
+      "team_b": "Indonesia fe",
+      "team_a_id": 2933,
+      "team_b_id": 14186,
+      "score_team_a": 2,
+      "score_team_b": 0,
+      "winner": "Poland fe",
+      "date": "2026-12-17",
+      "hour": 13,
+      "played_at": "2026-12-17T12:00Z",
+      "event": "IESF Women World Championship 2026",
+      "event_id": 9546,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Mirage",
+          "picked_by": "Poland fe",
+          "winner": "Poland fe",
+          "score": "13:6"
+        },
+        {
+          "map": "Anubis",
+          "picked_by": "Indonesia fe",
+          "winner": "Poland fe",
+          "score": "13:5"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 22063,
+            "nick": "Hanka",
+            "country": "Poland",
+            "kills": 37,
+            "deaths": 20,
+            "adr": 100.4,
+            "kast": 81.1,
+            "swing": 6.26,
+            "rating": 1.62
+          },
+          {
+            "player_id": 22065,
+            "nick": "Angelka",
+            "country": "Poland",
+            "kills": 42,
+            "deaths": 22,
+            "adr": 112.3,
+            "kast": 91.9,
+            "swing": 3.43,
+            "rating": 1.6
+          },
+          {
+            "player_id": 22062,
+            "nick": "vicu",
+            "country": "Poland",
+            "kills": 33,
+            "deaths": 15,
+            "adr": 76.6,
+            "kast": 86.5,
+            "swing": 5.37,
+            "rating": 1.56
+          },
+          {
+            "player_id": 23451,
+            "nick": "Hikomi",
+            "country": "Poland",
+            "kills": 28,
+            "deaths": 23,
+            "adr": 93.5,
+            "kast": 86.5,
+            "swing": 0.78,
+            "rating": 1.21
+          },
+          {
+            "player_id": 21727,
+            "nick": "LETi",
+            "country": "Poland",
+            "kills": 22,
+            "deaths": 23,
+            "adr": 62.7,
+            "kast": 83.8,
+            "swing": -2.17,
+            "rating": 0.9
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 27082,
+            "nick": "oreopheliaa",
+            "country": "Indonesia",
+            "kills": 31,
+            "deaths": 28,
+            "adr": 83,
+            "kast": 56.8,
+            "swing": 4.16,
+            "rating": 1.25
+          },
+          {
+            "player_id": 27083,
+            "nick": "margeaux",
+            "country": "Indonesia",
+            "kills": 29,
+            "deaths": 34,
+            "adr": 83.2,
+            "kast": 64.9,
+            "swing": -3.48,
+            "rating": 0.98
+          },
+          {
+            "player_id": 27084,
+            "nick": "aphrolyn",
+            "country": "Indonesia",
+            "kills": 16,
+            "deaths": 34,
+            "adr": 49.4,
+            "kast": 51.4,
+            "swing": -1.07,
+            "rating": 0.73
+          },
+          {
+            "player_id": 27086,
+            "nick": "crescents",
+            "country": "Indonesia",
+            "kills": 13,
+            "deaths": 33,
+            "adr": 48.4,
+            "kast": 51.4,
+            "swing": -4.4,
+            "rating": 0.52
+          },
+          {
+            "player_id": 27085,
+            "nick": "Naove",
+            "country": "Indonesia",
+            "kills": 13,
+            "deaths": 34,
+            "adr": 54.2,
+            "kast": 54.1,
+            "swing": -8.87,
+            "rating": 0.45
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Poland fe",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 2,
+          "team": "Indonesia fe",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 3,
+          "team": "Poland fe",
+          "action": "pick",
+          "map": "Mirage"
+        },
+        {
+          "step": 4,
+          "team": "Indonesia fe",
+          "action": "pick",
+          "map": "Anubis"
+        },
+        {
+          "step": 5,
+          "team": "Poland fe",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 6,
+          "team": "Indonesia fe",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Ancient"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401357",
@@ -151985,7 +159565,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401358",
@@ -152176,7 +159756,389 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401359",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401359,
+      "hltv_url": "https://www.hltv.org/matches/2401359/6yubojlbl-vs-maestro-zowie-extremesland-asia-open-2026",
+      "team_a": "6yuBoJlbl",
+      "team_b": "Maestro",
+      "team_a_id": 14079,
+      "team_b_id": 14112,
+      "score_team_a": 13,
+      "score_team_b": 4,
+      "winner": "6yuBoJlbl",
+      "date": "2026-12-17",
+      "hour": "05",
+      "played_at": "2026-12-17T04:00Z",
+      "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+      "event_id": 9415,
+      "format": "Bo1",
+      "best_of": 1,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Ancient",
+          "picked_by": "N/A",
+          "winner": "6yuBoJlbl",
+          "score": "13:4"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 21439,
+            "nick": "ICY",
+            "country": "Kazakhstan",
+            "kills": 16,
+            "deaths": 7,
+            "adr": 90.1,
+            "kast": 94.1,
+            "swing": 9.65,
+            "rating": 1.77
+          },
+          {
+            "player_id": 11940,
+            "nick": "neaLaN",
+            "country": "Kazakhstan",
+            "kills": 13,
+            "deaths": 8,
+            "adr": 112,
+            "kast": 82.4,
+            "swing": 2.02,
+            "rating": 1.39
+          },
+          {
+            "player_id": 26683,
+            "nick": "stratefly",
+            "country": "Kazakhstan",
+            "kills": 22,
+            "deaths": 11,
+            "adr": 106.7,
+            "kast": 94.1,
+            "swing": 0.06,
+            "rating": 1.39
+          },
+          {
+            "player_id": 23292,
+            "nick": "Pump",
+            "country": "Kazakhstan",
+            "kills": 13,
+            "deaths": 7,
+            "adr": 66.1,
+            "kast": 88.2,
+            "swing": 1.33,
+            "rating": 1.29
+          },
+          {
+            "player_id": 23541,
+            "nick": "tasman",
+            "country": "Kazakhstan",
+            "kills": 13,
+            "deaths": 12,
+            "adr": 100,
+            "kast": 76.5,
+            "swing": 1.82,
+            "rating": 1.13
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 25684,
+            "nick": "AskM33",
+            "country": "Uzbekistan",
+            "kills": 8,
+            "deaths": 16,
+            "adr": 75.8,
+            "kast": 41.2,
+            "swing": -0.79,
+            "rating": 1.04
+          },
+          {
+            "player_id": 24757,
+            "nick": "Ail",
+            "country": "Korea",
+            "kills": 10,
+            "deaths": 15,
+            "adr": 71.2,
+            "kast": 76.5,
+            "swing": -1.56,
+            "rating": 0.93
+          },
+          {
+            "player_id": 24759,
+            "nick": "sti",
+            "country": "Korea",
+            "kills": 8,
+            "deaths": 15,
+            "adr": 49,
+            "kast": 47.1,
+            "swing": -0.39,
+            "rating": 0.74
+          },
+          {
+            "player_id": 27073,
+            "nick": "HEUG",
+            "country": "Korea",
+            "kills": 10,
+            "deaths": 16,
+            "adr": 62.6,
+            "kast": 70.6,
+            "swing": -7.18,
+            "rating": 0.73
+          },
+          {
+            "player_id": 27072,
+            "nick": "st1ng",
+            "country": "Korea",
+            "kills": 9,
+            "deaths": 16,
+            "adr": 45.5,
+            "kast": 47.1,
+            "swing": -5.51,
+            "rating": 0.62
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Maestro",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 2,
+          "team": "6yuBoJlbl",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 3,
+          "team": "Maestro",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 4,
+          "team": "6yuBoJlbl",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 5,
+          "team": "Maestro",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 6,
+          "team": "6yuBoJlbl",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Ancient"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401360",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401360,
+      "hltv_url": "https://www.hltv.org/matches/2401360/nora-vs-stallions-zowie-extremesland-asia-open-2026",
+      "team_a": "Nora",
+      "team_b": "Stallions",
+      "team_a_id": 14156,
+      "team_b_id": 14081,
+      "score_team_a": 7,
+      "score_team_b": 13,
+      "winner": "Stallions",
+      "date": "2026-12-17",
+      "hour": "06",
+      "played_at": "2026-12-17T05:45Z",
+      "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+      "event_id": 9415,
+      "format": "Bo1",
+      "best_of": 1,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Cache",
+          "picked_by": "N/A",
+          "winner": "Stallions",
+          "score": "7:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 26022,
+            "nick": "Mikelo",
+            "country": "China",
+            "kills": 16,
+            "deaths": 14,
+            "adr": 91.5,
+            "kast": 70,
+            "swing": 4.95,
+            "rating": 1.43
+          },
+          {
+            "player_id": 27075,
+            "nick": "wiwi",
+            "country": "China",
+            "kills": 14,
+            "deaths": 17,
+            "adr": 84.2,
+            "kast": 65,
+            "swing": 1.85,
+            "rating": 1.34
+          },
+          {
+            "player_id": 27074,
+            "nick": "qin9",
+            "country": "China",
+            "kills": 12,
+            "deaths": 19,
+            "adr": 70.4,
+            "kast": 65,
+            "swing": -4.3,
+            "rating": 0.77
+          },
+          {
+            "player_id": 27076,
+            "nick": "Cu1God",
+            "country": "China",
+            "kills": 10,
+            "deaths": 17,
+            "adr": 55.2,
+            "kast": 55,
+            "swing": -4.69,
+            "rating": 0.65
+          },
+          {
+            "player_id": 23799,
+            "nick": "madness",
+            "country": "China",
+            "kills": 5,
+            "deaths": 18,
+            "adr": 42.9,
+            "kast": 45,
+            "swing": -5.33,
+            "rating": 0.46
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 21322,
+            "nick": "0scar",
+            "country": "Saudi Arabia",
+            "kills": 23,
+            "deaths": 10,
+            "adr": 111.9,
+            "kast": 85,
+            "swing": 5.05,
+            "rating": 1.64
+          },
+          {
+            "player_id": 19345,
+            "nick": "dodZ",
+            "country": "Lebanon",
+            "kills": 15,
+            "deaths": 12,
+            "adr": 86,
+            "kast": 90,
+            "swing": 5.57,
+            "rating": 1.58
+          },
+          {
+            "player_id": 13613,
+            "nick": "b1lal",
+            "country": "Lebanon",
+            "kills": 18,
+            "deaths": 9,
+            "adr": 77.6,
+            "kast": 75,
+            "swing": 5.04,
+            "rating": 1.53
+          },
+          {
+            "player_id": 23368,
+            "nick": "NAKO",
+            "country": "Palestine",
+            "kills": 13,
+            "deaths": 13,
+            "adr": 78.6,
+            "kast": 70,
+            "swing": -4.07,
+            "rating": 0.99
+          },
+          {
+            "player_id": 22419,
+            "nick": "0SAMAS",
+            "country": "Palestine",
+            "kills": 16,
+            "deaths": 13,
+            "adr": 86.2,
+            "kast": 80,
+            "swing": -4.08,
+            "rating": 0.98
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Nora",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 2,
+          "team": "Stallions",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 3,
+          "team": "Nora",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 4,
+          "team": "Stallions",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 5,
+          "team": "Nora",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 6,
+          "team": "Stallions",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Cache"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401361",
@@ -152367,7 +160329,198 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401362",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401362,
+      "hltv_url": "https://www.hltv.org/matches/2401362/6yubojlbl-vs-stallions-zowie-extremesland-asia-open-2026",
+      "team_a": "6yuBoJlbl",
+      "team_b": "Stallions",
+      "team_a_id": 14079,
+      "team_b_id": 14081,
+      "score_team_a": 13,
+      "score_team_b": 10,
+      "winner": "6yuBoJlbl",
+      "date": "2026-12-17",
+      "hour": "08",
+      "played_at": "2026-12-17T07:00Z",
+      "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+      "event_id": 9415,
+      "format": "Bo1",
+      "best_of": 1,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Dust2",
+          "picked_by": "N/A",
+          "winner": "6yuBoJlbl",
+          "score": "13:10"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 21439,
+            "nick": "ICY",
+            "country": "Kazakhstan",
+            "kills": 24,
+            "deaths": 14,
+            "adr": 99.3,
+            "kast": 78.3,
+            "swing": 6.49,
+            "rating": 1.68
+          },
+          {
+            "player_id": 23292,
+            "nick": "Pump",
+            "country": "Kazakhstan",
+            "kills": 21,
+            "deaths": 16,
+            "adr": 97.8,
+            "kast": 78.3,
+            "swing": 2.46,
+            "rating": 1.55
+          },
+          {
+            "player_id": 11940,
+            "nick": "neaLaN",
+            "country": "Kazakhstan",
+            "kills": 16,
+            "deaths": 13,
+            "adr": 76,
+            "kast": 65.2,
+            "swing": 2.48,
+            "rating": 1.24
+          },
+          {
+            "player_id": 26683,
+            "nick": "stratefly",
+            "country": "Kazakhstan",
+            "kills": 12,
+            "deaths": 19,
+            "adr": 57.6,
+            "kast": 65.2,
+            "swing": -0.21,
+            "rating": 0.9
+          },
+          {
+            "player_id": 23541,
+            "nick": "tasman",
+            "country": "Kazakhstan",
+            "kills": 14,
+            "deaths": 15,
+            "adr": 70.6,
+            "kast": 60.9,
+            "swing": -2.74,
+            "rating": 0.88
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 22419,
+            "nick": "0SAMAS",
+            "country": "Palestine",
+            "kills": 20,
+            "deaths": 15,
+            "adr": 99.2,
+            "kast": 87,
+            "swing": 1.26,
+            "rating": 1.29
+          },
+          {
+            "player_id": 13613,
+            "nick": "b1lal",
+            "country": "Lebanon",
+            "kills": 16,
+            "deaths": 18,
+            "adr": 80.8,
+            "kast": 69.6,
+            "swing": -1.17,
+            "rating": 1.09
+          },
+          {
+            "player_id": 19345,
+            "nick": "dodZ",
+            "country": "Lebanon",
+            "kills": 19,
+            "deaths": 17,
+            "adr": 78.1,
+            "kast": 69.6,
+            "swing": -0.89,
+            "rating": 1.09
+          },
+          {
+            "player_id": 21322,
+            "nick": "0scar",
+            "country": "Saudi Arabia",
+            "kills": 13,
+            "deaths": 18,
+            "adr": 66.7,
+            "kast": 56.5,
+            "swing": -3.24,
+            "rating": 0.71
+          },
+          {
+            "player_id": 23368,
+            "nick": "NAKO",
+            "country": "Palestine",
+            "kills": 8,
+            "deaths": 19,
+            "adr": 46.3,
+            "kast": 69.6,
+            "swing": -4.46,
+            "rating": 0.59
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Stallions",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 2,
+          "team": "6yuBoJlbl",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 3,
+          "team": "Stallions",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 4,
+          "team": "6yuBoJlbl",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 5,
+          "team": "Stallions",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 6,
+          "team": "6yuBoJlbl",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Dust2"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401363",
@@ -152564,7 +160717,204 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401364",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401364,
+      "hltv_url": "https://www.hltv.org/matches/2401364/maestro-vs-nora-zowie-extremesland-asia-open-2026",
+      "team_a": "Maestro",
+      "team_b": "Nora",
+      "team_a_id": 14112,
+      "team_b_id": 14156,
+      "score_team_a": 0,
+      "score_team_b": 2,
+      "winner": "Nora",
+      "date": "2026-12-17",
+      "hour": "09",
+      "played_at": "2026-12-17T08:40Z",
+      "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+      "event_id": 9415,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Nuke",
+          "picked_by": "Maestro",
+          "winner": "Nora",
+          "score": "4:13"
+        },
+        {
+          "map": "Ancient",
+          "picked_by": "Nora",
+          "winner": "Nora",
+          "score": "1:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 24759,
+            "nick": "sti",
+            "country": "Korea",
+            "kills": 19,
+            "deaths": 27,
+            "adr": 71.3,
+            "kast": 61.3,
+            "swing": -4.49,
+            "rating": 0.85
+          },
+          {
+            "player_id": 24757,
+            "nick": "Ail",
+            "country": "Korea",
+            "kills": 13,
+            "deaths": 27,
+            "adr": 41.5,
+            "kast": 51.6,
+            "swing": -4.21,
+            "rating": 0.61
+          },
+          {
+            "player_id": 27072,
+            "nick": "st1ng",
+            "country": "Korea",
+            "kills": 12,
+            "deaths": 27,
+            "adr": 46.2,
+            "kast": 35.5,
+            "swing": -2.64,
+            "rating": 0.54
+          },
+          {
+            "player_id": 27073,
+            "nick": "HEUG",
+            "country": "Korea",
+            "kills": 12,
+            "deaths": 29,
+            "adr": 48.1,
+            "kast": 54.8,
+            "swing": -6.01,
+            "rating": 0.5
+          },
+          {
+            "player_id": 25684,
+            "nick": "AskM33",
+            "country": "Uzbekistan",
+            "kills": 11,
+            "deaths": 30,
+            "adr": 56.6,
+            "kast": 48.4,
+            "swing": -7.72,
+            "rating": 0.47
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 27074,
+            "nick": "qin9",
+            "country": "China",
+            "kills": 36,
+            "deaths": 15,
+            "adr": 119.2,
+            "kast": 96.8,
+            "swing": 8.72,
+            "rating": 2.12
+          },
+          {
+            "player_id": 27075,
+            "nick": "wiwi",
+            "country": "China",
+            "kills": 33,
+            "deaths": 17,
+            "adr": 108.7,
+            "kast": 83.9,
+            "swing": 6.21,
+            "rating": 1.71
+          },
+          {
+            "player_id": 27076,
+            "nick": "Cu1God",
+            "country": "China",
+            "kills": 28,
+            "deaths": 14,
+            "adr": 96,
+            "kast": 87.1,
+            "swing": 4.58,
+            "rating": 1.55
+          },
+          {
+            "player_id": 26022,
+            "nick": "Mikelo",
+            "country": "China",
+            "kills": 28,
+            "deaths": 11,
+            "adr": 80.9,
+            "kast": 83.9,
+            "swing": 4.19,
+            "rating": 1.47
+          },
+          {
+            "player_id": 23799,
+            "nick": "madness",
+            "country": "China",
+            "kills": 15,
+            "deaths": 11,
+            "adr": 60.9,
+            "kast": 87.1,
+            "swing": 1.37,
+            "rating": 1.15
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Maestro",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 2,
+          "team": "Nora",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 3,
+          "team": "Maestro",
+          "action": "pick",
+          "map": "Nuke"
+        },
+        {
+          "step": 4,
+          "team": "Nora",
+          "action": "pick",
+          "map": "Ancient"
+        },
+        {
+          "step": 5,
+          "team": "Maestro",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 6,
+          "team": "Nora",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Inferno"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "match_id": "hltv-2401365",
@@ -152761,7 +161111,610 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401366",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401366,
+      "hltv_url": "https://www.hltv.org/matches/2401366/stallions-vs-nora-zowie-extremesland-asia-open-2026",
+      "team_a": "Stallions",
+      "team_b": "Nora",
+      "team_a_id": 14081,
+      "team_b_id": 14156,
+      "score_team_a": 2,
+      "score_team_b": 1,
+      "winner": "Stallions",
+      "date": "2026-12-17",
+      "hour": 11,
+      "played_at": "2026-12-17T10:20Z",
+      "event": "ZOWIE eXTREMESLAND Asia Open 2026",
+      "event_id": 9415,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Anubis",
+          "picked_by": "Stallions",
+          "winner": "Nora",
+          "score": "20:22"
+        },
+        {
+          "map": "Mirage",
+          "picked_by": "Nora",
+          "winner": "Stallions",
+          "score": "13:7"
+        },
+        {
+          "map": "Nuke",
+          "picked_by": "N/A",
+          "winner": "Stallions",
+          "score": "13:7"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 22419,
+            "nick": "0SAMAS",
+            "country": "Palestine",
+            "kills": 65,
+            "deaths": 52,
+            "adr": 87.6,
+            "kast": 74.4,
+            "swing": 4.81,
+            "rating": 1.45
+          },
+          {
+            "player_id": 13613,
+            "nick": "b1lal",
+            "country": "Lebanon",
+            "kills": 58,
+            "deaths": 55,
+            "adr": 86.8,
+            "kast": 78,
+            "swing": 1.14,
+            "rating": 1.24
+          },
+          {
+            "player_id": 21322,
+            "nick": "0scar",
+            "country": "Saudi Arabia",
+            "kills": 61,
+            "deaths": 48,
+            "adr": 77.9,
+            "kast": 63.4,
+            "swing": -0.14,
+            "rating": 1.07
+          },
+          {
+            "player_id": 19345,
+            "nick": "dodZ",
+            "country": "Lebanon",
+            "kills": 57,
+            "deaths": 53,
+            "adr": 67.3,
+            "kast": 70.7,
+            "swing": 0.89,
+            "rating": 1.06
+          },
+          {
+            "player_id": 23368,
+            "nick": "NAKO",
+            "country": "Palestine",
+            "kills": 49,
+            "deaths": 53,
+            "adr": 62.2,
+            "kast": 62.2,
+            "swing": -0.87,
+            "rating": 0.93
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 26022,
+            "nick": "Mikelo",
+            "country": "China",
+            "kills": 52,
+            "deaths": 52,
+            "adr": 67.5,
+            "kast": 73.2,
+            "swing": 2.21,
+            "rating": 1.13
+          },
+          {
+            "player_id": 27076,
+            "nick": "Cu1God",
+            "country": "China",
+            "kills": 61,
+            "deaths": 59,
+            "adr": 83.9,
+            "kast": 64.6,
+            "swing": 0.3,
+            "rating": 1.08
+          },
+          {
+            "player_id": 27075,
+            "nick": "wiwi",
+            "country": "China",
+            "kills": 46,
+            "deaths": 59,
+            "adr": 60.4,
+            "kast": 67.1,
+            "swing": -1.18,
+            "rating": 0.91
+          },
+          {
+            "player_id": 27074,
+            "nick": "qin9",
+            "country": "China",
+            "kills": 54,
+            "deaths": 62,
+            "adr": 74.2,
+            "kast": 65.9,
+            "swing": -2.45,
+            "rating": 0.9
+          },
+          {
+            "player_id": 23799,
+            "nick": "madness",
+            "country": "China",
+            "kills": 48,
+            "deaths": 58,
+            "adr": 64.7,
+            "kast": 65.9,
+            "swing": -4.72,
+            "rating": 0.82
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Stallions",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 2,
+          "team": "Nora",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 3,
+          "team": "Stallions",
+          "action": "pick",
+          "map": "Anubis"
+        },
+        {
+          "step": 4,
+          "team": "Nora",
+          "action": "pick",
+          "map": "Mirage"
+        },
+        {
+          "step": 5,
+          "team": "Stallions",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 6,
+          "team": "Nora",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Nuke"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401386",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401386,
+      "hltv_url": "https://www.hltv.org/matches/2401386/without-a-roof-vs-detonate-nstlga-black-pearl-cup-2026",
+      "team_a": "Without a Roof",
+      "team_b": "DETONATE",
+      "team_a_id": 6914,
+      "team_b_id": 11336,
+      "score_team_a": 2,
+      "score_team_b": 0,
+      "winner": "Without a Roof",
+      "date": "2026-12-17",
+      "hour": "00",
+      "played_at": "2026-12-16T23:35Z",
+      "event": "NSTLGA Black Pearl Cup 2026",
+      "event_id": 9573,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Nuke",
+          "picked_by": "DETONATE",
+          "winner": "Without a Roof",
+          "score": "19:17"
+        },
+        {
+          "map": "Inferno",
+          "picked_by": "Without a Roof",
+          "winner": "Without a Roof",
+          "score": "13:11"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 13249,
+            "nick": "oSee",
+            "country": "United States",
+            "kills": 57,
+            "deaths": 36,
+            "adr": 98.2,
+            "kast": 76.7,
+            "swing": 5.43,
+            "rating": 1.54
+          },
+          {
+            "player_id": 9136,
+            "nick": "Brehze",
+            "country": "United States",
+            "kills": 59,
+            "deaths": 37,
+            "adr": 98.2,
+            "kast": 83.3,
+            "swing": 3.74,
+            "rating": 1.52
+          },
+          {
+            "player_id": 8797,
+            "nick": "Stewie2K",
+            "country": "United States",
+            "kills": 39,
+            "deaths": 37,
+            "adr": 77,
+            "kast": 80,
+            "swing": -1.48,
+            "rating": 1.08
+          },
+          {
+            "player_id": 8735,
+            "nick": "autimatic",
+            "country": "United States",
+            "kills": 38,
+            "deaths": 43,
+            "adr": 69.8,
+            "kast": 83.3,
+            "swing": -3.09,
+            "rating": 0.93
+          },
+          {
+            "player_id": 7253,
+            "nick": "steel",
+            "country": "Canada",
+            "kills": 28,
+            "deaths": 43,
+            "adr": 47.9,
+            "kast": 70,
+            "swing": -4.03,
+            "rating": 0.72
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 20786,
+            "nick": "tatm",
+            "country": "United States",
+            "kills": 40,
+            "deaths": 46,
+            "adr": 82.8,
+            "kast": 66.7,
+            "swing": 3.77,
+            "rating": 1.23
+          },
+          {
+            "player_id": 23410,
+            "nick": "CoolComs",
+            "country": "United Kingdom",
+            "kills": 47,
+            "deaths": 42,
+            "adr": 73,
+            "kast": 65,
+            "swing": 1.76,
+            "rating": 1.13
+          },
+          {
+            "player_id": 24681,
+            "nick": "SeRCEra",
+            "country": "United States",
+            "kills": 37,
+            "deaths": 46,
+            "adr": 67.2,
+            "kast": 68.3,
+            "swing": -0.93,
+            "rating": 0.96
+          },
+          {
+            "player_id": 20787,
+            "nick": "Pose1doNN",
+            "country": "United States",
+            "kills": 36,
+            "deaths": 35,
+            "adr": 58.2,
+            "kast": 71.7,
+            "swing": -0.38,
+            "rating": 0.95
+          },
+          {
+            "player_id": 20429,
+            "nick": "CrePoW",
+            "country": "Belgium",
+            "kills": 34,
+            "deaths": 52,
+            "adr": 72.1,
+            "kast": 51.7,
+            "swing": -4.86,
+            "rating": 0.73
+          }
+        ]
+      },
+      "lan": false,
+      "veto": [
+        {
+          "step": 1,
+          "team": "DETONATE",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 2,
+          "team": "Without a Roof",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 3,
+          "team": "DETONATE",
+          "action": "pick",
+          "map": "Nuke"
+        },
+        {
+          "step": 4,
+          "team": "Without a Roof",
+          "action": "pick",
+          "map": "Inferno"
+        },
+        {
+          "step": 5,
+          "team": "DETONATE",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 6,
+          "team": "Without a Roof",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Mirage"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
+    },
+    {
+      "match_id": "hltv-2401387",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401387,
+      "hltv_url": "https://www.hltv.org/matches/2401387/marsborne-vs-iowa-stormboar-nstlga-black-pearl-cup-2026",
+      "team_a": "Marsborne",
+      "team_b": "Iowa Stormboar",
+      "team_a_id": 13124,
+      "team_b_id": 13857,
+      "score_team_a": 2,
+      "score_team_b": 1,
+      "winner": "Marsborne",
+      "date": "2026-12-17",
+      "hour": "03",
+      "played_at": "2026-12-17T02:35Z",
+      "event": "NSTLGA Black Pearl Cup 2026",
+      "event_id": 9573,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Nuke",
+          "picked_by": "Iowa Stormboar",
+          "winner": "Iowa Stormboar",
+          "score": "10:13"
+        },
+        {
+          "map": "Inferno",
+          "picked_by": "Marsborne",
+          "winner": "Marsborne",
+          "score": "16:12"
+        },
+        {
+          "map": "Ancient",
+          "picked_by": "N/A",
+          "winner": "Marsborne",
+          "score": "13:2"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 22967,
+            "nick": "ogwizard",
+            "country": "United States",
+            "kills": 54,
+            "deaths": 29,
+            "adr": 86.5,
+            "kast": 81.8,
+            "swing": 3.35,
+            "rating": 1.42
+          },
+          {
+            "player_id": 18706,
+            "nick": "freshie",
+            "country": "Canada",
+            "kills": 55,
+            "deaths": 35,
+            "adr": 88.5,
+            "kast": 77.3,
+            "swing": 2.86,
+            "rating": 1.41
+          },
+          {
+            "player_id": 25524,
+            "nick": "WUMBO",
+            "country": "United States",
+            "kills": 56,
+            "deaths": 40,
+            "adr": 83.8,
+            "kast": 84.8,
+            "swing": 1.27,
+            "rating": 1.34
+          },
+          {
+            "player_id": 21620,
+            "nick": "nicx",
+            "country": "United States",
+            "kills": 46,
+            "deaths": 40,
+            "adr": 71.7,
+            "kast": 74.2,
+            "swing": -0.14,
+            "rating": 1.12
+          },
+          {
+            "player_id": 22069,
+            "nick": "Grizz",
+            "country": "United States",
+            "kills": 45,
+            "deaths": 48,
+            "adr": 79.1,
+            "kast": 78.8,
+            "swing": -0.19,
+            "rating": 1.07
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 24045,
+            "nick": "H0NeST",
+            "country": "Ukraine",
+            "kills": 53,
+            "deaths": 48,
+            "adr": 78.5,
+            "kast": 59.1,
+            "swing": 0.97,
+            "rating": 1.14
+          },
+          {
+            "player_id": 24669,
+            "nick": "Valter0k",
+            "country": "United States",
+            "kills": 37,
+            "deaths": 53,
+            "adr": 67.8,
+            "kast": 65.2,
+            "swing": 0.66,
+            "rating": 0.94
+          },
+          {
+            "player_id": 24191,
+            "nick": "nico1ajus",
+            "country": "Canada",
+            "kills": 40,
+            "deaths": 48,
+            "adr": 65.2,
+            "kast": 66.7,
+            "swing": 1.43,
+            "rating": 0.94
+          },
+          {
+            "player_id": 22267,
+            "nick": "mds",
+            "country": "United States",
+            "kills": 37,
+            "deaths": 57,
+            "adr": 71.2,
+            "kast": 68.2,
+            "swing": -4.09,
+            "rating": 0.75
+          },
+          {
+            "player_id": 24234,
+            "nick": "aelor",
+            "country": "United States",
+            "kills": 25,
+            "deaths": 51,
+            "adr": 42,
+            "kast": 53,
+            "swing": -6.41,
+            "rating": 0.52
+          }
+        ]
+      },
+      "lan": false,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Iowa Stormboar",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 2,
+          "team": "Marsborne",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 3,
+          "team": "Iowa Stormboar",
+          "action": "pick",
+          "map": "Nuke"
+        },
+        {
+          "step": 4,
+          "team": "Marsborne",
+          "action": "pick",
+          "map": "Inferno"
+        },
+        {
+          "step": 5,
+          "team": "Iowa Stormboar",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 6,
+          "team": "Marsborne",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Ancient"
+        }
+      ],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     }
   ],
   "teams": [
@@ -152772,7 +161725,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Enjoy",
       "region": "Russia",
       "world_ranking": 73,
-      "valve_ranking": 124,
+      "valve_ranking": 128,
       "average_player_age": 19.7,
       "current_winstreak": 0,
       "winrate": 41.2,
@@ -152791,7 +161744,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24923/nbl",
         "https://www.hltv.org/player/26861/flawix"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-ninjas-in-pyjamas",
@@ -152821,7 +161774,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20878/adamb",
         "https://www.hltv.org/player/23372/xkacpersky"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-mouz",
@@ -152850,7 +161803,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22279/pr",
         "https://www.hltv.org/player/24457/xelex"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-natus-vincere",
@@ -152880,7 +161833,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20127/w0nderful",
         "https://www.hltv.org/player/22673/makazze"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-pain",
@@ -152889,15 +161842,15 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "paiN",
       "region": "Brazil",
       "world_ranking": 52,
-      "valve_ranking": 61,
+      "valve_ranking": 64,
       "average_player_age": 23,
       "current_winstreak": 0,
-      "winrate": 60,
+      "winrate": 57.9,
       "map_winrates": {
-        "Dust2": 84.6,
+        "Dust2": 83.3,
         "Nuke": 66.7,
-        "Anubis": 57.1,
         "Cache": 54.5,
+        "Anubis": 50,
         "Ancient": 33.3,
         "Mirage": 30,
         "Inferno": 0
@@ -152910,7 +161863,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24477/gtw",
         "https://www.hltv.org/player/25087/rkzinho"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-tyloo",
@@ -152919,17 +161872,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "TYLOO",
       "region": "China",
       "world_ranking": 32,
-      "valve_ranking": 64,
+      "valve_ranking": 67,
       "average_player_age": 23.6,
-      "current_winstreak": 1,
-      "winrate": 41.2,
+      "current_winstreak": 2,
+      "winrate": 44.4,
       "map_winrates": {
-        "Cache": 75,
+        "Cache": 80,
         "Mirage": 50,
         "Inferno": 40,
         "Anubis": 37.5,
-        "Nuke": 20,
-        "Ancient": 0
+        "Ancient": 25,
+        "Nuke": 20
       },
       "coach_url": "https://www.hltv.org/coach/8601/zhoking",
       "player_urls": [
@@ -152939,7 +161892,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21825/l1hang",
         "https://www.hltv.org/player/24857/zero"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-fnatic",
@@ -152948,16 +161901,16 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "fnatic",
       "region": "Ukraine",
       "world_ranking": 26,
-      "valve_ranking": 23,
+      "valve_ranking": 24,
       "average_player_age": 22,
-      "current_winstreak": 2,
-      "winrate": 64.7,
+      "current_winstreak": 1,
+      "winrate": 64.9,
       "map_winrates": {
         "Nuke": 100,
-        "Anubis": 90,
-        "Cache": 75,
-        "Ancient": 73.7,
-        "Inferno": 60,
+        "Anubis": 84.6,
+        "Cache": 76.5,
+        "Ancient": 75,
+        "Inferno": 58.8,
         "Mirage": 33.3,
         "Dust2": 25
       },
@@ -152969,7 +161922,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24283/cairne",
         "https://www.hltv.org/player/25228/mazay"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-virtus-pro",
@@ -152997,7 +161950,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24950/aquars",
         "https://www.hltv.org/player/24952/to0ro"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-liquid",
@@ -153027,7 +161980,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/11630/jt",
         "https://www.hltv.org/player/24203/jorko"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-envy",
@@ -153036,15 +161989,15 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Envy",
       "region": "France",
       "world_ranking": 37,
-      "valve_ranking": 37,
+      "valve_ranking": 31,
       "average_player_age": 26.1,
-      "current_winstreak": 0,
-      "winrate": 50,
+      "current_winstreak": 2,
+      "winrate": 54.5,
       "map_winrates": {
-        "Inferno": 85.7,
-        "Ancient": 60,
+        "Inferno": 80,
+        "Ancient": 62.5,
+        "Cache": 50,
         "Dust2": 50,
-        "Cache": 37.5,
         "Nuke": 33.3,
         "Anubis": 28.6
       },
@@ -153056,7 +162009,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20482/kursy",
         "https://www.hltv.org/player/21969/graviti"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-g2",
@@ -153086,7 +162039,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20447/heavygod",
         "https://www.hltv.org/player/21062/matys"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-the-last-resort",
@@ -153116,7 +162069,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20908/bevve",
         "https://www.hltv.org/player/22192/vacancy"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-the-mongolz",
@@ -153145,7 +162098,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21809/910",
         "https://www.hltv.org/player/23402/cobrazera"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-luminosity",
@@ -153154,16 +162107,16 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Luminosity",
       "region": "Europe",
       "world_ranking": 34,
-      "valve_ranking": 28,
+      "valve_ranking": 27,
       "average_player_age": 24.6,
-      "current_winstreak": 4,
-      "winrate": 56.5,
+      "current_winstreak": 5,
+      "winrate": 58.3,
       "map_winrates": {
         "Mirage": 80,
-        "Inferno": 62.5,
+        "Inferno": 66.7,
         "Cache": 55.6,
-        "Ancient": 55.6,
-        "Dust2": 33.3,
+        "Ancient": 50,
+        "Dust2": 42.9,
         "Nuke": 25
       },
       "coach_url": "https://www.hltv.org/coach/2335/kakafu",
@@ -153174,7 +162127,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22047/yxngstxr",
         "https://www.hltv.org/player/22106/azuwu"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-astralis",
@@ -153203,7 +162156,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20304/staehr",
         "https://www.hltv.org/player/21217/ryu"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-faze",
@@ -153232,7 +162185,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22383/jcobbb",
         "https://www.hltv.org/player/22866/jboen"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-nrg",
@@ -153241,7 +162194,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "NRG",
       "region": "United States",
       "world_ranking": 41,
-      "valve_ranking": 54,
+      "valve_ranking": 60,
       "average_player_age": 27.1,
       "current_winstreak": 0,
       "winrate": 46.2,
@@ -153261,7 +162214,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/13578/grim",
         "https://www.hltv.org/player/20333/jeorge"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-without-a-roof",
@@ -153271,14 +162224,14 @@ window.CS2EDGE_HLTV_DATA = {
       "region": "United States",
       "world_ranking": 172,
       "valve_ranking": 110,
-      "average_player_age": 28,
-      "current_winstreak": 0,
-      "winrate": 72.7,
+      "average_player_age": null,
+      "current_winstreak": 1,
+      "winrate": 73.9,
       "map_winrates": {
         "Cache": 100,
-        "Inferno": 75,
+        "Inferno": 76.9,
+        "Nuke": 75,
         "Mirage": 66.7,
-        "Nuke": 66.7,
         "Ancient": 62.5,
         "Dust2": 61.5
       },
@@ -153287,10 +162240,9 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/8735/autimatic",
         "https://www.hltv.org/player/8797/stewie2k",
         "https://www.hltv.org/player/9136/brehze",
-        "https://www.hltv.org/player/13249/osee",
-        "https://www.hltv.org/player/17372/fang"
+        "https://www.hltv.org/player/13249/osee"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-spirit",
@@ -153319,7 +162271,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20423/zont1x",
         "https://www.hltv.org/player/21167/donk"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-heroic",
@@ -153328,16 +162280,16 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "HEROIC",
       "region": "Sweden",
       "world_ranking": 30,
-      "valve_ranking": 26,
+      "valve_ranking": 25,
       "average_player_age": 22.9,
-      "current_winstreak": 0,
-      "winrate": 61.5,
+      "current_winstreak": 2,
+      "winrate": 64.3,
       "map_winrates": {
-        "Cache": 70,
-        "Inferno": 70,
-        "Nuke": 70,
+        "Inferno": 75,
+        "Cache": 72.7,
         "Ancient": 70,
-        "Mirage": 50,
+        "Nuke": 63.6,
+        "Mirage": 55.6,
         "Dust2": 27.3
       },
       "coach_url": "https://www.hltv.org/coach/922/snappi",
@@ -153348,7 +162300,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21239/martinezsa",
         "https://www.hltv.org/player/21983/chr1zn"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-nexus",
@@ -153360,14 +162312,14 @@ window.CS2EDGE_HLTV_DATA = {
       "valve_ranking": 55,
       "average_player_age": 22.7,
       "current_winstreak": 0,
-      "winrate": 58.5,
+      "winrate": 60,
       "map_winrates": {
-        "Mirage": 66.7,
         "Anubis": 65,
         "Ancient": 64.7,
-        "Cache": 53.8,
+        "Mirage": 63.6,
+        "Cache": 58.3,
         "Inferno": 50,
-        "Dust2": 43.5
+        "Dust2": 45.5
       },
       "coach_url": "https://www.hltv.org/coach/21118/h4rder",
       "player_urls": [
@@ -153377,7 +162329,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20872/nexius",
         "https://www.hltv.org/player/25331/holy"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-big",
@@ -153407,7 +162359,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/15165/blamef",
         "https://www.hltv.org/player/22884/gr1ks"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-havu",
@@ -153416,7 +162368,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "HAVU",
       "region": "Finland",
       "world_ranking": 184,
-      "valve_ranking": 127,
+      "valve_ranking": 132,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 40,
@@ -153435,7 +162387,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22211/ottob",
         "https://www.hltv.org/player/24995/8juho8"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-spirit-academy",
@@ -153463,7 +162415,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25622/netrix",
         "https://www.hltv.org/player/25911/s1nside"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-nemiga",
@@ -153475,14 +162427,14 @@ window.CS2EDGE_HLTV_DATA = {
       "valve_ranking": 14,
       "average_player_age": 21.6,
       "current_winstreak": 0,
-      "winrate": 66.7,
+      "winrate": 63.3,
       "map_winrates": {
-        "Ancient": 86.7,
+        "Ancient": 84.6,
         "Nuke": 72.7,
-        "Anubis": 66.7,
-        "Dust2": 64.3,
-        "Cache": 53.8,
-        "Mirage": 41.7,
+        "Dust2": 61.5,
+        "Anubis": 60,
+        "Cache": 58.3,
+        "Mirage": 36.4,
         "Inferno": 0
       },
       "coach_url": "https://www.hltv.org/coach/13976/box",
@@ -153493,7 +162445,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23317/khan",
         "https://www.hltv.org/player/23319/syph0"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-furia",
@@ -153523,7 +162475,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/15631/kscerato",
         "https://www.hltv.org/player/24144/molodoy"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-100-thieves",
@@ -153553,7 +162505,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22695/sirah",
         "https://www.hltv.org/player/23397/poiii"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-ground-zero",
@@ -153562,7 +162514,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Ground Zero",
       "region": "Australia",
       "world_ranking": 149,
-      "valve_ranking": 145,
+      "valve_ranking": 152,
       "average_player_age": 24.3,
       "current_winstreak": 0,
       "winrate": 47.4,
@@ -153582,7 +162534,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22629/omichella",
         "https://www.hltv.org/player/23346/vision"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-lynn-vision",
@@ -153591,16 +162543,16 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Lynn Vision",
       "region": "China",
       "world_ranking": 38,
-      "valve_ranking": 43,
+      "valve_ranking": 47,
       "average_player_age": 23.4,
       "current_winstreak": 0,
-      "winrate": 70,
+      "winrate": 66.7,
       "map_winrates": {
         "Cache": 100,
         "Dust2": 75,
-        "Inferno": 71.4,
+        "Inferno": 62.5,
         "Nuke": 57.1,
-        "Ancient": 55.6,
+        "Ancient": 50,
         "Anubis": 0
       },
       "coach_url": "https://www.hltv.org/coach/24028/gum",
@@ -153611,7 +162563,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22922/emiliaqaq",
         "https://www.hltv.org/player/23100/c4llm3su3"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-xi",
@@ -153620,7 +162572,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "XI",
       "region": "Denmark",
       "world_ranking": 159,
-      "valve_ranking": 219,
+      "valve_ranking": 224,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 40,
@@ -153638,7 +162590,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24106/emili0",
         "https://www.hltv.org/player/24738/egelund"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-mibr",
@@ -153647,7 +162599,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "MIBR",
       "region": "Brazil",
       "world_ranking": 18,
-      "valve_ranking": 21,
+      "valve_ranking": 22,
       "average_player_age": 22.8,
       "current_winstreak": 0,
       "winrate": 52.6,
@@ -153667,7 +162619,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21288/venomzera",
         "https://www.hltv.org/player/22570/tomaszin"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-imperial",
@@ -153676,7 +162628,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Imperial",
       "region": "Brazil",
       "world_ranking": 39,
-      "valve_ranking": 33,
+      "valve_ranking": 34,
       "average_player_age": 24.6,
       "current_winstreak": 0,
       "winrate": 65.5,
@@ -153696,7 +162648,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22564/noway",
         "https://www.hltv.org/player/22965/saadzin"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-vitality",
@@ -153725,7 +162677,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/16693/flamez",
         "https://www.hltv.org/player/18462/mezii"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-turma-do-pagode",
@@ -153734,18 +162686,18 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Turma do Pagode",
       "region": "Brazil",
       "world_ranking": 124,
-      "valve_ranking": 118,
+      "valve_ranking": 122,
       "average_player_age": 28.2,
       "current_winstreak": 0,
-      "winrate": 54.8,
+      "winrate": 53.3,
       "map_winrates": {
         "Inferno": 100,
-        "Ancient": 69.6,
         "Cache": 66.7,
-        "Anubis": 46.2,
-        "Dust2": 44.4,
+        "Ancient": 63.6,
+        "Anubis": 50,
+        "Dust2": 46.7,
         "Mirage": 40,
-        "Nuke": 33.3
+        "Nuke": 30.8
       },
       "coach_url": "https://www.hltv.org/coach/20626/xamp",
       "player_urls": [
@@ -153755,7 +162707,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/17553/pesadelo",
         "https://www.hltv.org/player/20897/matios"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-lilmix",
@@ -153764,16 +162716,16 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Lilmix",
       "region": "Sweden",
       "world_ranking": 156,
-      "valve_ranking": 197,
+      "valve_ranking": 182,
       "average_player_age": 20.2,
-      "current_winstreak": 0,
-      "winrate": 37.5,
+      "current_winstreak": 1,
+      "winrate": 38.5,
       "map_winrates": {
-        "Inferno": 100,
-        "Dust2": 66.7,
-        "Cache": 50,
-        "Ancient": 44.4,
-        "Mirage": 21.4,
+        "Dust2": 71.4,
+        "Inferno": 66.7,
+        "Ancient": 50,
+        "Cache": 33.3,
+        "Mirage": 23.5,
         "Anubis": 16.7
       },
       "coach_url": "https://www.hltv.org/coach/17768/hechtikal",
@@ -153784,7 +162736,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25483/chucker",
         "https://www.hltv.org/player/26254/tqezo"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-rooster",
@@ -153793,7 +162745,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Rooster",
       "region": "Australia",
       "world_ranking": 134,
-      "valve_ranking": 167,
+      "valve_ranking": 173,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 50,
@@ -153812,7 +162764,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/17390/adk",
         "https://www.hltv.org/player/17392/rekonz"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-gamerlegion",
@@ -153821,7 +162773,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "GamerLegion",
       "region": "Europe",
       "world_ranking": 29,
-      "valve_ranking": 40,
+      "valve_ranking": 39,
       "average_player_age": 24,
       "current_winstreak": 0,
       "winrate": 50,
@@ -153842,7 +162794,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20994/fl4mus",
         "https://www.hltv.org/player/23766/hypex"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-9z",
@@ -153851,7 +162803,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "9z",
       "region": "South America",
       "world_ranking": 23,
-      "valve_ranking": 44,
+      "valve_ranking": 45,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 23.5,
@@ -153870,7 +162822,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20394/luchov",
         "https://www.hltv.org/player/22613/huasopeek"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-jijiehao",
@@ -153879,7 +162831,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "JiJieHao",
       "region": "Asia",
       "world_ranking": 43,
-      "valve_ranking": 39,
+      "valve_ranking": 40,
       "average_player_age": 25.8,
       "current_winstreak": 0,
       "winrate": 65.2,
@@ -153899,7 +162851,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/18790/cacanito",
         "https://www.hltv.org/player/22419/0samas"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-big-academy",
@@ -153908,14 +162860,14 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "BIG Academy",
       "region": "Europe",
       "world_ranking": 105,
-      "valve_ranking": 319,
+      "valve_ranking": 194,
       "average_player_age": 21.6,
-      "current_winstreak": 1,
-      "winrate": 33.3,
+      "current_winstreak": 0,
+      "winrate": 36.4,
       "map_winrates": {
-        "Ancient": 66.7,
-        "Mirage": 40,
-        "Dust2": 33.3,
+        "Ancient": 60,
+        "Mirage": 42.9,
+        "Dust2": 40,
         "Cache": 0,
         "Anubis": 0
       },
@@ -153927,7 +162879,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25119/aze",
         "https://www.hltv.org/player/25676/hrdina"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-9ine",
@@ -153936,17 +162888,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "9INE",
       "region": "Poland",
       "world_ranking": 115,
-      "valve_ranking": 104,
+      "valve_ranking": 95,
       "average_player_age": null,
-      "current_winstreak": 0,
-      "winrate": 50,
+      "current_winstreak": 1,
+      "winrate": 47.4,
       "map_winrates": {
-        "Cache": 77.8,
+        "Cache": 70,
+        "Ancient": 50,
         "Mirage": 50,
-        "Ancient": 42.9,
-        "Anubis": 33.3,
-        "Nuke": 33.3,
-        "Dust2": 25
+        "Anubis": 28.6,
+        "Dust2": 25,
+        "Nuke": 25
       },
       "coach_url": "https://www.hltv.org/coach/921/berry",
       "player_urls": [
@@ -153954,7 +162906,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20637/b1elany",
         "https://www.hltv.org/player/21715/flayy"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-legion",
@@ -153963,7 +162915,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Legion",
       "region": "Pakistan",
       "world_ranking": 217,
-      "valve_ranking": 284,
+      "valve_ranking": 282,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 22.2,
@@ -153981,7 +162933,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22456/bullet",
         "https://www.hltv.org/player/23744/hf"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-sangal",
@@ -153990,7 +162942,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Sangal",
       "region": "Europe",
       "world_ranking": 40,
-      "valve_ranking": 35,
+      "valve_ranking": 33,
       "average_player_age": 22,
       "current_winstreak": 0,
       "winrate": 69.8,
@@ -154010,7 +162962,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25110/r4dyx",
         "https://www.hltv.org/player/25253/joey"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-navi-junior",
@@ -154019,17 +162971,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "NAVI Junior",
       "region": "Europe",
       "world_ranking": 180,
-      "valve_ranking": 89,
+      "valve_ranking": 87,
       "average_player_age": null,
       "current_winstreak": 2,
-      "winrate": 51.6,
+      "winrate": 50,
       "map_winrates": {
         "Anubis": 78.6,
-        "Mirage": 75,
-        "Dust2": 46.2,
+        "Mirage": 73.3,
+        "Dust2": 41.7,
         "Cache": 28.6,
         "Nuke": 16.7,
-        "Ancient": 12.5
+        "Ancient": 14.3
       },
       "coach_url": "https://www.hltv.org/coach/9574/snatchie",
       "player_urls": [
@@ -154038,7 +162990,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25478/skizzyee",
         "https://www.hltv.org/player/25675/kodak"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-arcred",
@@ -154047,7 +162999,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "ARCRED",
       "region": "Uzbekistan",
       "world_ranking": 168,
-      "valve_ranking": 169,
+      "valve_ranking": 175,
       "average_player_age": 22.8,
       "current_winstreak": 0,
       "winrate": 50,
@@ -154066,7 +163018,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23386/kumao",
         "https://www.hltv.org/player/24919/arspower"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-og",
@@ -154075,7 +163027,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "OG",
       "region": "Europe",
       "world_ranking": 86,
-      "valve_ranking": 150,
+      "valve_ranking": 157,
       "average_player_age": 25.6,
       "current_winstreak": 0,
       "winrate": 50,
@@ -154095,7 +163047,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21779/nut-nut",
         "https://www.hltv.org/player/22481/chucky"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-saw",
@@ -154104,14 +163056,14 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "SAW",
       "region": "Portugal",
       "world_ranking": 46,
-      "valve_ranking": 48,
+      "valve_ranking": 44,
       "average_player_age": 26.2,
-      "current_winstreak": 0,
-      "winrate": 65.7,
+      "current_winstreak": 2,
+      "winrate": 67.6,
       "map_winrates": {
+        "Nuke": 75,
+        "Ancient": 75,
         "Cache": 70,
-        "Nuke": 70,
-        "Ancient": 70,
         "Inferno": 66.7,
         "Anubis": 60,
         "Dust2": 36.4
@@ -154124,7 +163076,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23140/krazy",
         "https://www.hltv.org/player/24634/jayy2s"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-sinners",
@@ -154133,8 +163085,8 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "SINNERS",
       "region": "Europe",
       "world_ranking": 35,
-      "valve_ranking": 31,
-      "average_player_age": 25.3,
+      "valve_ranking": 29,
+      "average_player_age": null,
       "current_winstreak": 3,
       "winrate": 63,
       "map_winrates": {
@@ -154150,10 +163102,9 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/11199/beastik",
         "https://www.hltv.org/player/12810/shock",
         "https://www.hltv.org/player/21113/modo",
-        "https://www.hltv.org/player/23295/kisserek",
         "https://www.hltv.org/player/23459/stressarn"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-1win",
@@ -154162,7 +163113,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "1win",
       "region": "Russia",
       "world_ranking": 10,
-      "valve_ranking": 10,
+      "valve_ranking": 8,
       "average_player_age": 24.4,
       "current_winstreak": 0,
       "winrate": 66.7,
@@ -154182,7 +163133,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20101/fame",
         "https://www.hltv.org/player/21348/artfr0st"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-addice",
@@ -154211,7 +163162,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23226/panic",
         "https://www.hltv.org/player/23713/p3nny"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-infinite",
@@ -154220,16 +163171,16 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "INFINITE",
       "region": "Europe",
       "world_ranking": 79,
-      "valve_ranking": 78,
+      "valve_ranking": 85,
       "average_player_age": 25.4,
       "current_winstreak": 0,
-      "winrate": 36.6,
+      "winrate": 35.7,
       "map_winrates": {
         "Ancient": 53.3,
-        "Cache": 46.2,
-        "Nuke": 44.4,
+        "Nuke": 50,
+        "Cache": 42.9,
         "Mirage": 40,
-        "Dust2": 33.3,
+        "Dust2": 31.8,
         "Inferno": 23.1
       },
       "coach_url": "https://www.hltv.org/coach/20068/tionix",
@@ -154240,7 +163191,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20358/volt",
         "https://www.hltv.org/player/20870/sl3nd"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-masonic",
@@ -154249,15 +163200,15 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "MASONIC",
       "region": "Denmark",
       "world_ranking": 167,
-      "valve_ranking": 225,
+      "valve_ranking": 204,
       "average_player_age": null,
-      "current_winstreak": 0,
-      "winrate": 33.3,
+      "current_winstreak": 2,
+      "winrate": 41.2,
       "map_winrates": {
         "Inferno": 100,
-        "Cache": 57.1,
-        "Nuke": 55.6,
-        "Anubis": 50,
+        "Anubis": 66.7,
+        "Cache": 62.5,
+        "Nuke": 60,
         "Ancient": 28.6,
         "Dust2": 20,
         "Mirage": 16.7
@@ -154269,7 +163220,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23334/bukhavez",
         "https://www.hltv.org/player/24105/botman"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-procyon",
@@ -154278,7 +163229,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Procyon",
       "region": "Argentina",
       "world_ranking": 103,
-      "valve_ranking": 138,
+      "valve_ranking": 141,
       "average_player_age": 24.9,
       "current_winstreak": 0,
       "winrate": 62.1,
@@ -154299,7 +163250,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23549/maxoff",
         "https://www.hltv.org/player/25106/next"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-megoshort",
@@ -154308,7 +163259,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "megoshort",
       "region": "Sweden",
       "world_ranking": 132,
-      "valve_ranking": 157,
+      "valve_ranking": 139,
       "average_player_age": 28,
       "current_winstreak": 0,
       "winrate": 28.6,
@@ -154328,7 +163279,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/14316/zen",
         "https://www.hltv.org/player/17769/twinkey"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-honv-d",
@@ -154337,17 +163288,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Honvéd",
       "region": "Hungary",
       "world_ranking": 125,
-      "valve_ranking": 200,
+      "valve_ranking": 196,
       "average_player_age": 22.9,
       "current_winstreak": 1,
-      "winrate": 23.1,
+      "winrate": 25,
       "map_winrates": {
         "Cache": 50,
         "Mirage": 42.9,
+        "Inferno": 40,
         "Ancient": 40,
-        "Inferno": 33.3,
         "Nuke": 33.3,
-        "Dust2": 23.1
+        "Dust2": 25
       },
       "coach_url": null,
       "player_urls": [
@@ -154357,7 +163308,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25055/martinez",
         "https://www.hltv.org/player/25059/zs0lt1"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-mouz-nxt",
@@ -154366,7 +163317,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "MOUZ NXT",
       "region": "Europe",
       "world_ranking": 114,
-      "valve_ranking": 154,
+      "valve_ranking": 159,
       "average_player_age": 18.3,
       "current_winstreak": 0,
       "winrate": 40.5,
@@ -154387,7 +163338,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25387/esx",
         "https://www.hltv.org/player/25593/mixer"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-bth",
@@ -154416,7 +163367,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26955/adr",
         "https://www.hltv.org/player/26956/sai"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-b8",
@@ -154425,15 +163376,15 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "B8",
       "region": "Ukraine",
       "world_ranking": 25,
-      "valve_ranking": 25,
+      "valve_ranking": 23,
       "average_player_age": 21.1,
-      "current_winstreak": 0,
-      "winrate": 55,
+      "current_winstreak": 2,
+      "winrate": 59.1,
       "map_winrates": {
-        "Mirage": 77.8,
+        "Mirage": 72.7,
         "Ancient": 57.1,
         "Cache": 50,
-        "Dust2": 30,
+        "Dust2": 41.7,
         "Nuke": 28.6,
         "Inferno": 0
       },
@@ -154445,7 +163396,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23643/esenthial",
         "https://www.hltv.org/player/25619/s1zzi"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-saw-youngsters",
@@ -154454,7 +163405,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "SAW Youngsters",
       "region": "Portugal",
       "world_ranking": 133,
-      "valve_ranking": 155,
+      "valve_ranking": 153,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 45.5,
@@ -154473,7 +163424,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23559/snowiee",
         "https://www.hltv.org/player/25208/jerk0z"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-eternal-fire",
@@ -154482,16 +163433,16 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Eternal Fire",
       "region": "Europe",
       "world_ranking": 19,
-      "valve_ranking": 24,
+      "valve_ranking": 30,
       "average_player_age": 24.3,
       "current_winstreak": 0,
-      "winrate": 68.9,
+      "winrate": 64.6,
       "map_winrates": {
-        "Cache": 75,
-        "Ancient": 72.7,
-        "Inferno": 66.7,
-        "Dust2": 63.2,
-        "Anubis": 52.9,
+        "Inferno": 70,
+        "Cache": 68.2,
+        "Ancient": 66.7,
+        "Dust2": 60,
+        "Anubis": 50,
         "Mirage": 38.5
       },
       "coach_url": "https://www.hltv.org/coach/2794/fabre",
@@ -154502,7 +163453,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21452/kvem",
         "https://www.hltv.org/player/22361/jottaaa"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-falcons",
@@ -154530,7 +163481,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/12018/teses",
         "https://www.hltv.org/player/19230/m0nesy"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-quazar",
@@ -154539,16 +163490,16 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "QUAZAR",
       "region": "Russia",
       "world_ranking": 140,
-      "valve_ranking": 94,
+      "valve_ranking": 97,
       "average_player_age": 21.6,
       "current_winstreak": 0,
-      "winrate": 57.1,
+      "winrate": 55,
       "map_winrates": {
-        "Nuke": 83.3,
         "Cache": 80,
-        "Mirage": 50,
+        "Nuke": 80,
         "Dust2": 50,
         "Inferno": 50,
+        "Mirage": 44.4,
         "Anubis": 37.5
       },
       "coach_url": "https://www.hltv.org/coach/19239/44",
@@ -154559,7 +163510,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24900/newt",
         "https://www.hltv.org/player/25077/kaiori"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-detonate",
@@ -154568,17 +163519,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "DETONATE",
       "region": "United States",
       "world_ranking": 129,
-      "valve_ranking": 156,
+      "valve_ranking": 166,
       "average_player_age": 25.2,
       "current_winstreak": 0,
-      "winrate": 59.4,
+      "winrate": 57.6,
       "map_winrates": {
         "Cache": 75,
-        "Inferno": 66.7,
         "Ancient": 66.7,
-        "Nuke": 57.1,
+        "Inferno": 60,
         "Anubis": 54.5,
-        "Mirage": 50
+        "Mirage": 50,
+        "Nuke": 50
       },
       "coach_url": "https://www.hltv.org/coach/24071/ynot",
       "player_urls": [
@@ -154588,7 +163539,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23410/coolcoms",
         "https://www.hltv.org/player/24681/sercera"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-leo",
@@ -154597,7 +163548,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Leo",
       "region": "Europe",
       "world_ranking": 109,
-      "valve_ranking": 119,
+      "valve_ranking": 121,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 50,
@@ -154610,14 +163561,14 @@ window.CS2EDGE_HLTV_DATA = {
         "Dust2": 36.7,
         "Anubis": 25
       },
-      "coach_url": "https://www.hltv.org/coach/18228/rjy",
+      "coach_url": null,
       "player_urls": [
         "https://www.hltv.org/player/19742/drac",
         "https://www.hltv.org/player/20794/leen",
         "https://www.hltv.org/player/21780/next1me",
         "https://www.hltv.org/player/24474/aimy"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-hotu",
@@ -154626,17 +163577,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "HOTU",
       "region": "Russia",
       "world_ranking": 27,
-      "valve_ranking": 27,
+      "valve_ranking": 28,
       "average_player_age": 24.4,
-      "current_winstreak": 0,
-      "winrate": 62.5,
+      "current_winstreak": 1,
+      "winrate": 63.2,
       "map_winrates": {
         "Mirage": 100,
-        "Dust2": 72.7,
-        "Cache": 71.4,
-        "Nuke": 66.7,
+        "Cache": 75,
+        "Nuke": 75,
+        "Dust2": 69.2,
         "Ancient": 57.1,
-        "Anubis": 16.7
+        "Anubis": 14.3
       },
       "coach_url": "https://www.hltv.org/coach/964/mou",
       "player_urls": [
@@ -154646,7 +163597,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22535/dwushka",
         "https://www.hltv.org/player/24806/frontales"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-genone",
@@ -154655,7 +163606,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "GenOne",
       "region": "France",
       "world_ranking": 161,
-      "valve_ranking": 129,
+      "valve_ranking": 130,
       "average_player_age": 27.5,
       "current_winstreak": 1,
       "winrate": 38.2,
@@ -154675,7 +163626,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21971/brooxsy",
         "https://www.hltv.org/player/25388/bl4sez"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-metizport",
@@ -154684,17 +163635,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Metizport",
       "region": "Europe",
       "world_ranking": 55,
-      "valve_ranking": 51,
+      "valve_ranking": 58,
       "average_player_age": 24.7,
-      "current_winstreak": 2,
-      "winrate": 53.1,
+      "current_winstreak": 0,
+      "winrate": 50,
       "map_winrates": {
         "Ancient": 66.7,
         "Cache": 55.6,
-        "Inferno": 54.5,
-        "Nuke": 50,
+        "Inferno": 50,
+        "Nuke": 47.1,
         "Mirage": 46.7,
-        "Anubis": 44.4
+        "Anubis": 36.4
       },
       "coach_url": "https://www.hltv.org/coach/20619/vins",
       "player_urls": [
@@ -154704,7 +163655,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19069/forsyy",
         "https://www.hltv.org/player/24083/mail09"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-baks",
@@ -154713,27 +163664,14 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "BAKS",
       "region": "Russia",
       "world_ranking": 74,
-      "valve_ranking": 111,
-      "average_player_age": 24.5,
+      "valve_ranking": null,
+      "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 50,
-      "map_winrates": {
-        "Mirage": 63.2,
-        "Cache": 61.4,
-        "Ancient": 53.3,
-        "Nuke": 52.4,
-        "Dust2": 31.8,
-        "Inferno": 29.4
-      },
-      "coach_url": "https://www.hltv.org/coach/925/xoma",
-      "player_urls": [
-        "https://www.hltv.org/player/17508/glowiing",
-        "https://www.hltv.org/player/19882/norwi",
-        "https://www.hltv.org/player/22039/danistzz",
-        "https://www.hltv.org/player/24316/whisper",
-        "https://www.hltv.org/player/25509/turbo"
-      ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "map_winrates": {},
+      "coach_url": null,
+      "player_urls": [],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-illyrians",
@@ -154742,17 +163680,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Illyrians",
       "region": "Kosovo",
       "world_ranking": 111,
-      "valve_ranking": 128,
+      "valve_ranking": 136,
       "average_player_age": 25.6,
       "current_winstreak": 0,
-      "winrate": 52,
+      "winrate": 46,
       "map_winrates": {
-        "Cache": 68.2,
-        "Anubis": 62.5,
-        "Mirage": 55.6,
-        "Ancient": 45.8,
-        "Inferno": 42.9,
-        "Dust2": 39.5,
+        "Cache": 65.2,
+        "Anubis": 55.6,
+        "Mirage": 54.1,
+        "Ancient": 41.7,
+        "Dust2": 40.5,
+        "Inferno": 37.5,
         "Nuke": 0
       },
       "coach_url": null,
@@ -154763,7 +163701,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22199/lewis",
         "https://www.hltv.org/player/23300/rosoneriii"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-eyeballers",
@@ -154772,18 +163710,18 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "EYEBALLERS",
       "region": "Sweden",
       "world_ranking": 83,
-      "valve_ranking": 87,
+      "valve_ranking": 86,
       "average_player_age": null,
       "current_winstreak": 0,
-      "winrate": 33.3,
+      "winrate": 35.7,
       "map_winrates": {
-        "Mirage": 66.7,
+        "Mirage": 60,
+        "Dust2": 57.1,
         "Anubis": 50,
         "Inferno": 50,
-        "Dust2": 40,
-        "Nuke": 25,
-        "Ancient": 0,
-        "Cache": 0
+        "Cache": 33.3,
+        "Nuke": 20,
+        "Ancient": 0
       },
       "coach_url": "https://www.hltv.org/coach/434/pita",
       "player_urls": [
@@ -154792,7 +163730,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20879/maxster",
         "https://www.hltv.org/player/21012/ro1f"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-villainous",
@@ -154801,7 +163739,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Villainous",
       "region": "North America",
       "world_ranking": 204,
-      "valve_ranking": 264,
+      "valve_ranking": 269,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 36.8,
@@ -154820,7 +163758,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25646/bright",
         "https://www.hltv.org/player/25874/burglar"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-monte",
@@ -154829,14 +163767,16 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Monte",
       "region": "Europe",
       "world_ranking": 119,
-      "valve_ranking": null,
-      "average_player_age": 25.4,
+      "valve_ranking": 112,
+      "average_player_age": 25.5,
       "current_winstreak": 1,
-      "winrate": 75,
+      "winrate": 71.4,
       "map_winrates": {
-        "Nuke": 100,
-        "Mirage": 100,
-        "Cache": 66.7
+        "Ancient": 100,
+        "Cache": 80,
+        "Dust2": 66.7,
+        "Nuke": 66.7,
+        "Mirage": 50
       },
       "coach_url": "https://www.hltv.org/coach/8447/tc",
       "player_urls": [
@@ -154846,7 +163786,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/18571/cypher",
         "https://www.hltv.org/player/24281/st0m4k"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-aurora",
@@ -154875,7 +163815,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19677/kyxsan",
         "https://www.hltv.org/player/21243/wicadia"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-lag",
@@ -154884,7 +163824,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "LAG",
       "region": "United States",
       "world_ranking": 108,
-      "valve_ranking": 84,
+      "valve_ranking": 89,
       "average_player_age": 26.9,
       "current_winstreak": 2,
       "winrate": 73.5,
@@ -154904,7 +163844,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19128/slight",
         "https://www.hltv.org/player/22552/sandman"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-lazer-cats",
@@ -154913,16 +163853,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Lazer Cats",
       "region": "Ukraine",
       "world_ranking": 145,
-      "valve_ranking": 86,
+      "valve_ranking": 70,
       "average_player_age": null,
       "current_winstreak": 0,
-      "winrate": 52.9,
+      "winrate": 58.3,
       "map_winrates": {
-        "Anubis": 71.4,
-        "Ancient": 50,
-        "Dust2": 50,
-        "Mirage": 33.3,
-        "Inferno": 25
+        "Anubis": 62.5,
+        "Dust2": 60,
+        "Ancient": 58.3,
+        "Nuke": 50,
+        "Inferno": 40,
+        "Mirage": 33.3
       },
       "coach_url": "https://www.hltv.org/coach/24085/monarrrh",
       "player_urls": [
@@ -154931,7 +163872,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24204/kiy0o",
         "https://www.hltv.org/player/24325/tripex17"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-bestia",
@@ -154940,7 +163881,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "BESTIA",
       "region": "Brazil",
       "world_ranking": 60,
-      "valve_ranking": 62,
+      "valve_ranking": 66,
       "average_player_age": 23.5,
       "current_winstreak": 0,
       "winrate": 60,
@@ -154960,7 +163901,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20607/buda",
         "https://www.hltv.org/player/24863/timo"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-kzg",
@@ -154969,7 +163910,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "KZG",
       "region": "Australia",
       "world_ranking": 190,
-      "valve_ranking": 301,
+      "valve_ranking": 303,
       "average_player_age": 26,
       "current_winstreak": 0,
       "winrate": 37.5,
@@ -154988,7 +163929,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21463/mechanical",
         "https://www.hltv.org/player/24016/kras"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-rune-eaters",
@@ -154997,7 +163938,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Rune Eaters",
       "region": "Kazakhstan",
       "world_ranking": 170,
-      "valve_ranking": 146,
+      "valve_ranking": 149,
       "average_player_age": 23.1,
       "current_winstreak": 0,
       "winrate": 35.7,
@@ -155016,7 +163957,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23543/demente",
         "https://www.hltv.org/player/23598/noni"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-wildcard",
@@ -155025,7 +163966,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Wildcard",
       "region": "North America",
       "world_ranking": 42,
-      "valve_ranking": 41,
+      "valve_ranking": 43,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 60.9,
@@ -155044,7 +163985,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/17378/reck",
         "https://www.hltv.org/player/18838/hext"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-unity",
@@ -155053,7 +163994,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "UNiTY",
       "region": "Europe",
       "world_ranking": 65,
-      "valve_ranking": 63,
+      "valve_ranking": 65,
       "average_player_age": 24.2,
       "current_winstreak": 0,
       "winrate": 72.7,
@@ -155073,7 +164014,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21165/m1key",
         "https://www.hltv.org/player/24584/sn0w"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-flyquest-red",
@@ -155082,7 +164023,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "FlyQuest RED",
       "region": "United States",
       "world_ranking": 202,
-      "valve_ranking": 362,
+      "valve_ranking": 361,
       "average_player_age": 26.1,
       "current_winstreak": 0,
       "winrate": 20,
@@ -155101,7 +164042,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22111/vanessa",
         "https://www.hltv.org/player/23391/fawx"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-aurora-young-blud",
@@ -155126,7 +164067,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25324/meetyoxanaji",
         "https://www.hltv.org/player/26925/ms2180"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-m80",
@@ -155135,7 +164076,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "M80",
       "region": "United States",
       "world_ranking": 33,
-      "valve_ranking": 30,
+      "valve_ranking": 37,
       "average_player_age": 25.1,
       "current_winstreak": 0,
       "winrate": 47.6,
@@ -155155,7 +164096,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21665/jba",
         "https://www.hltv.org/player/22921/lake"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-betboom",
@@ -155164,7 +164105,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "BETBOOM",
       "region": "Russia",
       "world_ranking": 9,
-      "valve_ranking": 8,
+      "valve_ranking": 10,
       "average_player_age": 25.3,
       "current_winstreak": 0,
       "winrate": 50,
@@ -155185,7 +164126,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20357/d1ledez",
         "https://www.hltv.org/player/21667/magnojez"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-parivision",
@@ -155214,7 +164155,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22471/xielo",
         "https://www.hltv.org/player/23685/zweih"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-legacy",
@@ -155224,7 +164165,7 @@ window.CS2EDGE_HLTV_DATA = {
       "region": "Brazil",
       "world_ranking": 16,
       "valve_ranking": 15,
-      "average_player_age": 24.3,
+      "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 25,
       "map_winrates": {
@@ -155240,10 +164181,9 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/12521/art",
         "https://www.hltv.org/player/15698/dumau",
         "https://www.hltv.org/player/19045/latto",
-        "https://www.hltv.org/player/19869/try",
-        "https://www.hltv.org/player/22182/ksloks"
+        "https://www.hltv.org/player/19869/try"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-the-huns",
@@ -155252,7 +164192,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "The Huns",
       "region": "Mongolia",
       "world_ranking": 121,
-      "valve_ranking": 136,
+      "valve_ranking": 140,
       "average_player_age": 22.4,
       "current_winstreak": 0,
       "winrate": 50,
@@ -155272,7 +164212,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26013/darkmeister",
         "https://www.hltv.org/player/26124/bexyz"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-regain",
@@ -155281,7 +164221,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "regain",
       "region": "United States",
       "world_ranking": 138,
-      "valve_ranking": 158,
+      "valve_ranking": 164,
       "average_player_age": 23.7,
       "current_winstreak": 0,
       "winrate": 60.9,
@@ -155301,7 +164241,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23138/sasha",
         "https://www.hltv.org/player/24667/fuzenko"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-galaxy",
@@ -155327,7 +164267,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23738/onix",
         "https://www.hltv.org/player/24998/gopster"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-koi",
@@ -155336,7 +164276,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "KOI",
       "region": "Spain",
       "world_ranking": 51,
-      "valve_ranking": 50,
+      "valve_ranking": 52,
       "average_player_age": 27.4,
       "current_winstreak": 0,
       "winrate": 66.7,
@@ -155356,7 +164296,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19509/dav1g",
         "https://www.hltv.org/player/21014/ag1l"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-johnny-speeds",
@@ -155365,17 +164305,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Johnny Speeds",
       "region": "Sweden",
       "world_ranking": 96,
-      "valve_ranking": 109,
+      "valve_ranking": 94,
       "average_player_age": 25.8,
-      "current_winstreak": 0,
-      "winrate": 42.9,
+      "current_winstreak": 2,
+      "winrate": 46.7,
       "map_winrates": {
-        "Inferno": 83.3,
-        "Dust2": 66.7,
-        "Mirage": 43.8,
-        "Nuke": 40,
-        "Cache": 25,
-        "Ancient": 18.2
+        "Inferno": 85.7,
+        "Dust2": 57.1,
+        "Nuke": 50,
+        "Mirage": 47.1,
+        "Cache": 30.8,
+        "Ancient": 16.7
       },
       "coach_url": null,
       "player_urls": [
@@ -155385,7 +164325,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22380/bsover",
         "https://www.hltv.org/player/22914/dex"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-lavked",
@@ -155394,10 +164334,10 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Lavked",
       "region": "Russia",
       "world_ranking": 139,
-      "valve_ranking": 188,
+      "valve_ranking": 193,
       "average_player_age": null,
       "current_winstreak": 0,
-      "winrate": 45.9,
+      "winrate": 45.7,
       "map_winrates": {
         "Inferno": 100,
         "Anubis": 66.7,
@@ -155414,7 +164354,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24817/jakekes",
         "https://www.hltv.org/player/26937/frexemp"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-rbls",
@@ -155423,16 +164363,16 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "RBLS",
       "region": "Portugal",
       "world_ranking": 116,
-      "valve_ranking": 69,
+      "valve_ranking": 71,
       "average_player_age": 25.8,
       "current_winstreak": 0,
-      "winrate": 60.9,
+      "winrate": 59.3,
       "map_winrates": {
-        "Nuke": 66.7,
-        "Cache": 66.7,
-        "Dust2": 62.5,
-        "Inferno": 57.1,
+        "Cache": 71.4,
+        "Nuke": 70,
+        "Dust2": 55.6,
         "Ancient": 55.6,
+        "Inferno": 50,
         "Anubis": 50
       },
       "coach_url": "https://www.hltv.org/coach/11332/horvy",
@@ -155443,7 +164383,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21136/shr",
         "https://www.hltv.org/player/22807/aragornn"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-chinggis-warriors",
@@ -155452,7 +164392,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Chinggis Warriors",
       "region": "Mongolia",
       "world_ranking": 53,
-      "valve_ranking": 57,
+      "valve_ranking": 61,
       "average_player_age": 24.3,
       "current_winstreak": 0,
       "winrate": 67.9,
@@ -155472,7 +164412,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21428/fury5k",
         "https://www.hltv.org/player/25510/tikuak"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-galorys",
@@ -155481,7 +164421,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Galorys",
       "region": "Brazil",
       "world_ranking": 75,
-      "valve_ranking": 85,
+      "valve_ranking": 90,
       "average_player_age": 27.1,
       "current_winstreak": 0,
       "winrate": 61.5,
@@ -155501,7 +164441,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20522/gbb",
         "https://www.hltv.org/player/23551/tomate"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-abt",
@@ -155510,15 +164450,15 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "ABT",
       "region": "Portugal",
       "world_ranking": 137,
-      "valve_ranking": 177,
+      "valve_ranking": 151,
       "average_player_age": 23.3,
       "current_winstreak": 0,
-      "winrate": 42.9,
+      "winrate": 41.7,
       "map_winrates": {
         "Mirage": 100,
-        "Ancient": 66.7,
-        "Anubis": 50,
-        "Inferno": 0,
+        "Anubis": 66.7,
+        "Ancient": 40,
+        "Inferno": 33.3,
         "Nuke": 0
       },
       "coach_url": null,
@@ -155529,7 +164469,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25040/hk",
         "https://www.hltv.org/player/25041/blaze"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-flyquest",
@@ -155538,17 +164478,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "FlyQuest",
       "region": "Australia",
       "world_ranking": 28,
-      "valve_ranking": 22,
+      "valve_ranking": 21,
       "average_player_age": 26.7,
-      "current_winstreak": 0,
-      "winrate": 85.2,
+      "current_winstreak": 2,
+      "winrate": 86.2,
       "map_winrates": {
         "Dust2": 100,
         "Anubis": 100,
         "Nuke": 100,
         "Inferno": 77.8,
-        "Ancient": 62.5,
-        "Cache": 60
+        "Cache": 66.7,
+        "Ancient": 62.5
       },
       "coach_url": "https://www.hltv.org/coach/8082/azr",
       "player_urls": [
@@ -155558,7 +164498,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/17384/vexite",
         "https://www.hltv.org/player/18214/nettik"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-spirit-hu",
@@ -155567,7 +164507,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Spirit HU",
       "region": "Hungary",
       "world_ranking": 195,
-      "valve_ranking": 355,
+      "valve_ranking": 354,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 0,
@@ -155583,7 +164523,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22286/nons3ns",
         "https://www.hltv.org/player/25455/valtr1x"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-forze-reload",
@@ -155594,15 +164534,15 @@ window.CS2EDGE_HLTV_DATA = {
       "world_ranking": 67,
       "valve_ranking": 83,
       "average_player_age": null,
-      "current_winstreak": 0,
+      "current_winstreak": 1,
       "winrate": 60,
       "map_winrates": {
         "Cache": 75.9,
         "Ancient": 64,
-        "Dust2": 58.8,
+        "Dust2": 60,
         "Anubis": 58.8,
         "Mirage": 57.1,
-        "Nuke": 42.9
+        "Nuke": 46.7
       },
       "coach_url": "https://www.hltv.org/coach/13779/pashanoj",
       "player_urls": [
@@ -155611,7 +164551,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23628/kusme",
         "https://www.hltv.org/player/25609/heckbnk"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-bc-game",
@@ -155620,7 +164560,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "BC.Game",
       "region": "Other",
       "world_ranking": 50,
-      "valve_ranking": 52,
+      "valve_ranking": 53,
       "average_player_age": 24.3,
       "current_winstreak": 0,
       "winrate": 50,
@@ -155640,7 +164580,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20903/senzu",
         "https://www.hltv.org/player/21001/mzinho"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-k27",
@@ -155669,7 +164609,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23686/kashl1d",
         "https://www.hltv.org/player/24725/qw1nk1"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-betclic",
@@ -155678,7 +164618,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Betclic",
       "region": "Poland",
       "world_ranking": 54,
-      "valve_ranking": 49,
+      "valve_ranking": 51,
       "average_player_age": 24.2,
       "current_winstreak": 0,
       "winrate": 54.3,
@@ -155698,7 +164638,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22473/qlocuu",
         "https://www.hltv.org/player/23294/brain47"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-revenge",
@@ -155707,7 +164647,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Revenge",
       "region": "Kyrgyzstan",
       "world_ranking": 216,
-      "valve_ranking": 282,
+      "valve_ranking": 283,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 0,
@@ -155725,7 +164665,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22691/aron",
         "https://www.hltv.org/player/23004/imygdx"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-shinden",
@@ -155734,7 +164674,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "ShindeN",
       "region": "Argentina",
       "world_ranking": 58,
-      "valve_ranking": 79,
+      "valve_ranking": 82,
       "average_player_age": 23.7,
       "current_winstreak": 0,
       "winrate": 47.4,
@@ -155754,7 +164694,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21155/naz",
         "https://www.hltv.org/player/24749/guty"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-fire-flux",
@@ -155763,7 +164703,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Fire Flux",
       "region": "Türkiye",
       "world_ranking": 187,
-      "valve_ranking": 152,
+      "valve_ranking": 145,
       "average_player_age": 21.3,
       "current_winstreak": 0,
       "winrate": 51.6,
@@ -155784,7 +164724,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25500/xeternalxx",
         "https://www.hltv.org/player/25540/zemix"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-ww",
@@ -155813,7 +164753,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23048/kelien",
         "https://www.hltv.org/player/23682/m3wsu"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-wanted-goons",
@@ -155843,7 +164783,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24664/killerpandas",
         "https://www.hltv.org/player/26098/hibui"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-nutorious",
@@ -155852,16 +164792,16 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "NuTorious",
       "region": "United States",
       "world_ranking": 177,
-      "valve_ranking": 240,
+      "valve_ranking": 244,
       "average_player_age": null,
       "current_winstreak": 0,
-      "winrate": 33.3,
+      "winrate": 28.6,
       "map_winrates": {
         "Cache": 75,
-        "Nuke": 66.7,
+        "Nuke": 50,
         "Anubis": 37.5,
-        "Ancient": 33.3,
         "Mirage": 25,
+        "Ancient": 20,
         "Inferno": 0
       },
       "coach_url": "https://www.hltv.org/coach/26998/kurrent",
@@ -155871,7 +164811,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24524/bones",
         "https://www.hltv.org/player/24946/cmrn"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-bestia-academy",
@@ -155901,7 +164841,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24560/lekzi",
         "https://www.hltv.org/player/24563/agt"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-nuclear-tigeres",
@@ -155931,7 +164871,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25807/ayuki",
         "https://www.hltv.org/player/26180/tronic"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-red-canids-academy",
@@ -155940,7 +164880,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "RED Canids Academy",
       "region": "Brazil",
       "world_ranking": 175,
-      "valve_ranking": 224,
+      "valve_ranking": 228,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 53.8,
@@ -155959,7 +164899,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25681/nk",
         "https://www.hltv.org/player/25768/rafa"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-pcific",
@@ -155968,17 +164908,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "PCIFIC",
       "region": "Türkiye",
       "world_ranking": 78,
-      "valve_ranking": 91,
+      "valve_ranking": 96,
       "average_player_age": 20.8,
-      "current_winstreak": 1,
+      "current_winstreak": 0,
       "winrate": 52.6,
       "map_winrates": {
-        "Dust2": 62.1,
-        "Anubis": 50,
-        "Inferno": 50,
+        "Dust2": 60,
+        "Inferno": 54.5,
+        "Anubis": 53.3,
         "Cache": 45.5,
         "Nuke": 42.9,
-        "Mirage": 41.7
+        "Mirage": 38.5
       },
       "coach_url": "https://www.hltv.org/coach/14069/bishop",
       "player_urls": [
@@ -155988,7 +164928,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25076/rim3",
         "https://www.hltv.org/player/25890/oyesil"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-inner-circle",
@@ -155997,17 +164937,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Inner Circle",
       "region": "Ukraine",
       "world_ranking": 47,
-      "valve_ranking": 47,
+      "valve_ranking": 41,
       "average_player_age": null,
-      "current_winstreak": 0,
-      "winrate": 41.2,
+      "current_winstreak": 2,
+      "winrate": 47.4,
       "map_winrates": {
-        "Nuke": 66.7,
-        "Anubis": 66.7,
+        "Anubis": 75,
+        "Nuke": 57.1,
         "Mirage": 50,
-        "Ancient": 40,
-        "Cache": 28.6,
-        "Dust2": 16.7
+        "Ancient": 50,
+        "Cache": 37.5,
+        "Dust2": 37.5
       },
       "coach_url": "https://www.hltv.org/coach/8786/jr",
       "player_urls": [
@@ -156016,7 +164956,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23415/zerrofix",
         "https://www.hltv.org/player/24282/dawy"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-marsborne",
@@ -156025,17 +164965,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Marsborne",
       "region": "United States",
       "world_ranking": 110,
-      "valve_ranking": 99,
+      "valve_ranking": 102,
       "average_player_age": 21.9,
-      "current_winstreak": 2,
+      "current_winstreak": 3,
       "winrate": 78.8,
       "map_winrates": {
         "Mirage": 80,
-        "Anubis": 77.8,
         "Ancient": 75,
-        "Inferno": 68.4,
+        "Anubis": 75,
+        "Inferno": 70,
         "Dust2": 66.7,
-        "Nuke": 66.7
+        "Nuke": 57.1
       },
       "coach_url": "https://www.hltv.org/coach/13250/ben1337",
       "player_urls": [
@@ -156045,7 +164985,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22967/ogwizard",
         "https://www.hltv.org/player/25524/wumbo"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-prestige",
@@ -156054,7 +164994,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Prestige",
       "region": "Europe",
       "world_ranking": 163,
-      "valve_ranking": 144,
+      "valve_ranking": 147,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 53.3,
@@ -156074,7 +165014,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19996/jelo",
         "https://www.hltv.org/player/24276/n4xx1s"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-phantom",
@@ -156083,17 +165023,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Phantom",
       "region": "Poland",
       "world_ranking": 71,
-      "valve_ranking": 58,
+      "valve_ranking": 56,
       "average_player_age": 24.9,
-      "current_winstreak": 0,
-      "winrate": 60.7,
+      "current_winstreak": 1,
+      "winrate": 62.1,
       "map_winrates": {
         "Nuke": 75,
-        "Dust2": 75,
+        "Ancient": 66.7,
+        "Dust2": 66.7,
         "Mirage": 66.7,
-        "Ancient": 64.3,
         "Anubis": 63.6,
-        "Inferno": 20
+        "Inferno": 27.3
       },
       "coach_url": "https://www.hltv.org/coach/7168/nbk",
       "player_urls": [
@@ -156103,7 +165043,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19114/kylar",
         "https://www.hltv.org/player/25104/kunai"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-basement-boys",
@@ -156112,7 +165052,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "BASEMENT BOYS",
       "region": "Ukraine",
       "world_ranking": 59,
-      "valve_ranking": 98,
+      "valve_ranking": 99,
       "average_player_age": 23.6,
       "current_winstreak": 0,
       "winrate": 44.1,
@@ -156132,7 +165072,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22945/tr0uble",
         "https://www.hltv.org/player/24246/maggent"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-martians",
@@ -156141,7 +165081,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Martians",
       "region": "Brazil",
       "world_ranking": 171,
-      "valve_ranking": 332,
+      "valve_ranking": 331,
       "average_player_age": 24.4,
       "current_winstreak": 0,
       "winrate": 50,
@@ -156160,7 +165100,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25998/ght",
         "https://www.hltv.org/player/26891/fhz"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-jumbo",
@@ -156169,7 +165109,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "JUMBO",
       "region": "Russia",
       "world_ranking": 193,
-      "valve_ranking": 303,
+      "valve_ranking": 302,
       "average_player_age": 22.8,
       "current_winstreak": 0,
       "winrate": 42.9,
@@ -156189,7 +165129,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26123/str0ngl",
         "https://www.hltv.org/player/26704/yummy"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-lph",
@@ -156198,7 +165138,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "LPH",
       "region": "Czech Republic",
       "world_ranking": 192,
-      "valve_ranking": 221,
+      "valve_ranking": 223,
       "average_player_age": 24.3,
       "current_winstreak": 0,
       "winrate": 31.6,
@@ -156218,7 +165158,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24555/d0mz1k",
         "https://www.hltv.org/player/25063/fajr"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-bushido-wildcats",
@@ -156227,7 +165167,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Bushido Wildcats",
       "region": "Türkiye",
       "world_ranking": 169,
-      "valve_ranking": 132,
+      "valve_ranking": 133,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 44,
@@ -156246,7 +165186,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24843/cadnyx",
         "https://www.hltv.org/player/25007/cacan"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-fut",
@@ -156275,7 +165215,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22203/krabeni",
         "https://www.hltv.org/player/23553/dziugss"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-33",
@@ -156284,7 +165224,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "33",
       "region": "Russia",
       "world_ranking": 61,
-      "valve_ranking": 71,
+      "valve_ranking": 73,
       "average_player_age": 23.9,
       "current_winstreak": 0,
       "winrate": 59.3,
@@ -156304,7 +165244,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22927/executor",
         "https://www.hltv.org/player/23302/bluewh1te"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-kaleido",
@@ -156313,7 +165253,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Kaleido",
       "region": "China",
       "world_ranking": 155,
-      "valve_ranking": 166,
+      "valve_ranking": 171,
       "average_player_age": 25.2,
       "current_winstreak": 0,
       "winrate": 56.2,
@@ -156334,7 +165274,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23596/expsasiki",
         "https://www.hltv.org/player/24747/suki"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-nemesis",
@@ -156343,17 +165283,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Nemesis",
       "region": "Russia",
       "world_ranking": 56,
-      "valve_ranking": 45,
+      "valve_ranking": 48,
       "average_player_age": 21.8,
-      "current_winstreak": 2,
-      "winrate": 65.7,
+      "current_winstreak": 0,
+      "winrate": 62.9,
       "map_winrates": {
         "Inferno": 92.3,
-        "Cache": 75,
+        "Cache": 66.7,
         "Nuke": 54.5,
-        "Ancient": 52.9,
-        "Dust2": 42.9,
-        "Mirage": 38.5
+        "Ancient": 50,
+        "Mirage": 46.2,
+        "Dust2": 42.9
       },
       "coach_url": "https://www.hltv.org/coach/5615/brain",
       "player_urls": [
@@ -156363,7 +165303,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22930/tex1y",
         "https://www.hltv.org/player/23047/sdaim"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-famalic-o",
@@ -156372,17 +165312,18 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Famalicão",
       "region": "Portugal",
       "world_ranking": 102,
-      "valve_ranking": 122,
+      "valve_ranking": 77,
       "average_player_age": null,
-      "current_winstreak": 3,
-      "winrate": 33.3,
+      "current_winstreak": 0,
+      "winrate": 42.3,
       "map_winrates": {
         "Mirage": 100,
+        "Dust2": 60,
         "Inferno": 60,
-        "Dust2": 50,
+        "Nuke": 50,
+        "Cache": 37.5,
         "Anubis": 33.3,
-        "Ancient": 30,
-        "Cache": 28.6
+        "Ancient": 27.3
       },
       "coach_url": "https://www.hltv.org/coach/23556/hs",
       "player_urls": [
@@ -156390,7 +165331,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20054/rafaxf",
         "https://www.hltv.org/player/23141/seabraez"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-omega",
@@ -156399,7 +165340,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Omega",
       "region": "Kazakhstan",
       "world_ranking": 87,
-      "valve_ranking": 73,
+      "valve_ranking": 75,
       "average_player_age": 22.2,
       "current_winstreak": 1,
       "winrate": 50,
@@ -156420,7 +165361,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25010/botpa1",
         "https://www.hltv.org/player/25011/dan4o"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-voca",
@@ -156429,17 +165370,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Voca",
       "region": "United States",
       "world_ranking": 99,
-      "valve_ranking": 56,
+      "valve_ranking": 59,
       "average_player_age": null,
-      "current_winstreak": 2,
-      "winrate": 66.7,
+      "current_winstreak": 3,
+      "winrate": 68.2,
       "map_winrates": {
         "Anubis": 100,
         "Nuke": 75,
+        "Dust2": 66.7,
         "Mirage": 66.7,
         "Ancient": 64.7,
-        "Dust2": 60,
-        "Cache": 25
+        "Cache": 40
       },
       "coach_url": "https://www.hltv.org/coach/1915/semphis",
       "player_urls": [
@@ -156448,7 +165389,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19710/dare",
         "https://www.hltv.org/player/19711/snav"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-acend",
@@ -156457,7 +165398,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Acend",
       "region": "Bulgaria",
       "world_ranking": 81,
-      "valve_ranking": 100,
+      "valve_ranking": 103,
       "average_player_age": 25.3,
       "current_winstreak": 0,
       "winrate": 46.4,
@@ -156477,36 +165418,35 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21371/awayken",
         "https://www.hltv.org/player/21657/skrimo"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-four-magic",
       "source_team_id": 13520,
       "team_url": "https://www.hltv.org/team/13520/four-magic",
       "name": "Four Magic",
-      "region": "Europe",
+      "region": "Romania",
       "world_ranking": 191,
-      "valve_ranking": 229,
+      "valve_ranking": 231,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 40,
       "map_winrates": {
-        "Anubis": 66.7,
-        "Cache": 66.7,
-        "Dust2": 42.9,
-        "Ancient": 42.9,
-        "Mirage": 37.5,
+        "Dust2": 50,
+        "Anubis": 50,
+        "Mirage": 40,
+        "Ancient": 25,
         "Inferno": 0,
+        "Cache": 0,
         "Nuke": 0
       },
       "coach_url": "https://www.hltv.org/coach/24495/stati",
       "player_urls": [
         "https://www.hltv.org/player/25068/statiks",
         "https://www.hltv.org/player/25333/lks",
-        "https://www.hltv.org/player/26320/gego",
         "https://www.hltv.org/player/26812/sensey"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-misa",
@@ -156515,7 +165455,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Misa",
       "region": "Türkiye",
       "world_ranking": 201,
-      "valve_ranking": 180,
+      "valve_ranking": 186,
       "average_player_age": 24.3,
       "current_winstreak": 0,
       "winrate": 43.8,
@@ -156536,7 +165476,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25575/zuedsta",
         "https://www.hltv.org/player/25730/souv"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-sinqu",
@@ -156545,7 +165485,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "SINQU",
       "region": "Finland",
       "world_ranking": 212,
-      "valve_ranking": 254,
+      "valve_ranking": 255,
       "average_player_age": 18.7,
       "current_winstreak": 0,
       "winrate": 14.3,
@@ -156564,7 +165504,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26416/mikone",
         "https://www.hltv.org/player/26519/doivo"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-club-333",
@@ -156573,7 +165513,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Club 333",
       "region": "Mexico",
       "world_ranking": 220,
-      "valve_ranking": 287,
+      "valve_ranking": 291,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 25,
@@ -156592,7 +165532,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19918/b1",
         "https://www.hltv.org/player/21492/marro"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-magic",
@@ -156601,16 +165541,16 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "magic",
       "region": "Russia",
       "world_ranking": 31,
-      "valve_ranking": 29,
+      "valve_ranking": 26,
       "average_player_age": 22.2,
-      "current_winstreak": 12,
-      "winrate": 68.8,
+      "current_winstreak": 14,
+      "winrate": 70.6,
       "map_winrates": {
         "Cache": 75,
-        "Dust2": 64.7,
+        "Dust2": 66.7,
         "Mirage": 63.6,
-        "Ancient": 60,
-        "Anubis": 57.1,
+        "Anubis": 62.5,
+        "Ancient": 58.8,
         "Inferno": 50,
         "Nuke": 0
       },
@@ -156622,7 +165562,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22076/aw",
         "https://www.hltv.org/player/24173/tenzy"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-benched-gods",
@@ -156631,7 +165571,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "benched gods",
       "region": "Russia",
       "world_ranking": 178,
-      "valve_ranking": 217,
+      "valve_ranking": 221,
       "average_player_age": 23.9,
       "current_winstreak": 0,
       "winrate": 26.7,
@@ -156651,7 +165591,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26059/norescue",
         "https://www.hltv.org/player/26646/yoyos2"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-morningstar",
@@ -156660,7 +165600,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Morningstar",
       "region": "Asia",
       "world_ranking": 164,
-      "valve_ranking": 199,
+      "valve_ranking": 206,
       "average_player_age": 23.1,
       "current_winstreak": 0,
       "winrate": 28.6,
@@ -156680,7 +165620,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23783/fineshine52",
         "https://www.hltv.org/player/26667/apraki"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-state",
@@ -156689,17 +165629,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "STATE",
       "region": "Denmark",
       "world_ranking": 63,
-      "valve_ranking": 75,
+      "valve_ranking": 57,
       "average_player_age": 24,
-      "current_winstreak": 3,
-      "winrate": 73.7,
+      "current_winstreak": 5,
+      "winrate": 76.2,
       "map_winrates": {
-        "Ancient": 88.9,
-        "Anubis": 88.9,
-        "Cache": 71.4,
+        "Anubis": 90.9,
+        "Ancient": 90,
+        "Cache": 75,
         "Inferno": 57.1,
-        "Nuke": 37.5,
-        "Mirage": 33.3
+        "Mirage": 42.9,
+        "Nuke": 37.5
       },
       "coach_url": "https://www.hltv.org/coach/22696/dengzoe",
       "player_urls": [
@@ -156709,7 +165649,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21381/zanto",
         "https://www.hltv.org/player/22950/sl1m3"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-fortress",
@@ -156718,7 +165658,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Fortress",
       "region": "Denmark",
       "world_ranking": 205,
-      "valve_ranking": 315,
+      "valve_ranking": 314,
       "average_player_age": 20.3,
       "current_winstreak": 0,
       "winrate": 14.3,
@@ -156737,7 +165677,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25818/k1ngshield",
         "https://www.hltv.org/player/25819/grennie"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-farmville",
@@ -156746,7 +165686,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "FarmVille",
       "region": "North America",
       "world_ranking": 206,
-      "valve_ranking": 252,
+      "valve_ranking": 254,
       "average_player_age": 25.1,
       "current_winstreak": 0,
       "winrate": 37.5,
@@ -156766,7 +165706,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24238/s3rum",
         "https://www.hltv.org/player/25582/signal"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-nexvoid",
@@ -156775,17 +165715,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "NEXVOID",
       "region": "Mongolia",
       "world_ranking": 92,
-      "valve_ranking": 76,
+      "valve_ranking": 84,
       "average_player_age": 25.8,
-      "current_winstreak": 1,
-      "winrate": 64.7,
+      "current_winstreak": 0,
+      "winrate": 62.9,
       "map_winrates": {
         "Anubis": 100,
         "Inferno": 72.7,
         "Nuke": 63.6,
-        "Ancient": 61.9,
+        "Ancient": 59.1,
         "Dust2": 38.9,
-        "Cache": 33.3
+        "Cache": 28.6
       },
       "coach_url": "https://www.hltv.org/coach/15681/diesen",
       "player_urls": [
@@ -156795,7 +165735,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22415/accuracytg",
         "https://www.hltv.org/player/23457/zesta"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-fokus",
@@ -156804,7 +165744,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "FOKUS",
       "region": "Europe",
       "world_ranking": 68,
-      "valve_ranking": 59,
+      "valve_ranking": 62,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 64.7,
@@ -156824,7 +165764,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22759/jocab",
         "https://www.hltv.org/player/24332/matheos"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-inner-circle-academy",
@@ -156833,17 +165773,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Inner Circle Academy",
       "region": "Ukraine",
       "world_ranking": 89,
-      "valve_ranking": 82,
+      "valve_ranking": 76,
       "average_player_age": 20,
-      "current_winstreak": 1,
-      "winrate": 59.4,
+      "current_winstreak": 0,
+      "winrate": 58.8,
       "map_winrates": {
-        "Mirage": 71.4,
-        "Anubis": 61.1,
-        "Ancient": 58.3,
+        "Mirage": 75,
+        "Anubis": 60,
         "Dust2": 53.8,
+        "Ancient": 53.8,
         "Cache": 50,
-        "Nuke": 28.6
+        "Nuke": 37.5
       },
       "coach_url": "https://www.hltv.org/coach/23147/d1maskin",
       "player_urls": [
@@ -156853,7 +165793,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25503/l1seyoung",
         "https://www.hltv.org/player/26197/tamefear"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-wbt",
@@ -156862,15 +165802,15 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "WBT",
       "region": "Ukraine",
       "world_ranking": 107,
-      "valve_ranking": 67,
+      "valve_ranking": 63,
       "average_player_age": 24.9,
-      "current_winstreak": 0,
-      "winrate": 57.7,
+      "current_winstreak": 2,
+      "winrate": 60.7,
       "map_winrates": {
         "Mirage": 83.3,
-        "Dust2": 71.4,
-        "Anubis": 41.7,
-        "Ancient": 36.4,
+        "Dust2": 70.6,
+        "Anubis": 46.2,
+        "Ancient": 41.7,
         "Cache": 33.3,
         "Nuke": 25,
         "Inferno": 0
@@ -156883,7 +165823,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19733/demqq",
         "https://www.hltv.org/player/25588/tyr1k"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-abyssal",
@@ -156892,7 +165832,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Abyssal",
       "region": "Australia",
       "world_ranking": 120,
-      "valve_ranking": 115,
+      "valve_ranking": 116,
       "average_player_age": null,
       "current_winstreak": 2,
       "winrate": 56,
@@ -156911,7 +165851,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25143/vinhy",
         "https://www.hltv.org/player/25596/blood"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-damajuana",
@@ -156920,7 +165860,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "DAMAJUANA",
       "region": "Argentina",
       "world_ranking": 215,
-      "valve_ranking": 347,
+      "valve_ranking": 346,
       "average_player_age": 25.3,
       "current_winstreak": 0,
       "winrate": 16.7,
@@ -156941,7 +165881,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25926/dunn",
         "https://www.hltv.org/player/26898/gon"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-drama",
@@ -156950,17 +165890,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Drama",
       "region": "Europe",
       "world_ranking": 122,
-      "valve_ranking": 148,
+      "valve_ranking": 150,
       "average_player_age": null,
       "current_winstreak": 0,
-      "winrate": 40,
+      "winrate": 41.2,
       "map_winrates": {
         "Cache": 50,
         "Ancient": 45,
         "Dust2": 44.4,
-        "Nuke": 42.9,
-        "Mirage": 39.1,
-        "Inferno": 14.3,
+        "Mirage": 40.9,
+        "Nuke": 33.3,
+        "Inferno": 16.7,
         "Anubis": 0
       },
       "coach_url": "https://www.hltv.org/coach/21427/bullet",
@@ -156970,7 +165910,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19786/depreshn",
         "https://www.hltv.org/player/20685/choiv7"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-donstu",
@@ -156979,15 +165919,15 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "DONSTU",
       "region": "Russia",
       "world_ranking": 97,
-      "valve_ranking": 114,
+      "valve_ranking": 117,
       "average_player_age": 23.6,
       "current_winstreak": 0,
-      "winrate": 72.2,
+      "winrate": 68.4,
       "map_winrates": {
-        "Dust2": 83.3,
-        "Ancient": 80,
-        "Inferno": 75,
+        "Dust2": 85.7,
+        "Ancient": 66.7,
         "Anubis": 60,
+        "Inferno": 60,
         "Cache": 55.6,
         "Nuke": 50
       },
@@ -156999,7 +165939,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25167/gleb86rus",
         "https://www.hltv.org/player/26413/phorate"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-hacha",
@@ -157028,7 +165968,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25229/busan",
         "https://www.hltv.org/player/25993/superex"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-5star",
@@ -157037,7 +165977,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "5star",
       "region": "Mongolia",
       "world_ranking": 80,
-      "valve_ranking": 80,
+      "valve_ranking": 79,
       "average_player_age": 26,
       "current_winstreak": 0,
       "winrate": 41.7,
@@ -157057,7 +165997,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21396/ariucle",
         "https://www.hltv.org/player/24303/hoolig4n"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-desi-boyz",
@@ -157066,7 +166006,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Desi Boyz",
       "region": "North America",
       "world_ranking": 197,
-      "valve_ranking": 207,
+      "valve_ranking": 212,
       "average_player_age": 25.4,
       "current_winstreak": 0,
       "winrate": 33.3,
@@ -157086,36 +166026,34 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23199/mason",
         "https://www.hltv.org/player/26008/taqi"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-empire",
       "source_team_id": 13729,
       "team_url": "https://www.hltv.org/team/13729/empire",
       "name": "EMPIRE",
-      "region": "North America",
+      "region": "Canada",
       "world_ranking": 189,
-      "valve_ranking": 220,
-      "average_player_age": 24,
+      "valve_ranking": 225,
+      "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 43.8,
       "map_winrates": {
-        "Dust2": 57.1,
         "Cache": 50,
         "Ancient": 50,
-        "Nuke": 44.4,
+        "Dust2": 40,
+        "Nuke": 37.5,
         "Inferno": 28.6,
-        "Mirage": 16.7
+        "Mirage": 20
       },
-      "coach_url": "https://www.hltv.org/coach/22893/jeebs",
+      "coach_url": null,
       "player_urls": [
         "https://www.hltv.org/player/17929/walco",
         "https://www.hltv.org/player/20572/kmrn",
-        "https://www.hltv.org/player/21584/c0c0",
-        "https://www.hltv.org/player/23088/ayaneuu",
         "https://www.hltv.org/player/24660/bagel"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-b8-academy",
@@ -157124,7 +166062,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "B8 Academy",
       "region": "Ukraine",
       "world_ranking": 144,
-      "valve_ranking": 206,
+      "valve_ranking": 207,
       "average_player_age": 17.5,
       "current_winstreak": 0,
       "winrate": 50,
@@ -157144,7 +166082,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26002/sherman",
         "https://www.hltv.org/player/26361/oju"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-kuusamo",
@@ -157153,25 +166091,27 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "KUUSAMO",
       "region": "Finland",
       "world_ranking": 162,
-      "valve_ranking": 230,
-      "average_player_age": null,
+      "valve_ranking": 241,
+      "average_player_age": 23.1,
       "current_winstreak": 0,
-      "winrate": 45,
+      "winrate": 42.9,
       "map_winrates": {
         "Inferno": 66.7,
-        "Nuke": 53.8,
-        "Mirage": 44.4,
+        "Nuke": 50,
+        "Dust2": 50,
+        "Mirage": 40,
         "Ancient": 33.3,
-        "Dust2": 33.3,
-        "Cache": 25
+        "Cache": 20
       },
       "coach_url": "https://www.hltv.org/coach/20593/airax",
       "player_urls": [
         "https://www.hltv.org/player/21962/rbm",
+        "https://www.hltv.org/player/25677/lene",
         "https://www.hltv.org/player/26043/osku",
-        "https://www.hltv.org/player/26044/epik"
+        "https://www.hltv.org/player/26044/epik",
+        "https://www.hltv.org/player/27067/kala666"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-ex-ence",
@@ -157180,7 +166120,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "ex-ENCE",
       "region": "Finland",
       "world_ranking": 141,
-      "valve_ranking": 120,
+      "valve_ranking": 123,
       "average_player_age": 20.7,
       "current_winstreak": 0,
       "winrate": 50,
@@ -157200,7 +166140,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24149/schwarz",
         "https://www.hltv.org/player/24911/joeski"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-alka",
@@ -157209,16 +166149,16 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "ALKA",
       "region": "Brazil",
       "world_ranking": 160,
-      "valve_ranking": 176,
+      "valve_ranking": 183,
       "average_player_age": null,
       "current_winstreak": 0,
-      "winrate": 42.3,
+      "winrate": 44,
       "map_winrates": {
-        "Dust2": 68.4,
+        "Dust2": 70.6,
+        "Ancient": 50,
         "Nuke": 44.4,
-        "Ancient": 42.9,
         "Mirage": 40,
-        "Inferno": 33.3,
+        "Inferno": 40,
         "Anubis": 20,
         "Cache": 0
       },
@@ -157228,7 +166168,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22109/vinaabeast",
         "https://www.hltv.org/player/22404/cerolzin"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-mellren",
@@ -157237,17 +166177,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "mellren",
       "region": "Europe",
       "world_ranking": 130,
-      "valve_ranking": 142,
+      "valve_ranking": 137,
       "average_player_age": null,
       "current_winstreak": 2,
-      "winrate": 60.4,
+      "winrate": 59.6,
       "map_winrates": {
         "Ancient": 70.4,
-        "Mirage": 65.6,
+        "Mirage": 64.5,
         "Dust2": 57.1,
         "Anubis": 57.1,
-        "Inferno": 56.2,
-        "Nuke": 26.3,
+        "Inferno": 53.3,
+        "Nuke": 27.8,
         "Cache": 0
       },
       "coach_url": null,
@@ -157257,7 +166197,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26058/shootic",
         "https://www.hltv.org/player/26060/maksilvl"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-vexar",
@@ -157266,15 +166206,15 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Vexar",
       "region": "Russia",
       "world_ranking": 166,
-      "valve_ranking": 189,
+      "valve_ranking": 195,
       "average_player_age": null,
       "current_winstreak": 1,
-      "winrate": 60,
+      "winrate": 55.6,
       "map_winrates": {
         "Nuke": 80,
-        "Mirage": 66.7,
-        "Dust2": 60,
-        "Ancient": 57.1,
+        "Ancient": 66.7,
+        "Dust2": 50,
+        "Mirage": 50,
         "Inferno": 50,
         "Anubis": 0
       },
@@ -157285,35 +166225,23 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26065/keembo",
         "https://www.hltv.org/player/26066/adntz"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-phantom-academy",
       "source_team_id": 13766,
       "team_url": "https://www.hltv.org/team/13766/phantom-academy",
       "name": "Phantom Academy",
-      "region": "Europe",
+      "region": "Poland",
       "world_ranking": 128,
-      "valve_ranking": 163,
+      "valve_ranking": null,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 57.7,
-      "map_winrates": {
-        "Anubis": 100,
-        "Nuke": 75,
-        "Mirage": 64.3,
-        "Ancient": 62.5,
-        "Cache": 50,
-        "Dust2": 36.4
-      },
-      "coach_url": "https://www.hltv.org/coach/23296/boll",
-      "player_urls": [
-        "https://www.hltv.org/player/24833/ayteel",
-        "https://www.hltv.org/player/25456/kalyambys",
-        "https://www.hltv.org/player/25542/dr3nquu",
-        "https://www.hltv.org/player/26001/la1ron"
-      ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "map_winrates": {},
+      "coach_url": null,
+      "player_urls": [],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-pure",
@@ -157322,17 +166250,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "PURE",
       "region": "Europe",
       "world_ranking": 77,
-      "valve_ranking": 74,
+      "valve_ranking": 78,
       "average_player_age": 23.1,
       "current_winstreak": 0,
-      "winrate": 63.2,
+      "winrate": 54.5,
       "map_winrates": {
-        "Inferno": 83.3,
+        "Inferno": 71.4,
         "Anubis": 66.7,
-        "Nuke": 57.1,
-        "Ancient": 57.1,
-        "Dust2": 50,
-        "Cache": 33.3,
+        "Nuke": 55.6,
+        "Ancient": 50,
+        "Cache": 25,
+        "Dust2": 25,
         "Mirage": 0
       },
       "coach_url": "https://www.hltv.org/coach/22529/sinzey",
@@ -157343,7 +166271,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22680/polbandana",
         "https://www.hltv.org/player/24734/tein"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-bojong",
@@ -157352,7 +166280,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "BOJONG",
       "region": "Finland",
       "world_ranking": 183,
-      "valve_ranking": 248,
+      "valve_ranking": 250,
       "average_player_age": 23.6,
       "current_winstreak": 0,
       "winrate": 28.6,
@@ -157370,7 +166298,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26183/jkzin",
         "https://www.hltv.org/player/26184/blngb0ng"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-young-tigeres",
@@ -157379,7 +166307,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Young TigeRES",
       "region": "Russia",
       "world_ranking": 208,
-      "valve_ranking": 183,
+      "valve_ranking": 191,
       "average_player_age": 19.2,
       "current_winstreak": 0,
       "winrate": 44.4,
@@ -157399,7 +166327,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26521/motya",
         "https://www.hltv.org/player/26848/c0ldzy"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-zotix",
@@ -157408,17 +166336,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "ZOTIX",
       "region": "Ukraine",
       "world_ranking": 154,
-      "valve_ranking": 247,
+      "valve_ranking": 155,
       "average_player_age": 21.1,
       "current_winstreak": 0,
-      "winrate": 33.3,
+      "winrate": 42.9,
       "map_winrates": {
         "Cache": 75,
         "Anubis": 50,
-        "Inferno": 50,
-        "Dust2": 33.3,
+        "Ancient": 50,
+        "Dust2": 25,
         "Mirage": 0,
-        "Ancient": 0,
+        "Inferno": 0,
         "Nuke": 0
       },
       "coach_url": "https://www.hltv.org/coach/26364/ink-mate",
@@ -157429,7 +166357,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26339/flee",
         "https://www.hltv.org/player/26699/certa1n"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-psychoface",
@@ -157456,7 +166384,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23835/psychodoctor",
         "https://www.hltv.org/player/24607/swetsi"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-dnk",
@@ -157465,7 +166393,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "DNK",
       "region": "Kazakhstan",
       "world_ranking": 185,
-      "valve_ranking": 212,
+      "valve_ranking": 213,
       "average_player_age": 23.6,
       "current_winstreak": 0,
       "winrate": 20,
@@ -157485,7 +166413,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26654/coolezw",
         "https://www.hltv.org/player/26655/jtski557"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-walczaki",
@@ -157494,7 +166422,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Walczaki",
       "region": "Poland",
       "world_ranking": 158,
-      "valve_ranking": 269,
+      "valve_ranking": 268,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 37.5,
@@ -157513,7 +166441,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21263/olimp",
         "https://www.hltv.org/player/21265/snx"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-quintess-ncia",
@@ -157522,7 +166450,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "QUINTESSÊNCIA",
       "region": "Brazil",
       "world_ranking": 179,
-      "valve_ranking": 226,
+      "valve_ranking": 229,
       "average_player_age": 23.5,
       "current_winstreak": 0,
       "winrate": 47.8,
@@ -157543,7 +166471,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26218/prozinszsz",
         "https://www.hltv.org/player/26219/cz1k4"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-vitality-academy",
@@ -157569,7 +166497,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26214/lucaz",
         "https://www.hltv.org/player/26215/patrenzo"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-nas",
@@ -157578,7 +166506,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Nas",
       "region": "China",
       "world_ranking": 176,
-      "valve_ranking": 250,
+      "valve_ranking": 251,
       "average_player_age": 23.7,
       "current_winstreak": 0,
       "winrate": 33.3,
@@ -157597,7 +166525,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24980/mort1s",
         "https://www.hltv.org/player/24982/corazz"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-zetta",
@@ -157606,7 +166534,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Zetta",
       "region": "Peru",
       "world_ranking": 213,
-      "valve_ranking": 348,
+      "valve_ranking": 347,
       "average_player_age": 28,
       "current_winstreak": 0,
       "winrate": 25,
@@ -157626,7 +166554,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21643/babyrage",
         "https://www.hltv.org/player/23673/antuanette"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-eac",
@@ -157635,7 +166563,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "EAC",
       "region": "Denmark",
       "world_ranking": 135,
-      "valve_ranking": 170,
+      "valve_ranking": 177,
       "average_player_age": 20.3,
       "current_winstreak": 0,
       "winrate": 42.1,
@@ -157648,7 +166576,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25931/z1noz",
         "https://www.hltv.org/player/26194/fallis"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-overtake-sector",
@@ -157657,7 +166585,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Overtake Sector",
       "region": "United States",
       "world_ranking": 143,
-      "valve_ranking": 151,
+      "valve_ranking": 160,
       "average_player_age": 24,
       "current_winstreak": 3,
       "winrate": 63.3,
@@ -157678,7 +166606,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21120/jason",
         "https://www.hltv.org/player/22135/peeping"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-iowa-stormboar",
@@ -157687,17 +166615,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Iowa Stormboar",
       "region": "United States",
       "world_ranking": 165,
-      "valve_ranking": 190,
+      "valve_ranking": 200,
       "average_player_age": 24.1,
       "current_winstreak": 0,
-      "winrate": 47.8,
+      "winrate": 45.8,
       "map_winrates": {
-        "Nuke": 75,
+        "Nuke": 80,
         "Cache": 57.1,
         "Mirage": 53.8,
         "Dust2": 50,
-        "Inferno": 50,
-        "Ancient": 30,
+        "Inferno": 33.3,
+        "Ancient": 27.3,
         "Anubis": 0
       },
       "coach_url": "https://www.hltv.org/coach/25947/carbs",
@@ -157708,7 +166636,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24234/aelor",
         "https://www.hltv.org/player/24669/valter0k"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-ninefly",
@@ -157732,7 +166660,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25907/rmv1207",
         "https://www.hltv.org/player/25909/specter"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-noir-verse",
@@ -157741,7 +166669,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Noir Verse",
       "region": "Ukraine",
       "world_ranking": 93,
-      "valve_ranking": 153,
+      "valve_ranking": 156,
       "average_player_age": 19.6,
       "current_winstreak": 0,
       "winrate": 50,
@@ -157761,7 +166689,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26178/xenji",
         "https://www.hltv.org/player/26400/wh1temink"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-olympus",
@@ -157770,17 +166698,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Olympus",
       "region": "North America",
       "world_ranking": 203,
-      "valve_ranking": 322,
+      "valve_ranking": 324,
       "average_player_age": 17.9,
       "current_winstreak": 0,
-      "winrate": 44.4,
+      "winrate": 37.5,
       "map_winrates": {
         "Inferno": 100,
         "Ancient": 50,
         "Nuke": 33.3,
         "Anubis": 33.3,
         "Dust2": 25,
-        "Mirage": 25
+        "Mirage": 0
       },
       "coach_url": null,
       "player_urls": [
@@ -157790,7 +166718,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26721/awayy",
         "https://www.hltv.org/player/26722/sanzh1k33"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-ex-rustec",
@@ -157805,12 +166733,12 @@ window.CS2EDGE_HLTV_DATA = {
       "winrate": 58,
       "map_winrates": {
         "Inferno": 71.4,
-        "Nuke": 66.7,
+        "Nuke": 69.2,
         "Ancient": 58.3,
         "Anubis": 57.9,
-        "Cache": 50,
-        "Dust2": 43.5,
-        "Mirage": 35.7
+        "Mirage": 41.7,
+        "Dust2": 40.9,
+        "Cache": 33.3
       },
       "coach_url": null,
       "player_urls": [
@@ -157818,7 +166746,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24190/youka",
         "https://www.hltv.org/player/24485/yiksrezo"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-borracheiros",
@@ -157827,7 +166755,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "BORRACHEIROS",
       "region": "Brazil",
       "world_ranking": 186,
-      "valve_ranking": 202,
+      "valve_ranking": 210,
       "average_player_age": 21.2,
       "current_winstreak": 0,
       "winrate": 50,
@@ -157848,7 +166776,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25035/lacerda",
         "https://www.hltv.org/player/25326/k9izer"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-rush",
@@ -157857,7 +166785,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "RUSH",
       "region": "Brazil",
       "world_ranking": 153,
-      "valve_ranking": 196,
+      "valve_ranking": 203,
       "average_player_age": 24.1,
       "current_winstreak": 3,
       "winrate": 60,
@@ -157877,7 +166805,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22423/clon7",
         "https://www.hltv.org/player/24716/cld"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-butterfly",
@@ -157886,26 +166814,14 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Butterfly",
       "region": "Russia",
       "world_ranking": 76,
-      "valve_ranking": 97,
+      "valve_ranking": null,
       "average_player_age": null,
       "current_winstreak": 0,
-      "winrate": 54.3,
-      "map_winrates": {
-        "Nuke": 66.7,
-        "Mirage": 66.7,
-        "Dust2": 57.1,
-        "Inferno": 47.6,
-        "Cache": 44.4,
-        "Ancient": 30.8
-      },
-      "coach_url": "https://www.hltv.org/coach/3459/kinqie",
-      "player_urls": [
-        "https://www.hltv.org/player/13982/forester",
-        "https://www.hltv.org/player/20621/nitzie",
-        "https://www.hltv.org/player/21192/kurama",
-        "https://www.hltv.org/player/25608/ayano"
-      ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "winrate": 53.2,
+      "map_winrates": {},
+      "coach_url": null,
+      "player_urls": [],
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-gr-mio",
@@ -157914,7 +166830,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Grêmio",
       "region": "Brazil",
       "world_ranking": 174,
-      "valve_ranking": 260,
+      "valve_ranking": 264,
       "average_player_age": 25,
       "current_winstreak": 0,
       "winrate": 40,
@@ -157934,7 +166850,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25465/balencyy",
         "https://www.hltv.org/player/25553/s1lent"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-privateer",
@@ -157943,7 +166859,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Privateer",
       "region": "United Kingdom",
       "world_ranking": 196,
-      "valve_ranking": 246,
+      "valve_ranking": 247,
       "average_player_age": 25,
       "current_winstreak": 0,
       "winrate": 35.7,
@@ -157963,7 +166879,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25923/m1n1mal",
         "https://www.hltv.org/player/26878/amqn"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-black-phoenix",
@@ -157972,17 +166888,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Black Phoenix",
       "region": "Russia",
       "world_ranking": 66,
-      "valve_ranking": 66,
+      "valve_ranking": 69,
       "average_player_age": 22.4,
       "current_winstreak": 0,
       "winrate": 70,
       "map_winrates": {
         "Dust2": 84.4,
         "Mirage": 71.4,
-        "Anubis": 66.7,
+        "Anubis": 64.7,
         "Inferno": 60,
         "Nuke": 42.9,
-        "Cache": 38.9,
+        "Cache": 37.1,
         "Ancient": 0
       },
       "coach_url": null,
@@ -157993,7 +166909,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24824/mrcreed",
         "https://www.hltv.org/player/25349/salazar"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-dendele",
@@ -158002,17 +166918,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "DENDELE",
       "region": "Brazil",
       "world_ranking": 36,
-      "valve_ranking": 34,
+      "valve_ranking": 35,
       "average_player_age": 23.7,
-      "current_winstreak": 4,
-      "winrate": 59.3,
+      "current_winstreak": 5,
+      "winrate": 60.7,
       "map_winrates": {
         "Inferno": 78.6,
         "Mirage": 69.2,
-        "Ancient": 63.6,
+        "Ancient": 66.7,
         "Cache": 50,
-        "Anubis": 40,
-        "Nuke": 33.3
+        "Nuke": 40,
+        "Anubis": 40
       },
       "coach_url": "https://www.hltv.org/coach/628/coachi",
       "player_urls": [
@@ -158022,7 +166938,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21921/rdnzao",
         "https://www.hltv.org/player/22911/doc"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-orda",
@@ -158031,7 +166947,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Orda",
       "region": "Kazakhstan",
       "world_ranking": 152,
-      "valve_ranking": 192,
+      "valve_ranking": 199,
       "average_player_age": 21.5,
       "current_winstreak": 0,
       "winrate": 33.3,
@@ -158051,7 +166967,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26481/skif",
         "https://www.hltv.org/player/26484/blackout"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-nordic-partners",
@@ -158060,7 +166976,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Nordic Partners",
       "region": "Europe",
       "world_ranking": 200,
-      "valve_ranking": 173,
+      "valve_ranking": 179,
       "average_player_age": 23.4,
       "current_winstreak": 0,
       "winrate": 31.2,
@@ -158081,7 +166997,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25585/muciek",
         "https://www.hltv.org/player/25896/bavar1n"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-meia-noite",
@@ -158090,7 +167006,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "MEIA NOITE",
       "region": "Brazil",
       "world_ranking": 181,
-      "valve_ranking": 234,
+      "valve_ranking": 238,
       "average_player_age": 25.4,
       "current_winstreak": 0,
       "winrate": 47.8,
@@ -158110,7 +167026,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21099/bsd",
         "https://www.hltv.org/player/23169/jerr1"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-maybe",
@@ -158140,7 +167056,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26537/awi4",
         "https://www.hltv.org/player/26538/shallthing"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-revise",
@@ -158149,7 +167065,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Revise",
       "region": "Ukraine",
       "world_ranking": 151,
-      "valve_ranking": 181,
+      "valve_ranking": 185,
       "average_player_age": 23.1,
       "current_winstreak": 0,
       "winrate": 25,
@@ -158169,7 +167085,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26651/kanode",
         "https://www.hltv.org/player/26652/nikson"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-ryvex",
@@ -158178,7 +167094,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Ryvex",
       "region": "United Kingdom",
       "world_ranking": 148,
-      "valve_ranking": 171,
+      "valve_ranking": 178,
       "average_player_age": 26.1,
       "current_winstreak": 0,
       "winrate": 40.7,
@@ -158198,7 +167114,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21976/oskvr",
         "https://www.hltv.org/player/22518/wfn"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-trafficpills",
@@ -158207,14 +167123,14 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "TrafficPills",
       "region": "Russia",
       "world_ranking": 131,
-      "valve_ranking": 308,
+      "valve_ranking": 307,
       "average_player_age": 24.2,
       "current_winstreak": 0,
-      "winrate": 20,
+      "winrate": 25,
       "map_winrates": {
         "Nuke": 66.7,
-        "Mirage": 33.3,
-        "Inferno": 33.3,
+        "Mirage": 50,
+        "Inferno": 50,
         "Dust2": 0
       },
       "coach_url": "https://www.hltv.org/coach/7942/derzkiy",
@@ -158225,7 +167141,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22885/kenhy",
         "https://www.hltv.org/player/24428/greatest"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-elusive",
@@ -158234,7 +167150,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Elusive",
       "region": "United States",
       "world_ranking": 150,
-      "valve_ranking": 198,
+      "valve_ranking": 205,
       "average_player_age": 26.9,
       "current_winstreak": 0,
       "winrate": 62.5,
@@ -158254,7 +167170,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22133/littlebeer",
         "https://www.hltv.org/player/25352/treehen"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-azuolas",
@@ -158263,7 +167179,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Azuolas",
       "region": "Lithuania",
       "world_ranking": 194,
-      "valve_ranking": 241,
+      "valve_ranking": 230,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 18.5,
@@ -158283,7 +167199,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21216/yakuza",
         "https://www.hltv.org/player/23077/streakn"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-toobisie",
@@ -158292,15 +167208,14 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Toobisie",
       "region": "Poland",
       "world_ranking": 118,
-      "valve_ranking": 243,
+      "valve_ranking": 246,
       "average_player_age": 28.8,
       "current_winstreak": 0,
-      "winrate": 37.5,
+      "winrate": 28.6,
       "map_winrates": {
-        "Dust2": 100,
         "Cache": 66.7,
-        "Mirage": 66.7,
         "Nuke": 50,
+        "Mirage": 50,
         "Ancient": 0,
         "Anubis": 0
       },
@@ -158312,7 +167227,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/16848/hades",
         "https://www.hltv.org/player/21142/masked"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-kodex",
@@ -158321,10 +167236,10 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "KODEX",
       "region": "United States",
       "world_ranking": 198,
-      "valve_ranking": 263,
+      "valve_ranking": 267,
       "average_player_age": 25.3,
       "current_winstreak": 0,
-      "winrate": 20,
+      "winrate": 22.2,
       "map_winrates": {
         "Anubis": 100,
         "Dust2": 50,
@@ -158341,7 +167256,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24528/scorchyy",
         "https://www.hltv.org/player/26681/celery"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-bbl",
@@ -158352,13 +167267,13 @@ window.CS2EDGE_HLTV_DATA = {
       "world_ranking": 48,
       "valve_ranking": 38,
       "average_player_age": 23.3,
-      "current_winstreak": 2,
-      "winrate": 59,
+      "current_winstreak": 3,
+      "winrate": 60,
       "map_winrates": {
         "Ancient": 66.7,
-        "Nuke": 61.1,
+        "Anubis": 66.7,
+        "Nuke": 65,
         "Inferno": 55.6,
-        "Anubis": 50,
         "Mirage": 43.8,
         "Cache": 35.7
       },
@@ -158370,7 +167285,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21571/leakz",
         "https://www.hltv.org/player/24104/nickyb"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-wbt-academy",
@@ -158379,17 +167294,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "WBT Academy",
       "region": "Ukraine",
       "world_ranking": 62,
-      "valve_ranking": 68,
+      "valve_ranking": 49,
       "average_player_age": 21.5,
-      "current_winstreak": 1,
-      "winrate": 73.9,
+      "current_winstreak": 8,
+      "winrate": 80,
       "map_winrates": {
-        "Ancient": 77.8,
-        "Anubis": 76.5,
+        "Anubis": 80,
+        "Ancient": 80,
         "Dust2": 66.7,
-        "Mirage": 62.5,
+        "Mirage": 66.7,
         "Nuke": 60,
-        "Cache": 33.3
+        "Cache": 50
       },
       "coach_url": null,
       "player_urls": [
@@ -158399,7 +167314,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25902/tired73",
         "https://www.hltv.org/player/26422/nxstep"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-spirit-academy-green",
@@ -158408,7 +167323,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Spirit Academy Green",
       "region": "Europe",
       "world_ranking": 218,
-      "valve_ranking": 232,
+      "valve_ranking": 234,
       "average_player_age": 16.7,
       "current_winstreak": 0,
       "winrate": 33.3,
@@ -158428,7 +167343,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26697/flytex",
         "https://www.hltv.org/player/26698/sae"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-5dads",
@@ -158437,7 +167352,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "5dads",
       "region": "Australia",
       "world_ranking": 211,
-      "valve_ranking": 280,
+      "valve_ranking": 281,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 40,
@@ -158457,7 +167372,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23405/pufnstuf",
         "https://www.hltv.org/player/26686/tajne"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-nt",
@@ -158466,7 +167381,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "NT",
       "region": "Ukraine",
       "world_ranking": 112,
-      "valve_ranking": 93,
+      "valve_ranking": 91,
       "average_player_age": 20.8,
       "current_winstreak": 1,
       "winrate": 47.4,
@@ -158487,7 +167402,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25955/ta9z",
         "https://www.hltv.org/player/26688/ryuzak1"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-your-end",
@@ -158496,7 +167411,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "your end",
       "region": "Brazil",
       "world_ranking": 182,
-      "valve_ranking": 267,
+      "valve_ranking": 270,
       "average_player_age": 23.3,
       "current_winstreak": 1,
       "winrate": 50,
@@ -158517,7 +167432,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25033/cr1a",
         "https://www.hltv.org/player/25034/ghost1"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-private",
@@ -158526,7 +167441,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "PRIVATE",
       "region": "Russia",
       "world_ranking": 45,
-      "valve_ranking": 53,
+      "valve_ranking": 54,
       "average_player_age": 22.9,
       "current_winstreak": 0,
       "winrate": 62.5,
@@ -158546,7 +167461,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22459/sh1nejezzz",
         "https://www.hltv.org/player/23762/z1k4"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-low-cortisol",
@@ -158555,7 +167470,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Low Cortisol",
       "region": "Brazil",
       "world_ranking": 82,
-      "valve_ranking": 140,
+      "valve_ranking": 144,
       "average_player_age": 24.5,
       "current_winstreak": 0,
       "winrate": 43.8,
@@ -158576,7 +167491,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22371/levi",
         "https://www.hltv.org/player/22964/stormzyn"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-glitch",
@@ -158585,15 +167500,17 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Glitch",
       "region": "Europe",
       "world_ranking": 136,
-      "valve_ranking": 205,
+      "valve_ranking": 189,
       "average_player_age": 23.9,
-      "current_winstreak": 2,
-      "winrate": 57.1,
+      "current_winstreak": 3,
+      "winrate": 62.5,
       "map_winrates": {
         "Inferno": 100,
         "Cache": 100,
+        "Mirage": 100,
         "Anubis": 100,
         "Dust2": 33.3,
+        "Nuke": 0,
         "Ancient": 0
       },
       "coach_url": "https://www.hltv.org/coach/5287/tenzki",
@@ -158604,7 +167521,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20437/brillo",
         "https://www.hltv.org/player/21512/rud"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-6yubojlbl",
@@ -158613,15 +167530,15 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "6yuBoJlbl",
       "region": "Kazakhstan",
       "world_ranking": 146,
-      "valve_ranking": 201,
+      "valve_ranking": 161,
       "average_player_age": null,
-      "current_winstreak": 0,
-      "winrate": 50,
+      "current_winstreak": 2,
+      "winrate": 55.6,
       "map_winrates": {
         "Mirage": 88.9,
-        "Dust2": 70,
+        "Dust2": 72.7,
         "Anubis": 50,
-        "Ancient": 33.3,
+        "Ancient": 42.9,
         "Cache": 16.7,
         "Inferno": 0,
         "Nuke": 0
@@ -158632,35 +167549,34 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23292/pump",
         "https://www.hltv.org/player/26683/stratefly"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-lfo-10",
       "source_team_id": 14084,
       "team_url": "https://www.hltv.org/team/14084/lfo-10",
       "name": "LFO 10",
-      "region": "Europe",
+      "region": "Sweden",
       "world_ranking": 88,
-      "valve_ranking": 102,
+      "valve_ranking": 104,
       "average_player_age": null,
-      "current_winstreak": 1,
-      "winrate": 52.9,
+      "current_winstreak": 0,
+      "winrate": 52.5,
       "map_winrates": {
-        "Inferno": 100,
-        "Mirage": 75,
-        "Cache": 62.5,
-        "Ancient": 60,
-        "Dust2": 57.1,
-        "Anubis": 33.3
+        "Inferno": 75,
+        "Mirage": 68.4,
+        "Cache": 63.6,
+        "Ancient": 57.1,
+        "Dust2": 50,
+        "Anubis": 40
       },
       "coach_url": null,
       "player_urls": [
         "https://www.hltv.org/player/13046/dottie",
         "https://www.hltv.org/player/13174/flaw",
-        "https://www.hltv.org/player/18788/dan1",
-        "https://www.hltv.org/player/24692/brk"
+        "https://www.hltv.org/player/18788/dan1"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-los-ninos",
@@ -158669,7 +167585,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "LOS NINOS",
       "region": "Brazil",
       "world_ranking": 188,
-      "valve_ranking": 305,
+      "valve_ranking": 306,
       "average_player_age": 22.4,
       "current_winstreak": 0,
       "winrate": 42.9,
@@ -158688,7 +167604,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24641/protado",
         "https://www.hltv.org/player/25552/space"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-off-chops",
@@ -158697,7 +167613,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Off Chops",
       "region": "Australia",
       "world_ranking": 126,
-      "valve_ranking": 139,
+      "valve_ranking": 142,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 44.4,
@@ -158716,7 +167632,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/10588/liazz",
         "https://www.hltv.org/player/19906/damyo"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-xmeta",
@@ -158725,7 +167641,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "XMETA",
       "region": "Russia",
       "world_ranking": 113,
-      "valve_ranking": 107,
+      "valve_ranking": 108,
       "average_player_age": 22.6,
       "current_winstreak": 0,
       "winrate": 50,
@@ -158745,7 +167661,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22327/something",
         "https://www.hltv.org/player/25322/temny-prince"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-barca",
@@ -158774,7 +167690,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21284/happ",
         "https://www.hltv.org/player/23550/divine"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-ex-inox",
@@ -158783,7 +167699,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "ex-INOX",
       "region": "Russia",
       "world_ranking": 101,
-      "valve_ranking": 101,
+      "valve_ranking": 107,
       "average_player_age": null,
       "current_winstreak": 0,
       "winrate": 58.8,
@@ -158803,7 +167719,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22880/m1quse",
         "https://www.hltv.org/player/22961/finw"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-lunacy",
@@ -158812,7 +167728,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Lunacy",
       "region": "Russia",
       "world_ranking": 95,
-      "valve_ranking": 131,
+      "valve_ranking": 129,
       "average_player_age": 21.7,
       "current_winstreak": 0,
       "winrate": 47.8,
@@ -158832,7 +167748,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24818/k4nfuz",
         "https://www.hltv.org/player/26540/saizius"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-axorfy",
@@ -158841,7 +167757,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "AXORFY",
       "region": "Brazil",
       "world_ranking": 127,
-      "valve_ranking": 149,
+      "valve_ranking": 158,
       "average_player_age": 26.1,
       "current_winstreak": 0,
       "winrate": 57.1,
@@ -158861,7 +167777,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22956/lash",
         "https://www.hltv.org/player/24561/ruan-pablo"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-balkan-outlaws",
@@ -158870,16 +167786,16 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Balkan Outlaws",
       "region": "Romania",
       "world_ranking": 98,
-      "valve_ranking": 137,
+      "valve_ranking": 143,
       "average_player_age": null,
       "current_winstreak": 0,
-      "winrate": 42.9,
+      "winrate": 35.3,
       "map_winrates": {
         "Ancient": 66.7,
         "Dust2": 60,
-        "Mirage": 57.1,
-        "Inferno": 40,
-        "Cache": 20,
+        "Mirage": 50,
+        "Inferno": 28.6,
+        "Cache": 14.3,
         "Anubis": 0
       },
       "coach_url": null,
@@ -158889,7 +167805,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21337/starplajerz",
         "https://www.hltv.org/player/25332/grecu"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-luntiki",
@@ -158898,7 +167814,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "LUNTIKI",
       "region": "Europe",
       "world_ranking": 70,
-      "valve_ranking": 72,
+      "valve_ranking": 74,
       "average_player_age": 19.5,
       "current_winstreak": 0,
       "winrate": 54.5,
@@ -158918,7 +167834,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25712/tw1sterzaza",
         "https://www.hltv.org/player/26073/dan9armatura"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-lvlt",
@@ -158927,7 +167843,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "LVLT",
       "region": "Latvia",
       "world_ranking": 173,
-      "valve_ranking": 215,
+      "valve_ranking": 219,
       "average_player_age": 26.6,
       "current_winstreak": 0,
       "winrate": 33.3,
@@ -158946,7 +167862,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25665/whiplash1",
         "https://www.hltv.org/player/26151/oxfrog"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-hype-tech",
@@ -158955,16 +167871,16 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Hype Tech",
       "region": "Serbia",
       "world_ranking": 69,
-      "valve_ranking": 70,
+      "valve_ranking": 72,
       "average_player_age": 25.1,
-      "current_winstreak": 0,
-      "winrate": 50,
+      "current_winstreak": 1,
+      "winrate": 47.6,
       "map_winrates": {
-        "Cache": 75,
-        "Mirage": 66.7,
+        "Mirage": 71.4,
+        "Cache": 70,
         "Inferno": 50,
-        "Dust2": 37.5,
         "Nuke": 33.3,
+        "Dust2": 30,
         "Anubis": 25,
         "Ancient": 0
       },
@@ -158976,7 +167892,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21302/cjoffo",
         "https://www.hltv.org/player/21783/brutmonster"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-alienn-academy",
@@ -158985,7 +167901,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "alienn academy",
       "region": "Kazakhstan",
       "world_ranking": 91,
-      "valve_ranking": 178,
+      "valve_ranking": 187,
       "average_player_age": 23.3,
       "current_winstreak": 2,
       "winrate": 100,
@@ -159002,7 +167918,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26485/al1enn",
         "https://www.hltv.org/player/26487/dakoto"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-ic-prospect",
@@ -159028,7 +167944,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/27013/fr1s",
         "https://www.hltv.org/player/27014/mitssy"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-northforge",
@@ -159054,7 +167970,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23675/evan",
         "https://www.hltv.org/player/25364/wetwillie"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-spectre",
@@ -159063,7 +167979,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Spectre",
       "region": "Denmark",
       "world_ranking": 117,
-      "valve_ranking": 123,
+      "valve_ranking": 124,
       "average_player_age": 21.7,
       "current_winstreak": 0,
       "winrate": 41.7,
@@ -159083,7 +167999,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24425/bekker",
         "https://www.hltv.org/player/27030/golle"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-avengers",
@@ -159092,7 +168008,7 @@ window.CS2EDGE_HLTV_DATA = {
       "name": "Avengers",
       "region": "China",
       "world_ranking": 100,
-      "valve_ranking": 147,
+      "valve_ranking": 154,
       "average_player_age": 24.8,
       "current_winstreak": 0,
       "winrate": 71.4,
@@ -159111,7 +168027,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23906/prokiller",
         "https://www.hltv.org/player/24306/3gl"
       ],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     },
     {
       "team_key": "hltv-name-velqor",
@@ -159127,7 +168043,7 @@ window.CS2EDGE_HLTV_DATA = {
       "map_winrates": {},
       "coach_url": null,
       "player_urls": [],
-      "retrieved_at": "2026-12-16T23:51:39+00:00"
+      "retrieved_at": "2026-12-17T20:35:15+00:00"
     }
   ],
   "players": [],
@@ -159187,6 +168103,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.426,
       "kd": 0.912,
       "last10_avg_rating": 0.928
+    },
+    {
+      "player_id": 24349,
+      "nick": "deeN",
+      "team": "Inner Circle Academy",
+      "country": "Latvia",
+      "matches": 20,
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 1.117,
+      "avg_adr": 74.405,
+      "avg_kast": 74.055,
+      "avg_swing": 0.305,
+      "kd": 1.022,
+      "last10_avg_rating": 0.975
     },
     {
       "player_id": 24818,
@@ -159259,6 +168189,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.833
     },
     {
+      "player_id": 13046,
+      "nick": "dottie",
+      "team": "LFO 10",
+      "country": "Sweden",
+      "matches": 19,
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 1.326,
+      "avg_adr": 91.005,
+      "avg_kast": 73.205,
+      "avg_swing": 2.451,
+      "kd": 1.12,
+      "last10_avg_rating": 1.197
+    },
+    {
       "player_id": 20870,
       "nick": "sl3nd",
       "team": "INFINITE",
@@ -159273,20 +168217,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.255
     },
     {
-      "player_id": 24349,
-      "nick": "deeN",
-      "team": "Inner Circle Academy",
-      "country": "Latvia",
-      "matches": 19,
-      "last_match_at": "2026-12-16T18:00Z",
-      "avg_rating": 1.121,
-      "avg_adr": 74.726,
-      "avg_kast": 74.021,
-      "avg_swing": 0.349,
-      "kd": 1.017,
-      "last10_avg_rating": 0.98
-    },
-    {
       "player_id": 20170,
       "nick": "kyuubii",
       "team": "INFINITE",
@@ -159299,6 +168229,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.412,
       "kd": 1.065,
       "last10_avg_rating": 1.127
+    },
+    {
+      "player_id": 18788,
+      "nick": "dan1",
+      "team": "LFO 10",
+      "country": "North Macedonia",
+      "matches": 19,
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 1.073,
+      "avg_adr": 73.605,
+      "avg_kast": 74.058,
+      "avg_swing": 0.319,
+      "kd": 1.003,
+      "last10_avg_rating": 1.072
     },
     {
       "player_id": 12945,
@@ -159329,6 +168273,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.965
     },
     {
+      "player_id": 24507,
+      "nick": "Toshas",
+      "team": "LFO 10",
+      "country": "Sweden",
+      "matches": 19,
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 0.991,
+      "avg_adr": 63.047,
+      "avg_kast": 73.042,
+      "avg_swing": -0.514,
+      "kd": 0.906,
+      "last10_avg_rating": 0.973
+    },
+    {
       "player_id": 8212,
       "nick": "ScrunK",
       "team": "INFINITE",
@@ -159355,6 +168313,34 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.776,
       "kd": 1.085,
       "last10_avg_rating": 1.185
+    },
+    {
+      "player_id": 20621,
+      "nick": "nitzie",
+      "team": "Butterfly",
+      "country": "Russia",
+      "matches": 18,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.101,
+      "avg_adr": 72.094,
+      "avg_kast": 69.356,
+      "avg_swing": 1.309,
+      "kd": 1.116,
+      "last10_avg_rating": 1.103
+    },
+    {
+      "player_id": 13174,
+      "nick": "flaw",
+      "team": "LFO 10",
+      "country": "Sweden",
+      "matches": 18,
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 1.082,
+      "avg_adr": 74.939,
+      "avg_kast": 72.806,
+      "avg_swing": 0.283,
+      "kd": 0.974,
+      "last10_avg_rating": 1.028
     },
     {
       "player_id": 25387,
@@ -159399,6 +168385,62 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.06
     },
     {
+      "player_id": 25608,
+      "nick": "ayano",
+      "team": "Butterfly",
+      "country": "Russia",
+      "matches": 18,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.007,
+      "avg_adr": 64.311,
+      "avg_kast": 70.95,
+      "avg_swing": -0.429,
+      "kd": 0.92,
+      "last10_avg_rating": 0.977
+    },
+    {
+      "player_id": 24173,
+      "nick": "tenzy",
+      "team": "magic",
+      "country": "Russia",
+      "matches": 17,
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 1.26,
+      "avg_adr": 85.582,
+      "avg_kast": 72.353,
+      "avg_swing": 1.242,
+      "kd": 1.26,
+      "last10_avg_rating": 1.214
+    },
+    {
+      "player_id": 22075,
+      "nick": "sFade8",
+      "team": "magic",
+      "country": "Ukraine",
+      "matches": 17,
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 1.206,
+      "avg_adr": 89.976,
+      "avg_kast": 73.947,
+      "avg_swing": 0.957,
+      "kd": 1.083,
+      "last10_avg_rating": 1.191
+    },
+    {
+      "player_id": 20253,
+      "nick": "Dragon",
+      "team": "Hype Tech",
+      "country": "Serbia",
+      "matches": 17,
+      "last_match_at": "2026-12-17T15:30Z",
+      "avg_rating": 1.168,
+      "avg_adr": 81.418,
+      "avg_kast": 73.235,
+      "avg_swing": 0.858,
+      "kd": 1.123,
+      "last10_avg_rating": 1.062
+    },
+    {
       "player_id": 22961,
       "nick": "finW",
       "team": "FORZE Reload",
@@ -159413,46 +168455,186 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.126
     },
     {
-      "player_id": 20621,
-      "nick": "nitzie",
-      "team": "Butterfly",
-      "country": "Russia",
-      "matches": 17,
-      "last_match_at": "2026-12-11T09:00Z",
-      "avg_rating": 1.099,
-      "avg_adr": 72.394,
-      "avg_kast": 69.618,
-      "avg_swing": 1.218,
-      "kd": 1.122,
-      "last10_avg_rating": 1.098
-    },
-    {
-      "player_id": 25608,
-      "nick": "ayano",
-      "team": "Butterfly",
-      "country": "Russia",
-      "matches": 17,
-      "last_match_at": "2026-12-11T09:00Z",
-      "avg_rating": 1.012,
-      "avg_adr": 64.265,
-      "avg_kast": 71.406,
-      "avg_swing": -0.382,
-      "kd": 0.921,
-      "last10_avg_rating": 1.022
-    },
-    {
-      "player_id": 24173,
-      "nick": "tenzy",
+      "player_id": 20700,
+      "nick": "lattykk",
       "team": "magic",
       "country": "Russia",
+      "matches": 17,
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 1.143,
+      "avg_adr": 71.194,
+      "avg_kast": 71.729,
+      "avg_swing": 1.406,
+      "kd": 1.179,
+      "last10_avg_rating": 1.148
+    },
+    {
+      "player_id": 13982,
+      "nick": "Forester",
+      "team": "Butterfly",
+      "country": "Russia",
+      "matches": 17,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.093,
+      "avg_adr": 76.235,
+      "avg_kast": 71.124,
+      "avg_swing": 0.269,
+      "kd": 1.048,
+      "last10_avg_rating": 1.067
+    },
+    {
+      "player_id": 22076,
+      "nick": "AW",
+      "team": "magic",
+      "country": "Russia",
+      "matches": 17,
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 1.089,
+      "avg_adr": 75.894,
+      "avg_kast": 75.859,
+      "avg_swing": 0.315,
+      "kd": 1.112,
+      "last10_avg_rating": 1.127
+    },
+    {
+      "player_id": 21783,
+      "nick": "brutmonster",
+      "team": "Hype Tech",
+      "country": "Bosnia and Herzegovina",
+      "matches": 17,
+      "last_match_at": "2026-12-17T15:30Z",
+      "avg_rating": 1.074,
+      "avg_adr": 69.765,
+      "avg_kast": 70.388,
+      "avg_swing": 0.734,
+      "kd": 1.111,
+      "last10_avg_rating": 1.083
+    },
+    {
+      "player_id": 19874,
+      "nick": "MaSvAl",
+      "team": "magic",
+      "country": "Belarus",
+      "matches": 17,
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 1.045,
+      "avg_adr": 68.994,
+      "avg_kast": 74.747,
+      "avg_swing": -0.178,
+      "kd": 0.996,
+      "last10_avg_rating": 1.091
+    },
+    {
+      "player_id": 20252,
+      "nick": "Kind0",
+      "team": "Hype Tech",
+      "country": "Serbia",
+      "matches": 17,
+      "last_match_at": "2026-12-17T15:30Z",
+      "avg_rating": 1.044,
+      "avg_adr": 69.288,
+      "avg_kast": 72.112,
+      "avg_swing": 0.299,
+      "kd": 0.946,
+      "last10_avg_rating": 1.073
+    },
+    {
+      "player_id": 21302,
+      "nick": "Cjoffo",
+      "team": "Hype Tech",
+      "country": "Montenegro",
+      "matches": 17,
+      "last_match_at": "2026-12-17T15:30Z",
+      "avg_rating": 1.014,
+      "avg_adr": 64.629,
+      "avg_kast": 71.9,
+      "avg_swing": -0.381,
+      "kd": 1.012,
+      "last10_avg_rating": 0.993
+    },
+    {
+      "player_id": 25902,
+      "nick": "tired73",
+      "team": "WBT Academy",
+      "country": "Ukraine",
       "matches": 16,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 1.267,
-      "avg_adr": 85.744,
-      "avg_kast": 71.856,
-      "avg_swing": 1.302,
-      "kd": 1.262,
-      "last10_avg_rating": 1.244
+      "last_match_at": "2026-12-17T18:10Z",
+      "avg_rating": 1.455,
+      "avg_adr": 96.706,
+      "avg_kast": 76.438,
+      "avg_swing": 3.577,
+      "kd": 1.484,
+      "last10_avg_rating": 1.554
+    },
+    {
+      "player_id": 26422,
+      "nick": "NxStep",
+      "team": "WBT Academy",
+      "country": "Ukraine",
+      "matches": 16,
+      "last_match_at": "2026-12-17T18:10Z",
+      "avg_rating": 1.304,
+      "avg_adr": 88.388,
+      "avg_kast": 73.775,
+      "avg_swing": 1.744,
+      "kd": 1.11,
+      "last10_avg_rating": 1.415
+    },
+    {
+      "player_id": 16948,
+      "nick": "TRAVIS",
+      "team": "Butterfly",
+      "country": "Russia",
+      "matches": 16,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.253,
+      "avg_adr": 83.831,
+      "avg_kast": 72.519,
+      "avg_swing": 1.715,
+      "kd": 1.095,
+      "last10_avg_rating": 1.164
+    },
+    {
+      "player_id": 22069,
+      "nick": "Grizz",
+      "team": "Marsborne",
+      "country": "United States",
+      "matches": 16,
+      "last_match_at": "2026-12-17T02:35Z",
+      "avg_rating": 1.226,
+      "avg_adr": 84.45,
+      "avg_kast": 72.325,
+      "avg_swing": 1.574,
+      "kd": 1.132,
+      "last10_avg_rating": 1.093
+    },
+    {
+      "player_id": 21620,
+      "nick": "nicx",
+      "team": "Marsborne",
+      "country": "United States",
+      "matches": 16,
+      "last_match_at": "2026-12-17T02:35Z",
+      "avg_rating": 1.221,
+      "avg_adr": 80.319,
+      "avg_kast": 73.6,
+      "avg_swing": 1.467,
+      "kd": 1.11,
+      "last10_avg_rating": 1.149
+    },
+    {
+      "player_id": 25524,
+      "nick": "WUMBO",
+      "team": "Marsborne",
+      "country": "United States",
+      "matches": 16,
+      "last_match_at": "2026-12-17T02:35Z",
+      "avg_rating": 1.219,
+      "avg_adr": 73.781,
+      "avg_kast": 76.644,
+      "avg_swing": 1.605,
+      "kd": 1.184,
+      "last10_avg_rating": 1.16
     },
     {
       "player_id": 22927,
@@ -159469,18 +168651,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.145
     },
     {
-      "player_id": 22075,
-      "nick": "sFade8",
-      "team": "magic",
-      "country": "Ukraine",
+      "player_id": 18706,
+      "nick": "freshie",
+      "team": "Marsborne",
+      "country": "Canada",
       "matches": 16,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 1.208,
-      "avg_adr": 90.25,
-      "avg_kast": 73.856,
-      "avg_swing": 0.986,
-      "kd": 1.071,
-      "last10_avg_rating": 1.173
+      "last_match_at": "2026-12-17T02:35Z",
+      "avg_rating": 1.188,
+      "avg_adr": 79.125,
+      "avg_kast": 78.05,
+      "avg_swing": 1.015,
+      "kd": 1.075,
+      "last10_avg_rating": 1.049
     },
     {
       "player_id": 22040,
@@ -159497,6 +168679,34 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.156
     },
     {
+      "player_id": 19946,
+      "nick": "fl1peR",
+      "team": "WBT Academy",
+      "country": "Ukraine",
+      "matches": 16,
+      "last_match_at": "2026-12-17T18:10Z",
+      "avg_rating": 1.171,
+      "avg_adr": 70.506,
+      "avg_kast": 77.331,
+      "avg_swing": 1.137,
+      "kd": 1.097,
+      "last10_avg_rating": 1.259
+    },
+    {
+      "player_id": 22967,
+      "nick": "ogwizard",
+      "team": "Marsborne",
+      "country": "United States",
+      "matches": 16,
+      "last_match_at": "2026-12-17T02:35Z",
+      "avg_rating": 1.163,
+      "avg_adr": 70.531,
+      "avg_kast": 75.956,
+      "avg_swing": 1.696,
+      "kd": 1.339,
+      "last10_avg_rating": 1.131
+    },
+    {
       "player_id": 24316,
       "nick": "whisper",
       "team": "BAKS",
@@ -159511,20 +168721,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.07
     },
     {
-      "player_id": 20700,
-      "nick": "lattykk",
-      "team": "magic",
-      "country": "Russia",
-      "matches": 16,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 1.137,
-      "avg_adr": 70.831,
-      "avg_kast": 71.294,
-      "avg_swing": 1.347,
-      "kd": 1.174,
-      "last10_avg_rating": 1.114
-    },
-    {
       "player_id": 23302,
       "nick": "bluewh1te",
       "team": "33",
@@ -159537,20 +168733,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.843,
       "kd": 1.055,
       "last10_avg_rating": 1.044
-    },
-    {
-      "player_id": 13982,
-      "nick": "Forester",
-      "team": "Butterfly",
-      "country": "Russia",
-      "matches": 16,
-      "last_match_at": "2026-12-11T09:00Z",
-      "avg_rating": 1.122,
-      "avg_adr": 77.188,
-      "avg_kast": 71.619,
-      "avg_swing": 0.561,
-      "kd": 1.078,
-      "last10_avg_rating": 1.136
     },
     {
       "player_id": 24836,
@@ -159595,6 +168777,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.119
     },
     {
+      "player_id": 21650,
+      "nick": "marat2k",
+      "team": "WBT Academy",
+      "country": "Ukraine",
+      "matches": 16,
+      "last_match_at": "2026-12-17T18:10Z",
+      "avg_rating": 1.101,
+      "avg_adr": 65.162,
+      "avg_kast": 74.975,
+      "avg_swing": 0.984,
+      "kd": 1.07,
+      "last10_avg_rating": 1.181
+    },
+    {
       "player_id": 19899,
       "nick": "Krimbo",
       "team": "Ninjas in Pyjamas",
@@ -159607,6 +168803,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.741,
       "kd": 1.022,
       "last10_avg_rating": 1.059
+    },
+    {
+      "player_id": 21651,
+      "nick": "kL1o",
+      "team": "WBT Academy",
+      "country": "Ukraine",
+      "matches": 16,
+      "last_match_at": "2026-12-17T18:10Z",
+      "avg_rating": 1.083,
+      "avg_adr": 71.0,
+      "avg_kast": 73.812,
+      "avg_swing": 0.412,
+      "kd": 1.0,
+      "last10_avg_rating": 1.139
     },
     {
       "player_id": 19882,
@@ -159651,18 +168861,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.02
     },
     {
-      "player_id": 22076,
-      "nick": "AW",
-      "team": "magic",
-      "country": "Russia",
+      "player_id": 20813,
+      "nick": "VLDN",
+      "team": "Hype Tech",
+      "country": "Serbia",
       "matches": 16,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 1.072,
-      "avg_adr": 75.331,
-      "avg_kast": 75.169,
-      "avg_swing": 0.125,
-      "kd": 1.081,
-      "last10_avg_rating": 1.081
+      "last_match_at": "2026-12-17T15:30Z",
+      "avg_rating": 1.062,
+      "avg_adr": 73.888,
+      "avg_kast": 73.825,
+      "avg_swing": -0.359,
+      "kd": 0.994,
+      "last10_avg_rating": 0.997
     },
     {
       "player_id": 14148,
@@ -159705,20 +168915,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.671,
       "kd": 0.975,
       "last10_avg_rating": 1.005
-    },
-    {
-      "player_id": 19874,
-      "nick": "MaSvAl",
-      "team": "magic",
-      "country": "Belarus",
-      "matches": 16,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 1.042,
-      "avg_adr": 68.381,
-      "avg_kast": 74.4,
-      "avg_swing": -0.2,
-      "kd": 0.988,
-      "last10_avg_rating": 1.096
     },
     {
       "player_id": 26538,
@@ -159777,62 +168973,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.879
     },
     {
-      "player_id": 13046,
-      "nick": "dottie",
-      "team": "LFO 10",
-      "country": "Sweden",
-      "matches": 15,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 1.405,
-      "avg_adr": 93.16,
-      "avg_kast": 74.82,
-      "avg_swing": 3.28,
-      "kd": 1.196,
-      "last10_avg_rating": 1.395
-    },
-    {
-      "player_id": 16948,
-      "nick": "TRAVIS",
-      "team": "Butterfly",
-      "country": "Russia",
-      "matches": 15,
-      "last_match_at": "2026-12-11T09:00Z",
-      "avg_rating": 1.255,
-      "avg_adr": 83.033,
-      "avg_kast": 73.027,
-      "avg_swing": 1.817,
-      "kd": 1.085,
-      "last10_avg_rating": 1.187
-    },
-    {
-      "player_id": 22069,
-      "nick": "Grizz",
-      "team": "Marsborne",
-      "country": "United States",
-      "matches": 15,
-      "last_match_at": "2026-12-14T01:00Z",
-      "avg_rating": 1.237,
-      "avg_adr": 84.807,
-      "avg_kast": 71.893,
-      "avg_swing": 1.692,
-      "kd": 1.148,
-      "last10_avg_rating": 1.176
-    },
-    {
-      "player_id": 21620,
-      "nick": "nicx",
-      "team": "Marsborne",
-      "country": "United States",
-      "matches": 15,
-      "last_match_at": "2026-12-14T01:00Z",
-      "avg_rating": 1.227,
-      "avg_adr": 80.893,
-      "avg_kast": 73.56,
-      "avg_swing": 1.574,
-      "kd": 1.107,
-      "last10_avg_rating": 1.175
-    },
-    {
       "player_id": 22676,
       "nick": "karnez",
       "team": "Black Phoenix",
@@ -159845,34 +168985,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 1.247,
       "kd": 1.116,
       "last10_avg_rating": 1.173
-    },
-    {
-      "player_id": 25524,
-      "nick": "WUMBO",
-      "team": "Marsborne",
-      "country": "United States",
-      "matches": 15,
-      "last_match_at": "2026-12-14T01:00Z",
-      "avg_rating": 1.211,
-      "avg_adr": 73.113,
-      "avg_kast": 76.1,
-      "avg_swing": 1.627,
-      "kd": 1.167,
-      "last10_avg_rating": 1.215
-    },
-    {
-      "player_id": 20253,
-      "nick": "Dragon",
-      "team": "Hype Tech",
-      "country": "Serbia",
-      "matches": 15,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.208,
-      "avg_adr": 82.56,
-      "avg_kast": 73.46,
-      "avg_swing": 1.22,
-      "kd": 1.164,
-      "last10_avg_rating": 1.142
     },
     {
       "player_id": 24113,
@@ -159903,34 +169015,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.189
     },
     {
-      "player_id": 18706,
-      "nick": "freshie",
-      "team": "Marsborne",
-      "country": "Canada",
-      "matches": 15,
-      "last_match_at": "2026-12-14T01:00Z",
-      "avg_rating": 1.173,
-      "avg_adr": 78.5,
-      "avg_kast": 78.1,
-      "avg_swing": 0.892,
-      "kd": 1.043,
-      "last10_avg_rating": 1.058
-    },
-    {
-      "player_id": 22967,
-      "nick": "ogwizard",
-      "team": "Marsborne",
-      "country": "United States",
-      "matches": 15,
-      "last_match_at": "2026-12-14T01:00Z",
-      "avg_rating": 1.146,
-      "avg_adr": 69.467,
-      "avg_kast": 75.567,
-      "avg_swing": 1.586,
-      "kd": 1.304,
-      "last10_avg_rating": 1.101
-    },
-    {
       "player_id": 22473,
       "nick": "Qlocuu",
       "team": "Betclic",
@@ -159945,6 +169029,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.122
     },
     {
+      "player_id": 9255,
+      "nick": "draken",
+      "team": "Johnny Speeds",
+      "country": "Sweden",
+      "matches": 15,
+      "last_match_at": "2026-12-16T19:00Z",
+      "avg_rating": 1.121,
+      "avg_adr": 74.84,
+      "avg_kast": 69.48,
+      "avg_swing": 1.443,
+      "kd": 1.215,
+      "last10_avg_rating": 1.019
+    },
+    {
       "player_id": 24824,
       "nick": "MRcreed",
       "team": "Black Phoenix",
@@ -159957,6 +169055,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.619,
       "kd": 1.076,
       "last10_avg_rating": 1.021
+    },
+    {
+      "player_id": 22380,
+      "nick": "bsover",
+      "team": "Johnny Speeds",
+      "country": "Sweden",
+      "matches": 15,
+      "last_match_at": "2026-12-16T19:00Z",
+      "avg_rating": 1.117,
+      "avg_adr": 82.78,
+      "avg_kast": 69.087,
+      "avg_swing": 0.587,
+      "kd": 0.968,
+      "last10_avg_rating": 1.09
     },
     {
       "player_id": 20960,
@@ -160029,20 +169141,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.03
     },
     {
-      "player_id": 20252,
-      "nick": "Kind0",
-      "team": "Hype Tech",
-      "country": "Serbia",
-      "matches": 15,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.041,
-      "avg_adr": 69.82,
-      "avg_kast": 71.64,
-      "avg_swing": 0.225,
-      "kd": 0.949,
-      "last10_avg_rating": 1.07
-    },
-    {
       "player_id": 25898,
       "nick": "thirtythird",
       "team": "MAYBE",
@@ -160055,48 +169153,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.383,
       "kd": 1.09,
       "last10_avg_rating": 0.997
-    },
-    {
-      "player_id": 18788,
-      "nick": "dan1",
-      "team": "LFO 10",
-      "country": "North Macedonia",
-      "matches": 15,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 1.035,
-      "avg_adr": 72.787,
-      "avg_kast": 74.74,
-      "avg_swing": -0.089,
-      "kd": 0.972,
-      "last10_avg_rating": 1.062
-    },
-    {
-      "player_id": 24507,
-      "nick": "Toshas",
-      "team": "LFO 10",
-      "country": "Sweden",
-      "matches": 15,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 1.03,
-      "avg_adr": 64.173,
-      "avg_kast": 74.267,
-      "avg_swing": -0.005,
-      "kd": 0.944,
-      "last10_avg_rating": 1.059
-    },
-    {
-      "player_id": 21783,
-      "nick": "brutmonster",
-      "team": "Hype Tech",
-      "country": "Bosnia and Herzegovina",
-      "matches": 15,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.029,
-      "avg_adr": 68.28,
-      "avg_kast": 69.833,
-      "avg_swing": 0.378,
-      "kd": 1.081,
-      "last10_avg_rating": 1.015
     },
     {
       "player_id": 22948,
@@ -160113,6 +169169,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.077
     },
     {
+      "player_id": 20133,
+      "nick": "Svedjehed",
+      "team": "Johnny Speeds",
+      "country": "Sweden",
+      "matches": 15,
+      "last_match_at": "2026-12-16T19:00Z",
+      "avg_rating": 1.009,
+      "avg_adr": 68.587,
+      "avg_kast": 69.933,
+      "avg_swing": -0.467,
+      "kd": 0.916,
+      "last10_avg_rating": 1.009
+    },
+    {
       "player_id": 24425,
       "nick": "bekker",
       "team": "Spectre",
@@ -160127,18 +169197,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.05
     },
     {
-      "player_id": 21302,
-      "nick": "Cjoffo",
-      "team": "Hype Tech",
-      "country": "Montenegro",
+      "player_id": 22914,
+      "nick": "dex",
+      "team": "Johnny Speeds",
+      "country": "Sweden",
       "matches": 15,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 0.993,
-      "avg_adr": 63.96,
-      "avg_kast": 71.307,
-      "avg_swing": -0.593,
-      "kd": 0.996,
-      "last10_avg_rating": 0.982
+      "last_match_at": "2026-12-16T19:00Z",
+      "avg_rating": 1.003,
+      "avg_adr": 67.86,
+      "avg_kast": 69.187,
+      "avg_swing": -0.637,
+      "kd": 0.938,
+      "last10_avg_rating": 0.968
     },
     {
       "player_id": 18979,
@@ -160169,6 +169239,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.0
     },
     {
+      "player_id": 9766,
+      "nick": "hampus",
+      "team": "Johnny Speeds",
+      "country": "Sweden",
+      "matches": 15,
+      "last_match_at": "2026-12-16T19:00Z",
+      "avg_rating": 0.879,
+      "avg_adr": 66.167,
+      "avg_kast": 66.867,
+      "avg_swing": -1.679,
+      "kd": 0.799,
+      "last10_avg_rating": 0.863
+    },
+    {
       "player_id": 27030,
       "nick": "Golle",
       "team": "Spectre",
@@ -160181,20 +169265,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.594,
       "kd": 0.759,
       "last10_avg_rating": 0.918
-    },
-    {
-      "player_id": 25902,
-      "nick": "tired73",
-      "team": "WBT Academy",
-      "country": "Ukraine",
-      "matches": 14,
-      "last_match_at": "2026-12-16T16:10Z",
-      "avg_rating": 1.455,
-      "avg_adr": 97.107,
-      "avg_kast": 75.907,
-      "avg_swing": 3.558,
-      "kd": 1.488,
-      "last10_avg_rating": 1.471
     },
     {
       "player_id": 16885,
@@ -160211,20 +169281,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.294
     },
     {
-      "player_id": 26422,
-      "nick": "NxStep",
-      "team": "WBT Academy",
-      "country": "Ukraine",
-      "matches": 14,
-      "last_match_at": "2026-12-16T16:10Z",
-      "avg_rating": 1.313,
-      "avg_adr": 88.921,
-      "avg_kast": 74.314,
-      "avg_swing": 1.721,
-      "kd": 1.102,
-      "last10_avg_rating": 1.388
-    },
-    {
       "player_id": 19566,
       "nick": "Frip",
       "team": "Drama",
@@ -160237,20 +169293,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.699,
       "kd": 1.063,
       "last10_avg_rating": 1.188
-    },
-    {
-      "player_id": 19946,
-      "nick": "fl1peR",
-      "team": "WBT Academy",
-      "country": "Ukraine",
-      "matches": 14,
-      "last_match_at": "2026-12-16T16:10Z",
-      "avg_rating": 1.184,
-      "avg_adr": 70.2,
-      "avg_kast": 76.936,
-      "avg_swing": 1.291,
-      "kd": 1.12,
-      "last10_avg_rating": 1.264
     },
     {
       "player_id": 19786,
@@ -160281,32 +169323,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.133
     },
     {
-      "player_id": 13174,
-      "nick": "flaw",
-      "team": "LFO 10",
-      "country": "Sweden",
+      "player_id": 13497,
+      "nick": "Lucky",
+      "team": "Envy",
+      "country": "France",
       "matches": 14,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 1.146,
-      "avg_adr": 78.679,
-      "avg_kast": 74.143,
-      "avg_swing": 0.752,
-      "kd": 1.037,
-      "last10_avg_rating": 1.151
-    },
-    {
-      "player_id": 22380,
-      "nick": "bsover",
-      "team": "Johnny Speeds",
-      "country": "Sweden",
-      "matches": 14,
-      "last_match_at": "2026-12-16T13:00Z",
-      "avg_rating": 1.133,
-      "avg_adr": 83.857,
-      "avg_kast": 69.643,
-      "avg_swing": 0.704,
-      "kd": 0.985,
-      "last10_avg_rating": 1.093
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.153,
+      "avg_adr": 77.979,
+      "avg_kast": 76.407,
+      "avg_swing": 0.85,
+      "kd": 1.109,
+      "last10_avg_rating": 1.105
     },
     {
       "player_id": 24474,
@@ -160337,6 +169365,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.152
     },
     {
+      "player_id": 14176,
+      "nick": "misutaaa",
+      "team": "Envy",
+      "country": "France",
+      "matches": 14,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.115,
+      "avg_adr": 72.0,
+      "avg_kast": 74.571,
+      "avg_swing": 0.699,
+      "kd": 1.044,
+      "last10_avg_rating": 1.138
+    },
+    {
       "player_id": 20794,
       "nick": "leen",
       "team": "Leo",
@@ -160365,18 +169407,32 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.111
     },
     {
-      "player_id": 9255,
-      "nick": "draken",
-      "team": "Johnny Speeds",
-      "country": "Sweden",
+      "player_id": 21969,
+      "nick": "Graviti",
+      "team": "Envy",
+      "country": "France",
       "matches": 14,
-      "last_match_at": "2026-12-16T13:00Z",
-      "avg_rating": 1.101,
-      "avg_adr": 74.029,
-      "avg_kast": 68.821,
-      "avg_swing": 1.224,
-      "kd": 1.186,
-      "last10_avg_rating": 1.023
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.096,
+      "avg_adr": 73.55,
+      "avg_kast": 74.136,
+      "avg_swing": 0.093,
+      "kd": 1.007,
+      "last10_avg_rating": 1.129
+    },
+    {
+      "player_id": 13138,
+      "nick": "Maka",
+      "team": "Envy",
+      "country": "France",
+      "matches": 14,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.093,
+      "avg_adr": 73.007,
+      "avg_kast": 73.221,
+      "avg_swing": 0.906,
+      "kd": 1.095,
+      "last10_avg_rating": 1.103
     },
     {
       "player_id": 19742,
@@ -160393,32 +169449,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.147
     },
     {
-      "player_id": 21650,
-      "nick": "marat2k",
-      "team": "WBT Academy",
-      "country": "Ukraine",
+      "player_id": 20482,
+      "nick": "Kursy",
+      "team": "Envy",
+      "country": "France",
       "matches": 14,
-      "last_match_at": "2026-12-16T16:10Z",
-      "avg_rating": 1.076,
-      "avg_adr": 63.629,
-      "avg_kast": 74.243,
-      "avg_swing": 0.761,
-      "kd": 1.045,
-      "last10_avg_rating": 1.136
-    },
-    {
-      "player_id": 21651,
-      "nick": "kL1o",
-      "team": "WBT Academy",
-      "country": "Ukraine",
-      "matches": 14,
-      "last_match_at": "2026-12-16T16:10Z",
-      "avg_rating": 1.066,
-      "avg_adr": 71.286,
-      "avg_kast": 73.436,
-      "avg_swing": 0.296,
-      "kd": 1.005,
-      "last10_avg_rating": 1.088
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.056,
+      "avg_adr": 76.843,
+      "avg_kast": 74.757,
+      "avg_swing": -0.703,
+      "kd": 1.028,
+      "last10_avg_rating": 1.099
     },
     {
       "player_id": 21816,
@@ -160435,20 +169477,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.96
     },
     {
-      "player_id": 20813,
-      "nick": "VLDN",
-      "team": "Hype Tech",
-      "country": "Serbia",
-      "matches": 14,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.027,
-      "avg_adr": 71.85,
-      "avg_kast": 73.2,
-      "avg_swing": -0.65,
-      "kd": 0.958,
-      "last10_avg_rating": 0.967
-    },
-    {
       "player_id": 22695,
       "nick": "sirah",
       "team": "100 Thieves",
@@ -160461,20 +169489,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.312,
       "kd": 1.081,
       "last10_avg_rating": 0.989
-    },
-    {
-      "player_id": 20133,
-      "nick": "Svedjehed",
-      "team": "Johnny Speeds",
-      "country": "Sweden",
-      "matches": 14,
-      "last_match_at": "2026-12-16T13:00Z",
-      "avg_rating": 1.015,
-      "avg_adr": 68.643,
-      "avg_kast": 70.264,
-      "avg_swing": -0.444,
-      "kd": 0.907,
-      "last10_avg_rating": 0.993
     },
     {
       "player_id": 21780,
@@ -160503,20 +169517,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.253,
       "kd": 0.965,
       "last10_avg_rating": 1.066
-    },
-    {
-      "player_id": 22914,
-      "nick": "dex",
-      "team": "Johnny Speeds",
-      "country": "Sweden",
-      "matches": 14,
-      "last_match_at": "2026-12-16T13:00Z",
-      "avg_rating": 1.003,
-      "avg_adr": 67.729,
-      "avg_kast": 69.179,
-      "avg_swing": -0.663,
-      "kd": 0.938,
-      "last10_avg_rating": 0.959
     },
     {
       "player_id": 14244,
@@ -160559,20 +169559,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.727,
       "kd": 0.806,
       "last10_avg_rating": 0.864
-    },
-    {
-      "player_id": 9766,
-      "nick": "hampus",
-      "team": "Johnny Speeds",
-      "country": "Sweden",
-      "matches": 14,
-      "last_match_at": "2026-12-16T13:00Z",
-      "avg_rating": 0.864,
-      "avg_adr": 65.857,
-      "avg_kast": 66.5,
-      "avg_swing": -1.872,
-      "kd": 0.777,
-      "last10_avg_rating": 0.844
     },
     {
       "player_id": 15176,
@@ -160659,18 +169645,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.202
     },
     {
-      "player_id": 13497,
-      "nick": "Lucky",
-      "team": "Envy",
-      "country": "France",
+      "player_id": 20787,
+      "nick": "Pose1doNN",
+      "team": "DETONATE",
+      "country": "United States",
       "matches": 13,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.172,
-      "avg_adr": 78.946,
-      "avg_kast": 77.2,
-      "avg_swing": 1.015,
-      "kd": 1.122,
-      "last10_avg_rating": 1.141
+      "last_match_at": "2026-12-16T23:35Z",
+      "avg_rating": 1.165,
+      "avg_adr": 71.723,
+      "avg_kast": 75.692,
+      "avg_swing": 2.093,
+      "kd": 1.277,
+      "last10_avg_rating": 1.144
     },
     {
       "player_id": 24176,
@@ -160699,20 +169685,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.155,
       "kd": 1.0,
       "last10_avg_rating": 1.199
-    },
-    {
-      "player_id": 14176,
-      "nick": "misutaaa",
-      "team": "Envy",
-      "country": "France",
-      "matches": 13,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.132,
-      "avg_adr": 72.638,
-      "avg_kast": 74.969,
-      "avg_swing": 0.85,
-      "kd": 1.061,
-      "last10_avg_rating": 1.155
     },
     {
       "player_id": 20215,
@@ -160785,46 +169757,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.026
     },
     {
-      "player_id": 21969,
-      "nick": "Graviti",
-      "team": "Envy",
-      "country": "France",
+      "player_id": 20786,
+      "nick": "tatm",
+      "team": "DETONATE",
+      "country": "United States",
       "matches": 13,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.092,
-      "avg_adr": 73.392,
-      "avg_kast": 74.631,
-      "avg_swing": 0.067,
-      "kd": 1.008,
-      "last10_avg_rating": 1.109
-    },
-    {
-      "player_id": 20482,
-      "nick": "Kursy",
-      "team": "Envy",
-      "country": "France",
-      "matches": 13,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.083,
-      "avg_adr": 77.438,
-      "avg_kast": 75.546,
-      "avg_swing": -0.324,
-      "kd": 1.053,
-      "last10_avg_rating": 1.13
-    },
-    {
-      "player_id": 13138,
-      "nick": "Maka",
-      "team": "Envy",
-      "country": "France",
-      "matches": 13,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.082,
-      "avg_adr": 72.285,
-      "avg_kast": 73.269,
-      "avg_swing": 0.764,
-      "kd": 1.086,
-      "last10_avg_rating": 1.101
+      "last_match_at": "2026-12-16T23:35Z",
+      "avg_rating": 1.097,
+      "avg_adr": 75.0,
+      "avg_kast": 70.7,
+      "avg_swing": 0.731,
+      "kd": 0.965,
+      "last10_avg_rating": 1.108
     },
     {
       "player_id": 16647,
@@ -160911,6 +169855,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.006
     },
     {
+      "player_id": 20429,
+      "nick": "CrePoW",
+      "team": "DETONATE",
+      "country": "Belgium",
+      "matches": 13,
+      "last_match_at": "2026-12-16T23:35Z",
+      "avg_rating": 1.013,
+      "avg_adr": 80.592,
+      "avg_kast": 68.054,
+      "avg_swing": -1.007,
+      "kd": 0.886,
+      "last10_avg_rating": 1.016
+    },
+    {
       "player_id": 20386,
       "nick": "LEARSI",
       "team": "Overtake Sector",
@@ -160923,6 +169881,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.06,
       "kd": 0.884,
       "last10_avg_rating": 1.03
+    },
+    {
+      "player_id": 24681,
+      "nick": "SeRCEra",
+      "team": "DETONATE",
+      "country": "United States",
+      "matches": 13,
+      "last_match_at": "2026-12-16T23:35Z",
+      "avg_rating": 0.998,
+      "avg_adr": 70.2,
+      "avg_kast": 66.992,
+      "avg_swing": -0.68,
+      "kd": 0.918,
+      "last10_avg_rating": 0.975
     },
     {
       "player_id": 19297,
@@ -161023,18 +169995,32 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.226
     },
     {
-      "player_id": 20787,
-      "nick": "Pose1doNN",
-      "team": "DETONATE",
-      "country": "United States",
+      "player_id": 22361,
+      "nick": "jottAAA",
+      "team": "Eternal Fire",
+      "country": "Türkiye",
       "matches": 12,
-      "last_match_at": "2026-12-10T23:00Z",
-      "avg_rating": 1.183,
-      "avg_adr": 72.85,
-      "avg_kast": 76.025,
-      "avg_swing": 2.299,
-      "kd": 1.298,
-      "last10_avg_rating": 1.166
+      "last_match_at": "2026-12-17T16:40Z",
+      "avg_rating": 1.195,
+      "avg_adr": 82.133,
+      "avg_kast": 76.933,
+      "avg_swing": 0.857,
+      "kd": 1.124,
+      "last10_avg_rating": 1.261
+    },
+    {
+      "player_id": 25503,
+      "nick": "L1seYoung",
+      "team": "Inner Circle Academy",
+      "country": "Ukraine",
+      "matches": 12,
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 1.179,
+      "avg_adr": 83.642,
+      "avg_kast": 72.142,
+      "avg_swing": 1.015,
+      "kd": 1.068,
+      "last10_avg_rating": 1.17
     },
     {
       "player_id": 19733,
@@ -161079,6 +170065,34 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.17
     },
     {
+      "player_id": 23642,
+      "nick": "Flierax",
+      "team": "Inner Circle Academy",
+      "country": "Ukraine",
+      "matches": 12,
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 1.125,
+      "avg_adr": 72.983,
+      "avg_kast": 77.525,
+      "avg_swing": 1.21,
+      "kd": 1.197,
+      "last10_avg_rating": 1.024
+    },
+    {
+      "player_id": 20123,
+      "nick": "regali",
+      "team": "Eternal Fire",
+      "country": "Romania",
+      "matches": 12,
+      "last_match_at": "2026-12-17T16:40Z",
+      "avg_rating": 1.11,
+      "avg_adr": 69.758,
+      "avg_kast": 71.95,
+      "avg_swing": 1.081,
+      "kd": 1.222,
+      "last10_avg_rating": 1.149
+    },
+    {
       "player_id": 25588,
       "nick": "tyr1k",
       "team": "WBT",
@@ -161091,20 +170105,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.112,
       "kd": 1.104,
       "last10_avg_rating": 1.044
-    },
-    {
-      "player_id": 20786,
-      "nick": "tatm",
-      "team": "DETONATE",
-      "country": "United States",
-      "matches": 12,
-      "last_match_at": "2026-12-10T23:00Z",
-      "avg_rating": 1.086,
-      "avg_adr": 74.35,
-      "avg_kast": 71.033,
-      "avg_swing": 0.478,
-      "kd": 0.973,
-      "last10_avg_rating": 1.118
     },
     {
       "player_id": 19069,
@@ -161121,6 +170121,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.114
     },
     {
+      "player_id": 26197,
+      "nick": "Tamefear",
+      "team": "Inner Circle Academy",
+      "country": "Ukraine",
+      "matches": 12,
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 1.069,
+      "avg_adr": 71.567,
+      "avg_kast": 71.492,
+      "avg_swing": 0.354,
+      "kd": 1.02,
+      "last10_avg_rating": 1.074
+    },
+    {
       "player_id": 25322,
       "nick": "Temny Prince",
       "team": "XMETA",
@@ -161135,32 +170149,46 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.085
     },
     {
-      "player_id": 20429,
-      "nick": "CrePoW",
-      "team": "DETONATE",
-      "country": "Belgium",
+      "player_id": 16811,
+      "nick": "MisteM",
+      "team": "Eternal Fire",
+      "country": "South Africa",
       "matches": 12,
-      "last_match_at": "2026-12-10T23:00Z",
-      "avg_rating": 1.037,
-      "avg_adr": 81.3,
-      "avg_kast": 69.417,
-      "avg_swing": -0.686,
-      "kd": 0.908,
-      "last10_avg_rating": 1.036
+      "last_match_at": "2026-12-17T16:40Z",
+      "avg_rating": 1.039,
+      "avg_adr": 68.183,
+      "avg_kast": 70.467,
+      "avg_swing": -0.309,
+      "kd": 1.037,
+      "last10_avg_rating": 1.065
     },
     {
-      "player_id": 24681,
-      "nick": "SeRCEra",
-      "team": "DETONATE",
-      "country": "United States",
+      "player_id": 20968,
+      "nick": "soulfly",
+      "team": "Eternal Fire",
+      "country": "Türkiye",
       "matches": 12,
-      "last_match_at": "2026-12-10T23:00Z",
-      "avg_rating": 1.001,
-      "avg_adr": 70.45,
-      "avg_kast": 66.883,
-      "avg_swing": -0.659,
-      "kd": 0.928,
-      "last10_avg_rating": 0.986
+      "last_match_at": "2026-12-17T16:40Z",
+      "avg_rating": 1.028,
+      "avg_adr": 71.775,
+      "avg_kast": 75.133,
+      "avg_swing": -0.359,
+      "kd": 0.942,
+      "last10_avg_rating": 1.081
+    },
+    {
+      "player_id": 25129,
+      "nick": "NaYz",
+      "team": "Inner Circle Academy",
+      "country": "Ukraine",
+      "matches": 12,
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 1.022,
+      "avg_adr": 68.75,
+      "avg_kast": 70.883,
+      "avg_swing": 0.191,
+      "kd": 0.878,
+      "last10_avg_rating": 1.02
     },
     {
       "player_id": 19812,
@@ -161189,6 +170217,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.162,
       "kd": 0.898,
       "last10_avg_rating": 0.944
+    },
+    {
+      "player_id": 21452,
+      "nick": "Kvem",
+      "team": "Eternal Fire",
+      "country": "Ukraine",
+      "matches": 12,
+      "last_match_at": "2026-12-17T16:40Z",
+      "avg_rating": 0.983,
+      "avg_adr": 71.317,
+      "avg_kast": 73.892,
+      "avg_swing": -1.073,
+      "kd": 0.87,
+      "last10_avg_rating": 1.018
     },
     {
       "player_id": 20600,
@@ -161275,6 +170317,48 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.924
     },
     {
+      "player_id": 24204,
+      "nick": "Kiy0o",
+      "team": "Lazer Cats",
+      "country": "Ukraine",
+      "matches": 11,
+      "last_match_at": "2026-12-17T17:00Z",
+      "avg_rating": 1.289,
+      "avg_adr": 83.773,
+      "avg_kast": 71.1,
+      "avg_swing": 1.883,
+      "kd": 1.004,
+      "last10_avg_rating": 1.339
+    },
+    {
+      "player_id": 23589,
+      "nick": "Magic",
+      "team": "Lazer Cats",
+      "country": "Ukraine",
+      "matches": 11,
+      "last_match_at": "2026-12-17T17:00Z",
+      "avg_rating": 1.231,
+      "avg_adr": 77.536,
+      "avg_kast": 73.218,
+      "avg_swing": 1.772,
+      "kd": 1.308,
+      "last10_avg_rating": 1.248
+    },
+    {
+      "player_id": 26176,
+      "nick": "EsD",
+      "team": "ZOTIX",
+      "country": "Ukraine",
+      "matches": 11,
+      "last_match_at": "2026-12-17T18:10Z",
+      "avg_rating": 1.23,
+      "avg_adr": 83.7,
+      "avg_kast": 72.564,
+      "avg_swing": 0.861,
+      "kd": 1.011,
+      "last10_avg_rating": 1.222
+    },
+    {
       "player_id": 26178,
       "nick": "xeNji",
       "team": "Noir Verse",
@@ -161289,18 +170373,60 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.185
     },
     {
-      "player_id": 25503,
-      "nick": "L1seYoung",
-      "team": "Inner Circle Academy",
-      "country": "Ukraine",
+      "player_id": 22911,
+      "nick": "doc",
+      "team": "DENDELE",
+      "country": "Brazil",
       "matches": 11,
-      "last_match_at": "2026-12-16T18:00Z",
-      "avg_rating": 1.204,
-      "avg_adr": 84.882,
-      "avg_kast": 72.891,
-      "avg_swing": 1.326,
-      "kd": 1.128,
-      "last10_avg_rating": 1.204
+      "last_match_at": "2026-12-16T22:00Z",
+      "avg_rating": 1.213,
+      "avg_adr": 82.309,
+      "avg_kast": 76.491,
+      "avg_swing": 1.108,
+      "kd": 1.086,
+      "last10_avg_rating": 1.238
+    },
+    {
+      "player_id": 22930,
+      "nick": "tex1y",
+      "team": "Nemesis",
+      "country": "Russia",
+      "matches": 11,
+      "last_match_at": "2026-12-16T18:35Z",
+      "avg_rating": 1.159,
+      "avg_adr": 73.182,
+      "avg_kast": 75.209,
+      "avg_swing": 0.614,
+      "kd": 1.217,
+      "last10_avg_rating": 1.223
+    },
+    {
+      "player_id": 22536,
+      "nick": "mag1k3Y",
+      "team": "Nemesis",
+      "country": "Kazakhstan",
+      "matches": 11,
+      "last_match_at": "2026-12-16T18:35Z",
+      "avg_rating": 1.148,
+      "avg_adr": 69.109,
+      "avg_kast": 76.282,
+      "avg_swing": 1.773,
+      "kd": 1.284,
+      "last10_avg_rating": 1.093
+    },
+    {
+      "player_id": 21921,
+      "nick": "rdnzao",
+      "team": "DENDELE",
+      "country": "Brazil",
+      "matches": 11,
+      "last_match_at": "2026-12-16T22:00Z",
+      "avg_rating": 1.147,
+      "avg_adr": 79.291,
+      "avg_kast": 74.9,
+      "avg_swing": 0.404,
+      "kd": 1.118,
+      "last10_avg_rating": 1.21
     },
     {
       "player_id": 23274,
@@ -161317,18 +170443,32 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.151
     },
     {
-      "player_id": 23642,
-      "nick": "Flierax",
-      "team": "Inner Circle Academy",
+      "player_id": 26699,
+      "nick": "certa1n",
+      "team": "ZOTIX",
       "country": "Ukraine",
       "matches": 11,
-      "last_match_at": "2026-12-16T18:00Z",
-      "avg_rating": 1.135,
-      "avg_adr": 73.664,
-      "avg_kast": 78.218,
-      "avg_swing": 1.201,
-      "kd": 1.235,
-      "last10_avg_rating": 1.092
+      "last_match_at": "2026-12-17T18:10Z",
+      "avg_rating": 1.133,
+      "avg_adr": 72.709,
+      "avg_kast": 74.945,
+      "avg_swing": 0.396,
+      "kd": 1.205,
+      "last10_avg_rating": 1.154
+    },
+    {
+      "player_id": 21170,
+      "nick": "koala",
+      "team": "DENDELE",
+      "country": "Brazil",
+      "matches": 11,
+      "last_match_at": "2026-12-16T22:00Z",
+      "avg_rating": 1.125,
+      "avg_adr": 75.555,
+      "avg_kast": 72.055,
+      "avg_swing": 0.586,
+      "kd": 1.121,
+      "last10_avg_rating": 1.177
     },
     {
       "player_id": 16555,
@@ -161345,6 +170485,48 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.089
     },
     {
+      "player_id": 8555,
+      "nick": "jayzaR",
+      "team": "Kappa Bar",
+      "country": "Sweden",
+      "matches": 11,
+      "last_match_at": "2026-12-17T15:00Z",
+      "avg_rating": 1.103,
+      "avg_adr": 76.073,
+      "avg_kast": 73.291,
+      "avg_swing": 0.654,
+      "kd": 1.077,
+      "last10_avg_rating": 1.108
+    },
+    {
+      "player_id": 26339,
+      "nick": "flee",
+      "team": "ZOTIX",
+      "country": "Ukraine",
+      "matches": 11,
+      "last_match_at": "2026-12-17T18:10Z",
+      "avg_rating": 1.086,
+      "avg_adr": 71.736,
+      "avg_kast": 74.6,
+      "avg_swing": -0.014,
+      "kd": 0.984,
+      "last10_avg_rating": 1.105
+    },
+    {
+      "player_id": 23047,
+      "nick": "Sdaim",
+      "team": "Nemesis",
+      "country": "Russia",
+      "matches": 11,
+      "last_match_at": "2026-12-16T18:35Z",
+      "avg_rating": 1.081,
+      "avg_adr": 76.745,
+      "avg_kast": 71.3,
+      "avg_swing": 0.178,
+      "kd": 1.025,
+      "last10_avg_rating": 1.147
+    },
+    {
       "player_id": 25576,
       "nick": "yksjupe",
       "team": "G2 Ares",
@@ -161357,20 +170539,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.337,
       "kd": 0.973,
       "last10_avg_rating": 1.101
-    },
-    {
-      "player_id": 26197,
-      "nick": "Tamefear",
-      "team": "Inner Circle Academy",
-      "country": "Ukraine",
-      "matches": 11,
-      "last_match_at": "2026-12-16T18:00Z",
-      "avg_rating": 1.066,
-      "avg_adr": 70.518,
-      "avg_kast": 71.855,
-      "avg_swing": 0.35,
-      "kd": 1.029,
-      "last10_avg_rating": 1.064
     },
     {
       "player_id": 20101,
@@ -161415,18 +170583,46 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.012
     },
     {
-      "player_id": 25129,
-      "nick": "NaYz",
-      "team": "Inner Circle Academy",
+      "player_id": 20709,
+      "nick": "r3salt",
+      "team": "Nemesis",
+      "country": "Russia",
+      "matches": 11,
+      "last_match_at": "2026-12-16T18:35Z",
+      "avg_rating": 1.033,
+      "avg_adr": 72.255,
+      "avg_kast": 73.927,
+      "avg_swing": -0.678,
+      "kd": 0.908,
+      "last10_avg_rating": 1.076
+    },
+    {
+      "player_id": 24325,
+      "nick": "tripex17",
+      "team": "Lazer Cats",
       "country": "Ukraine",
       "matches": 11,
-      "last_match_at": "2026-12-16T18:00Z",
-      "avg_rating": 1.035,
-      "avg_adr": 68.955,
-      "avg_kast": 71.3,
-      "avg_swing": 0.454,
-      "kd": 0.896,
-      "last10_avg_rating": 1.014
+      "last_match_at": "2026-12-17T17:00Z",
+      "avg_rating": 1.03,
+      "avg_adr": 72.527,
+      "avg_kast": 68.755,
+      "avg_swing": -0.195,
+      "kd": 0.816,
+      "last10_avg_rating": 1.056
+    },
+    {
+      "player_id": 14316,
+      "nick": "zen",
+      "team": "Kappa Bar",
+      "country": "Sweden",
+      "matches": 11,
+      "last_match_at": "2026-12-17T15:00Z",
+      "avg_rating": 1.028,
+      "avg_adr": 73.655,
+      "avg_kast": 72.464,
+      "avg_swing": -0.186,
+      "kd": 1.005,
+      "last10_avg_rating": 1.029
     },
     {
       "player_id": 24944,
@@ -161457,6 +170653,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.049
     },
     {
+      "player_id": 21221,
+      "nick": "maxxkor",
+      "team": "DENDELE",
+      "country": "Argentina",
+      "matches": 11,
+      "last_match_at": "2026-12-16T22:00Z",
+      "avg_rating": 1.018,
+      "avg_adr": 66.155,
+      "avg_kast": 73.291,
+      "avg_swing": -0.01,
+      "kd": 1.157,
+      "last10_avg_rating": 1.062
+    },
+    {
       "player_id": 16921,
       "nick": "nafany",
       "team": "1win",
@@ -161483,6 +170693,90 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.935,
       "kd": 1.015,
       "last10_avg_rating": 1.0
+    },
+    {
+      "player_id": 26335,
+      "nick": "n1neteenn",
+      "team": "ZOTIX",
+      "country": "Ukraine",
+      "matches": 11,
+      "last_match_at": "2026-12-17T18:10Z",
+      "avg_rating": 0.994,
+      "avg_adr": 65.482,
+      "avg_kast": 70.982,
+      "avg_swing": -0.555,
+      "kd": 0.849,
+      "last10_avg_rating": 0.975
+    },
+    {
+      "player_id": 18670,
+      "nick": "SELLTER",
+      "team": "Nemesis",
+      "country": "Russia",
+      "matches": 11,
+      "last_match_at": "2026-12-16T18:35Z",
+      "avg_rating": 0.984,
+      "avg_adr": 69.864,
+      "avg_kast": 69.855,
+      "avg_swing": -0.694,
+      "kd": 0.832,
+      "last10_avg_rating": 1.025
+    },
+    {
+      "player_id": 19590,
+      "nick": "byr9",
+      "team": "ZOTIX",
+      "country": "Ukraine",
+      "matches": 11,
+      "last_match_at": "2026-12-17T18:10Z",
+      "avg_rating": 0.978,
+      "avg_adr": 63.527,
+      "avg_kast": 77.391,
+      "avg_swing": -1.205,
+      "kd": 0.865,
+      "last10_avg_rating": 0.986
+    },
+    {
+      "player_id": 20558,
+      "nick": "gafolo",
+      "team": "DENDELE",
+      "country": "Brazil",
+      "matches": 11,
+      "last_match_at": "2026-12-16T22:00Z",
+      "avg_rating": 0.955,
+      "avg_adr": 60.209,
+      "avg_kast": 76.4,
+      "avg_swing": -1.369,
+      "kd": 0.914,
+      "last10_avg_rating": 0.949
+    },
+    {
+      "player_id": 17769,
+      "nick": "Twinkey",
+      "team": "Kappa Bar",
+      "country": "Sweden",
+      "matches": 11,
+      "last_match_at": "2026-12-17T15:00Z",
+      "avg_rating": 0.95,
+      "avg_adr": 67.027,
+      "avg_kast": 71.636,
+      "avg_swing": -1.139,
+      "kd": 0.825,
+      "last10_avg_rating": 0.974
+    },
+    {
+      "player_id": 23151,
+      "nick": "nikitea",
+      "team": "Lazer Cats",
+      "country": "Ukraine",
+      "matches": 11,
+      "last_match_at": "2026-12-17T17:00Z",
+      "avg_rating": 0.947,
+      "avg_adr": 64.536,
+      "avg_kast": 72.927,
+      "avg_swing": -1.403,
+      "kd": 0.875,
+      "last10_avg_rating": 0.971
     },
     {
       "player_id": 25046,
@@ -161569,6 +170863,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.446
     },
     {
+      "player_id": 24283,
+      "nick": "cairne",
+      "team": "fnatic",
+      "country": "Ukraine",
+      "matches": 10,
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 1.331,
+      "avg_adr": 83.66,
+      "avg_kast": 79.16,
+      "avg_swing": 2.974,
+      "kd": 1.18,
+      "last10_avg_rating": 1.331
+    },
+    {
       "player_id": 15165,
       "nick": "blameF",
       "team": "BIG",
@@ -161611,34 +170919,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.295
     },
     {
-      "player_id": 26176,
-      "nick": "EsD",
-      "team": "ZOTIX",
-      "country": "Ukraine",
-      "matches": 10,
-      "last_match_at": "2026-12-16T16:10Z",
-      "avg_rating": 1.261,
-      "avg_adr": 85.73,
-      "avg_kast": 73.53,
-      "avg_swing": 1.177,
-      "kd": 1.06,
-      "last10_avg_rating": 1.261
-    },
-    {
-      "player_id": 22361,
-      "nick": "jottAAA",
-      "team": "Eternal Fire",
-      "country": "Türkiye",
-      "matches": 10,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.259,
-      "avg_adr": 85.81,
-      "avg_kast": 78.79,
-      "avg_swing": 1.39,
-      "kd": 1.182,
-      "last10_avg_rating": 1.259
-    },
-    {
       "player_id": 17384,
       "nick": "Vexite",
       "team": "FlyQuest",
@@ -161651,6 +170931,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 2.36,
       "kd": 1.032,
       "last10_avg_rating": 1.254
+    },
+    {
+      "player_id": 19617,
+      "nick": "amster",
+      "team": "Lazer Cats",
+      "country": "Ukraine",
+      "matches": 10,
+      "last_match_at": "2026-12-17T17:00Z",
+      "avg_rating": 1.24,
+      "avg_adr": 77.91,
+      "avg_kast": 77.99,
+      "avg_swing": 1.739,
+      "kd": 1.056,
+      "last10_avg_rating": 1.24
     },
     {
       "player_id": 25076,
@@ -161667,6 +170961,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.237
     },
     {
+      "player_id": 23046,
+      "nick": "jambo",
+      "team": "fnatic",
+      "country": "Ukraine",
+      "matches": 10,
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 1.228,
+      "avg_adr": 75.7,
+      "avg_kast": 74.03,
+      "avg_swing": 2.916,
+      "kd": 1.236,
+      "last10_avg_rating": 1.228
+    },
+    {
       "player_id": 19707,
       "nick": "grape",
       "team": "regain",
@@ -161679,6 +170987,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 2.197,
       "kd": 1.248,
       "last10_avg_rating": 1.222
+    },
+    {
+      "player_id": 25104,
+      "nick": "Kunai",
+      "team": "Phantom",
+      "country": "Poland",
+      "matches": 10,
+      "last_match_at": "2026-12-17T09:25Z",
+      "avg_rating": 1.201,
+      "avg_adr": 79.51,
+      "avg_kast": 77.24,
+      "avg_swing": 0.866,
+      "kd": 1.15,
+      "last10_avg_rating": 1.201
     },
     {
       "player_id": 22789,
@@ -161695,20 +171017,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.2
     },
     {
-      "player_id": 22911,
-      "nick": "doc",
-      "team": "DENDELE",
-      "country": "Brazil",
-      "matches": 10,
-      "last_match_at": "2026-12-10T22:00Z",
-      "avg_rating": 1.194,
-      "avg_adr": 81.76,
-      "avg_kast": 76.04,
-      "avg_swing": 0.771,
-      "kd": 1.074,
-      "last10_avg_rating": 1.194
-    },
-    {
       "player_id": 25807,
       "nick": "ayuki",
       "team": "Nuclear TigeRES",
@@ -161723,6 +171031,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.18
     },
     {
+      "player_id": 17504,
+      "nick": "KEi",
+      "team": "Phantom",
+      "country": "Poland",
+      "matches": 10,
+      "last_match_at": "2026-12-17T09:25Z",
+      "avg_rating": 1.179,
+      "avg_adr": 75.54,
+      "avg_kast": 77.33,
+      "avg_swing": 1.487,
+      "kd": 1.121,
+      "last10_avg_rating": 1.179
+    },
+    {
       "player_id": 19817,
       "nick": "s0und",
       "team": "Nexus",
@@ -161735,20 +171057,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.608,
       "kd": 1.193,
       "last10_avg_rating": 1.177
-    },
-    {
-      "player_id": 26699,
-      "nick": "certa1n",
-      "team": "ZOTIX",
-      "country": "Ukraine",
-      "matches": 10,
-      "last_match_at": "2026-12-16T16:10Z",
-      "avg_rating": 1.175,
-      "avg_adr": 74.59,
-      "avg_kast": 77.3,
-      "avg_swing": 0.749,
-      "kd": 1.294,
-      "last10_avg_rating": 1.175
     },
     {
       "player_id": 14932,
@@ -161777,20 +171085,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.591,
       "kd": 1.13,
       "last10_avg_rating": 1.166
-    },
-    {
-      "player_id": 22536,
-      "nick": "mag1k3Y",
-      "team": "Nemesis",
-      "country": "Kazakhstan",
-      "matches": 10,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 1.159,
-      "avg_adr": 68.77,
-      "avg_kast": 76.22,
-      "avg_swing": 1.945,
-      "kd": 1.289,
-      "last10_avg_rating": 1.159
     },
     {
       "player_id": 14929,
@@ -161835,17 +171129,31 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.142
     },
     {
-      "player_id": 22930,
-      "nick": "tex1y",
-      "team": "Nemesis",
-      "country": "Russia",
+      "player_id": 25228,
+      "nick": "mazay",
+      "team": "fnatic",
+      "country": "Ukraine",
       "matches": 10,
-      "last_match_at": "2026-12-16T14:00Z",
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 1.142,
+      "avg_adr": 76.61,
+      "avg_kast": 76.02,
+      "avg_swing": 0.726,
+      "kd": 1.011,
+      "last10_avg_rating": 1.142
+    },
+    {
+      "player_id": 13602,
+      "nick": "nicoodoz",
+      "team": "Phantom",
+      "country": "Denmark",
+      "matches": 10,
+      "last_match_at": "2026-12-17T09:25Z",
       "avg_rating": 1.141,
-      "avg_adr": 71.53,
-      "avg_kast": 74.82,
-      "avg_swing": 0.505,
-      "kd": 1.17,
+      "avg_adr": 75.7,
+      "avg_kast": 74.65,
+      "avg_swing": 1.439,
+      "kd": 1.257,
       "last10_avg_rating": 1.141
     },
     {
@@ -161891,6 +171199,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.133
     },
     {
+      "player_id": 19114,
+      "nick": "Kylar",
+      "team": "Phantom",
+      "country": "Poland",
+      "matches": 10,
+      "last_match_at": "2026-12-17T09:25Z",
+      "avg_rating": 1.127,
+      "avg_adr": 69.37,
+      "avg_kast": 75.91,
+      "avg_swing": 1.256,
+      "kd": 1.028,
+      "last10_avg_rating": 1.127
+    },
+    {
       "player_id": 7443,
       "nick": "twist",
       "team": "Alliance",
@@ -161917,48 +171239,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.419,
       "kd": 1.036,
       "last10_avg_rating": 1.118
-    },
-    {
-      "player_id": 21921,
-      "nick": "rdnzao",
-      "team": "DENDELE",
-      "country": "Brazil",
-      "matches": 10,
-      "last_match_at": "2026-12-10T22:00Z",
-      "avg_rating": 1.113,
-      "avg_adr": 77.9,
-      "avg_kast": 73.58,
-      "avg_swing": 0.001,
-      "kd": 1.104,
-      "last10_avg_rating": 1.113
-    },
-    {
-      "player_id": 21170,
-      "nick": "koala",
-      "team": "DENDELE",
-      "country": "Brazil",
-      "matches": 10,
-      "last_match_at": "2026-12-10T22:00Z",
-      "avg_rating": 1.112,
-      "avg_adr": 74.68,
-      "avg_kast": 72.36,
-      "avg_swing": 0.446,
-      "kd": 1.111,
-      "last10_avg_rating": 1.112
-    },
-    {
-      "player_id": 26339,
-      "nick": "flee",
-      "team": "ZOTIX",
-      "country": "Ukraine",
-      "matches": 10,
-      "last_match_at": "2026-12-16T16:10Z",
-      "avg_rating": 1.109,
-      "avg_adr": 72.44,
-      "avg_kast": 75.2,
-      "avg_swing": 0.135,
-      "kd": 1.041,
-      "last10_avg_rating": 1.109
     },
     {
       "player_id": 4679,
@@ -162003,6 +171283,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.107
     },
     {
+      "player_id": 25111,
+      "nick": "redzed",
+      "team": "DONSTU",
+      "country": "Russia",
+      "matches": 10,
+      "last_match_at": "2026-12-17T09:25Z",
+      "avg_rating": 1.106,
+      "avg_adr": 80.76,
+      "avg_kast": 70.78,
+      "avg_swing": 0.18,
+      "kd": 1.051,
+      "last10_avg_rating": 1.106
+    },
+    {
       "player_id": 21014,
       "nick": "Ag1l",
       "team": "KOI",
@@ -162017,32 +171311,32 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.101
     },
     {
-      "player_id": 20123,
-      "nick": "regali",
-      "team": "Eternal Fire",
-      "country": "Romania",
+      "player_id": 11995,
+      "nick": "TMB",
+      "team": "Phantom",
+      "country": "Denmark",
       "matches": 10,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.096,
-      "avg_adr": 67.83,
-      "avg_kast": 72.84,
-      "avg_swing": 0.987,
-      "kd": 1.208,
-      "last10_avg_rating": 1.096
+      "last_match_at": "2026-12-17T09:25Z",
+      "avg_rating": 1.097,
+      "avg_adr": 80.86,
+      "avg_kast": 75.74,
+      "avg_swing": 0.411,
+      "kd": 0.933,
+      "last10_avg_rating": 1.097
     },
     {
-      "player_id": 23047,
-      "nick": "Sdaim",
-      "team": "Nemesis",
-      "country": "Russia",
+      "player_id": 23414,
+      "nick": "jackasmo",
+      "team": "fnatic",
+      "country": "Ukraine",
       "matches": 10,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 1.084,
-      "avg_adr": 76.43,
-      "avg_kast": 71.07,
-      "avg_swing": 0.251,
-      "kd": 1.012,
-      "last10_avg_rating": 1.084
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 1.095,
+      "avg_adr": 73.13,
+      "avg_kast": 72.8,
+      "avg_swing": 0.39,
+      "kd": 1.021,
+      "last10_avg_rating": 1.095
     },
     {
       "player_id": 24171,
@@ -162129,20 +171423,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.057
     },
     {
-      "player_id": 14316,
-      "nick": "zen",
-      "team": "Kappa Bar",
-      "country": "Sweden",
-      "matches": 10,
-      "last_match_at": "2026-12-16T16:00Z",
-      "avg_rating": 1.057,
-      "avg_adr": 76.14,
-      "avg_kast": 72.15,
-      "avg_swing": 0.138,
-      "kd": 1.018,
-      "last10_avg_rating": 1.057
-    },
-    {
       "player_id": 22880,
       "nick": "m1QUSE",
       "team": "ex-INOX",
@@ -162155,20 +171435,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.333,
       "kd": 0.99,
       "last10_avg_rating": 1.05
-    },
-    {
-      "player_id": 16811,
-      "nick": "MisteM",
-      "team": "Eternal Fire",
-      "country": "South Africa",
-      "matches": 10,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.048,
-      "avg_adr": 68.44,
-      "avg_kast": 71.45,
-      "avg_swing": -0.428,
-      "kd": 1.039,
-      "last10_avg_rating": 1.048
     },
     {
       "player_id": 9436,
@@ -162199,20 +171465,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.047
     },
     {
-      "player_id": 26335,
-      "nick": "n1neteenn",
-      "team": "ZOTIX",
-      "country": "Ukraine",
-      "matches": 10,
-      "last_match_at": "2026-12-16T16:10Z",
-      "avg_rating": 1.044,
-      "avg_adr": 67.39,
-      "avg_kast": 73.51,
-      "avg_swing": -0.048,
-      "kd": 0.901,
-      "last10_avg_rating": 1.044
-    },
-    {
       "player_id": 21062,
       "nick": "MATYS",
       "team": "G2",
@@ -162227,32 +171479,32 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.043
     },
     {
-      "player_id": 8555,
-      "nick": "jayzaR",
+      "player_id": 7700,
+      "nick": "robiin",
       "team": "Kappa Bar",
       "country": "Sweden",
       "matches": 10,
-      "last_match_at": "2026-12-16T16:00Z",
-      "avg_rating": 1.043,
-      "avg_adr": 73.14,
-      "avg_kast": 72.33,
-      "avg_swing": 0.005,
-      "kd": 1.044,
-      "last10_avg_rating": 1.043
+      "last_match_at": "2026-12-17T15:00Z",
+      "avg_rating": 1.042,
+      "avg_adr": 77.79,
+      "avg_kast": 70.54,
+      "avg_swing": 0.161,
+      "kd": 0.906,
+      "last10_avg_rating": 1.042
     },
     {
-      "player_id": 20709,
-      "nick": "r3salt",
-      "team": "Nemesis",
+      "player_id": 26413,
+      "nick": "phorate",
+      "team": "DONSTU",
       "country": "Russia",
       "matches": 10,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 1.037,
-      "avg_adr": 72.08,
-      "avg_kast": 74.07,
-      "avg_swing": -0.606,
-      "kd": 0.91,
-      "last10_avg_rating": 1.037
+      "last_match_at": "2026-12-17T09:25Z",
+      "avg_rating": 1.035,
+      "avg_adr": 65.74,
+      "avg_kast": 71.71,
+      "avg_swing": 0.506,
+      "kd": 1.151,
+      "last10_avg_rating": 1.035
     },
     {
       "player_id": 11140,
@@ -162269,18 +171521,46 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.029
     },
     {
-      "player_id": 21452,
-      "nick": "Kvem",
-      "team": "Eternal Fire",
-      "country": "Ukraine",
+      "player_id": 21350,
+      "nick": "NeoLife",
+      "team": "DONSTU",
+      "country": "Russia",
       "matches": 10,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.022,
-      "avg_adr": 73.4,
-      "avg_kast": 75.18,
-      "avg_swing": -0.674,
-      "kd": 0.913,
-      "last10_avg_rating": 1.022
+      "last_match_at": "2026-12-17T09:25Z",
+      "avg_rating": 1.027,
+      "avg_adr": 72.72,
+      "avg_kast": 70.92,
+      "avg_swing": -0.333,
+      "kd": 0.937,
+      "last10_avg_rating": 1.027
+    },
+    {
+      "player_id": 20946,
+      "nick": "Due1yant",
+      "team": "DONSTU",
+      "country": "Russia",
+      "matches": 10,
+      "last_match_at": "2026-12-17T09:25Z",
+      "avg_rating": 1.021,
+      "avg_adr": 72.02,
+      "avg_kast": 71.15,
+      "avg_swing": -1.194,
+      "kd": 0.936,
+      "last10_avg_rating": 1.021
+    },
+    {
+      "player_id": 25167,
+      "nick": "gleb86rus",
+      "team": "DONSTU",
+      "country": "Russia",
+      "matches": 10,
+      "last_match_at": "2026-12-17T09:25Z",
+      "avg_rating": 1.015,
+      "avg_adr": 67.66,
+      "avg_kast": 72.06,
+      "avg_swing": 0.088,
+      "kd": 0.947,
+      "last10_avg_rating": 1.015
     },
     {
       "player_id": 17929,
@@ -162297,20 +171577,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.011
     },
     {
-      "player_id": 18670,
-      "nick": "SELLTER",
-      "team": "Nemesis",
-      "country": "Russia",
-      "matches": 10,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 1.008,
-      "avg_adr": 70.7,
-      "avg_kast": 69.92,
-      "avg_swing": -0.452,
-      "kd": 0.873,
-      "last10_avg_rating": 1.008
-    },
-    {
       "player_id": 22860,
       "nick": "avid",
       "team": "Alliance",
@@ -162323,48 +171589,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.24,
       "kd": 0.961,
       "last10_avg_rating": 1.007
-    },
-    {
-      "player_id": 21221,
-      "nick": "maxxkor",
-      "team": "DENDELE",
-      "country": "Argentina",
-      "matches": 10,
-      "last_match_at": "2026-12-10T22:00Z",
-      "avg_rating": 1.003,
-      "avg_adr": 65.0,
-      "avg_kast": 72.52,
-      "avg_swing": -0.019,
-      "kd": 1.137,
-      "last10_avg_rating": 1.003
-    },
-    {
-      "player_id": 19590,
-      "nick": "byr9",
-      "team": "ZOTIX",
-      "country": "Ukraine",
-      "matches": 10,
-      "last_match_at": "2026-12-16T16:10Z",
-      "avg_rating": 0.996,
-      "avg_adr": 63.05,
-      "avg_kast": 77.7,
-      "avg_swing": -0.665,
-      "kd": 0.889,
-      "last10_avg_rating": 0.996
-    },
-    {
-      "player_id": 20968,
-      "nick": "soulfly",
-      "team": "Eternal Fire",
-      "country": "Türkiye",
-      "matches": 10,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 0.992,
-      "avg_adr": 67.99,
-      "avg_kast": 75.08,
-      "avg_swing": -0.468,
-      "kd": 0.883,
-      "last10_avg_rating": 0.992
     },
     {
       "player_id": 24660,
@@ -162407,34 +171631,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.268,
       "kd": 0.857,
       "last10_avg_rating": 0.965
-    },
-    {
-      "player_id": 17769,
-      "nick": "Twinkey",
-      "team": "Kappa Bar",
-      "country": "Sweden",
-      "matches": 10,
-      "last_match_at": "2026-12-16T16:00Z",
-      "avg_rating": 0.947,
-      "avg_adr": 66.99,
-      "avg_kast": 72.21,
-      "avg_swing": -1.242,
-      "kd": 0.823,
-      "last10_avg_rating": 0.947
-    },
-    {
-      "player_id": 20558,
-      "nick": "gafolo",
-      "team": "DENDELE",
-      "country": "Brazil",
-      "matches": 10,
-      "last_match_at": "2026-12-10T22:00Z",
-      "avg_rating": 0.945,
-      "avg_adr": 60.33,
-      "avg_kast": 75.94,
-      "avg_swing": -1.48,
-      "kd": 0.9,
-      "last10_avg_rating": 0.945
     },
     {
       "player_id": 9254,
@@ -162521,6 +171717,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.907
     },
     {
+      "player_id": 17803,
+      "nick": "fEAR",
+      "team": "fnatic",
+      "country": "Ukraine",
+      "matches": 10,
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 0.904,
+      "avg_adr": 60.41,
+      "avg_kast": 70.29,
+      "avg_swing": -1.748,
+      "kd": 0.74,
+      "last10_avg_rating": 0.904
+    },
+    {
       "player_id": 3972,
       "nick": "huNter-",
       "team": "G2",
@@ -162547,20 +171757,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -2.062,
       "kd": 0.751,
       "last10_avg_rating": 0.839
-    },
-    {
-      "player_id": 24204,
-      "nick": "Kiy0o",
-      "team": "Lazer Cats",
-      "country": "Ukraine",
-      "matches": 9,
-      "last_match_at": "2026-12-16T16:10Z",
-      "avg_rating": 1.353,
-      "avg_adr": 85.967,
-      "avg_kast": 72.667,
-      "avg_swing": 2.191,
-      "kd": 1.041,
-      "last10_avg_rating": 1.353
     },
     {
       "player_id": 25390,
@@ -162591,32 +171787,32 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.291
     },
     {
-      "player_id": 23589,
-      "nick": "Magic",
-      "team": "Lazer Cats",
-      "country": "Ukraine",
+      "player_id": 13249,
+      "nick": "oSee",
+      "team": "Without a Roof",
+      "country": "United States",
       "matches": 9,
-      "last_match_at": "2026-12-16T16:10Z",
-      "avg_rating": 1.246,
-      "avg_adr": 77.411,
-      "avg_kast": 74.333,
-      "avg_swing": 1.853,
-      "kd": 1.308,
-      "last10_avg_rating": 1.246
+      "last_match_at": "2026-12-16T23:35Z",
+      "avg_rating": 1.289,
+      "avg_adr": 83.756,
+      "avg_kast": 73.167,
+      "avg_swing": 2.887,
+      "kd": 1.326,
+      "last10_avg_rating": 1.289
     },
     {
-      "player_id": 25104,
-      "nick": "Kunai",
-      "team": "Phantom",
-      "country": "Poland",
+      "player_id": 9136,
+      "nick": "Brehze",
+      "team": "Without a Roof",
+      "country": "United States",
       "matches": 9,
-      "last_match_at": "2026-12-11T12:00Z",
-      "avg_rating": 1.222,
-      "avg_adr": 81.056,
-      "avg_kast": 76.867,
-      "avg_swing": 1.144,
-      "kd": 1.156,
-      "last10_avg_rating": 1.222
+      "last_match_at": "2026-12-16T23:35Z",
+      "avg_rating": 1.226,
+      "avg_adr": 80.778,
+      "avg_kast": 75.489,
+      "avg_swing": 0.63,
+      "kd": 1.06,
+      "last10_avg_rating": 1.226
     },
     {
       "player_id": 12732,
@@ -162631,6 +171827,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 2.19,
       "kd": 1.103,
       "last10_avg_rating": 1.213
+    },
+    {
+      "player_id": 23140,
+      "nick": "krazy",
+      "team": "SAW",
+      "country": "Portugal",
+      "matches": 9,
+      "last_match_at": "2026-12-17T17:00Z",
+      "avg_rating": 1.21,
+      "avg_adr": 80.844,
+      "avg_kast": 78.856,
+      "avg_swing": 1.55,
+      "kd": 1.08,
+      "last10_avg_rating": 1.21
     },
     {
       "player_id": 19815,
@@ -162759,18 +171969,32 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.178
     },
     {
-      "player_id": 17504,
-      "nick": "KEi",
-      "team": "Phantom",
-      "country": "Poland",
+      "player_id": 20462,
+      "nick": "story",
+      "team": "SAW",
+      "country": "Portugal",
       "matches": 9,
-      "last_match_at": "2026-12-11T12:00Z",
-      "avg_rating": 1.178,
-      "avg_adr": 74.756,
-      "avg_kast": 77.144,
-      "avg_swing": 1.606,
-      "kd": 1.116,
-      "last10_avg_rating": 1.178
+      "last_match_at": "2026-12-17T17:00Z",
+      "avg_rating": 1.174,
+      "avg_adr": 76.011,
+      "avg_kast": 74.344,
+      "avg_swing": 1.6,
+      "kd": 1.272,
+      "last10_avg_rating": 1.174
+    },
+    {
+      "player_id": 24634,
+      "nick": "Jayy2s",
+      "team": "SAW",
+      "country": "Portugal",
+      "matches": 9,
+      "last_match_at": "2026-12-17T17:00Z",
+      "avg_rating": 1.16,
+      "avg_adr": 70.656,
+      "avg_kast": 73.289,
+      "avg_swing": 0.84,
+      "kd": 1.167,
+      "last10_avg_rating": 1.16
     },
     {
       "player_id": 8789,
@@ -162787,32 +172011,32 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.156
     },
     {
-      "player_id": 13602,
-      "nick": "nicoodoz",
-      "team": "Phantom",
-      "country": "Denmark",
+      "player_id": 23410,
+      "nick": "CoolComs",
+      "team": "DETONATE",
+      "country": "United Kingdom",
       "matches": 9,
-      "last_match_at": "2026-12-11T12:00Z",
-      "avg_rating": 1.138,
-      "avg_adr": 75.233,
-      "avg_kast": 74.344,
-      "avg_swing": 1.353,
-      "kd": 1.249,
-      "last10_avg_rating": 1.138
+      "last_match_at": "2026-12-16T23:35Z",
+      "avg_rating": 1.148,
+      "avg_adr": 77.089,
+      "avg_kast": 73.678,
+      "avg_swing": 0.914,
+      "kd": 1.02,
+      "last10_avg_rating": 1.148
     },
     {
-      "player_id": 25111,
-      "nick": "redzed",
-      "team": "DONSTU",
-      "country": "Russia",
+      "player_id": 20464,
+      "nick": "ewjerkz",
+      "team": "SAW",
+      "country": "Portugal",
       "matches": 9,
-      "last_match_at": "2026-12-11T18:15Z",
-      "avg_rating": 1.132,
-      "avg_adr": 81.956,
-      "avg_kast": 70.578,
-      "avg_swing": 0.468,
-      "kd": 1.081,
-      "last10_avg_rating": 1.132
+      "last_match_at": "2026-12-17T17:00Z",
+      "avg_rating": 1.13,
+      "avg_adr": 71.911,
+      "avg_kast": 76.889,
+      "avg_swing": 1.082,
+      "kd": 1.013,
+      "last10_avg_rating": 1.13
     },
     {
       "player_id": 13666,
@@ -162827,20 +172051,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.486,
       "kd": 1.112,
       "last10_avg_rating": 1.121
-    },
-    {
-      "player_id": 19114,
-      "nick": "Kylar",
-      "team": "Phantom",
-      "country": "Poland",
-      "matches": 9,
-      "last_match_at": "2026-12-11T12:00Z",
-      "avg_rating": 1.12,
-      "avg_adr": 68.433,
-      "avg_kast": 75.744,
-      "avg_swing": 1.212,
-      "kd": 1.003,
-      "last10_avg_rating": 1.12
     },
     {
       "player_id": 23544,
@@ -162871,18 +172081,32 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.103
     },
     {
-      "player_id": 11995,
-      "nick": "TMB",
-      "team": "Phantom",
-      "country": "Denmark",
+      "player_id": 630,
+      "nick": "MUTiRiS",
+      "team": "SAW",
+      "country": "Portugal",
       "matches": 9,
-      "last_match_at": "2026-12-11T12:00Z",
-      "avg_rating": 1.093,
-      "avg_adr": 80.489,
-      "avg_kast": 76.444,
-      "avg_swing": 0.334,
-      "kd": 0.933,
-      "last10_avg_rating": 1.093
+      "last_match_at": "2026-12-17T17:00Z",
+      "avg_rating": 1.099,
+      "avg_adr": 72.556,
+      "avg_kast": 70.378,
+      "avg_swing": 0.671,
+      "kd": 1.01,
+      "last10_avg_rating": 1.099
+    },
+    {
+      "player_id": 8735,
+      "nick": "autimatic",
+      "team": "Without a Roof",
+      "country": "United States",
+      "matches": 9,
+      "last_match_at": "2026-12-16T23:35Z",
+      "avg_rating": 1.091,
+      "avg_adr": 74.422,
+      "avg_kast": 74.5,
+      "avg_swing": 0.263,
+      "kd": 0.964,
+      "last10_avg_rating": 1.091
     },
     {
       "player_id": 21159,
@@ -163039,60 +172263,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.05
     },
     {
-      "player_id": 26413,
-      "nick": "phorate",
-      "team": "DONSTU",
-      "country": "Russia",
+      "player_id": 21109,
+      "nick": "ammar",
+      "team": "Illyrians",
+      "country": "Kosovo",
       "matches": 9,
-      "last_match_at": "2026-12-11T18:15Z",
-      "avg_rating": 1.049,
-      "avg_adr": 66.544,
-      "avg_kast": 72.333,
-      "avg_swing": 0.749,
-      "kd": 1.182,
-      "last10_avg_rating": 1.049
-    },
-    {
-      "player_id": 21350,
-      "nick": "NeoLife",
-      "team": "DONSTU",
-      "country": "Russia",
-      "matches": 9,
-      "last_match_at": "2026-12-11T18:15Z",
-      "avg_rating": 1.041,
-      "avg_adr": 73.022,
-      "avg_kast": 71.811,
-      "avg_swing": -0.263,
-      "kd": 0.97,
-      "last10_avg_rating": 1.041
-    },
-    {
-      "player_id": 20946,
-      "nick": "Due1yant",
-      "team": "DONSTU",
-      "country": "Russia",
-      "matches": 9,
-      "last_match_at": "2026-12-11T18:15Z",
-      "avg_rating": 1.028,
-      "avg_adr": 72.189,
-      "avg_kast": 71.889,
-      "avg_swing": -1.256,
-      "kd": 0.945,
-      "last10_avg_rating": 1.028
-    },
-    {
-      "player_id": 24325,
-      "nick": "tripex17",
-      "team": "Lazer Cats",
-      "country": "Ukraine",
-      "matches": 9,
-      "last_match_at": "2026-12-16T16:10Z",
-      "avg_rating": 1.026,
-      "avg_adr": 74.189,
-      "avg_kast": 69.8,
-      "avg_swing": -0.527,
-      "kd": 0.8,
-      "last10_avg_rating": 1.026
+      "last_match_at": "2026-12-17T15:30Z",
+      "avg_rating": 1.022,
+      "avg_adr": 69.244,
+      "avg_kast": 68.867,
+      "avg_swing": -0.653,
+      "kd": 0.958,
+      "last10_avg_rating": 1.022
     },
     {
       "player_id": 20677,
@@ -163107,20 +172289,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.438,
       "kd": 0.957,
       "last10_avg_rating": 1.022
-    },
-    {
-      "player_id": 7700,
-      "nick": "robiin",
-      "team": "Kappa Bar",
-      "country": "Sweden",
-      "matches": 9,
-      "last_match_at": "2026-12-16T16:00Z",
-      "avg_rating": 1.02,
-      "avg_adr": 76.389,
-      "avg_kast": 69.433,
-      "avg_swing": -0.08,
-      "kd": 0.893,
-      "last10_avg_rating": 1.02
     },
     {
       "player_id": 23237,
@@ -163179,6 +172347,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.013
     },
     {
+      "player_id": 8797,
+      "nick": "Stewie2K",
+      "team": "Without a Roof",
+      "country": "United States",
+      "matches": 9,
+      "last_match_at": "2026-12-16T23:35Z",
+      "avg_rating": 1.007,
+      "avg_adr": 72.656,
+      "avg_kast": 68.167,
+      "avg_swing": -0.838,
+      "kd": 0.907,
+      "last10_avg_rating": 1.007
+    },
+    {
       "player_id": 24584,
       "nick": "Sn0w",
       "team": "UNiTY",
@@ -163191,20 +172373,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.437,
       "kd": 1.003,
       "last10_avg_rating": 0.993
-    },
-    {
-      "player_id": 25167,
-      "nick": "gleb86rus",
-      "team": "DONSTU",
-      "country": "Russia",
-      "matches": 9,
-      "last_match_at": "2026-12-11T18:15Z",
-      "avg_rating": 0.992,
-      "avg_adr": 65.089,
-      "avg_kast": 73.256,
-      "avg_swing": -0.096,
-      "kd": 0.94,
-      "last10_avg_rating": 0.992
     },
     {
       "player_id": 23685,
@@ -163233,20 +172401,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.777,
       "kd": 1.152,
       "last10_avg_rating": 0.971
-    },
-    {
-      "player_id": 23151,
-      "nick": "nikitea",
-      "team": "Lazer Cats",
-      "country": "Ukraine",
-      "matches": 9,
-      "last_match_at": "2026-12-16T16:10Z",
-      "avg_rating": 0.956,
-      "avg_adr": 63.4,
-      "avg_kast": 72.722,
-      "avg_swing": -0.962,
-      "kd": 0.863,
-      "last10_avg_rating": 0.956
     },
     {
       "player_id": 25622,
@@ -163333,6 +172487,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.893
     },
     {
+      "player_id": 22199,
+      "nick": "Lewis",
+      "team": "Illyrians",
+      "country": "Kosovo",
+      "matches": 9,
+      "last_match_at": "2026-12-17T15:30Z",
+      "avg_rating": 0.868,
+      "avg_adr": 70.556,
+      "avg_kast": 65.222,
+      "avg_swing": -2.093,
+      "kd": 0.795,
+      "last10_avg_rating": 0.868
+    },
+    {
       "player_id": 22922,
       "nick": "EmiliaQAQ",
       "team": "Lynn Vision",
@@ -163361,6 +172529,48 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.86
     },
     {
+      "player_id": 20434,
+      "nick": "BledarD",
+      "team": "Illyrians",
+      "country": "Kosovo",
+      "matches": 9,
+      "last_match_at": "2026-12-17T15:30Z",
+      "avg_rating": 0.848,
+      "avg_adr": 63.267,
+      "avg_kast": 60.278,
+      "avg_swing": -1.407,
+      "kd": 0.851,
+      "last10_avg_rating": 0.848
+    },
+    {
+      "player_id": 18119,
+      "nick": "cerber",
+      "team": "Illyrians",
+      "country": "Kosovo",
+      "matches": 9,
+      "last_match_at": "2026-12-17T15:30Z",
+      "avg_rating": 0.832,
+      "avg_adr": 71.078,
+      "avg_kast": 65.833,
+      "avg_swing": -2.638,
+      "kd": 0.75,
+      "last10_avg_rating": 0.832
+    },
+    {
+      "player_id": 23300,
+      "nick": "rosoneriii",
+      "team": "Illyrians",
+      "country": "Kosovo",
+      "matches": 9,
+      "last_match_at": "2026-12-17T15:30Z",
+      "avg_rating": 0.769,
+      "avg_adr": 59.967,
+      "avg_kast": 62.011,
+      "avg_swing": -2.644,
+      "kd": 0.681,
+      "last10_avg_rating": 0.769
+    },
+    {
       "player_id": 24170,
       "nick": "zogeN",
       "team": "NT",
@@ -163375,18 +172585,32 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.736
     },
     {
-      "player_id": 24283,
-      "nick": "cairne",
-      "team": "fnatic",
-      "country": "Ukraine",
+      "player_id": 14619,
+      "nick": "Infinite",
+      "team": "Voca",
+      "country": "United States",
       "matches": 8,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 1.367,
-      "avg_adr": 85.475,
-      "avg_kast": 79.162,
-      "avg_swing": 3.373,
-      "kd": 1.206,
-      "last10_avg_rating": 1.367
+      "last_match_at": "2026-12-17T02:00Z",
+      "avg_rating": 1.389,
+      "avg_adr": 85.95,
+      "avg_kast": 77.0,
+      "avg_swing": 3.092,
+      "kd": 1.323,
+      "last10_avg_rating": 1.389
+    },
+    {
+      "player_id": 22047,
+      "nick": "yxngstxr",
+      "team": "Luminosity",
+      "country": "Sweden",
+      "matches": 8,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.355,
+      "avg_adr": 85.013,
+      "avg_kast": 77.138,
+      "avg_swing": 2.896,
+      "kd": 1.185,
+      "last10_avg_rating": 1.355
     },
     {
       "player_id": 22965,
@@ -163403,46 +172627,46 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.304
     },
     {
-      "player_id": 13249,
-      "nick": "oSee",
-      "team": "Without a Roof",
+      "player_id": 14494,
+      "nick": "junior",
+      "team": "Voca",
       "country": "United States",
       "matches": 8,
-      "last_match_at": "2026-12-08T02:00Z",
-      "avg_rating": 1.258,
-      "avg_adr": 81.95,
-      "avg_kast": 72.725,
-      "avg_swing": 2.569,
-      "kd": 1.288,
-      "last10_avg_rating": 1.258
+      "last_match_at": "2026-12-17T02:00Z",
+      "avg_rating": 1.3,
+      "avg_adr": 79.237,
+      "avg_kast": 79.85,
+      "avg_swing": 2.614,
+      "kd": 1.399,
+      "last10_avg_rating": 1.3
     },
     {
-      "player_id": 19617,
-      "nick": "amster",
-      "team": "Lazer Cats",
-      "country": "Ukraine",
+      "player_id": 21988,
+      "nick": "opdust",
+      "team": "Famalicão",
+      "country": "Portugal",
       "matches": 8,
-      "last_match_at": "2026-12-16T16:10Z",
-      "avg_rating": 1.235,
-      "avg_adr": 76.65,
-      "avg_kast": 79.237,
-      "avg_swing": 1.369,
-      "kd": 1.057,
-      "last10_avg_rating": 1.235
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 1.289,
+      "avg_adr": 80.775,
+      "avg_kast": 70.737,
+      "avg_swing": 2.056,
+      "kd": 1.185,
+      "last10_avg_rating": 1.289
     },
     {
-      "player_id": 23046,
-      "nick": "jambo",
-      "team": "fnatic",
-      "country": "Ukraine",
+      "player_id": 10892,
+      "nick": "MarKE",
+      "team": "Voca",
+      "country": "Mexico",
       "matches": 8,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 1.219,
-      "avg_adr": 75.45,
-      "avg_kast": 75.188,
-      "avg_swing": 2.566,
-      "kd": 1.287,
-      "last10_avg_rating": 1.219
+      "last_match_at": "2026-12-17T02:00Z",
+      "avg_rating": 1.228,
+      "avg_adr": 77.55,
+      "avg_kast": 79.55,
+      "avg_swing": 1.627,
+      "kd": 1.207,
+      "last10_avg_rating": 1.228
     },
     {
       "player_id": 19698,
@@ -163459,6 +172683,34 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.21
     },
     {
+      "player_id": 24045,
+      "nick": "H0NeST",
+      "team": "Iowa Stormboar",
+      "country": "Ukraine",
+      "matches": 8,
+      "last_match_at": "2026-12-17T02:35Z",
+      "avg_rating": 1.196,
+      "avg_adr": 89.188,
+      "avg_kast": 72.237,
+      "avg_swing": 0.531,
+      "kd": 1.15,
+      "last10_avg_rating": 1.196
+    },
+    {
+      "player_id": 17003,
+      "nick": "snapy",
+      "team": "Famalicão",
+      "country": "Portugal",
+      "matches": 8,
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 1.192,
+      "avg_adr": 89.325,
+      "avg_kast": 73.713,
+      "avg_swing": 0.639,
+      "kd": 1.02,
+      "last10_avg_rating": 1.192
+    },
+    {
       "player_id": 25253,
       "nick": "Joey",
       "team": "Sangal",
@@ -163473,18 +172725,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.191
     },
     {
-      "player_id": 9136,
-      "nick": "Brehze",
-      "team": "Without a Roof",
-      "country": "United States",
+      "player_id": 20054,
+      "nick": "rafaxF",
+      "team": "Famalicão",
+      "country": "Portugal",
       "matches": 8,
-      "last_match_at": "2026-12-08T02:00Z",
-      "avg_rating": 1.189,
-      "avg_adr": 78.6,
-      "avg_kast": 74.512,
-      "avg_swing": 0.241,
-      "kd": 0.989,
-      "last10_avg_rating": 1.189
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 1.191,
+      "avg_adr": 71.138,
+      "avg_kast": 76.525,
+      "avg_swing": 2.561,
+      "kd": 1.146,
+      "last10_avg_rating": 1.191
     },
     {
       "player_id": 8738,
@@ -163501,32 +172753,60 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.179
     },
     {
-      "player_id": 25228,
-      "nick": "mazay",
-      "team": "fnatic",
-      "country": "Ukraine",
+      "player_id": 19926,
+      "nick": "afro",
+      "team": "Luminosity",
+      "country": "France",
       "matches": 8,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 1.151,
-      "avg_adr": 76.487,
-      "avg_kast": 75.85,
-      "avg_swing": 0.938,
-      "kd": 1.014,
-      "last10_avg_rating": 1.151
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.176,
+      "avg_adr": 72.55,
+      "avg_kast": 75.95,
+      "avg_swing": 1.394,
+      "kd": 1.287,
+      "last10_avg_rating": 1.176
     },
     {
-      "player_id": 23410,
-      "nick": "CoolComs",
-      "team": "DETONATE",
-      "country": "United Kingdom",
+      "player_id": 17145,
+      "nick": "Rainwaker",
+      "team": "Luminosity",
+      "country": "Bulgaria",
       "matches": 8,
-      "last_match_at": "2026-12-10T23:00Z",
-      "avg_rating": 1.15,
-      "avg_adr": 77.6,
-      "avg_kast": 74.763,
-      "avg_swing": 0.809,
-      "kd": 1.008,
-      "last10_avg_rating": 1.15
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.175,
+      "avg_adr": 77.688,
+      "avg_kast": 77.975,
+      "avg_swing": 1.631,
+      "kd": 1.119,
+      "last10_avg_rating": 1.175
+    },
+    {
+      "player_id": 23141,
+      "nick": "seabraez",
+      "team": "Famalicão",
+      "country": "Portugal",
+      "matches": 8,
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 1.167,
+      "avg_adr": 67.7,
+      "avg_kast": 77.737,
+      "avg_swing": 1.315,
+      "kd": 1.09,
+      "last10_avg_rating": 1.167
+    },
+    {
+      "player_id": 24234,
+      "nick": "aelor",
+      "team": "Iowa Stormboar",
+      "country": "United States",
+      "matches": 8,
+      "last_match_at": "2026-12-17T02:35Z",
+      "avg_rating": 1.147,
+      "avg_adr": 73.1,
+      "avg_kast": 72.35,
+      "avg_swing": 1.041,
+      "kd": 1.038,
+      "last10_avg_rating": 1.147
     },
     {
       "player_id": 11617,
@@ -163541,6 +172821,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.362,
       "kd": 0.953,
       "last10_avg_rating": 1.146
+    },
+    {
+      "player_id": 24669,
+      "nick": "Valter0k",
+      "team": "Iowa Stormboar",
+      "country": "United States",
+      "matches": 8,
+      "last_match_at": "2026-12-17T02:35Z",
+      "avg_rating": 1.13,
+      "avg_adr": 75.725,
+      "avg_kast": 76.325,
+      "avg_swing": 0.945,
+      "kd": 0.966,
+      "last10_avg_rating": 1.13
     },
     {
       "player_id": 8520,
@@ -163585,18 +172879,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.12
     },
     {
-      "player_id": 8735,
-      "nick": "autimatic",
-      "team": "Without a Roof",
+      "player_id": 19711,
+      "nick": "snav",
+      "team": "Voca",
       "country": "United States",
       "matches": 8,
-      "last_match_at": "2026-12-08T02:00Z",
-      "avg_rating": 1.111,
-      "avg_adr": 75.0,
-      "avg_kast": 73.4,
-      "avg_swing": 0.682,
-      "kd": 0.977,
-      "last10_avg_rating": 1.111
+      "last_match_at": "2026-12-17T02:00Z",
+      "avg_rating": 1.114,
+      "avg_adr": 73.812,
+      "avg_kast": 75.413,
+      "avg_swing": -0.112,
+      "kd": 1.154,
+      "last10_avg_rating": 1.114
     },
     {
       "player_id": 22945,
@@ -163611,20 +172905,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 1.225,
       "kd": 1.135,
       "last10_avg_rating": 1.111
-    },
-    {
-      "player_id": 23414,
-      "nick": "jackasmo",
-      "team": "fnatic",
-      "country": "Ukraine",
-      "matches": 8,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 1.104,
-      "avg_adr": 73.263,
-      "avg_kast": 73.263,
-      "avg_swing": 0.506,
-      "kd": 1.049,
-      "last10_avg_rating": 1.104
     },
     {
       "player_id": 24203,
@@ -163669,6 +172949,34 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.074
     },
     {
+      "player_id": 19710,
+      "nick": "dare",
+      "team": "Voca",
+      "country": "United States",
+      "matches": 8,
+      "last_match_at": "2026-12-17T02:00Z",
+      "avg_rating": 1.074,
+      "avg_adr": 72.737,
+      "avg_kast": 73.763,
+      "avg_swing": 0.226,
+      "kd": 0.966,
+      "last10_avg_rating": 1.074
+    },
+    {
+      "player_id": 24139,
+      "nick": "Moretz",
+      "team": "Famalicão",
+      "country": "Portugal",
+      "matches": 8,
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 1.069,
+      "avg_adr": 73.075,
+      "avg_kast": 73.513,
+      "avg_swing": -0.464,
+      "kd": 0.996,
+      "last10_avg_rating": 1.069
+    },
+    {
       "player_id": 20422,
       "nick": "OWNER",
       "team": "BASEMENT BOYS",
@@ -163681,20 +172989,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.27,
       "kd": 0.967,
       "last10_avg_rating": 1.066
-    },
-    {
-      "player_id": 21109,
-      "nick": "ammar",
-      "team": "Illyrians",
-      "country": "Kosovo",
-      "matches": 8,
-      "last_match_at": "2026-12-16T19:25Z",
-      "avg_rating": 1.064,
-      "avg_adr": 71.138,
-      "avg_kast": 69.138,
-      "avg_swing": -0.146,
-      "kd": 1.004,
-      "last10_avg_rating": 1.064
     },
     {
       "player_id": 12822,
@@ -163767,18 +173061,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.016
     },
     {
-      "player_id": 8797,
-      "nick": "Stewie2K",
-      "team": "Without a Roof",
-      "country": "United States",
+      "player_id": 22106,
+      "nick": "AZUWU",
+      "team": "Luminosity",
+      "country": "United Kingdom",
       "matches": 8,
-      "last_match_at": "2026-12-08T02:00Z",
-      "avg_rating": 0.998,
-      "avg_adr": 72.112,
-      "avg_kast": 66.688,
-      "avg_swing": -0.757,
-      "kd": 0.888,
-      "last10_avg_rating": 0.998
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.015,
+      "avg_adr": 69.713,
+      "avg_kast": 74.612,
+      "avg_swing": -0.295,
+      "kd": 0.988,
+      "last10_avg_rating": 1.015
     },
     {
       "player_id": 21692,
@@ -163823,6 +173117,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.98
     },
     {
+      "player_id": 15573,
+      "nick": "Ciocardau",
+      "team": "Balkan Outlaws",
+      "country": "Romania",
+      "matches": 8,
+      "last_match_at": "2026-12-17T15:30Z",
+      "avg_rating": 0.954,
+      "avg_adr": 73.4,
+      "avg_kast": 61.337,
+      "avg_swing": -1.599,
+      "kd": 0.799,
+      "last10_avg_rating": 0.954
+    },
+    {
       "player_id": 22564,
       "nick": "noway",
       "team": "Imperial",
@@ -163835,6 +173143,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.991,
       "kd": 0.92,
       "last10_avg_rating": 0.954
+    },
+    {
+      "player_id": 21117,
+      "nick": "d1maje",
+      "team": "Balkan Outlaws",
+      "country": "Romania",
+      "matches": 8,
+      "last_match_at": "2026-12-17T15:30Z",
+      "avg_rating": 0.941,
+      "avg_adr": 72.862,
+      "avg_kast": 61.513,
+      "avg_swing": -1.198,
+      "kd": 0.805,
+      "last10_avg_rating": 0.941
     },
     {
       "player_id": 21371,
@@ -163865,6 +173187,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.925
     },
     {
+      "player_id": 20563,
+      "nick": "lux",
+      "team": "Luminosity",
+      "country": "Brazil",
+      "matches": 8,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 0.924,
+      "avg_adr": 69.262,
+      "avg_kast": 69.725,
+      "avg_swing": -1.407,
+      "kd": 0.875,
+      "last10_avg_rating": 0.924
+    },
+    {
       "player_id": 11630,
       "nick": "JT",
       "team": "Liquid",
@@ -163893,20 +173229,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.907
     },
     {
-      "player_id": 17803,
-      "nick": "fEAR",
-      "team": "fnatic",
-      "country": "Ukraine",
-      "matches": 8,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 0.902,
-      "avg_adr": 59.712,
-      "avg_kast": 70.013,
-      "avg_swing": -1.731,
-      "kd": 0.757,
-      "last10_avg_rating": 0.902
-    },
-    {
       "player_id": 10566,
       "nick": "chelo",
       "team": "Imperial",
@@ -163921,88 +173243,74 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.892
     },
     {
-      "player_id": 18119,
-      "nick": "cerber",
-      "team": "Illyrians",
-      "country": "Kosovo",
-      "matches": 8,
-      "last_match_at": "2026-12-16T19:25Z",
-      "avg_rating": 0.867,
-      "avg_adr": 73.2,
-      "avg_kast": 67.463,
-      "avg_swing": -2.269,
-      "kd": 0.781,
-      "last10_avg_rating": 0.867
-    },
-    {
-      "player_id": 22199,
-      "nick": "Lewis",
-      "team": "Illyrians",
-      "country": "Kosovo",
-      "matches": 8,
-      "last_match_at": "2026-12-16T19:25Z",
-      "avg_rating": 0.859,
-      "avg_adr": 69.962,
-      "avg_kast": 64.7,
-      "avg_swing": -2.225,
-      "kd": 0.794,
-      "last10_avg_rating": 0.859
-    },
-    {
-      "player_id": 20434,
-      "nick": "BledarD",
-      "team": "Illyrians",
-      "country": "Kosovo",
-      "matches": 8,
-      "last_match_at": "2026-12-16T19:25Z",
-      "avg_rating": 0.818,
-      "avg_adr": 61.038,
-      "avg_kast": 60.175,
-      "avg_swing": -1.603,
-      "kd": 0.833,
-      "last10_avg_rating": 0.818
-    },
-    {
-      "player_id": 23300,
-      "nick": "rosoneriii",
-      "team": "Illyrians",
-      "country": "Kosovo",
-      "matches": 8,
-      "last_match_at": "2026-12-16T19:25Z",
-      "avg_rating": 0.782,
-      "avg_adr": 60.95,
-      "avg_kast": 63.862,
-      "avg_swing": -2.48,
-      "kd": 0.69,
-      "last10_avg_rating": 0.782
-    },
-    {
-      "player_id": 14619,
-      "nick": "Infinite",
-      "team": "Voca",
+      "player_id": 22267,
+      "nick": "mds",
+      "team": "Iowa Stormboar",
       "country": "United States",
-      "matches": 7,
-      "last_match_at": "2026-12-11T02:00Z",
-      "avg_rating": 1.387,
-      "avg_adr": 87.343,
-      "avg_kast": 77.614,
-      "avg_swing": 2.78,
-      "kd": 1.29,
-      "last10_avg_rating": 1.387
+      "matches": 8,
+      "last_match_at": "2026-12-17T02:35Z",
+      "avg_rating": 0.892,
+      "avg_adr": 63.913,
+      "avg_kast": 73.0,
+      "avg_swing": -1.936,
+      "kd": 0.749,
+      "last10_avg_rating": 0.892
     },
     {
-      "player_id": 22047,
-      "nick": "yxngstxr",
-      "team": "Luminosity",
-      "country": "Sweden",
+      "player_id": 21337,
+      "nick": "starplajerz",
+      "team": "Balkan Outlaws",
+      "country": "Romania",
+      "matches": 8,
+      "last_match_at": "2026-12-17T15:30Z",
+      "avg_rating": 0.819,
+      "avg_adr": 64.513,
+      "avg_kast": 63.5,
+      "avg_swing": -2.896,
+      "kd": 0.74,
+      "last10_avg_rating": 0.819
+    },
+    {
+      "player_id": 21716,
+      "nick": "waZz",
+      "team": "Balkan Outlaws",
+      "country": "Romania",
+      "matches": 8,
+      "last_match_at": "2026-12-17T15:30Z",
+      "avg_rating": 0.806,
+      "avg_adr": 63.5,
+      "avg_kast": 61.725,
+      "avg_swing": -3.241,
+      "kd": 0.734,
+      "last10_avg_rating": 0.806
+    },
+    {
+      "player_id": 24691,
+      "nick": "bitu",
+      "team": "Balkan Outlaws",
+      "country": "Romania",
+      "matches": 8,
+      "last_match_at": "2026-12-17T15:30Z",
+      "avg_rating": 0.805,
+      "avg_adr": 55.462,
+      "avg_kast": 61.163,
+      "avg_swing": -2.125,
+      "kd": 0.813,
+      "last10_avg_rating": 0.805
+    },
+    {
+      "player_id": 21439,
+      "nick": "ICY",
+      "team": "6yuBoJlbl",
+      "country": "Kazakhstan",
       "matches": 7,
-      "last_match_at": "2026-12-15T18:45Z",
-      "avg_rating": 1.371,
-      "avg_adr": 85.943,
-      "avg_kast": 77.686,
-      "avg_swing": 2.993,
-      "kd": 1.195,
-      "last10_avg_rating": 1.371
+      "last_match_at": "2026-12-17T07:00Z",
+      "avg_rating": 1.449,
+      "avg_adr": 84.271,
+      "avg_kast": 79.343,
+      "avg_swing": 5.137,
+      "kd": 1.55,
+      "last10_avg_rating": 1.449
     },
     {
       "player_id": 26246,
@@ -164033,20 +173341,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.314
     },
     {
-      "player_id": 14494,
-      "nick": "junior",
-      "team": "Voca",
-      "country": "United States",
-      "matches": 7,
-      "last_match_at": "2026-12-11T02:00Z",
-      "avg_rating": 1.291,
-      "avg_adr": 79.843,
-      "avg_kast": 79.571,
-      "avg_swing": 2.227,
-      "kd": 1.402,
-      "last10_avg_rating": 1.291
-    },
-    {
       "player_id": 21217,
       "nick": "ryu",
       "team": "Astralis",
@@ -164075,32 +173369,32 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.256
     },
     {
-      "player_id": 10892,
-      "nick": "MarKE",
-      "team": "Voca",
-      "country": "Mexico",
+      "player_id": 23696,
+      "nick": "Wonder",
+      "team": "Lilmix",
+      "country": "Sweden",
       "matches": 7,
-      "last_match_at": "2026-12-11T02:00Z",
-      "avg_rating": 1.241,
-      "avg_adr": 77.971,
-      "avg_kast": 80.843,
-      "avg_swing": 1.596,
-      "kd": 1.236,
-      "last10_avg_rating": 1.241
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 1.256,
+      "avg_adr": 86.343,
+      "avg_kast": 76.357,
+      "avg_swing": 1.019,
+      "kd": 1.174,
+      "last10_avg_rating": 1.256
     },
     {
-      "player_id": 24234,
-      "nick": "aelor",
-      "team": "Iowa Stormboar",
-      "country": "United States",
+      "player_id": 16147,
+      "nick": "cptkurtka023",
+      "team": "Inner Circle",
+      "country": "Ukraine",
       "matches": 7,
-      "last_match_at": "2026-12-07T02:00Z",
-      "avg_rating": 1.237,
-      "avg_adr": 77.543,
-      "avg_kast": 75.114,
-      "avg_swing": 2.106,
-      "kd": 1.146,
-      "last10_avg_rating": 1.237
+      "last_match_at": "2026-12-16T19:00Z",
+      "avg_rating": 1.246,
+      "avg_adr": 79.057,
+      "avg_kast": 72.071,
+      "avg_swing": 1.161,
+      "kd": 0.996,
+      "last10_avg_rating": 1.246
     },
     {
       "player_id": 27043,
@@ -164131,18 +173425,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.233
     },
     {
-      "player_id": 24045,
-      "nick": "H0NeST",
-      "team": "Iowa Stormboar",
-      "country": "Ukraine",
+      "player_id": 24515,
+      "nick": "macke",
+      "team": "Lilmix",
+      "country": "Sweden",
       "matches": 7,
-      "last_match_at": "2026-12-07T02:00Z",
-      "avg_rating": 1.204,
-      "avg_adr": 90.714,
-      "avg_kast": 74.114,
-      "avg_swing": 0.469,
-      "kd": 1.158,
-      "last10_avg_rating": 1.204
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 1.21,
+      "avg_adr": 78.243,
+      "avg_kast": 74.9,
+      "avg_swing": 1.914,
+      "kd": 1.072,
+      "last10_avg_rating": 1.21
     },
     {
       "player_id": 25632,
@@ -164171,20 +173465,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 1.087,
       "kd": 1.083,
       "last10_avg_rating": 1.203
-    },
-    {
-      "player_id": 19926,
-      "nick": "afro",
-      "team": "Luminosity",
-      "country": "France",
-      "matches": 7,
-      "last_match_at": "2026-12-15T18:45Z",
-      "avg_rating": 1.19,
-      "avg_adr": 73.129,
-      "avg_kast": 77.271,
-      "avg_swing": 1.411,
-      "kd": 1.337,
-      "last10_avg_rating": 1.19
     },
     {
       "player_id": 12027,
@@ -164243,60 +173523,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.167
     },
     {
-      "player_id": 17145,
-      "nick": "Rainwaker",
-      "team": "Luminosity",
-      "country": "Bulgaria",
-      "matches": 7,
-      "last_match_at": "2026-12-15T18:45Z",
-      "avg_rating": 1.163,
-      "avg_adr": 77.329,
-      "avg_kast": 78.0,
-      "avg_swing": 1.579,
-      "kd": 1.084,
-      "last10_avg_rating": 1.163
-    },
-    {
-      "player_id": 19711,
-      "nick": "snav",
-      "team": "Voca",
-      "country": "United States",
-      "matches": 7,
-      "last_match_at": "2026-12-11T02:00Z",
-      "avg_rating": 1.16,
-      "avg_adr": 75.786,
-      "avg_kast": 75.8,
-      "avg_swing": 0.319,
-      "kd": 1.197,
-      "last10_avg_rating": 1.16
-    },
-    {
-      "player_id": 24669,
-      "nick": "Valter0k",
-      "team": "Iowa Stormboar",
-      "country": "United States",
-      "matches": 7,
-      "last_match_at": "2026-12-07T02:00Z",
-      "avg_rating": 1.157,
-      "avg_adr": 76.857,
-      "avg_kast": 77.914,
-      "avg_swing": 0.986,
-      "kd": 1.019,
-      "last10_avg_rating": 1.157
-    },
-    {
-      "player_id": 23140,
-      "nick": "krazy",
-      "team": "SAW",
+      "player_id": 23933,
+      "nick": "Ruy2k",
+      "team": "ABT",
       "country": "Portugal",
       "matches": 7,
-      "last_match_at": "2026-12-05T18:00Z",
-      "avg_rating": 1.153,
-      "avg_adr": 78.671,
-      "avg_kast": 77.1,
-      "avg_swing": 0.824,
-      "kd": 1.067,
-      "last10_avg_rating": 1.153
+      "last_match_at": "2026-12-17T11:00Z",
+      "avg_rating": 1.166,
+      "avg_adr": 78.257,
+      "avg_kast": 71.214,
+      "avg_swing": 1.41,
+      "kd": 1.158,
+      "last10_avg_rating": 1.166
     },
     {
       "player_id": 24692,
@@ -164369,20 +173607,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.14
     },
     {
-      "player_id": 24634,
-      "nick": "Jayy2s",
-      "team": "SAW",
-      "country": "Portugal",
-      "matches": 7,
-      "last_match_at": "2026-12-05T18:00Z",
-      "avg_rating": 1.139,
-      "avg_adr": 69.929,
-      "avg_kast": 73.971,
-      "avg_swing": 0.757,
-      "kd": 1.151,
-      "last10_avg_rating": 1.139
-    },
-    {
       "player_id": 24686,
       "nick": "Sunk",
       "team": "Villainous",
@@ -164397,18 +173621,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.136
     },
     {
-      "player_id": 20464,
-      "nick": "ewjerkz",
-      "team": "SAW",
-      "country": "Portugal",
+      "player_id": 24191,
+      "nick": "nico1ajus",
+      "team": "Iowa Stormboar",
+      "country": "Canada",
       "matches": 7,
-      "last_match_at": "2026-12-05T18:00Z",
-      "avg_rating": 1.131,
-      "avg_adr": 73.414,
-      "avg_kast": 77.757,
-      "avg_swing": 1.1,
-      "kd": 1.008,
-      "last10_avg_rating": 1.131
+      "last_match_at": "2026-12-17T02:35Z",
+      "avg_rating": 1.133,
+      "avg_adr": 79.814,
+      "avg_kast": 73.914,
+      "avg_swing": 1.449,
+      "kd": 1.164,
+      "last10_avg_rating": 1.133
     },
     {
       "player_id": 24306,
@@ -164453,18 +173677,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.11
     },
     {
-      "player_id": 20462,
-      "nick": "story",
-      "team": "SAW",
-      "country": "Portugal",
+      "player_id": 22797,
+      "nick": "TiiREX",
+      "team": "Coinstep",
+      "country": "Sweden",
       "matches": 7,
-      "last_match_at": "2026-12-05T18:00Z",
-      "avg_rating": 1.094,
-      "avg_adr": 74.786,
-      "avg_kast": 73.6,
-      "avg_swing": 0.726,
-      "kd": 1.192,
-      "last10_avg_rating": 1.094
+      "last_match_at": "2026-12-17T15:00Z",
+      "avg_rating": 1.1,
+      "avg_adr": 78.129,
+      "avg_kast": 70.2,
+      "avg_swing": 0.119,
+      "kd": 1.076,
+      "last10_avg_rating": 1.1
     },
     {
       "player_id": 20521,
@@ -164495,6 +173719,48 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.087
     },
     {
+      "player_id": 25483,
+      "nick": "chucker",
+      "team": "Lilmix",
+      "country": "Sweden",
+      "matches": 7,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 1.086,
+      "avg_adr": 68.686,
+      "avg_kast": 70.343,
+      "avg_swing": 1.103,
+      "kd": 1.0,
+      "last10_avg_rating": 1.086
+    },
+    {
+      "player_id": 24282,
+      "nick": "Dawy",
+      "team": "Inner Circle",
+      "country": "Ukraine",
+      "matches": 7,
+      "last_match_at": "2026-12-16T19:00Z",
+      "avg_rating": 1.084,
+      "avg_adr": 76.457,
+      "avg_kast": 75.457,
+      "avg_swing": -0.621,
+      "kd": 1.043,
+      "last10_avg_rating": 1.084
+    },
+    {
+      "player_id": 24112,
+      "nick": "p1ke",
+      "team": "Lilmix",
+      "country": "Sweden",
+      "matches": 7,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 1.084,
+      "avg_adr": 73.043,
+      "avg_kast": 74.5,
+      "avg_swing": 0.396,
+      "kd": 0.935,
+      "last10_avg_rating": 1.084
+    },
+    {
       "player_id": 24917,
       "nick": "modeSavage",
       "team": "TulpaR",
@@ -164507,20 +173773,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.567,
       "kd": 1.087,
       "last10_avg_rating": 1.084
-    },
-    {
-      "player_id": 19710,
-      "nick": "dare",
-      "team": "Voca",
-      "country": "United States",
-      "matches": 7,
-      "last_match_at": "2026-12-11T02:00Z",
-      "avg_rating": 1.081,
-      "avg_adr": 74.057,
-      "avg_kast": 75.214,
-      "avg_swing": 0.146,
-      "kd": 0.952,
-      "last10_avg_rating": 1.081
     },
     {
       "player_id": 25874,
@@ -164593,6 +173845,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.07
     },
     {
+      "player_id": 25040,
+      "nick": "hK",
+      "team": "ABT",
+      "country": "Portugal",
+      "matches": 7,
+      "last_match_at": "2026-12-17T11:00Z",
+      "avg_rating": 1.066,
+      "avg_adr": 70.071,
+      "avg_kast": 67.429,
+      "avg_swing": -0.594,
+      "kd": 0.942,
+      "last10_avg_rating": 1.066
+    },
+    {
       "player_id": 22109,
       "nick": "vinaabEAST",
       "team": "ALKA",
@@ -164618,6 +173884,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 73.971,
       "avg_swing": -0.847,
       "kd": 0.905,
+      "last10_avg_rating": 1.061
+    },
+    {
+      "player_id": 15635,
+      "nick": "PALM1",
+      "team": "Coinstep",
+      "country": "Sweden",
+      "matches": 7,
+      "last_match_at": "2026-12-17T15:00Z",
+      "avg_rating": 1.061,
+      "avg_adr": 79.986,
+      "avg_kast": 68.129,
+      "avg_swing": 0.643,
+      "kd": 1.057,
       "last10_avg_rating": 1.061
     },
     {
@@ -164660,20 +173940,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 69.871,
       "avg_swing": -0.516,
       "kd": 0.986,
-      "last10_avg_rating": 1.059
-    },
-    {
-      "player_id": 630,
-      "nick": "MUTiRiS",
-      "team": "SAW",
-      "country": "Portugal",
-      "matches": 7,
-      "last_match_at": "2026-12-05T18:00Z",
-      "avg_rating": 1.059,
-      "avg_adr": 71.6,
-      "avg_kast": 67.629,
-      "avg_swing": 0.097,
-      "kd": 1.008,
       "last10_avg_rating": 1.059
     },
     {
@@ -164747,6 +174013,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.037
     },
     {
+      "player_id": 23415,
+      "nick": "zeRRoFIX",
+      "team": "Inner Circle",
+      "country": "Ukraine",
+      "matches": 7,
+      "last_match_at": "2026-12-16T19:00Z",
+      "avg_rating": 1.031,
+      "avg_adr": 70.1,
+      "avg_kast": 72.229,
+      "avg_swing": -0.214,
+      "kd": 1.042,
+      "last10_avg_rating": 1.031
+    },
+    {
       "player_id": 25500,
       "nick": "xEternaLxx",
       "team": "Fire Flux",
@@ -164759,6 +174039,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.701,
       "kd": 0.996,
       "last10_avg_rating": 1.031
+    },
+    {
+      "player_id": 23934,
+      "nick": "ThozoR",
+      "team": "ABT",
+      "country": "Portugal",
+      "matches": 7,
+      "last_match_at": "2026-12-17T11:00Z",
+      "avg_rating": 1.03,
+      "avg_adr": 69.657,
+      "avg_kast": 72.843,
+      "avg_swing": -1.047,
+      "kd": 0.955,
+      "last10_avg_rating": 1.03
     },
     {
       "player_id": 25388,
@@ -164801,6 +174095,34 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.157,
       "kd": 0.926,
       "last10_avg_rating": 1.027
+    },
+    {
+      "player_id": 24136,
+      "nick": "Realyummy",
+      "team": "Coinstep",
+      "country": "Sweden",
+      "matches": 7,
+      "last_match_at": "2026-12-17T15:00Z",
+      "avg_rating": 1.024,
+      "avg_adr": 80.243,
+      "avg_kast": 71.186,
+      "avg_swing": -1.743,
+      "kd": 1.025,
+      "last10_avg_rating": 1.024
+    },
+    {
+      "player_id": 19592,
+      "nick": "headtr1ck",
+      "team": "Inner Circle",
+      "country": "Ukraine",
+      "matches": 7,
+      "last_match_at": "2026-12-16T19:00Z",
+      "avg_rating": 1.021,
+      "avg_adr": 66.414,
+      "avg_kast": 76.357,
+      "avg_swing": 0.553,
+      "kd": 1.137,
+      "last10_avg_rating": 1.021
     },
     {
       "player_id": 26247,
@@ -164873,20 +174195,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.004
     },
     {
-      "player_id": 22106,
-      "nick": "AZUWU",
-      "team": "Luminosity",
-      "country": "United Kingdom",
-      "matches": 7,
-      "last_match_at": "2026-12-15T18:45Z",
-      "avg_rating": 1.004,
-      "avg_adr": 69.086,
-      "avg_kast": 74.8,
-      "avg_swing": -0.416,
-      "kd": 0.96,
-      "last10_avg_rating": 1.004
-    },
-    {
       "player_id": 14799,
       "nick": "brett",
       "team": "Villainous",
@@ -164901,6 +174209,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.004
     },
     {
+      "player_id": 23931,
+      "nick": "BeiranZz",
+      "team": "ABT",
+      "country": "Portugal",
+      "matches": 7,
+      "last_match_at": "2026-12-17T11:00Z",
+      "avg_rating": 1.0,
+      "avg_adr": 72.071,
+      "avg_kast": 70.743,
+      "avg_swing": -0.467,
+      "kd": 0.768,
+      "last10_avg_rating": 1.0
+    },
+    {
       "player_id": 25208,
       "nick": "jERK0z",
       "team": "SAW Youngsters",
@@ -164912,6 +174234,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 70.357,
       "avg_swing": -0.644,
       "kd": 0.952,
+      "last10_avg_rating": 0.999
+    },
+    {
+      "player_id": 23812,
+      "nick": "Majkn",
+      "team": "Coinstep",
+      "country": "Sweden",
+      "matches": 7,
+      "last_match_at": "2026-12-17T15:00Z",
+      "avg_rating": 0.999,
+      "avg_adr": 69.029,
+      "avg_kast": 70.057,
+      "avg_swing": -0.81,
+      "kd": 1.0,
       "last10_avg_rating": 0.999
     },
     {
@@ -164943,6 +174279,34 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.997
     },
     {
+      "player_id": 25041,
+      "nick": "blaze",
+      "team": "ABT",
+      "country": "Portugal",
+      "matches": 7,
+      "last_match_at": "2026-12-17T11:00Z",
+      "avg_rating": 0.991,
+      "avg_adr": 68.714,
+      "avg_kast": 67.929,
+      "avg_swing": -1.673,
+      "kd": 0.918,
+      "last10_avg_rating": 0.991
+    },
+    {
+      "player_id": 26254,
+      "nick": "Tqezo",
+      "team": "Lilmix",
+      "country": "Sweden",
+      "matches": 7,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 0.969,
+      "avg_adr": 72.3,
+      "avg_kast": 71.586,
+      "avg_swing": -1.1,
+      "kd": 0.831,
+      "last10_avg_rating": 0.969
+    },
+    {
       "player_id": 22404,
       "nick": "cerolzin",
       "team": "ALKA",
@@ -164969,6 +174333,34 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.72,
       "kd": 0.979,
       "last10_avg_rating": 0.954
+    },
+    {
+      "player_id": 11940,
+      "nick": "neaLaN",
+      "team": "6yuBoJlbl",
+      "country": "Kazakhstan",
+      "matches": 7,
+      "last_match_at": "2026-12-17T07:00Z",
+      "avg_rating": 0.954,
+      "avg_adr": 65.257,
+      "avg_kast": 68.371,
+      "avg_swing": -1.093,
+      "kd": 0.77,
+      "last10_avg_rating": 0.954
+    },
+    {
+      "player_id": 25846,
+      "nick": "Cocaz",
+      "team": "Coinstep",
+      "country": "Sweden",
+      "matches": 7,
+      "last_match_at": "2026-12-17T15:00Z",
+      "avg_rating": 0.95,
+      "avg_adr": 66.043,
+      "avg_kast": 75.5,
+      "avg_swing": -2.157,
+      "kd": 0.928,
+      "last10_avg_rating": 0.95
     },
     {
       "player_id": 19738,
@@ -165027,20 +174419,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.913
     },
     {
-      "player_id": 22267,
-      "nick": "mds",
-      "team": "Iowa Stormboar",
-      "country": "United States",
-      "matches": 7,
-      "last_match_at": "2026-12-07T02:00Z",
-      "avg_rating": 0.913,
-      "avg_adr": 62.871,
-      "avg_kast": 73.686,
-      "avg_swing": -1.629,
-      "kd": 0.768,
-      "last10_avg_rating": 0.913
-    },
-    {
       "player_id": 25109,
       "nick": "zer0UKY",
       "team": "Fire Flux",
@@ -165053,20 +174431,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.85,
       "kd": 0.914,
       "last10_avg_rating": 0.906
-    },
-    {
-      "player_id": 20563,
-      "nick": "lux",
-      "team": "Luminosity",
-      "country": "Brazil",
-      "matches": 7,
-      "last_match_at": "2026-12-15T18:45Z",
-      "avg_rating": 0.894,
-      "avg_adr": 69.186,
-      "avg_kast": 69.214,
-      "avg_swing": -1.9,
-      "kd": 0.861,
-      "last10_avg_rating": 0.894
     },
     {
       "player_id": 17011,
@@ -165167,6 +174531,48 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.392
     },
     {
+      "player_id": 21379,
+      "nick": "salazar",
+      "team": "BBL",
+      "country": "Denmark",
+      "matches": 6,
+      "last_match_at": "2026-12-16T20:05Z",
+      "avg_rating": 1.368,
+      "avg_adr": 71.017,
+      "avg_kast": 79.867,
+      "avg_swing": 4.147,
+      "kd": 1.241,
+      "last10_avg_rating": 1.368
+    },
+    {
+      "player_id": 19284,
+      "nick": "prosus",
+      "team": "BIG Academy",
+      "country": "Germany",
+      "matches": 6,
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 1.362,
+      "avg_adr": 92.133,
+      "avg_kast": 74.483,
+      "avg_swing": 2.422,
+      "kd": 1.309,
+      "last10_avg_rating": 1.362
+    },
+    {
+      "player_id": 23292,
+      "nick": "Pump",
+      "team": "6yuBoJlbl",
+      "country": "Kazakhstan",
+      "matches": 6,
+      "last_match_at": "2026-12-17T07:00Z",
+      "avg_rating": 1.322,
+      "avg_adr": 80.733,
+      "avg_kast": 77.917,
+      "avg_swing": 2.16,
+      "kd": 1.163,
+      "last10_avg_rating": 1.322
+    },
+    {
       "player_id": 26985,
       "nick": "cartilag",
       "team": "ex-RUSTEC",
@@ -165179,20 +174585,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 2.528,
       "kd": 1.306,
       "last10_avg_rating": 1.312
-    },
-    {
-      "player_id": 23696,
-      "nick": "Wonder",
-      "team": "Lilmix",
-      "country": "Sweden",
-      "matches": 6,
-      "last_match_at": "2026-12-16T13:00Z",
-      "avg_rating": 1.298,
-      "avg_adr": 87.867,
-      "avg_kast": 77.283,
-      "avg_swing": 1.44,
-      "kd": 1.224,
-      "last10_avg_rating": 1.298
     },
     {
       "player_id": 20003,
@@ -165209,20 +174601,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.297
     },
     {
-      "player_id": 16147,
-      "nick": "cptkurtka023",
-      "team": "Inner Circle",
-      "country": "Ukraine",
-      "matches": 6,
-      "last_match_at": "2026-12-16T12:00Z",
-      "avg_rating": 1.273,
-      "avg_adr": 80.617,
-      "avg_kast": 71.65,
-      "avg_swing": 1.212,
-      "kd": 1.028,
-      "last10_avg_rating": 1.273
-    },
-    {
       "player_id": 21167,
       "nick": "donk",
       "team": "Spirit",
@@ -165235,6 +174613,48 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 1.522,
       "kd": 1.205,
       "last10_avg_rating": 1.26
+    },
+    {
+      "player_id": 21571,
+      "nick": "leakz",
+      "team": "BBL",
+      "country": "Denmark",
+      "matches": 6,
+      "last_match_at": "2026-12-16T20:05Z",
+      "avg_rating": 1.258,
+      "avg_adr": 81.7,
+      "avg_kast": 78.0,
+      "avg_swing": 2.717,
+      "kd": 1.088,
+      "last10_avg_rating": 1.258
+    },
+    {
+      "player_id": 24104,
+      "nick": "NickyB",
+      "team": "BBL",
+      "country": "Denmark",
+      "matches": 6,
+      "last_match_at": "2026-12-16T20:05Z",
+      "avg_rating": 1.235,
+      "avg_adr": 84.867,
+      "avg_kast": 75.3,
+      "avg_swing": 1.693,
+      "kd": 1.014,
+      "last10_avg_rating": 1.235
+    },
+    {
+      "player_id": 20285,
+      "nick": "Mann3n",
+      "team": "LFO 10",
+      "country": "Sweden",
+      "matches": 6,
+      "last_match_at": "2026-12-17T09:00Z",
+      "avg_rating": 1.215,
+      "avg_adr": 78.233,
+      "avg_kast": 74.683,
+      "avg_swing": 1.233,
+      "kd": 1.183,
+      "last10_avg_rating": 1.215
     },
     {
       "player_id": 24924,
@@ -165279,18 +174699,60 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.207
     },
     {
-      "player_id": 24515,
-      "nick": "macke",
-      "team": "Lilmix",
-      "country": "Sweden",
+      "player_id": 21199,
+      "nick": "MistR",
+      "team": "BBL",
+      "country": "Denmark",
       "matches": 6,
-      "last_match_at": "2026-12-16T13:00Z",
-      "avg_rating": 1.178,
-      "avg_adr": 77.383,
-      "avg_kast": 74.05,
-      "avg_swing": 1.41,
-      "kd": 1.042,
-      "last10_avg_rating": 1.178
+      "last_match_at": "2026-12-16T20:05Z",
+      "avg_rating": 1.202,
+      "avg_adr": 76.317,
+      "avg_kast": 76.1,
+      "avg_swing": 1.8,
+      "kd": 1.135,
+      "last10_avg_rating": 1.202
+    },
+    {
+      "player_id": 23643,
+      "nick": "esenthial",
+      "team": "B8",
+      "country": "Ukraine",
+      "matches": 6,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.202,
+      "avg_adr": 81.967,
+      "avg_kast": 75.783,
+      "avg_swing": 0.907,
+      "kd": 1.28,
+      "last10_avg_rating": 1.202
+    },
+    {
+      "player_id": 22842,
+      "nick": "kensizor",
+      "team": "B8",
+      "country": "Ukraine",
+      "matches": 6,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.198,
+      "avg_adr": 77.1,
+      "avg_kast": 71.483,
+      "avg_swing": 1.675,
+      "kd": 1.106,
+      "last10_avg_rating": 1.198
+    },
+    {
+      "player_id": 23457,
+      "nick": "Zesta",
+      "team": "NEXVOID",
+      "country": "Mongolia",
+      "matches": 6,
+      "last_match_at": "2026-12-17T10:00Z",
+      "avg_rating": 1.185,
+      "avg_adr": 75.833,
+      "avg_kast": 74.75,
+      "avg_swing": 1.348,
+      "kd": 1.163,
+      "last10_avg_rating": 1.185
     },
     {
       "player_id": 24121,
@@ -165321,20 +174783,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.165
     },
     {
-      "player_id": 24191,
-      "nick": "nico1ajus",
-      "team": "Iowa Stormboar",
-      "country": "Canada",
-      "matches": 6,
-      "last_match_at": "2026-12-07T02:00Z",
-      "avg_rating": 1.165,
-      "avg_adr": 82.25,
-      "avg_kast": 75.117,
-      "avg_swing": 1.452,
-      "kd": 1.233,
-      "last10_avg_rating": 1.165
-    },
-    {
       "player_id": 17116,
       "nick": "ragga",
       "team": "aimclub",
@@ -165347,6 +174795,34 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.05,
       "kd": 0.943,
       "last10_avg_rating": 1.163
+    },
+    {
+      "player_id": 22807,
+      "nick": "aragornN",
+      "team": "RBLS",
+      "country": "Portugal",
+      "matches": 6,
+      "last_match_at": "2026-12-16T23:10Z",
+      "avg_rating": 1.16,
+      "avg_adr": 79.817,
+      "avg_kast": 72.967,
+      "avg_swing": 0.382,
+      "kd": 1.005,
+      "last10_avg_rating": 1.16
+    },
+    {
+      "player_id": 21136,
+      "nick": "Shr",
+      "team": "RBLS",
+      "country": "Portugal",
+      "matches": 6,
+      "last_match_at": "2026-12-16T23:10Z",
+      "avg_rating": 1.155,
+      "avg_adr": 69.65,
+      "avg_kast": 74.65,
+      "avg_swing": 0.85,
+      "kd": 1.31,
+      "last10_avg_rating": 1.155
     },
     {
       "player_id": 22810,
@@ -165363,6 +174839,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.153
     },
     {
+      "player_id": 16731,
+      "nick": "IceBerg",
+      "team": "BBL",
+      "country": "Denmark",
+      "matches": 6,
+      "last_match_at": "2026-12-16T20:05Z",
+      "avg_rating": 1.148,
+      "avg_adr": 82.95,
+      "avg_kast": 77.133,
+      "avg_swing": 0.702,
+      "kd": 0.877,
+      "last10_avg_rating": 1.148
+    },
+    {
       "player_id": 26681,
       "nick": "celery",
       "team": "KODEX",
@@ -165375,6 +174865,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.86,
       "kd": 1.077,
       "last10_avg_rating": 1.145
+    },
+    {
+      "player_id": 24810,
+      "nick": "doni",
+      "team": "BIG Academy",
+      "country": "Ukraine",
+      "matches": 6,
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 1.14,
+      "avg_adr": 75.367,
+      "avg_kast": 71.783,
+      "avg_swing": 0.163,
+      "kd": 1.045,
+      "last10_avg_rating": 1.14
     },
     {
       "player_id": 24920,
@@ -165391,6 +174895,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.128
     },
     {
+      "player_id": 21708,
+      "nick": "npl",
+      "team": "B8",
+      "country": "Ukraine",
+      "matches": 6,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.125,
+      "avg_adr": 77.567,
+      "avg_kast": 71.267,
+      "avg_swing": 1.132,
+      "kd": 1.078,
+      "last10_avg_rating": 1.125
+    },
+    {
       "player_id": 26073,
       "nick": "DAN9ARMATURA",
       "team": "LUNTIKI",
@@ -165402,6 +174920,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 76.367,
       "avg_swing": 0.862,
       "kd": 1.091,
+      "last10_avg_rating": 1.117
+    },
+    {
+      "player_id": 9911,
+      "nick": "kreaz",
+      "team": "LFO 10",
+      "country": "Sweden",
+      "matches": 6,
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 1.117,
+      "avg_adr": 78.15,
+      "avg_kast": 76.817,
+      "avg_swing": 0.73,
+      "kd": 1.077,
       "last10_avg_rating": 1.117
     },
     {
@@ -165433,6 +174965,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.108
     },
     {
+      "player_id": 20703,
+      "nick": "xerolte",
+      "team": "NEXVOID",
+      "country": "Mongolia",
+      "matches": 6,
+      "last_match_at": "2026-12-17T10:00Z",
+      "avg_rating": 1.093,
+      "avg_adr": 79.367,
+      "avg_kast": 69.65,
+      "avg_swing": 0.195,
+      "kd": 0.951,
+      "last10_avg_rating": 1.093
+    },
+    {
       "player_id": 2023,
       "nick": "FalleN",
       "team": "FURIA",
@@ -165461,18 +175007,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.085
     },
     {
-      "player_id": 24112,
-      "nick": "p1ke",
-      "team": "Lilmix",
-      "country": "Sweden",
+      "player_id": 22333,
+      "nick": "MiQ",
+      "team": "NEXVOID",
+      "country": "Mongolia",
       "matches": 6,
-      "last_match_at": "2026-12-16T13:00Z",
-      "avg_rating": 1.082,
-      "avg_adr": 72.1,
-      "avg_kast": 74.35,
-      "avg_swing": 0.833,
-      "kd": 0.912,
-      "last10_avg_rating": 1.082
+      "last_match_at": "2026-12-17T10:00Z",
+      "avg_rating": 1.073,
+      "avg_adr": 72.7,
+      "avg_kast": 72.3,
+      "avg_swing": 0.033,
+      "kd": 1.091,
+      "last10_avg_rating": 1.073
     },
     {
       "player_id": 23106,
@@ -165503,18 +175049,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.067
     },
     {
-      "player_id": 25483,
-      "nick": "chucker",
-      "team": "Lilmix",
-      "country": "Sweden",
+      "player_id": 20465,
+      "nick": "arrozdoce",
+      "team": "RBLS",
+      "country": "Portugal",
       "matches": 6,
-      "last_match_at": "2026-12-16T13:00Z",
-      "avg_rating": 1.065,
-      "avg_adr": 66.683,
-      "avg_kast": 70.267,
-      "avg_swing": 0.843,
-      "kd": 0.975,
-      "last10_avg_rating": 1.065
+      "last_match_at": "2026-12-16T23:10Z",
+      "avg_rating": 1.063,
+      "avg_adr": 70.7,
+      "avg_kast": 71.283,
+      "avg_swing": -0.733,
+      "kd": 0.979,
+      "last10_avg_rating": 1.063
     },
     {
       "player_id": 20423,
@@ -165543,20 +175089,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.38,
       "kd": 1.21,
       "last10_avg_rating": 1.057
-    },
-    {
-      "player_id": 23415,
-      "nick": "zeRRoFIX",
-      "team": "Inner Circle",
-      "country": "Ukraine",
-      "matches": 6,
-      "last_match_at": "2026-12-16T12:00Z",
-      "avg_rating": 1.047,
-      "avg_adr": 71.733,
-      "avg_kast": 71.35,
-      "avg_swing": 0.223,
-      "kd": 1.046,
-      "last10_avg_rating": 1.047
     },
     {
       "player_id": 7910,
@@ -165671,32 +175203,46 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.018
     },
     {
-      "player_id": 24282,
-      "nick": "Dawy",
-      "team": "Inner Circle",
-      "country": "Ukraine",
+      "player_id": 11141,
+      "nick": "erkaSt",
+      "team": "NEXVOID",
+      "country": "Mongolia",
       "matches": 6,
-      "last_match_at": "2026-12-16T12:00Z",
+      "last_match_at": "2026-12-17T10:00Z",
+      "avg_rating": 1.013,
+      "avg_adr": 69.8,
+      "avg_kast": 69.517,
+      "avg_swing": -0.38,
+      "kd": 0.968,
+      "last10_avg_rating": 1.013
+    },
+    {
+      "player_id": 11777,
+      "nick": "Maden",
+      "team": "BIG Academy",
+      "country": "Montenegro",
+      "matches": 6,
+      "last_match_at": "2026-12-17T14:00Z",
       "avg_rating": 1.01,
-      "avg_adr": 73.617,
-      "avg_kast": 74.417,
-      "avg_swing": -1.428,
-      "kd": 0.971,
+      "avg_adr": 72.333,
+      "avg_kast": 70.733,
+      "avg_swing": -0.248,
+      "kd": 1.014,
       "last10_avg_rating": 1.01
     },
     {
-      "player_id": 15573,
-      "nick": "Ciocardau",
-      "team": "Balkan Outlaws",
-      "country": "Romania",
+      "player_id": 20683,
+      "nick": "Icarus",
+      "team": "RBLS",
+      "country": "Portugal",
       "matches": 6,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.003,
-      "avg_adr": 76.567,
-      "avg_kast": 63.25,
-      "avg_swing": -0.943,
-      "kd": 0.835,
-      "last10_avg_rating": 1.003
+      "last_match_at": "2026-12-16T23:10Z",
+      "avg_rating": 1.007,
+      "avg_adr": 70.783,
+      "avg_kast": 70.3,
+      "avg_swing": -1.338,
+      "kd": 0.916,
+      "last10_avg_rating": 1.007
     },
     {
       "player_id": 25712,
@@ -165713,18 +175259,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.003
     },
     {
-      "player_id": 19592,
-      "nick": "headtr1ck",
-      "team": "Inner Circle",
+      "player_id": 25619,
+      "nick": "s1zzi",
+      "team": "B8",
       "country": "Ukraine",
       "matches": 6,
-      "last_match_at": "2026-12-16T12:00Z",
-      "avg_rating": 0.998,
-      "avg_adr": 65.083,
-      "avg_kast": 74.767,
-      "avg_swing": 0.442,
-      "kd": 1.068,
-      "last10_avg_rating": 0.998
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 0.993,
+      "avg_adr": 65.7,
+      "avg_kast": 70.167,
+      "avg_swing": 0.07,
+      "kd": 1.114,
+      "last10_avg_rating": 0.993
     },
     {
       "player_id": 24528,
@@ -165755,6 +175301,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.988
     },
     {
+      "player_id": 11205,
+      "nick": "stadodo",
+      "team": "RBLS",
+      "country": "Portugal",
+      "matches": 6,
+      "last_match_at": "2026-12-16T23:10Z",
+      "avg_rating": 0.978,
+      "avg_adr": 71.133,
+      "avg_kast": 68.85,
+      "avg_swing": -1.268,
+      "kd": 0.874,
+      "last10_avg_rating": 0.978
+    },
+    {
       "player_id": 20402,
       "nick": "synyx",
       "team": "LUNTIKI",
@@ -165783,20 +175343,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.97
     },
     {
-      "player_id": 26254,
-      "nick": "Tqezo",
-      "team": "Lilmix",
-      "country": "Sweden",
-      "matches": 6,
-      "last_match_at": "2026-12-16T13:00Z",
-      "avg_rating": 0.953,
-      "avg_adr": 71.7,
-      "avg_kast": 70.95,
-      "avg_swing": -1.128,
-      "kd": 0.808,
-      "last10_avg_rating": 0.953
-    },
-    {
       "player_id": 19171,
       "nick": "mhN1",
       "team": "aimclub",
@@ -165811,18 +175357,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.945
     },
     {
-      "player_id": 21117,
-      "nick": "d1maje",
-      "team": "Balkan Outlaws",
-      "country": "Romania",
+      "player_id": 15861,
+      "nick": "rate",
+      "team": "NEXVOID",
+      "country": "Mongolia",
       "matches": 6,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 0.938,
-      "avg_adr": 71.75,
-      "avg_kast": 62.667,
-      "avg_swing": -1.06,
-      "kd": 0.795,
-      "last10_avg_rating": 0.938
+      "last_match_at": "2026-12-17T10:00Z",
+      "avg_rating": 0.935,
+      "avg_adr": 70.083,
+      "avg_kast": 71.533,
+      "avg_swing": -1.643,
+      "kd": 0.823,
+      "last10_avg_rating": 0.935
     },
     {
       "player_id": 18294,
@@ -165851,6 +175397,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.387,
       "kd": 0.875,
       "last10_avg_rating": 0.912
+    },
+    {
+      "player_id": 20112,
+      "nick": "alex666",
+      "team": "B8",
+      "country": "Ukraine",
+      "matches": 6,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 0.9,
+      "avg_adr": 66.683,
+      "avg_kast": 69.25,
+      "avg_swing": -2.018,
+      "kd": 0.784,
+      "last10_avg_rating": 0.9
     },
     {
       "player_id": 16971,
@@ -165909,48 +175469,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.863
     },
     {
-      "player_id": 21337,
-      "nick": "starplajerz",
-      "team": "Balkan Outlaws",
-      "country": "Romania",
-      "matches": 6,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 0.845,
-      "avg_adr": 64.8,
-      "avg_kast": 63.833,
-      "avg_swing": -2.172,
-      "kd": 0.755,
-      "last10_avg_rating": 0.845
-    },
-    {
-      "player_id": 21716,
-      "nick": "waZz",
-      "team": "Balkan Outlaws",
-      "country": "Romania",
-      "matches": 6,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 0.842,
-      "avg_adr": 64.067,
-      "avg_kast": 64.717,
-      "avg_swing": -3.065,
-      "kd": 0.762,
-      "last10_avg_rating": 0.842
-    },
-    {
-      "player_id": 24691,
-      "nick": "bitu",
-      "team": "Balkan Outlaws",
-      "country": "Romania",
-      "matches": 6,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 0.838,
-      "avg_adr": 56.367,
-      "avg_kast": 63.517,
-      "avg_swing": -1.688,
-      "kd": 0.859,
-      "last10_avg_rating": 0.838
-    },
-    {
       "player_id": 24704,
       "nick": "Neqy",
       "team": "ex-ASTRAL",
@@ -165993,6 +175511,34 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.452
     },
     {
+      "player_id": 19645,
+      "nick": "JamYoung",
+      "team": "TYLOO",
+      "country": "China",
+      "matches": 5,
+      "last_match_at": "2026-12-17T10:00Z",
+      "avg_rating": 1.412,
+      "avg_adr": 93.42,
+      "avg_kast": 79.2,
+      "avg_swing": 2.51,
+      "kd": 1.413,
+      "last10_avg_rating": 1.412
+    },
+    {
+      "player_id": 21825,
+      "nick": "L1haNg",
+      "team": "TYLOO",
+      "country": "China",
+      "matches": 5,
+      "last_match_at": "2026-12-17T10:00Z",
+      "avg_rating": 1.362,
+      "avg_adr": 88.5,
+      "avg_kast": 80.68,
+      "avg_swing": 2.982,
+      "kd": 1.383,
+      "last10_avg_rating": 1.362
+    },
+    {
       "player_id": 26630,
       "nick": "sickaf",
       "team": "REVENIX",
@@ -166021,6 +175567,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.352
     },
     {
+      "player_id": 13170,
+      "nick": "kwezz",
+      "team": "STATE",
+      "country": "Denmark",
+      "matches": 5,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.352,
+      "avg_adr": 86.28,
+      "avg_kast": 79.46,
+      "avg_swing": 2.406,
+      "kd": 1.414,
+      "last10_avg_rating": 1.352
+    },
+    {
       "player_id": 20451,
       "nick": "abizz",
       "team": "ShindeN",
@@ -166033,20 +175593,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 2.702,
       "kd": 1.256,
       "last10_avg_rating": 1.342
-    },
-    {
-      "player_id": 21439,
-      "nick": "ICY",
-      "team": "TulpaR",
-      "country": "Kazakhstan",
-      "matches": 5,
-      "last_match_at": "2026-12-08T11:20Z",
-      "avg_rating": 1.338,
-      "avg_adr": 80.1,
-      "avg_kast": 76.6,
-      "avg_swing": 3.964,
-      "kd": 1.5,
-      "last10_avg_rating": 1.338
     },
     {
       "player_id": 16478,
@@ -166075,20 +175621,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 1.952,
       "kd": 1.178,
       "last10_avg_rating": 1.306
-    },
-    {
-      "player_id": 21379,
-      "nick": "salazar",
-      "team": "BBL",
-      "country": "Denmark",
-      "matches": 5,
-      "last_match_at": "2026-12-15T17:00Z",
-      "avg_rating": 1.298,
-      "avg_adr": 67.74,
-      "avg_kast": 78.7,
-      "avg_swing": 3.498,
-      "kd": 1.143,
-      "last10_avg_rating": 1.298
     },
     {
       "player_id": 25943,
@@ -166133,6 +175665,34 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.286
     },
     {
+      "player_id": 16705,
+      "nick": "Altekz",
+      "team": "STATE",
+      "country": "Denmark",
+      "matches": 5,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.28,
+      "avg_adr": 86.78,
+      "avg_kast": 76.46,
+      "avg_swing": 2.234,
+      "kd": 1.307,
+      "last10_avg_rating": 1.28
+    },
+    {
+      "player_id": 13749,
+      "nick": "Queenix",
+      "team": "STATE",
+      "country": "Denmark",
+      "matches": 5,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.274,
+      "avg_adr": 83.86,
+      "avg_kast": 79.24,
+      "avg_swing": 2.148,
+      "kd": 1.248,
+      "last10_avg_rating": 1.274
+    },
+    {
       "player_id": 20204,
       "nick": "BeaKie",
       "team": "FarmVille",
@@ -166175,31 +175735,17 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.264
     },
     {
-      "player_id": 20285,
-      "nick": "Mann3n",
-      "team": "LFO 10",
-      "country": "Sweden",
+      "player_id": 20702,
+      "nick": "Jee",
+      "team": "TYLOO",
+      "country": "China",
       "matches": 5,
-      "last_match_at": "2026-12-16T09:00Z",
+      "last_match_at": "2026-12-17T10:00Z",
       "avg_rating": 1.256,
-      "avg_adr": 79.28,
-      "avg_kast": 75.42,
-      "avg_swing": 1.92,
-      "kd": 1.214,
-      "last10_avg_rating": 1.256
-    },
-    {
-      "player_id": 23457,
-      "nick": "Zesta",
-      "team": "NEXVOID",
-      "country": "Mongolia",
-      "matches": 5,
-      "last_match_at": "2026-12-15T10:00Z",
-      "avg_rating": 1.256,
-      "avg_adr": 77.28,
-      "avg_kast": 75.9,
-      "avg_swing": 2.014,
-      "kd": 1.226,
+      "avg_adr": 78.92,
+      "avg_kast": 78.96,
+      "avg_swing": 2.0,
+      "kd": 1.446,
       "last10_avg_rating": 1.256
     },
     {
@@ -166257,20 +175803,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 2.576,
       "kd": 1.064,
       "last10_avg_rating": 1.238
-    },
-    {
-      "player_id": 22842,
-      "nick": "kensizor",
-      "team": "B8",
-      "country": "Ukraine",
-      "matches": 5,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.234,
-      "avg_adr": 77.48,
-      "avg_kast": 71.14,
-      "avg_swing": 2.04,
-      "kd": 1.147,
-      "last10_avg_rating": 1.234
     },
     {
       "player_id": 18221,
@@ -166357,6 +175889,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.218
     },
     {
+      "player_id": 12731,
+      "nick": "sdy",
+      "team": "Monte",
+      "country": "Ukraine",
+      "matches": 5,
+      "last_match_at": "2026-12-17T16:40Z",
+      "avg_rating": 1.212,
+      "avg_adr": 82.54,
+      "avg_kast": 71.36,
+      "avg_swing": 1.788,
+      "kd": 1.136,
+      "last10_avg_rating": 1.212
+    },
+    {
       "player_id": 13539,
       "nick": "LK",
       "team": "LEO SE",
@@ -166399,20 +175945,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.202
     },
     {
-      "player_id": 23643,
-      "nick": "esenthial",
-      "team": "B8",
-      "country": "Ukraine",
-      "matches": 5,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.202,
-      "avg_adr": 81.52,
-      "avg_kast": 74.88,
-      "avg_swing": 0.902,
-      "kd": 1.265,
-      "last10_avg_rating": 1.202
-    },
-    {
       "player_id": 17392,
       "nick": "rekonz",
       "team": "Rooster",
@@ -166439,20 +175971,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 2.208,
       "kd": 1.302,
       "last10_avg_rating": 1.198
-    },
-    {
-      "player_id": 16731,
-      "nick": "IceBerg",
-      "team": "BBL",
-      "country": "Denmark",
-      "matches": 5,
-      "last_match_at": "2026-12-15T17:00Z",
-      "avg_rating": 1.196,
-      "avg_adr": 85.36,
-      "avg_kast": 75.98,
-      "avg_swing": 1.38,
-      "kd": 0.879,
-      "last10_avg_rating": 1.196
     },
     {
       "player_id": 21243,
@@ -166539,6 +176057,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.172
     },
     {
+      "player_id": 24857,
+      "nick": "Zero",
+      "team": "TYLOO",
+      "country": "China",
+      "matches": 5,
+      "last_match_at": "2026-12-17T10:00Z",
+      "avg_rating": 1.172,
+      "avg_adr": 71.68,
+      "avg_kast": 79.58,
+      "avg_swing": 1.236,
+      "kd": 1.098,
+      "last10_avg_rating": 1.172
+    },
+    {
       "player_id": 16599,
       "nick": "Swisher",
       "team": "M80",
@@ -166550,20 +176082,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 70.18,
       "avg_swing": 1.78,
       "kd": 0.915,
-      "last10_avg_rating": 1.17
-    },
-    {
-      "player_id": 21571,
-      "nick": "leakz",
-      "team": "BBL",
-      "country": "Denmark",
-      "matches": 5,
-      "last_match_at": "2026-12-15T17:00Z",
-      "avg_rating": 1.17,
-      "avg_adr": 80.42,
-      "avg_kast": 75.32,
-      "avg_swing": 1.974,
-      "kd": 1.035,
       "last10_avg_rating": 1.17
     },
     {
@@ -166595,18 +176113,32 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.168
     },
     {
-      "player_id": 24104,
-      "nick": "NickyB",
-      "team": "BBL",
+      "player_id": 16717,
+      "nick": "br0",
+      "team": "Monte",
       "country": "Denmark",
       "matches": 5,
-      "last_match_at": "2026-12-15T17:00Z",
-      "avg_rating": 1.154,
-      "avg_adr": 82.42,
-      "avg_kast": 73.22,
-      "avg_swing": 0.652,
-      "kd": 0.979,
-      "last10_avg_rating": 1.154
+      "last_match_at": "2026-12-17T16:40Z",
+      "avg_rating": 1.168,
+      "avg_adr": 80.34,
+      "avg_kast": 74.18,
+      "avg_swing": 0.11,
+      "kd": 1.099,
+      "last10_avg_rating": 1.168
+    },
+    {
+      "player_id": 13665,
+      "nick": "Siz",
+      "team": "Kappa Bar",
+      "country": "Sweden",
+      "matches": 5,
+      "last_match_at": "2026-12-17T15:00Z",
+      "avg_rating": 1.158,
+      "avg_adr": 71.82,
+      "avg_kast": 70.64,
+      "avg_swing": 1.334,
+      "kd": 0.994,
+      "last10_avg_rating": 1.158
     },
     {
       "player_id": 20194,
@@ -166691,20 +176223,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.154,
       "kd": 1.24,
       "last10_avg_rating": 1.142
-    },
-    {
-      "player_id": 21199,
-      "nick": "MistR",
-      "team": "BBL",
-      "country": "Denmark",
-      "matches": 5,
-      "last_match_at": "2026-12-15T17:00Z",
-      "avg_rating": 1.14,
-      "avg_adr": 73.24,
-      "avg_kast": 74.74,
-      "avg_swing": 1.586,
-      "kd": 1.043,
-      "last10_avg_rating": 1.14
     },
     {
       "player_id": 17845,
@@ -166819,20 +176337,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.126
     },
     {
-      "player_id": 15635,
-      "nick": "PALM1",
-      "team": "Coinstep",
-      "country": "Sweden",
-      "matches": 5,
-      "last_match_at": "2026-12-16T09:00Z",
-      "avg_rating": 1.126,
-      "avg_adr": 83.16,
-      "avg_kast": 69.46,
-      "avg_swing": 1.058,
-      "kd": 1.151,
-      "last10_avg_rating": 1.126
-    },
-    {
       "player_id": 16693,
       "nick": "flameZ",
       "team": "Vitality",
@@ -166845,20 +176349,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.588,
       "kd": 0.964,
       "last10_avg_rating": 1.122
-    },
-    {
-      "player_id": 20703,
-      "nick": "xerolte",
-      "team": "NEXVOID",
-      "country": "Mongolia",
-      "matches": 5,
-      "last_match_at": "2026-12-15T10:00Z",
-      "avg_rating": 1.118,
-      "avg_adr": 78.5,
-      "avg_kast": 69.78,
-      "avg_swing": 0.702,
-      "kd": 0.934,
-      "last10_avg_rating": 1.118
     },
     {
       "player_id": 19045,
@@ -166875,31 +176365,17 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.112
     },
     {
-      "player_id": 21708,
-      "nick": "npl",
-      "team": "B8",
-      "country": "Ukraine",
+      "player_id": 10981,
+      "nick": "mantuu",
+      "team": "Monte",
+      "country": "Poland",
       "matches": 5,
-      "last_match_at": "2026-12-16T15:30Z",
+      "last_match_at": "2026-12-17T16:40Z",
       "avg_rating": 1.11,
-      "avg_adr": 76.16,
-      "avg_kast": 72.28,
-      "avg_swing": 0.998,
-      "kd": 1.037,
-      "last10_avg_rating": 1.11
-    },
-    {
-      "player_id": 22797,
-      "nick": "TiiREX",
-      "team": "Coinstep",
-      "country": "Sweden",
-      "matches": 5,
-      "last_match_at": "2026-12-16T09:00Z",
-      "avg_rating": 1.11,
-      "avg_adr": 80.36,
-      "avg_kast": 70.26,
-      "avg_swing": 0.498,
-      "kd": 1.047,
+      "avg_adr": 68.96,
+      "avg_kast": 72.3,
+      "avg_swing": 1.946,
+      "kd": 1.15,
       "last10_avg_rating": 1.11
     },
     {
@@ -166917,6 +176393,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.108
     },
     {
+      "player_id": 21381,
+      "nick": "Zanto",
+      "team": "STATE",
+      "country": "Denmark",
+      "matches": 5,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.106,
+      "avg_adr": 69.3,
+      "avg_kast": 78.1,
+      "avg_swing": 0.728,
+      "kd": 1.118,
+      "last10_avg_rating": 1.106
+    },
+    {
       "player_id": 23345,
       "nick": "dpr",
       "team": "Abyssal",
@@ -166929,6 +176419,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 1.104,
       "kd": 1.067,
       "last10_avg_rating": 1.104
+    },
+    {
+      "player_id": 20895,
+      "nick": "Mercury",
+      "team": "TYLOO",
+      "country": "China",
+      "matches": 5,
+      "last_match_at": "2026-12-17T10:00Z",
+      "avg_rating": 1.102,
+      "avg_adr": 71.36,
+      "avg_kast": 76.48,
+      "avg_swing": -0.144,
+      "kd": 1.082,
+      "last10_avg_rating": 1.102
     },
     {
       "player_id": 18442,
@@ -167043,6 +176547,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.092
     },
     {
+      "player_id": 14394,
+      "nick": "Tuurtle",
+      "team": "Turma do Pagode",
+      "country": "Brazil",
+      "matches": 5,
+      "last_match_at": "2026-12-16T22:00Z",
+      "avg_rating": 1.092,
+      "avg_adr": 75.0,
+      "avg_kast": 67.66,
+      "avg_swing": 0.87,
+      "kd": 1.011,
+      "last10_avg_rating": 1.092
+    },
+    {
       "player_id": 25089,
       "nick": "Summa",
       "team": "INFURITY",
@@ -167057,18 +176575,32 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.09
     },
     {
-      "player_id": 22333,
-      "nick": "MiQ",
-      "team": "NEXVOID",
-      "country": "Mongolia",
+      "player_id": 20408,
+      "nick": "pupcake",
+      "team": "Brandbergen Shooters",
+      "country": "Sweden",
       "matches": 5,
-      "last_match_at": "2026-12-15T10:00Z",
-      "avg_rating": 1.088,
-      "avg_adr": 71.66,
-      "avg_kast": 72.48,
-      "avg_swing": 0.036,
-      "kd": 1.106,
-      "last10_avg_rating": 1.088
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 1.086,
+      "avg_adr": 77.88,
+      "avg_kast": 70.2,
+      "avg_swing": -0.254,
+      "kd": 0.875,
+      "last10_avg_rating": 1.086
+    },
+    {
+      "player_id": 22950,
+      "nick": "sL1m3",
+      "team": "STATE",
+      "country": "Denmark",
+      "matches": 5,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.084,
+      "avg_adr": 70.72,
+      "avg_kast": 76.66,
+      "avg_swing": 0.248,
+      "kd": 1.313,
+      "last10_avg_rating": 1.084
     },
     {
       "player_id": 21037,
@@ -167097,6 +176629,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.562,
       "kd": 0.929,
       "last10_avg_rating": 1.078
+    },
+    {
+      "player_id": 22680,
+      "nick": "Polbandana",
+      "team": "PURE",
+      "country": "Ukraine",
+      "matches": 5,
+      "last_match_at": "2026-12-17T16:30Z",
+      "avg_rating": 1.076,
+      "avg_adr": 71.28,
+      "avg_kast": 69.16,
+      "avg_swing": 0.48,
+      "kd": 1.072,
+      "last10_avg_rating": 1.076
     },
     {
       "player_id": 16415,
@@ -167141,6 +176687,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.064
     },
     {
+      "player_id": 23541,
+      "nick": "tasman",
+      "team": "6yuBoJlbl",
+      "country": "Kazakhstan",
+      "matches": 5,
+      "last_match_at": "2026-12-17T07:00Z",
+      "avg_rating": 1.062,
+      "avg_adr": 79.56,
+      "avg_kast": 71.64,
+      "avg_swing": -0.322,
+      "kd": 1.069,
+      "last10_avg_rating": 1.062
+    },
+    {
       "player_id": 24406,
       "nick": "Ne1XXX",
       "team": "QUAZAR",
@@ -167169,20 +176729,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.058
     },
     {
-      "player_id": 11141,
-      "nick": "erkaSt",
-      "team": "NEXVOID",
-      "country": "Mongolia",
-      "matches": 5,
-      "last_match_at": "2026-12-15T10:00Z",
-      "avg_rating": 1.054,
-      "avg_adr": 73.44,
-      "avg_kast": 70.56,
-      "avg_swing": -0.184,
-      "kd": 1.021,
-      "last10_avg_rating": 1.054
-    },
-    {
       "player_id": 8311,
       "nick": "nEMANHA",
       "team": "Wildcard",
@@ -167209,6 +176755,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.942,
       "kd": 1.011,
       "last10_avg_rating": 1.048
+    },
+    {
+      "player_id": 24281,
+      "nick": "St0m4k",
+      "team": "Monte",
+      "country": "Ukraine",
+      "matches": 5,
+      "last_match_at": "2026-12-17T16:40Z",
+      "avg_rating": 1.042,
+      "avg_adr": 68.22,
+      "avg_kast": 69.86,
+      "avg_swing": -0.326,
+      "kd": 0.98,
+      "last10_avg_rating": 1.042
     },
     {
       "player_id": 21128,
@@ -167337,20 +176897,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.026
     },
     {
-      "player_id": 24136,
-      "nick": "Realyummy",
-      "team": "Coinstep",
-      "country": "Sweden",
-      "matches": 5,
-      "last_match_at": "2026-12-16T09:00Z",
-      "avg_rating": 1.022,
-      "avg_adr": 79.14,
-      "avg_kast": 71.32,
-      "avg_swing": -1.592,
-      "kd": 1.006,
-      "last10_avg_rating": 1.022
-    },
-    {
       "player_id": 21854,
       "nick": "Forleks",
       "team": "Abyssal",
@@ -167379,6 +176925,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.016
     },
     {
+      "player_id": 24772,
+      "nick": "nardes",
+      "team": "Turma do Pagode",
+      "country": "Brazil",
+      "matches": 5,
+      "last_match_at": "2026-12-16T22:00Z",
+      "avg_rating": 1.01,
+      "avg_adr": 65.38,
+      "avg_kast": 65.9,
+      "avg_swing": 0.738,
+      "kd": 1.056,
+      "last10_avg_rating": 1.01
+    },
+    {
       "player_id": 11199,
       "nick": "beastik",
       "team": "SINNERS",
@@ -167391,20 +176951,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.13,
       "kd": 1.0,
       "last10_avg_rating": 1.008
-    },
-    {
-      "player_id": 25619,
-      "nick": "s1zzi",
-      "team": "B8",
-      "country": "Ukraine",
-      "matches": 5,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.006,
-      "avg_adr": 65.56,
-      "avg_kast": 70.4,
-      "avg_swing": 0.36,
-      "kd": 1.126,
-      "last10_avg_rating": 1.006
     },
     {
       "player_id": 18140,
@@ -167463,18 +177009,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.998
     },
     {
-      "player_id": 23812,
-      "nick": "Majkn",
-      "team": "Coinstep",
-      "country": "Sweden",
+      "player_id": 25119,
+      "nick": "aZe",
+      "team": "BIG Academy",
+      "country": "Turkmenistan",
       "matches": 5,
-      "last_match_at": "2026-12-16T09:00Z",
-      "avg_rating": 0.998,
-      "avg_adr": 68.5,
-      "avg_kast": 70.24,
-      "avg_swing": -0.732,
-      "kd": 0.988,
-      "last10_avg_rating": 0.998
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 0.996,
+      "avg_adr": 68.08,
+      "avg_kast": 67.82,
+      "avg_swing": -1.208,
+      "kd": 1.03,
+      "last10_avg_rating": 0.996
     },
     {
       "player_id": 17378,
@@ -167519,17 +177065,17 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.994
     },
     {
-      "player_id": 15861,
-      "nick": "rate",
-      "team": "NEXVOID",
-      "country": "Mongolia",
+      "player_id": 18571,
+      "nick": "CYPHER",
+      "team": "Monte",
+      "country": "United Kingdom",
       "matches": 5,
-      "last_match_at": "2026-12-15T10:00Z",
+      "last_match_at": "2026-12-17T16:40Z",
       "avg_rating": 0.99,
-      "avg_adr": 73.5,
-      "avg_kast": 72.98,
-      "avg_swing": -1.244,
-      "kd": 0.872,
+      "avg_adr": 67.52,
+      "avg_kast": 71.22,
+      "avg_swing": 0.386,
+      "kd": 0.774,
       "last10_avg_rating": 0.99
     },
     {
@@ -167586,6 +177132,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 70.62,
       "avg_swing": -1.35,
       "kd": 0.814,
+      "last10_avg_rating": 0.984
+    },
+    {
+      "player_id": 25676,
+      "nick": "Hrdina",
+      "team": "BIG Academy",
+      "country": "Slovakia",
+      "matches": 5,
+      "last_match_at": "2026-12-17T14:00Z",
+      "avg_rating": 0.984,
+      "avg_adr": 60.66,
+      "avg_kast": 74.42,
+      "avg_swing": -0.14,
+      "kd": 0.89,
       "last10_avg_rating": 0.984
     },
     {
@@ -167670,6 +177230,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 72.66,
       "avg_swing": -0.628,
       "kd": 0.842,
+      "last10_avg_rating": 0.97
+    },
+    {
+      "player_id": 17181,
+      "nick": "naitte",
+      "team": "Turma do Pagode",
+      "country": "Brazil",
+      "matches": 5,
+      "last_match_at": "2026-12-16T22:00Z",
+      "avg_rating": 0.97,
+      "avg_adr": 70.98,
+      "avg_kast": 68.0,
+      "avg_swing": -0.984,
+      "kd": 0.839,
       "last10_avg_rating": 0.97
     },
     {
@@ -167855,6 +177429,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.934
     },
     {
+      "player_id": 20877,
+      "nick": "tvs",
+      "team": "Brandbergen Shooters",
+      "country": "Sweden",
+      "matches": 5,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 0.934,
+      "avg_adr": 67.92,
+      "avg_kast": 69.1,
+      "avg_swing": -1.22,
+      "kd": 1.063,
+      "last10_avg_rating": 0.934
+    },
+    {
       "player_id": 23767,
       "nick": "AdrieN",
       "team": "Nordic Partners",
@@ -167967,6 +177555,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.91
     },
     {
+      "player_id": 20926,
+      "nick": "aNdu",
+      "team": "PURE",
+      "country": "Estonia",
+      "matches": 5,
+      "last_match_at": "2026-12-17T16:30Z",
+      "avg_rating": 0.908,
+      "avg_adr": 72.22,
+      "avg_kast": 66.96,
+      "avg_swing": -1.698,
+      "kd": 0.794,
+      "last10_avg_rating": 0.908
+    },
+    {
       "player_id": 15370,
       "nick": "slaxz-",
       "team": "M80",
@@ -167995,18 +177597,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.904
     },
     {
-      "player_id": 25846,
-      "nick": "Cocaz",
-      "team": "Coinstep",
-      "country": "Sweden",
+      "player_id": 14990,
+      "nick": "keen",
+      "team": "PURE",
+      "country": "Latvia",
       "matches": 5,
-      "last_match_at": "2026-12-16T09:00Z",
-      "avg_rating": 0.9,
-      "avg_adr": 62.26,
-      "avg_kast": 74.62,
-      "avg_swing": -2.688,
-      "kd": 0.871,
-      "last10_avg_rating": 0.9
+      "last_match_at": "2026-12-17T16:30Z",
+      "avg_rating": 0.898,
+      "avg_adr": 71.12,
+      "avg_kast": 68.64,
+      "avg_swing": -2.008,
+      "kd": 0.806,
+      "last10_avg_rating": 0.898
     },
     {
       "player_id": 20104,
@@ -168051,20 +177653,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.894
     },
     {
-      "player_id": 20112,
-      "nick": "alex666",
-      "team": "B8",
-      "country": "Ukraine",
-      "matches": 5,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 0.884,
-      "avg_adr": 66.56,
-      "avg_kast": 69.02,
-      "avg_swing": -2.18,
-      "kd": 0.75,
-      "last10_avg_rating": 0.884
-    },
-    {
       "player_id": 22182,
       "nick": "ksloks",
       "team": "Legacy",
@@ -168093,6 +177681,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.874
     },
     {
+      "player_id": 17553,
+      "nick": "pesadelo",
+      "team": "Turma do Pagode",
+      "country": "Brazil",
+      "matches": 5,
+      "last_match_at": "2026-12-16T22:00Z",
+      "avg_rating": 0.874,
+      "avg_adr": 67.84,
+      "avg_kast": 63.82,
+      "avg_swing": -2.148,
+      "kd": 0.798,
+      "last10_avg_rating": 0.874
+    },
+    {
       "player_id": 15072,
       "nick": "nin9",
       "team": "The MongolZ",
@@ -168104,6 +177706,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 72.88,
       "avg_swing": -1.838,
       "kd": 0.694,
+      "last10_avg_rating": 0.872
+    },
+    {
+      "player_id": 24734,
+      "nick": "tein",
+      "team": "PURE",
+      "country": "Poland",
+      "matches": 5,
+      "last_match_at": "2026-12-17T16:30Z",
+      "avg_rating": 0.872,
+      "avg_adr": 58.86,
+      "avg_kast": 67.96,
+      "avg_swing": -1.49,
+      "kd": 0.798,
       "last10_avg_rating": 0.872
     },
     {
@@ -168219,6 +177835,34 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.822
     },
     {
+      "player_id": 11498,
+      "nick": "NickelBack",
+      "team": "Butterfly",
+      "country": "Russia",
+      "matches": 5,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 0.816,
+      "avg_adr": 58.22,
+      "avg_kast": 65.94,
+      "avg_swing": -2.474,
+      "kd": 0.663,
+      "last10_avg_rating": 0.816
+    },
+    {
+      "player_id": 20413,
+      "nick": "mwlky",
+      "team": "PURE",
+      "country": "Poland",
+      "matches": 5,
+      "last_match_at": "2026-12-17T16:30Z",
+      "avg_rating": 0.816,
+      "avg_adr": 59.86,
+      "avg_kast": 65.4,
+      "avg_swing": -2.226,
+      "kd": 0.84,
+      "last10_avg_rating": 0.816
+    },
+    {
       "player_id": 25582,
       "nick": "Signal",
       "team": "FarmVille",
@@ -168231,20 +177875,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -2.53,
       "kd": 0.775,
       "last10_avg_rating": 0.816
-    },
-    {
-      "player_id": 11940,
-      "nick": "neaLaN",
-      "team": "BASEMENT BOYS",
-      "country": "Kazakhstan",
-      "matches": 5,
-      "last_match_at": "2026-12-09T12:00Z",
-      "avg_rating": 0.81,
-      "avg_adr": 53.76,
-      "avg_kast": 66.2,
-      "avg_swing": -2.43,
-      "kd": 0.691,
-      "last10_avg_rating": 0.81
     },
     {
       "player_id": 8574,
@@ -168443,48 +178073,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.355
     },
     {
-      "player_id": 21988,
-      "nick": "opdust",
-      "team": "Famalicão",
-      "country": "Portugal",
-      "matches": 4,
-      "last_match_at": "2026-12-16T18:15Z",
-      "avg_rating": 1.353,
-      "avg_adr": 80.275,
-      "avg_kast": 73.125,
-      "avg_swing": 3.15,
-      "kd": 1.185,
-      "last10_avg_rating": 1.353
-    },
-    {
-      "player_id": 22807,
-      "nick": "aragornN",
-      "team": "RBLS",
-      "country": "Portugal",
-      "matches": 4,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 1.323,
-      "avg_adr": 86.7,
-      "avg_kast": 75.275,
-      "avg_swing": 1.628,
-      "kd": 1.061,
-      "last10_avg_rating": 1.323
-    },
-    {
-      "player_id": 21825,
-      "nick": "L1haNg",
-      "team": "TYLOO",
-      "country": "China",
-      "matches": 4,
-      "last_match_at": "2026-12-15T10:00Z",
-      "avg_rating": 1.323,
-      "avg_adr": 89.375,
-      "avg_kast": 80.6,
-      "avg_swing": 2.203,
-      "kd": 1.327,
-      "last10_avg_rating": 1.323
-    },
-    {
       "player_id": 5388,
       "nick": "rallen",
       "team": "OLDBOYS PL",
@@ -168497,34 +178085,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 1.193,
       "kd": 1.4,
       "last10_avg_rating": 1.315
-    },
-    {
-      "player_id": 19645,
-      "nick": "JamYoung",
-      "team": "TYLOO",
-      "country": "China",
-      "matches": 4,
-      "last_match_at": "2026-12-15T10:00Z",
-      "avg_rating": 1.315,
-      "avg_adr": 87.0,
-      "avg_kast": 78.175,
-      "avg_swing": 1.76,
-      "kd": 1.368,
-      "last10_avg_rating": 1.315
-    },
-    {
-      "player_id": 16705,
-      "nick": "Altekz",
-      "team": "STATE",
-      "country": "Denmark",
-      "matches": 4,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.305,
-      "avg_adr": 88.275,
-      "avg_kast": 77.8,
-      "avg_swing": 2.087,
-      "kd": 1.354,
-      "last10_avg_rating": 1.305
     },
     {
       "player_id": 22956,
@@ -168541,20 +178101,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.305
     },
     {
-      "player_id": 20702,
-      "nick": "Jee",
-      "team": "TYLOO",
-      "country": "China",
-      "matches": 4,
-      "last_match_at": "2026-12-15T10:00Z",
-      "avg_rating": 1.292,
-      "avg_adr": 82.25,
-      "avg_kast": 79.65,
-      "avg_swing": 2.43,
-      "kd": 1.483,
-      "last10_avg_rating": 1.292
-    },
-    {
       "player_id": 15300,
       "nick": "ToM223",
       "team": "OLDBOYS PL",
@@ -168569,32 +178115,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.278
     },
     {
-      "player_id": 23292,
-      "nick": "Pump",
-      "team": "Omega",
-      "country": "Kazakhstan",
+      "player_id": 3849,
+      "nick": "JW",
+      "team": "EYEBALLERS",
+      "country": "Sweden",
       "matches": 4,
-      "last_match_at": "2026-12-08T11:20Z",
-      "avg_rating": 1.272,
-      "avg_adr": 80.125,
-      "avg_kast": 75.25,
-      "avg_swing": 2.292,
-      "kd": 1.112,
-      "last10_avg_rating": 1.272
-    },
-    {
-      "player_id": 13170,
-      "nick": "kwezz",
-      "team": "STATE",
-      "country": "Denmark",
-      "matches": 4,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.265,
-      "avg_adr": 81.575,
-      "avg_kast": 79.6,
-      "avg_swing": 1.773,
-      "kd": 1.308,
-      "last10_avg_rating": 1.265
+      "last_match_at": "2026-12-16T19:00Z",
+      "avg_rating": 1.275,
+      "avg_adr": 77.525,
+      "avg_kast": 71.25,
+      "avg_swing": 4.165,
+      "kd": 1.096,
+      "last10_avg_rating": 1.275
     },
     {
       "player_id": 21069,
@@ -168639,20 +178171,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.255
     },
     {
-      "player_id": 21136,
-      "nick": "Shr",
-      "team": "RBLS",
-      "country": "Portugal",
-      "matches": 4,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 1.25,
-      "avg_adr": 74.2,
-      "avg_kast": 76.625,
-      "avg_swing": 2.085,
-      "kd": 1.413,
-      "last10_avg_rating": 1.25
-    },
-    {
       "player_id": 18348,
       "nick": "Muzoona",
       "team": "Zylic",
@@ -168665,20 +178183,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 3.5,
       "kd": 1.289,
       "last10_avg_rating": 1.248
-    },
-    {
-      "player_id": 17003,
-      "nick": "snapy",
-      "team": "Famalicão",
-      "country": "Portugal",
-      "matches": 4,
-      "last_match_at": "2026-12-16T18:15Z",
-      "avg_rating": 1.245,
-      "avg_adr": 91.6,
-      "avg_kast": 75.725,
-      "avg_swing": 0.927,
-      "kd": 1.033,
-      "last10_avg_rating": 1.245
     },
     {
       "player_id": 23783,
@@ -168706,20 +178210,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 78.175,
       "avg_swing": 1.453,
       "kd": 1.123,
-      "last10_avg_rating": 1.23
-    },
-    {
-      "player_id": 24857,
-      "nick": "Zero",
-      "team": "TYLOO",
-      "country": "China",
-      "matches": 4,
-      "last_match_at": "2026-12-15T10:00Z",
-      "avg_rating": 1.23,
-      "avg_adr": 73.175,
-      "avg_kast": 81.025,
-      "avg_swing": 1.935,
-      "kd": 1.177,
       "last10_avg_rating": 1.23
     },
     {
@@ -168779,34 +178269,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.2
     },
     {
-      "player_id": 13749,
-      "nick": "Queenix",
-      "team": "STATE",
-      "country": "Denmark",
-      "matches": 4,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.198,
-      "avg_adr": 80.625,
-      "avg_kast": 79.325,
-      "avg_swing": 1.135,
-      "kd": 1.197,
-      "last10_avg_rating": 1.198
-    },
-    {
-      "player_id": 21381,
-      "nick": "Zanto",
-      "team": "STATE",
-      "country": "Denmark",
-      "matches": 4,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.188,
-      "avg_adr": 71.725,
-      "avg_kast": 80.525,
-      "avg_swing": 1.3,
-      "kd": 1.195,
-      "last10_avg_rating": 1.188
-    },
-    {
       "player_id": 23263,
       "nick": "esor",
       "team": "Honvéd",
@@ -168863,18 +178325,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.165
     },
     {
-      "player_id": 14394,
-      "nick": "Tuurtle",
-      "team": "Turma do Pagode",
-      "country": "Brazil",
+      "player_id": 7528,
+      "nick": "KRIMZ",
+      "team": "EYEBALLERS",
+      "country": "Sweden",
       "matches": 4,
-      "last_match_at": "2026-12-07T22:00Z",
-      "avg_rating": 1.163,
-      "avg_adr": 78.6,
-      "avg_kast": 69.7,
-      "avg_swing": 1.647,
-      "kd": 1.051,
-      "last10_avg_rating": 1.163
+      "last_match_at": "2026-12-16T19:00Z",
+      "avg_rating": 1.165,
+      "avg_adr": 73.5,
+      "avg_kast": 75.375,
+      "avg_swing": 1.387,
+      "kd": 0.98,
+      "last10_avg_rating": 1.165
     },
     {
       "player_id": 26184,
@@ -168961,20 +178423,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.15
     },
     {
-      "player_id": 20054,
-      "nick": "rafaxF",
-      "team": "Famalicão",
-      "country": "Portugal",
-      "matches": 4,
-      "last_match_at": "2026-12-16T18:15Z",
-      "avg_rating": 1.147,
-      "avg_adr": 68.975,
-      "avg_kast": 76.925,
-      "avg_swing": 1.8,
-      "kd": 1.147,
-      "last10_avg_rating": 1.147
-    },
-    {
       "player_id": 9483,
       "nick": "destiny",
       "team": "Galorys",
@@ -169003,32 +178451,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.143
     },
     {
-      "player_id": 20895,
-      "nick": "Mercury",
-      "team": "TYLOO",
-      "country": "China",
+      "player_id": 20889,
+      "nick": "7Kick",
+      "team": "SemperFi",
+      "country": "Romania",
       "matches": 4,
-      "last_match_at": "2026-12-15T10:00Z",
-      "avg_rating": 1.135,
-      "avg_adr": 74.975,
-      "avg_kast": 75.95,
-      "avg_swing": 0.072,
-      "kd": 1.131,
-      "last10_avg_rating": 1.135
-    },
-    {
-      "player_id": 20408,
-      "nick": "pupcake",
-      "team": "Brandbergen Shooters",
-      "country": "Sweden",
-      "matches": 4,
-      "last_match_at": "2026-12-16T13:00Z",
-      "avg_rating": 1.127,
-      "avg_adr": 80.3,
-      "avg_kast": 68.9,
-      "avg_swing": 0.21,
-      "kd": 0.892,
-      "last10_avg_rating": 1.127
+      "last_match_at": "2026-12-16T23:10Z",
+      "avg_rating": 1.137,
+      "avg_adr": 73.8,
+      "avg_kast": 71.225,
+      "avg_swing": 3.145,
+      "kd": 1.015,
+      "last10_avg_rating": 1.137
     },
     {
       "player_id": 20522,
@@ -169043,20 +178477,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.65,
       "kd": 1.063,
       "last10_avg_rating": 1.125
-    },
-    {
-      "player_id": 23141,
-      "nick": "seabraez",
-      "team": "Famalicão",
-      "country": "Portugal",
-      "matches": 4,
-      "last_match_at": "2026-12-16T18:15Z",
-      "avg_rating": 1.123,
-      "avg_adr": 62.85,
-      "avg_kast": 79.35,
-      "avg_swing": 1.333,
-      "kd": 1.131,
-      "last10_avg_rating": 1.123
     },
     {
       "player_id": 9339,
@@ -169115,6 +178535,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.105
     },
     {
+      "player_id": 20879,
+      "nick": "maxster",
+      "team": "EYEBALLERS",
+      "country": "Sweden",
+      "matches": 4,
+      "last_match_at": "2026-12-16T19:00Z",
+      "avg_rating": 1.1,
+      "avg_adr": 76.95,
+      "avg_kast": 75.7,
+      "avg_swing": -0.432,
+      "kd": 1.079,
+      "last10_avg_rating": 1.1
+    },
+    {
       "player_id": 18638,
       "nick": "sk0R",
       "team": "Chinggis Warriors",
@@ -169141,20 +178575,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 1.522,
       "kd": 0.973,
       "last10_avg_rating": 1.097
-    },
-    {
-      "player_id": 20465,
-      "nick": "arrozdoce",
-      "team": "RBLS",
-      "country": "Portugal",
-      "matches": 4,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 1.095,
-      "avg_adr": 75.575,
-      "avg_kast": 71.75,
-      "avg_swing": -0.14,
-      "kd": 0.963,
-      "last10_avg_rating": 1.095
     },
     {
       "player_id": 25399,
@@ -169353,20 +178773,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.07
     },
     {
-      "player_id": 13665,
-      "nick": "Siz",
-      "team": "Kappa Bar",
-      "country": "Sweden",
-      "matches": 4,
-      "last_match_at": "2026-12-16T16:00Z",
-      "avg_rating": 1.068,
-      "avg_adr": 70.4,
-      "avg_kast": 70.0,
-      "avg_swing": 0.403,
-      "kd": 0.955,
-      "last10_avg_rating": 1.068
-    },
-    {
       "player_id": 23551,
       "nick": "tomate",
       "team": "Galorys",
@@ -169395,6 +178801,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.067
     },
     {
+      "player_id": 24594,
+      "nick": "miwo",
+      "team": "SemperFi",
+      "country": "Montenegro",
+      "matches": 4,
+      "last_match_at": "2026-12-16T23:10Z",
+      "avg_rating": 1.067,
+      "avg_adr": 81.2,
+      "avg_kast": 68.85,
+      "avg_swing": -0.337,
+      "kd": 0.922,
+      "last10_avg_rating": 1.067
+    },
+    {
       "player_id": 22133,
       "nick": "LittleBEER",
       "team": "Elusive",
@@ -169407,20 +178827,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.075,
       "kd": 0.989,
       "last10_avg_rating": 1.065
-    },
-    {
-      "player_id": 20683,
-      "nick": "Icarus",
-      "team": "RBLS",
-      "country": "Portugal",
-      "matches": 4,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 1.062,
-      "avg_adr": 70.425,
-      "avg_kast": 73.85,
-      "avg_swing": 0.612,
-      "kd": 0.925,
-      "last10_avg_rating": 1.062
     },
     {
       "player_id": 17997,
@@ -169535,34 +178941,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.035
     },
     {
-      "player_id": 24772,
-      "nick": "nardes",
-      "team": "Turma do Pagode",
-      "country": "Brazil",
-      "matches": 4,
-      "last_match_at": "2026-12-07T22:00Z",
-      "avg_rating": 1.035,
-      "avg_adr": 65.925,
-      "avg_kast": 66.9,
-      "avg_swing": 0.965,
-      "kd": 1.06,
-      "last10_avg_rating": 1.035
-    },
-    {
-      "player_id": 22950,
-      "nick": "sL1m3",
-      "team": "STATE",
-      "country": "Denmark",
-      "matches": 4,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.028,
-      "avg_adr": 70.2,
-      "avg_kast": 78.05,
-      "avg_swing": -0.648,
-      "kd": 1.292,
-      "last10_avg_rating": 1.028
-    },
-    {
       "player_id": 20211,
       "nick": "ayy",
       "team": "Overtake Sector",
@@ -169633,20 +179011,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.01
     },
     {
-      "player_id": 24139,
-      "nick": "Moretz",
-      "team": "Famalicão",
-      "country": "Portugal",
-      "matches": 4,
-      "last_match_at": "2026-12-16T18:15Z",
-      "avg_rating": 1.008,
-      "avg_adr": 73.15,
-      "avg_kast": 76.325,
-      "avg_swing": -1.847,
-      "kd": 0.94,
-      "last10_avg_rating": 1.008
-    },
-    {
       "player_id": 26183,
       "nick": "jkzin",
       "team": "BOJONG",
@@ -169659,20 +179023,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.52,
       "kd": 0.904,
       "last10_avg_rating": 1.008
-    },
-    {
-      "player_id": 17181,
-      "nick": "naitte",
-      "team": "Turma do Pagode",
-      "country": "Brazil",
-      "matches": 4,
-      "last_match_at": "2026-12-07T22:00Z",
-      "avg_rating": 1.002,
-      "avg_adr": 68.475,
-      "avg_kast": 69.525,
-      "avg_swing": -0.59,
-      "kd": 0.87,
-      "last10_avg_rating": 1.002
     },
     {
       "player_id": 26667,
@@ -169717,20 +179067,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.995
     },
     {
-      "player_id": 11205,
-      "nick": "stadodo",
-      "team": "RBLS",
-      "country": "Portugal",
-      "matches": 4,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 0.988,
-      "avg_adr": 69.625,
-      "avg_kast": 70.425,
-      "avg_swing": -1.385,
-      "kd": 0.899,
-      "last10_avg_rating": 0.988
-    },
-    {
       "player_id": 23956,
       "nick": "Bloody",
       "team": "ex-Alter Ego",
@@ -169743,6 +179079,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.315,
       "kd": 0.956,
       "last10_avg_rating": 0.988
+    },
+    {
+      "player_id": 21012,
+      "nick": "Ro1f",
+      "team": "EYEBALLERS",
+      "country": "Sweden",
+      "matches": 4,
+      "last_match_at": "2026-12-16T19:00Z",
+      "avg_rating": 0.985,
+      "avg_adr": 77.125,
+      "avg_kast": 67.45,
+      "avg_swing": -2.073,
+      "kd": 0.859,
+      "last10_avg_rating": 0.985
     },
     {
       "player_id": 20357,
@@ -169841,6 +179191,34 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.655,
       "kd": 0.859,
       "last10_avg_rating": 0.943
+    },
+    {
+      "player_id": 25138,
+      "nick": "zune",
+      "team": "SemperFi",
+      "country": "Australia",
+      "matches": 4,
+      "last_match_at": "2026-12-16T23:10Z",
+      "avg_rating": 0.94,
+      "avg_adr": 60.175,
+      "avg_kast": 65.625,
+      "avg_swing": -0.607,
+      "kd": 0.775,
+      "last10_avg_rating": 0.94
+    },
+    {
+      "player_id": 22111,
+      "nick": "vanessa",
+      "team": "USA fe",
+      "country": "United States",
+      "matches": 4,
+      "last_match_at": "2026-12-17T09:10Z",
+      "avg_rating": 0.938,
+      "avg_adr": 60.5,
+      "avg_kast": 73.275,
+      "avg_swing": -2.022,
+      "kd": 0.87,
+      "last10_avg_rating": 0.938
     },
     {
       "player_id": 24838,
@@ -170011,20 +179389,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.917
     },
     {
-      "player_id": 20877,
-      "nick": "tvs",
-      "team": "Brandbergen Shooters",
-      "country": "Sweden",
-      "matches": 4,
-      "last_match_at": "2026-12-16T13:00Z",
-      "avg_rating": 0.915,
-      "avg_adr": 66.575,
-      "avg_kast": 69.825,
-      "avg_swing": -1.295,
-      "kd": 1.04,
-      "last10_avg_rating": 0.915
-    },
-    {
       "player_id": 22145,
       "nick": "Villeboe",
       "team": "BOJONG",
@@ -170081,6 +179445,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.905
     },
     {
+      "player_id": 15569,
+      "nick": "Sapec",
+      "team": "EYEBALLERS",
+      "country": "Sweden",
+      "matches": 4,
+      "last_match_at": "2026-12-16T19:00Z",
+      "avg_rating": 0.905,
+      "avg_adr": 65.7,
+      "avg_kast": 67.525,
+      "avg_swing": -1.712,
+      "kd": 0.815,
+      "last10_avg_rating": 0.905
+    },
+    {
       "player_id": 26902,
       "nick": "fudzhy",
       "team": "VP.Future",
@@ -170107,20 +179485,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -2.647,
       "kd": 0.885,
       "last10_avg_rating": 0.897
-    },
-    {
-      "player_id": 11498,
-      "nick": "NickelBack",
-      "team": "Butterfly",
-      "country": "Russia",
-      "matches": 4,
-      "last_match_at": "2026-12-11T09:00Z",
-      "avg_rating": 0.877,
-      "avg_adr": 60.225,
-      "avg_kast": 67.075,
-      "avg_swing": -1.55,
-      "kd": 0.734,
-      "last10_avg_rating": 0.877
     },
     {
       "player_id": 26195,
@@ -170221,18 +179585,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.85
     },
     {
-      "player_id": 17553,
-      "nick": "pesadelo",
+      "player_id": 20897,
+      "nick": "matios",
       "team": "Turma do Pagode",
       "country": "Brazil",
       "matches": 4,
-      "last_match_at": "2026-12-07T22:00Z",
-      "avg_rating": 0.845,
-      "avg_adr": 65.425,
-      "avg_kast": 65.5,
-      "avg_swing": -2.542,
+      "last_match_at": "2026-12-16T22:00Z",
+      "avg_rating": 0.84,
+      "avg_adr": 63.625,
+      "avg_kast": 67.325,
+      "avg_swing": -2.752,
       "kd": 0.776,
-      "last10_avg_rating": 0.845
+      "last10_avg_rating": 0.84
     },
     {
       "player_id": 24016,
@@ -170249,6 +179613,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.82
     },
     {
+      "player_id": 24245,
+      "nick": "3ippoch",
+      "team": "Inner Circle",
+      "country": "Ukraine",
+      "matches": 4,
+      "last_match_at": "2026-12-16T19:00Z",
+      "avg_rating": 0.815,
+      "avg_adr": 60.0,
+      "avg_kast": 67.6,
+      "avg_swing": -2.433,
+      "kd": 0.74,
+      "last10_avg_rating": 0.815
+    },
+    {
       "player_id": 14956,
       "nick": "yourwombat",
       "team": "MARKandLARRY",
@@ -170261,6 +179639,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -3.252,
       "kd": 0.781,
       "last10_avg_rating": 0.812
+    },
+    {
+      "player_id": 20244,
+      "nick": "SaVage",
+      "team": "SemperFi",
+      "country": "Australia",
+      "matches": 4,
+      "last_match_at": "2026-12-16T23:10Z",
+      "avg_rating": 0.8,
+      "avg_adr": 64.85,
+      "avg_kast": 62.25,
+      "avg_swing": -3.55,
+      "kd": 0.69,
+      "last10_avg_rating": 0.8
     },
     {
       "player_id": 21428,
@@ -170361,6 +179753,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.733
     },
     {
+      "player_id": 23824,
+      "nick": "74LOR",
+      "team": "SemperFi",
+      "country": "Australia",
+      "matches": 4,
+      "last_match_at": "2026-12-16T23:10Z",
+      "avg_rating": 0.732,
+      "avg_adr": 47.325,
+      "avg_kast": 59.675,
+      "avg_swing": -3.76,
+      "kd": 0.778,
+      "last10_avg_rating": 0.732
+    },
+    {
       "player_id": 6593,
       "nick": "PKL",
       "team": "Galorys",
@@ -170373,6 +179779,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -3.792,
       "kd": 0.623,
       "last10_avg_rating": 0.708
+    },
+    {
+      "player_id": 19167,
+      "nick": "smekk",
+      "team": "Glitch",
+      "country": "Romania",
+      "matches": 3,
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.57,
+      "avg_adr": 95.633,
+      "avg_kast": 81.533,
+      "avg_swing": 5.02,
+      "kd": 1.595,
+      "last10_avg_rating": 1.57
     },
     {
       "player_id": 19536,
@@ -170403,6 +179823,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.493
     },
     {
+      "player_id": 22535,
+      "nick": "dwushka",
+      "team": "HOTU",
+      "country": "Russia",
+      "matches": 3,
+      "last_match_at": "2026-12-17T16:30Z",
+      "avg_rating": 1.46,
+      "avg_adr": 89.767,
+      "avg_kast": 74.567,
+      "avg_swing": 4.407,
+      "kd": 1.241,
+      "last10_avg_rating": 1.46
+    },
+    {
       "player_id": 22368,
       "nick": "max",
       "team": "RUSH",
@@ -170429,20 +179863,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 3.713,
       "kd": 1.484,
       "last10_avg_rating": 1.443
-    },
-    {
-      "player_id": 3849,
-      "nick": "JW",
-      "team": "EYEBALLERS",
-      "country": "Sweden",
-      "matches": 3,
-      "last_match_at": "2026-12-16T13:00Z",
-      "avg_rating": 1.417,
-      "avg_adr": 80.1,
-      "avg_kast": 74.567,
-      "avg_swing": 6.08,
-      "kd": 1.191,
-      "last10_avg_rating": 1.417
     },
     {
       "player_id": 22423,
@@ -170501,6 +179921,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.35
     },
     {
+      "player_id": 26022,
+      "nick": "Mikelo",
+      "team": "Nora",
+      "country": "China",
+      "matches": 3,
+      "last_match_at": "2026-12-17T10:20Z",
+      "avg_rating": 1.343,
+      "avg_adr": 79.967,
+      "avg_kast": 75.7,
+      "avg_swing": 3.783,
+      "kd": 1.247,
+      "last10_avg_rating": 1.343
+    },
+    {
       "player_id": 22414,
       "nick": "Efire",
       "team": "100RA",
@@ -170529,6 +179963,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.33
     },
     {
+      "player_id": 22062,
+      "nick": "vicu",
+      "team": "Poland fe",
+      "country": "Poland",
+      "matches": 3,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 1.33,
+      "avg_adr": 85.4,
+      "avg_kast": 75.5,
+      "avg_swing": 3.123,
+      "kd": 1.318,
+      "last10_avg_rating": 1.33
+    },
+    {
       "player_id": 11325,
       "nick": "Tony",
       "team": "DUSTY",
@@ -170543,17 +179991,17 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.323
     },
     {
-      "player_id": 19284,
-      "nick": "prosus",
-      "team": "BIG Academy",
-      "country": "Germany",
+      "player_id": 27075,
+      "nick": "wiwi",
+      "team": "Nora",
+      "country": "China",
       "matches": 3,
-      "last_match_at": "2026-12-16T19:35Z",
+      "last_match_at": "2026-12-17T10:20Z",
       "avg_rating": 1.32,
-      "avg_adr": 89.533,
-      "avg_kast": 75.233,
-      "avg_swing": 2.757,
-      "kd": 1.219,
+      "avg_adr": 84.433,
+      "avg_kast": 72.0,
+      "avg_swing": 2.293,
+      "kd": 1.0,
       "last10_avg_rating": 1.32
     },
     {
@@ -170568,6 +180016,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 72.633,
       "avg_swing": 3.08,
       "kd": 1.185,
+      "last10_avg_rating": 1.287
+    },
+    {
+      "player_id": 13613,
+      "nick": "b1lal",
+      "team": "Stallions",
+      "country": "Lebanon",
+      "matches": 3,
+      "last_match_at": "2026-12-17T10:20Z",
+      "avg_rating": 1.287,
+      "avg_adr": 81.733,
+      "avg_kast": 74.2,
+      "avg_swing": 1.67,
+      "kd": 1.122,
       "last10_avg_rating": 1.287
     },
     {
@@ -170655,6 +180117,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.263
     },
     {
+      "player_id": 27074,
+      "nick": "qin9",
+      "team": "Nora",
+      "country": "China",
+      "matches": 3,
+      "last_match_at": "2026-12-17T10:20Z",
+      "avg_rating": 1.263,
+      "avg_adr": 87.933,
+      "avg_kast": 75.9,
+      "avg_swing": 0.657,
+      "kd": 1.062,
+      "last10_avg_rating": 1.263
+    },
+    {
       "player_id": 7808,
       "nick": "freakazoid",
       "team": "Swole Patrol",
@@ -170666,20 +180142,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 79.433,
       "avg_swing": 1.34,
       "kd": 1.036,
-      "last10_avg_rating": 1.26
-    },
-    {
-      "player_id": 24810,
-      "nick": "doni",
-      "team": "BIG Academy",
-      "country": "Ukraine",
-      "matches": 3,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 1.26,
-      "avg_adr": 80.9,
-      "avg_kast": 73.833,
-      "avg_swing": 0.797,
-      "kd": 1.296,
       "last10_avg_rating": 1.26
     },
     {
@@ -170711,32 +180173,32 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.253
     },
     {
-      "player_id": 12731,
-      "nick": "sdy",
-      "team": "Monte",
-      "country": "Ukraine",
+      "player_id": 21715,
+      "nick": "flayy",
+      "team": "9INE",
+      "country": "Poland",
       "matches": 3,
-      "last_match_at": "2026-12-16T15:30Z",
+      "last_match_at": "2026-12-17T15:30Z",
       "avg_rating": 1.25,
-      "avg_adr": 85.133,
-      "avg_kast": 70.0,
-      "avg_swing": 2.047,
-      "kd": 1.271,
+      "avg_adr": 78.633,
+      "avg_kast": 70.9,
+      "avg_swing": 1.72,
+      "kd": 1.23,
       "last10_avg_rating": 1.25
     },
     {
-      "player_id": 23933,
-      "nick": "Ruy2k",
-      "team": "ABT",
-      "country": "Portugal",
+      "player_id": 19345,
+      "nick": "dodZ",
+      "team": "Stallions",
+      "country": "Lebanon",
       "matches": 3,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 1.24,
-      "avg_adr": 93.7,
-      "avg_kast": 73.133,
-      "avg_swing": 1.103,
-      "kd": 1.36,
-      "last10_avg_rating": 1.24
+      "last_match_at": "2026-12-17T10:20Z",
+      "avg_rating": 1.243,
+      "avg_adr": 77.133,
+      "avg_kast": 76.767,
+      "avg_swing": 1.857,
+      "kd": 1.11,
+      "last10_avg_rating": 1.243
     },
     {
       "player_id": 26650,
@@ -170750,6 +180212,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 68.767,
       "avg_swing": 2.873,
       "kd": 1.045,
+      "last10_avg_rating": 1.24
+    },
+    {
+      "player_id": 22419,
+      "nick": "0SAMAS",
+      "team": "Stallions",
+      "country": "Palestine",
+      "matches": 3,
+      "last_match_at": "2026-12-17T10:20Z",
+      "avg_rating": 1.24,
+      "avg_adr": 91.0,
+      "avg_kast": 80.467,
+      "avg_swing": 0.663,
+      "kd": 1.262,
       "last10_avg_rating": 1.24
     },
     {
@@ -170851,6 +180327,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.21
     },
     {
+      "player_id": 16612,
+      "nick": "n0rb3r7",
+      "team": "HOTU",
+      "country": "Russia",
+      "matches": 3,
+      "last_match_at": "2026-12-17T16:30Z",
+      "avg_rating": 1.203,
+      "avg_adr": 81.333,
+      "avg_kast": 74.567,
+      "avg_swing": -0.58,
+      "kd": 1.083,
+      "last10_avg_rating": 1.203
+    },
+    {
       "player_id": 21963,
       "nick": "Alxc",
       "team": "HAVU",
@@ -170907,17 +180397,17 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.18
     },
     {
-      "player_id": 7528,
-      "nick": "KRIMZ",
-      "team": "EYEBALLERS",
-      "country": "Sweden",
+      "player_id": 17113,
+      "nick": "szejn",
+      "team": "Glitch",
+      "country": "Poland",
       "matches": 3,
-      "last_match_at": "2026-12-16T13:00Z",
+      "last_match_at": "2026-12-17T12:30Z",
       "avg_rating": 1.173,
-      "avg_adr": 72.867,
-      "avg_kast": 76.5,
-      "avg_swing": 1.447,
-      "kd": 0.931,
+      "avg_adr": 75.3,
+      "avg_kast": 76.933,
+      "avg_swing": 1.553,
+      "kd": 1.266,
       "last10_avg_rating": 1.173
     },
     {
@@ -170991,20 +180481,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.16
     },
     {
-      "player_id": 16717,
-      "nick": "br0",
-      "team": "Monte",
-      "country": "Denmark",
-      "matches": 3,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.16,
-      "avg_adr": 83.233,
-      "avg_kast": 77.5,
-      "avg_swing": -0.613,
-      "kd": 1.277,
-      "last10_avg_rating": 1.16
-    },
-    {
       "player_id": 21143,
       "nick": "sk1tt",
       "team": "KOMANDA",
@@ -171033,18 +180509,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.153
     },
     {
-      "player_id": 25041,
-      "nick": "blaze",
-      "team": "ABT",
-      "country": "Portugal",
+      "player_id": 20114,
+      "nick": "shaiK",
+      "team": "Glitch",
+      "country": "Bulgaria",
       "matches": 3,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 1.15,
-      "avg_adr": 74.6,
-      "avg_kast": 73.067,
-      "avg_swing": 1.3,
-      "kd": 1.0,
-      "last10_avg_rating": 1.15
+      "last_match_at": "2026-12-17T12:30Z",
+      "avg_rating": 1.153,
+      "avg_adr": 70.067,
+      "avg_kast": 71.467,
+      "avg_swing": 1.543,
+      "kd": 1.112,
+      "last10_avg_rating": 1.153
     },
     {
       "player_id": 19104,
@@ -171103,6 +180579,34 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.14
     },
     {
+      "player_id": 21322,
+      "nick": "0scar",
+      "team": "Stallions",
+      "country": "Saudi Arabia",
+      "matches": 3,
+      "last_match_at": "2026-12-17T10:20Z",
+      "avg_rating": 1.14,
+      "avg_adr": 85.5,
+      "avg_kast": 68.3,
+      "avg_swing": 0.557,
+      "kd": 1.276,
+      "last10_avg_rating": 1.14
+    },
+    {
+      "player_id": 24806,
+      "nick": "frontales",
+      "team": "HOTU",
+      "country": "Russia",
+      "matches": 3,
+      "last_match_at": "2026-12-17T16:30Z",
+      "avg_rating": 1.137,
+      "avg_adr": 75.633,
+      "avg_kast": 70.467,
+      "avg_swing": 1.587,
+      "kd": 1.319,
+      "last10_avg_rating": 1.137
+    },
+    {
       "player_id": 18447,
       "nick": "DSSj",
       "team": "ARCRED",
@@ -171159,20 +180663,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.123
     },
     {
-      "player_id": 20879,
-      "nick": "maxster",
-      "team": "EYEBALLERS",
-      "country": "Sweden",
-      "matches": 3,
-      "last_match_at": "2026-12-16T13:00Z",
-      "avg_rating": 1.12,
-      "avg_adr": 77.067,
-      "avg_kast": 74.267,
-      "avg_swing": -0.27,
-      "kd": 1.078,
-      "last10_avg_rating": 1.12
-    },
-    {
       "player_id": 23391,
       "nick": "Fawx",
       "team": "FlyQuest RED",
@@ -171201,17 +180691,17 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.117
     },
     {
-      "player_id": 22680,
-      "nick": "Polbandana",
-      "team": "PURE",
-      "country": "Ukraine",
+      "player_id": 20437,
+      "nick": "Brillo",
+      "team": "Glitch",
+      "country": "Sweden",
       "matches": 3,
-      "last_match_at": "2026-12-16T12:10Z",
+      "last_match_at": "2026-12-17T12:30Z",
       "avg_rating": 1.113,
-      "avg_adr": 76.233,
-      "avg_kast": 67.367,
-      "avg_swing": 0.663,
-      "kd": 1.16,
+      "avg_adr": 68.233,
+      "avg_kast": 77.833,
+      "avg_swing": 1.693,
+      "kd": 0.974,
       "last10_avg_rating": 1.113
     },
     {
@@ -171285,20 +180775,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.103
     },
     {
-      "player_id": 23541,
-      "nick": "tasman",
-      "team": "Rune Eaters",
-      "country": "Kazakhstan",
-      "matches": 3,
-      "last_match_at": "2026-11-28T12:00Z",
-      "avg_rating": 1.1,
-      "avg_adr": 75.733,
-      "avg_kast": 73.6,
-      "avg_swing": -0.23,
-      "kd": 1.083,
-      "last10_avg_rating": 1.1
-    },
-    {
       "player_id": 24886,
       "nick": "relan",
       "team": "Olympus",
@@ -171327,32 +180803,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.093
     },
     {
-      "player_id": 18571,
-      "nick": "CYPHER",
-      "team": "Monte",
-      "country": "United Kingdom",
+      "player_id": 27076,
+      "nick": "Cu1God",
+      "team": "Nora",
+      "country": "China",
       "matches": 3,
-      "last_match_at": "2026-12-16T15:30Z",
-      "avg_rating": 1.087,
-      "avg_adr": 69.067,
-      "avg_kast": 75.3,
-      "avg_swing": 1.79,
-      "kd": 0.872,
-      "last10_avg_rating": 1.087
-    },
-    {
-      "player_id": 11777,
-      "nick": "Maden",
-      "team": "BIG Academy",
-      "country": "Montenegro",
-      "matches": 3,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 1.083,
-      "avg_adr": 72.767,
-      "avg_kast": 71.733,
-      "avg_swing": 1.203,
-      "kd": 1.169,
-      "last10_avg_rating": 1.083
+      "last_match_at": "2026-12-17T10:20Z",
+      "avg_rating": 1.093,
+      "avg_adr": 78.367,
+      "avg_kast": 68.9,
+      "avg_swing": 0.063,
+      "kd": 1.1,
+      "last10_avg_rating": 1.093
     },
     {
       "player_id": 26721,
@@ -171395,6 +180857,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.6,
       "kd": 1.214,
       "last10_avg_rating": 1.077
+    },
+    {
+      "player_id": 14401,
+      "nick": "Emy",
+      "team": "USA fe",
+      "country": "United States",
+      "matches": 3,
+      "last_match_at": "2026-12-17T09:10Z",
+      "avg_rating": 1.073,
+      "avg_adr": 78.233,
+      "avg_kast": 73.8,
+      "avg_swing": -0.423,
+      "kd": 1.072,
+      "last10_avg_rating": 1.073
     },
     {
       "player_id": 9818,
@@ -171509,18 +180985,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.06
     },
     {
-      "player_id": 9911,
-      "nick": "kreaz",
-      "team": "LFO 10",
-      "country": "Sweden",
+      "player_id": 23451,
+      "nick": "Hikomi",
+      "team": "Poland fe",
+      "country": "Poland",
       "matches": 3,
-      "last_match_at": "2026-12-16T14:00Z",
-      "avg_rating": 1.06,
-      "avg_adr": 74.1,
-      "avg_kast": 74.767,
-      "avg_swing": 0.117,
-      "kd": 1.0,
-      "last10_avg_rating": 1.06
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 1.047,
+      "avg_adr": 81.933,
+      "avg_kast": 73.6,
+      "avg_swing": -0.747,
+      "kd": 1.071,
+      "last10_avg_rating": 1.047
     },
     {
       "player_id": 11276,
@@ -171576,6 +181052,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 76.167,
       "avg_swing": -1.33,
       "kd": 1.042,
+      "last10_avg_rating": 1.013
+    },
+    {
+      "player_id": 23338,
+      "nick": "Beccie",
+      "team": "9INE",
+      "country": "Denmark",
+      "matches": 3,
+      "last_match_at": "2026-12-17T15:30Z",
+      "avg_rating": 1.013,
+      "avg_adr": 67.267,
+      "avg_kast": 72.033,
+      "avg_swing": -0.127,
+      "kd": 0.831,
       "last10_avg_rating": 1.013
     },
     {
@@ -171649,31 +181139,17 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.003
     },
     {
-      "player_id": 21012,
-      "nick": "Ro1f",
-      "team": "EYEBALLERS",
-      "country": "Sweden",
+      "player_id": 20090,
+      "nick": "Zyphon",
+      "team": "9INE",
+      "country": "Denmark",
       "matches": 3,
-      "last_match_at": "2026-12-16T13:00Z",
-      "avg_rating": 0.997,
-      "avg_adr": 78.8,
-      "avg_kast": 67.267,
-      "avg_swing": -2.16,
-      "kd": 0.873,
-      "last10_avg_rating": 0.997
-    },
-    {
-      "player_id": 24281,
-      "nick": "St0m4k",
-      "team": "Monte",
-      "country": "Ukraine",
-      "matches": 3,
-      "last_match_at": "2026-12-16T15:30Z",
+      "last_match_at": "2026-12-17T15:30Z",
       "avg_rating": 0.993,
-      "avg_adr": 68.967,
-      "avg_kast": 67.8,
-      "avg_swing": -1.173,
-      "kd": 1.0,
+      "avg_adr": 78.067,
+      "avg_kast": 67.5,
+      "avg_swing": -0.453,
+      "kd": 0.767,
       "last10_avg_rating": 0.993
     },
     {
@@ -171688,20 +181164,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 64.967,
       "avg_swing": 0.78,
       "kd": 0.938,
-      "last10_avg_rating": 0.99
-    },
-    {
-      "player_id": 23931,
-      "nick": "BeiranZz",
-      "team": "ABT",
-      "country": "Portugal",
-      "matches": 3,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 0.99,
-      "avg_adr": 67.133,
-      "avg_kast": 70.1,
-      "avg_swing": -0.447,
-      "kd": 0.787,
       "last10_avg_rating": 0.99
     },
     {
@@ -171733,17 +181195,31 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.99
     },
     {
-      "player_id": 10981,
-      "nick": "mantuu",
-      "team": "Monte",
-      "country": "Poland",
+      "player_id": 21512,
+      "nick": "rud",
+      "team": "Glitch",
+      "country": "Latvia",
       "matches": 3,
-      "last_match_at": "2026-12-16T15:30Z",
+      "last_match_at": "2026-12-17T12:30Z",
       "avg_rating": 0.987,
-      "avg_adr": 65.533,
-      "avg_kast": 68.633,
-      "avg_swing": 0.877,
-      "kd": 1.078,
+      "avg_adr": 66.867,
+      "avg_kast": 72.333,
+      "avg_swing": -0.233,
+      "kd": 1.119,
+      "last10_avg_rating": 0.987
+    },
+    {
+      "player_id": 18752,
+      "nick": "kade0",
+      "team": "HOTU",
+      "country": "Kazakhstan",
+      "matches": 3,
+      "last_match_at": "2026-12-17T16:30Z",
+      "avg_rating": 0.987,
+      "avg_adr": 63.9,
+      "avg_kast": 79.9,
+      "avg_swing": -1.143,
+      "kd": 0.84,
       "last10_avg_rating": 0.987
     },
     {
@@ -171845,6 +181321,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.967
     },
     {
+      "player_id": 21385,
+      "nick": "mizu",
+      "team": "HOTU",
+      "country": "Russia",
+      "matches": 3,
+      "last_match_at": "2026-12-17T16:30Z",
+      "avg_rating": 0.967,
+      "avg_adr": 64.0,
+      "avg_kast": 72.0,
+      "avg_swing": -1.677,
+      "kd": 0.936,
+      "last10_avg_rating": 0.967
+    },
+    {
       "player_id": 27035,
       "nick": "Viagu",
       "team": "ENCELADE",
@@ -171871,6 +181361,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.727,
       "kd": 0.876,
       "last10_avg_rating": 0.963
+    },
+    {
+      "player_id": 18229,
+      "nick": "Jammie",
+      "team": "Kyrgyzstan fe",
+      "country": "Kyrgyzstan",
+      "matches": 3,
+      "last_match_at": "2026-12-17T09:10Z",
+      "avg_rating": 0.96,
+      "avg_adr": 72.1,
+      "avg_kast": 65.533,
+      "avg_swing": -1.433,
+      "kd": 0.902,
+      "last10_avg_rating": 0.96
     },
     {
       "player_id": 15118,
@@ -172041,48 +181545,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.91
     },
     {
-      "player_id": 24734,
-      "nick": "tein",
-      "team": "PURE",
-      "country": "Poland",
-      "matches": 3,
-      "last_match_at": "2026-12-16T12:10Z",
-      "avg_rating": 0.91,
-      "avg_adr": 64.8,
-      "avg_kast": 66.567,
-      "avg_swing": -1.597,
-      "kd": 0.886,
-      "last10_avg_rating": 0.91
-    },
-    {
-      "player_id": 15569,
-      "nick": "Sapec",
-      "team": "EYEBALLERS",
-      "country": "Sweden",
-      "matches": 3,
-      "last_match_at": "2026-12-16T13:00Z",
-      "avg_rating": 0.9,
-      "avg_adr": 67.667,
-      "avg_kast": 68.267,
-      "avg_swing": -2.087,
-      "kd": 0.804,
-      "last10_avg_rating": 0.9
-    },
-    {
-      "player_id": 20897,
-      "nick": "matios",
-      "team": "Turma do Pagode",
-      "country": "Brazil",
-      "matches": 3,
-      "last_match_at": "2026-12-07T22:00Z",
-      "avg_rating": 0.9,
-      "avg_adr": 66.833,
-      "avg_kast": 69.133,
-      "avg_swing": -1.943,
-      "kd": 0.82,
-      "last10_avg_rating": 0.9
-    },
-    {
       "player_id": 25164,
       "nick": "Sh1karee",
       "team": "Azuolas",
@@ -172123,20 +181585,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.713,
       "kd": 0.74,
       "last10_avg_rating": 0.897
-    },
-    {
-      "player_id": 20926,
-      "nick": "aNdu",
-      "team": "PURE",
-      "country": "Estonia",
-      "matches": 3,
-      "last_match_at": "2026-12-16T12:10Z",
-      "avg_rating": 0.89,
-      "avg_adr": 71.7,
-      "avg_kast": 62.667,
-      "avg_swing": -1.553,
-      "kd": 0.76,
-      "last10_avg_rating": 0.89
     },
     {
       "player_id": 7998,
@@ -172181,20 +181629,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.883
     },
     {
-      "player_id": 23934,
-      "nick": "ThozoR",
-      "team": "ABT",
-      "country": "Portugal",
-      "matches": 3,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 0.88,
-      "avg_adr": 66.8,
-      "avg_kast": 67.667,
-      "avg_swing": -1.597,
-      "kd": 0.8,
-      "last10_avg_rating": 0.88
-    },
-    {
       "player_id": 25965,
       "nick": "f1R",
       "team": "TTG",
@@ -172207,34 +181641,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.75,
       "kd": 0.843,
       "last10_avg_rating": 0.88
-    },
-    {
-      "player_id": 25040,
-      "nick": "hK",
-      "team": "ABT",
-      "country": "Portugal",
-      "matches": 3,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 0.877,
-      "avg_adr": 62.867,
-      "avg_kast": 63.067,
-      "avg_swing": -1.09,
-      "kd": 0.885,
-      "last10_avg_rating": 0.877
-    },
-    {
-      "player_id": 22111,
-      "nick": "vanessa",
-      "team": "FlyQuest RED",
-      "country": "United States",
-      "matches": 3,
-      "last_match_at": "2026-11-25T00:00Z",
-      "avg_rating": 0.877,
-      "avg_adr": 57.767,
-      "avg_kast": 69.133,
-      "avg_swing": -2.813,
-      "kd": 0.809,
-      "last10_avg_rating": 0.877
     },
     {
       "player_id": 22638,
@@ -172307,20 +181713,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.867
     },
     {
-      "player_id": 14990,
-      "nick": "keen",
-      "team": "PURE",
-      "country": "Latvia",
-      "matches": 3,
-      "last_match_at": "2026-12-16T12:10Z",
-      "avg_rating": 0.85,
-      "avg_adr": 67.467,
-      "avg_kast": 64.533,
-      "avg_swing": -2.46,
-      "kd": 0.769,
-      "last10_avg_rating": 0.85
-    },
-    {
       "player_id": 23325,
       "nick": "Benzene",
       "team": "Diamond Dogs",
@@ -172375,6 +181767,48 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -2.84,
       "kd": 0.826,
       "last10_avg_rating": 0.84
+    },
+    {
+      "player_id": 2898,
+      "nick": "raalz",
+      "team": "9INE",
+      "country": "Denmark",
+      "matches": 3,
+      "last_match_at": "2026-12-17T15:30Z",
+      "avg_rating": 0.837,
+      "avg_adr": 60.633,
+      "avg_kast": 64.633,
+      "avg_swing": -3.53,
+      "kd": 0.797,
+      "last10_avg_rating": 0.837
+    },
+    {
+      "player_id": 20637,
+      "nick": "b1elany",
+      "team": "9INE",
+      "country": "Poland",
+      "matches": 3,
+      "last_match_at": "2026-12-17T15:30Z",
+      "avg_rating": 0.837,
+      "avg_adr": 64.7,
+      "avg_kast": 67.433,
+      "avg_swing": -3.73,
+      "kd": 0.789,
+      "last10_avg_rating": 0.837
+    },
+    {
+      "player_id": 23368,
+      "nick": "NAKO",
+      "team": "Stallions",
+      "country": "Palestine",
+      "matches": 3,
+      "last_match_at": "2026-12-17T10:20Z",
+      "avg_rating": 0.837,
+      "avg_adr": 62.367,
+      "avg_kast": 67.267,
+      "avg_swing": -3.133,
+      "kd": 0.824,
+      "last10_avg_rating": 0.837
     },
     {
       "player_id": 17478,
@@ -172475,6 +181909,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.81
     },
     {
+      "player_id": 23799,
+      "nick": "madness",
+      "team": "Nora",
+      "country": "China",
+      "matches": 3,
+      "last_match_at": "2026-12-17T10:20Z",
+      "avg_rating": 0.81,
+      "avg_adr": 56.167,
+      "avg_kast": 66.0,
+      "avg_swing": -2.893,
+      "kd": 0.782,
+      "last10_avg_rating": 0.81
+    },
+    {
       "player_id": 23077,
       "nick": "StreakN",
       "team": "Azuolas",
@@ -172487,20 +181935,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.56,
       "kd": 0.614,
       "last10_avg_rating": 0.797
-    },
-    {
-      "player_id": 20413,
-      "nick": "mwlky",
-      "team": "PURE",
-      "country": "Poland",
-      "matches": 3,
-      "last_match_at": "2026-12-16T12:10Z",
-      "avg_rating": 0.79,
-      "avg_adr": 55.633,
-      "avg_kast": 63.467,
-      "avg_swing": -2.327,
-      "kd": 0.788,
-      "last10_avg_rating": 0.79
     },
     {
       "player_id": 21602,
@@ -172613,20 +182047,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -4.423,
       "kd": 0.663,
       "last10_avg_rating": 0.763
-    },
-    {
-      "player_id": 24245,
-      "nick": "3ippoch",
-      "team": "Inner Circle",
-      "country": "Ukraine",
-      "matches": 3,
-      "last_match_at": "2026-12-16T12:00Z",
-      "avg_rating": 0.76,
-      "avg_adr": 57.7,
-      "avg_kast": 66.2,
-      "avg_swing": -3.17,
-      "kd": 0.663,
-      "last10_avg_rating": 0.76
     },
     {
       "player_id": 24664,
@@ -172867,20 +182287,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.457
     },
     {
-      "player_id": 19167,
-      "nick": "smekk",
-      "team": "Glitch",
-      "country": "Romania",
-      "matches": 2,
-      "last_match_at": "2026-12-11T11:30Z",
-      "avg_rating": 1.545,
-      "avg_adr": 96.0,
-      "avg_kast": 81.05,
-      "avg_swing": 5.12,
-      "kd": 1.574,
-      "last10_avg_rating": 1.545
-    },
-    {
       "player_id": 1646,
       "nick": "zAAz",
       "team": "OzemPEEK",
@@ -172962,20 +182368,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 79.45,
       "avg_swing": 5.635,
       "kd": 1.556,
-      "last10_avg_rating": 1.37
-    },
-    {
-      "player_id": 22535,
-      "nick": "dwushka",
-      "team": "HOTU",
-      "country": "Russia",
-      "matches": 2,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 1.37,
-      "avg_adr": 87.3,
-      "avg_kast": 67.95,
-      "avg_swing": 3.365,
-      "kd": 1.173,
       "last10_avg_rating": 1.37
     },
     {
@@ -173133,20 +182525,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.26
     },
     {
-      "player_id": 25138,
-      "nick": "zune",
-      "team": "SemperFi",
-      "country": "Australia",
-      "matches": 2,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 1.26,
-      "avg_adr": 76.75,
-      "avg_kast": 70.45,
-      "avg_swing": 3.065,
-      "kd": 1.029,
-      "last10_avg_rating": 1.26
-    },
-    {
       "player_id": 27053,
       "nick": "BabaNut",
       "team": "Hairy Scary Bandits",
@@ -173172,20 +182550,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 70.65,
       "avg_swing": 1.54,
       "kd": 1.09,
-      "last10_avg_rating": 1.24
-    },
-    {
-      "player_id": 17113,
-      "nick": "szejn",
-      "team": "Glitch",
-      "country": "Poland",
-      "matches": 2,
-      "last_match_at": "2026-12-11T11:30Z",
-      "avg_rating": 1.24,
-      "avg_adr": 79.75,
-      "avg_kast": 79.45,
-      "avg_swing": 2.34,
-      "kd": 1.356,
       "last10_avg_rating": 1.24
     },
     {
@@ -173215,48 +182579,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.23,
       "kd": 1.2,
       "last10_avg_rating": 1.22
-    },
-    {
-      "player_id": 25119,
-      "nick": "aZe",
-      "team": "BIG Academy",
-      "country": "Turkmenistan",
-      "matches": 2,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 1.22,
-      "avg_adr": 74.3,
-      "avg_kast": 68.45,
-      "avg_swing": 1.255,
-      "kd": 1.259,
-      "last10_avg_rating": 1.22
-    },
-    {
-      "player_id": 22062,
-      "nick": "vicu",
-      "team": "IDKName",
-      "country": "Poland",
-      "matches": 2,
-      "last_match_at": "2026-11-29T18:10Z",
-      "avg_rating": 1.215,
-      "avg_adr": 89.8,
-      "avg_kast": 70.0,
-      "avg_swing": 2.0,
-      "kd": 1.059,
-      "last10_avg_rating": 1.215
-    },
-    {
-      "player_id": 20437,
-      "nick": "Brillo",
-      "team": "Glitch",
-      "country": "Sweden",
-      "matches": 2,
-      "last_match_at": "2026-12-11T11:30Z",
-      "avg_rating": 1.205,
-      "avg_adr": 68.0,
-      "avg_kast": 80.8,
-      "avg_swing": 2.36,
-      "kd": 1.167,
-      "last10_avg_rating": 1.205
     },
     {
       "player_id": 9214,
@@ -173371,6 +182693,34 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.16
     },
     {
+      "player_id": 19079,
+      "nick": "Fruitcupx",
+      "team": "Chicken Coop",
+      "country": "United States",
+      "matches": 2,
+      "last_match_at": "2026-12-17T02:00Z",
+      "avg_rating": 1.15,
+      "avg_adr": 82.4,
+      "avg_kast": 71.85,
+      "avg_swing": 0.16,
+      "kd": 1.236,
+      "last10_avg_rating": 1.15
+    },
+    {
+      "player_id": 26683,
+      "nick": "stratefly",
+      "team": "6yuBoJlbl",
+      "country": "Kazakhstan",
+      "matches": 2,
+      "last_match_at": "2026-12-17T07:00Z",
+      "avg_rating": 1.145,
+      "avg_adr": 82.15,
+      "avg_kast": 79.65,
+      "avg_swing": -0.075,
+      "kd": 1.133,
+      "last10_avg_rating": 1.145
+    },
+    {
       "player_id": 21010,
       "nick": "okand",
       "team": "LEO SE",
@@ -173383,20 +182733,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.315,
       "kd": 1.067,
       "last10_avg_rating": 1.135
-    },
-    {
-      "player_id": 20889,
-      "nick": "7Kick",
-      "team": "SemperFi",
-      "country": "Romania",
-      "matches": 2,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 1.13,
-      "avg_adr": 70.85,
-      "avg_kast": 71.95,
-      "avg_swing": 2.74,
-      "kd": 0.972,
-      "last10_avg_rating": 1.13
     },
     {
       "player_id": 15384,
@@ -173455,20 +182791,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.12
     },
     {
-      "player_id": 20114,
-      "nick": "shaiK",
-      "team": "Glitch",
-      "country": "Bulgaria",
-      "matches": 2,
-      "last_match_at": "2026-12-11T11:30Z",
-      "avg_rating": 1.115,
-      "avg_adr": 69.5,
-      "avg_kast": 73.0,
-      "avg_swing": 1.41,
-      "kd": 1.058,
-      "last10_avg_rating": 1.115
-    },
-    {
       "player_id": 26949,
       "nick": "Koda",
       "team": "BTH",
@@ -173480,20 +182802,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 64.0,
       "avg_swing": -0.36,
       "kd": 0.82,
-      "last10_avg_rating": 1.11
-    },
-    {
-      "player_id": 24594,
-      "nick": "miwo",
-      "team": "SemperFi",
-      "country": "Montenegro",
-      "matches": 2,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 1.11,
-      "avg_adr": 82.5,
-      "avg_kast": 71.95,
-      "avg_swing": -1.35,
-      "kd": 1.028,
       "last10_avg_rating": 1.11
     },
     {
@@ -173522,20 +182830,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 68.7,
       "avg_swing": -0.825,
       "kd": 1.167,
-      "last10_avg_rating": 1.1
-    },
-    {
-      "player_id": 24806,
-      "nick": "frontales",
-      "team": "HOTU",
-      "country": "Russia",
-      "matches": 2,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 1.1,
-      "avg_adr": 78.55,
-      "avg_kast": 66.7,
-      "avg_swing": 1.03,
-      "kd": 1.271,
       "last10_avg_rating": 1.1
     },
     {
@@ -173735,6 +183029,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.065
     },
     {
+      "player_id": 22060,
+      "nick": "delle",
+      "team": "Brandbergen Shooters",
+      "country": "Sweden",
+      "matches": 2,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 1.065,
+      "avg_adr": 83.9,
+      "avg_kast": 68.1,
+      "avg_swing": -0.89,
+      "kd": 0.934,
+      "last10_avg_rating": 1.065
+    },
+    {
       "player_id": 27048,
       "nick": "visi0n",
       "team": "The Huns",
@@ -173788,20 +183096,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 66.55,
       "avg_swing": 0.9,
       "kd": 0.902,
-      "last10_avg_rating": 1.045
-    },
-    {
-      "player_id": 25676,
-      "nick": "Hrdina",
-      "team": "BIG Academy",
-      "country": "Slovakia",
-      "matches": 2,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 1.045,
-      "avg_adr": 72.9,
-      "avg_kast": 75.9,
-      "avg_swing": 0.54,
-      "kd": 0.938,
       "last10_avg_rating": 1.045
     },
     {
@@ -174001,20 +183295,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.01
     },
     {
-      "player_id": 18752,
-      "nick": "kade0",
-      "team": "HOTU",
-      "country": "Kazakhstan",
-      "matches": 2,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 1.01,
-      "avg_adr": 66.3,
-      "avg_kast": 82.05,
-      "avg_swing": -0.84,
-      "kd": 0.843,
-      "last10_avg_rating": 1.01
-    },
-    {
       "player_id": 24885,
       "nick": "facer",
       "team": "benched gods",
@@ -174127,20 +183407,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.985
     },
     {
-      "player_id": 16612,
-      "nick": "n0rb3r7",
-      "team": "HOTU",
-      "country": "Russia",
-      "matches": 2,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 0.985,
-      "avg_adr": 71.3,
-      "avg_kast": 67.95,
-      "avg_swing": -2.04,
-      "kd": 0.911,
-      "last10_avg_rating": 0.985
-    },
-    {
       "player_id": 26005,
       "nick": "nedorufe",
       "team": "KAMUI",
@@ -174181,20 +183447,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.455,
       "kd": 1.056,
       "last10_avg_rating": 0.975
-    },
-    {
-      "player_id": 23451,
-      "nick": "Hikomi",
-      "team": "IDKName",
-      "country": "Poland",
-      "matches": 2,
-      "last_match_at": "2026-11-29T18:10Z",
-      "avg_rating": 0.965,
-      "avg_adr": 76.15,
-      "avg_kast": 67.15,
-      "avg_swing": -1.51,
-      "kd": 1.0,
-      "last10_avg_rating": 0.965
     },
     {
       "player_id": 27052,
@@ -174335,20 +183587,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.11,
       "kd": 0.829,
       "last10_avg_rating": 0.94
-    },
-    {
-      "player_id": 18229,
-      "nick": "Jammie",
-      "team": "DesperateGirls",
-      "country": "Kyrgyzstan",
-      "matches": 2,
-      "last_match_at": "2026-11-29T15:00Z",
-      "avg_rating": 0.935,
-      "avg_adr": 72.45,
-      "avg_kast": 68.3,
-      "avg_swing": -1.785,
-      "kd": 0.896,
-      "last10_avg_rating": 0.935
     },
     {
       "player_id": 26519,
@@ -174502,20 +183740,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 62.3,
       "avg_swing": -2.905,
       "kd": 0.81,
-      "last10_avg_rating": 0.915
-    },
-    {
-      "player_id": 21512,
-      "nick": "rud",
-      "team": "Glitch",
-      "country": "Latvia",
-      "matches": 2,
-      "last_match_at": "2026-12-11T11:30Z",
-      "avg_rating": 0.915,
-      "avg_adr": 64.25,
-      "avg_kast": 73.4,
-      "avg_swing": -1.245,
-      "kd": 1.058,
       "last10_avg_rating": 0.915
     },
     {
@@ -174869,34 +184093,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.85
     },
     {
-      "player_id": 21385,
-      "nick": "mizu",
-      "team": "HOTU",
-      "country": "Russia",
-      "matches": 2,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 0.85,
-      "avg_adr": 52.15,
-      "avg_kast": 64.1,
-      "avg_swing": -2.445,
-      "kd": 0.765,
-      "last10_avg_rating": 0.85
-    },
-    {
-      "player_id": 14401,
-      "nick": "Emy",
-      "team": "FlyQuest RED",
-      "country": "United States",
-      "matches": 2,
-      "last_match_at": "2026-11-25T00:00Z",
-      "avg_rating": 0.845,
-      "avg_adr": 68.9,
-      "avg_kast": 72.15,
-      "avg_swing": -2.3,
-      "kd": 0.736,
-      "last10_avg_rating": 0.845
-    },
-    {
       "player_id": 27042,
       "nick": "kenN",
       "team": "Legion",
@@ -175121,6 +184317,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.805
     },
     {
+      "player_id": 22762,
+      "nick": "TIMhehe",
+      "team": "Brandbergen Shooters",
+      "country": "Sweden",
+      "matches": 2,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 0.8,
+      "avg_adr": 72.15,
+      "avg_kast": 65.8,
+      "avg_swing": -3.065,
+      "kd": 0.683,
+      "last10_avg_rating": 0.8
+    },
+    {
       "player_id": 26521,
       "nick": "motya",
       "team": "Young TigeRES",
@@ -175132,6 +184342,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 66.7,
       "avg_swing": -3.755,
       "kd": 0.696,
+      "last10_avg_rating": 0.795
+    },
+    {
+      "player_id": 24759,
+      "nick": "sti",
+      "team": "Maestro",
+      "country": "Korea",
+      "matches": 2,
+      "last_match_at": "2026-12-17T08:40Z",
+      "avg_rating": 0.795,
+      "avg_adr": 60.15,
+      "avg_kast": 54.2,
+      "avg_swing": -2.44,
+      "kd": 0.643,
       "last10_avg_rating": 0.795
     },
     {
@@ -175233,6 +184457,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.77
     },
     {
+      "player_id": 24757,
+      "nick": "Ail",
+      "team": "Maestro",
+      "country": "Korea",
+      "matches": 2,
+      "last_match_at": "2026-12-17T08:40Z",
+      "avg_rating": 0.77,
+      "avg_adr": 56.35,
+      "avg_kast": 64.05,
+      "avg_swing": -2.885,
+      "kd": 0.548,
+      "last10_avg_rating": 0.77
+    },
+    {
       "player_id": 27047,
       "nick": "FR0GGE",
       "team": "Crown City",
@@ -175317,6 +184555,34 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.76
     },
     {
+      "player_id": 12571,
+      "nick": "kurtaliz",
+      "team": "Brandbergen Shooters",
+      "country": "Sweden",
+      "matches": 2,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 0.76,
+      "avg_adr": 57.1,
+      "avg_kast": 58.1,
+      "avg_swing": -2.58,
+      "kd": 0.722,
+      "last10_avg_rating": 0.76
+    },
+    {
+      "player_id": 25684,
+      "nick": "AskM33",
+      "team": "Maestro",
+      "country": "Uzbekistan",
+      "matches": 2,
+      "last_match_at": "2026-12-17T08:40Z",
+      "avg_rating": 0.755,
+      "avg_adr": 66.2,
+      "avg_kast": 44.8,
+      "avg_swing": -4.255,
+      "kd": 0.413,
+      "last10_avg_rating": 0.755
+    },
+    {
       "player_id": 18985,
       "nick": "L4F",
       "team": "Quintessence",
@@ -175384,20 +184650,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 62.25,
       "avg_swing": -3.56,
       "kd": 0.661,
-      "last10_avg_rating": 0.74
-    },
-    {
-      "player_id": 23824,
-      "nick": "74LOR",
-      "team": "SemperFi",
-      "country": "Australia",
-      "matches": 2,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 0.74,
-      "avg_adr": 48.15,
-      "avg_kast": 66.45,
-      "avg_swing": -4.15,
-      "kd": 0.757,
       "last10_avg_rating": 0.74
     },
     {
@@ -175511,20 +184763,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -2.725,
       "kd": 0.554,
       "last10_avg_rating": 0.705
-    },
-    {
-      "player_id": 20244,
-      "nick": "SaVage",
-      "team": "SemperFi",
-      "country": "Australia",
-      "matches": 2,
-      "last_match_at": "2026-12-16T19:35Z",
-      "avg_rating": 0.7,
-      "avg_adr": 55.8,
-      "avg_kast": 60.1,
-      "avg_swing": -4.14,
-      "kd": 0.571,
-      "last10_avg_rating": 0.7
     },
     {
       "player_id": 26937,
@@ -175709,6 +184947,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.62
     },
     {
+      "player_id": 27073,
+      "nick": "HEUG",
+      "team": "Maestro",
+      "country": "Korea",
+      "matches": 2,
+      "last_match_at": "2026-12-17T08:40Z",
+      "avg_rating": 0.615,
+      "avg_adr": 55.35,
+      "avg_kast": 62.7,
+      "avg_swing": -6.595,
+      "kd": 0.489,
+      "last10_avg_rating": 0.615
+    },
+    {
       "player_id": 27045,
       "nick": "Zarose",
       "team": "Crown City",
@@ -175734,6 +184986,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 53.4,
       "avg_swing": -6.305,
       "kd": 0.452,
+      "last10_avg_rating": 0.58
+    },
+    {
+      "player_id": 27072,
+      "nick": "st1ng",
+      "team": "Maestro",
+      "country": "Korea",
+      "matches": 2,
+      "last_match_at": "2026-12-17T08:40Z",
+      "avg_rating": 0.58,
+      "avg_adr": 45.85,
+      "avg_kast": 41.3,
+      "avg_swing": -4.075,
+      "kd": 0.488,
       "last10_avg_rating": 0.58
     },
     {
@@ -175779,6 +185045,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.87
     },
     {
+      "player_id": 22603,
+      "nick": "ManeschijnX",
+      "team": "Netherlands fe",
+      "country": "Netherlands",
+      "matches": 1,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 1.81,
+      "avg_adr": 106.1,
+      "avg_kast": 77.8,
+      "avg_swing": 5.65,
+      "kd": 1.87,
+      "last10_avg_rating": 1.81
+    },
+    {
       "player_id": 20284,
       "nick": "maaryy",
       "team": "Banda Chuya",
@@ -175793,6 +185073,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.73
     },
     {
+      "player_id": 21798,
+      "nick": "Nayomy",
+      "team": "Netherlands fe",
+      "country": "Netherlands",
+      "matches": 1,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 1.7,
+      "avg_adr": 105.7,
+      "avg_kast": 83.3,
+      "avg_swing": 6.48,
+      "kd": 1.591,
+      "last10_avg_rating": 1.7
+    },
+    {
       "player_id": 19225,
       "nick": "yngsamurai",
       "team": "r0s3fr0mh3ll",
@@ -175805,6 +185099,48 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 6.53,
       "kd": 1.629,
       "last10_avg_rating": 1.66
+    },
+    {
+      "player_id": 25292,
+      "nick": "Lieszaaa",
+      "team": "Netherlands fe",
+      "country": "Netherlands",
+      "matches": 1,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 1.62,
+      "avg_adr": 96.0,
+      "avg_kast": 88.9,
+      "avg_swing": 6.34,
+      "kd": 1.455,
+      "last10_avg_rating": 1.62
+    },
+    {
+      "player_id": 22063,
+      "nick": "Hanka",
+      "team": "Poland fe",
+      "country": "Poland",
+      "matches": 1,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 1.62,
+      "avg_adr": 100.4,
+      "avg_kast": 81.1,
+      "avg_swing": 6.26,
+      "kd": 1.85,
+      "last10_avg_rating": 1.62
+    },
+    {
+      "player_id": 22065,
+      "nick": "Angelka",
+      "team": "Poland fe",
+      "country": "Poland",
+      "matches": 1,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 1.6,
+      "avg_adr": 112.3,
+      "avg_kast": 91.9,
+      "avg_swing": 3.43,
+      "kd": 1.909,
+      "last10_avg_rating": 1.6
     },
     {
       "player_id": 26317,
@@ -175833,6 +185169,62 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 7.17,
       "kd": 1.269,
       "last10_avg_rating": 1.59
+    },
+    {
+      "player_id": 22066,
+      "nick": "madss",
+      "team": "USA fe",
+      "country": "United States",
+      "matches": 1,
+      "last_match_at": "2026-12-17T09:10Z",
+      "avg_rating": 1.59,
+      "avg_adr": 102.7,
+      "avg_kast": 82.9,
+      "avg_swing": 3.73,
+      "kd": 1.333,
+      "last10_avg_rating": 1.59
+    },
+    {
+      "player_id": 16341,
+      "nick": "GaBi",
+      "team": "Brazil fe",
+      "country": "Brazil",
+      "matches": 1,
+      "last_match_at": "2026-12-17T09:00Z",
+      "avg_rating": 1.58,
+      "avg_adr": 105.0,
+      "avg_kast": 85.2,
+      "avg_swing": 5.06,
+      "kd": 1.73,
+      "last10_avg_rating": 1.58
+    },
+    {
+      "player_id": 22889,
+      "nick": "olya",
+      "team": "USA fe",
+      "country": "United States",
+      "matches": 1,
+      "last_match_at": "2026-12-17T09:10Z",
+      "avg_rating": 1.56,
+      "avg_adr": 82.5,
+      "avg_kast": 80.0,
+      "avg_swing": 4.89,
+      "kd": 1.733,
+      "last10_avg_rating": 1.56
+    },
+    {
+      "player_id": 21732,
+      "nick": "uhKelsie",
+      "team": "USA fe",
+      "country": "United States",
+      "matches": 1,
+      "last_match_at": "2026-12-17T09:10Z",
+      "avg_rating": 1.49,
+      "avg_adr": 79.7,
+      "avg_kast": 85.7,
+      "avg_swing": 6.11,
+      "kd": 1.429,
+      "last10_avg_rating": 1.49
     },
     {
       "player_id": 20066,
@@ -175919,6 +185311,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.34
     },
     {
+      "player_id": 23463,
+      "nick": "Dani",
+      "team": "Brazil fe",
+      "country": "Brazil",
+      "matches": 1,
+      "last_match_at": "2026-12-17T09:00Z",
+      "avg_rating": 1.33,
+      "avg_adr": 84.3,
+      "avg_kast": 83.6,
+      "avg_swing": 3.13,
+      "kd": 1.324,
+      "last10_avg_rating": 1.33
+    },
+    {
       "player_id": 21831,
       "nick": "zzi",
       "team": "TaiChangGu1",
@@ -176003,6 +185409,34 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.28
     },
     {
+      "player_id": 11215,
+      "nick": "Olga",
+      "team": "Brazil fe",
+      "country": "Brazil",
+      "matches": 1,
+      "last_match_at": "2026-12-17T09:00Z",
+      "avg_rating": 1.28,
+      "avg_adr": 86.9,
+      "avg_kast": 82.0,
+      "avg_swing": 1.49,
+      "kd": 1.263,
+      "last10_avg_rating": 1.28
+    },
+    {
+      "player_id": 27082,
+      "nick": "oreopheliaa",
+      "team": "Indonesia fe",
+      "country": "Indonesia",
+      "matches": 1,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 1.25,
+      "avg_adr": 83.0,
+      "avg_kast": 56.8,
+      "avg_swing": 4.16,
+      "kd": 1.107,
+      "last10_avg_rating": 1.25
+    },
+    {
       "player_id": 24250,
       "nick": "KarmaN",
       "team": "Vexar",
@@ -176070,20 +185504,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 69.0,
       "avg_swing": 2.27,
       "kd": 1.043,
-      "last10_avg_rating": 1.2
-    },
-    {
-      "player_id": 21715,
-      "nick": "flayy",
-      "team": "9INE",
-      "country": "Poland",
-      "matches": 1,
-      "last_match_at": "2026-12-16T12:00Z",
-      "avg_rating": 1.2,
-      "avg_adr": 81.3,
-      "avg_kast": 69.2,
-      "avg_swing": -1.11,
-      "kd": 1.107,
       "last10_avg_rating": 1.2
     },
     {
@@ -176182,6 +185602,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 73.2,
       "avg_swing": 2.71,
       "kd": 1.455,
+      "last10_avg_rating": 1.18
+    },
+    {
+      "player_id": 21796,
+      "nick": "Qiyarah",
+      "team": "Netherlands fe",
+      "country": "Netherlands",
+      "matches": 1,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 1.18,
+      "avg_adr": 74.9,
+      "avg_kast": 86.1,
+      "avg_swing": 0.63,
+      "kd": 1.136,
       "last10_avg_rating": 1.18
     },
     {
@@ -176350,6 +185784,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 75.4,
       "avg_swing": 1.33,
       "kd": 1.022,
+      "last10_avg_rating": 1.12
+    },
+    {
+      "player_id": 21801,
+      "nick": "yungher",
+      "team": "Brazil fe",
+      "country": "Brazil",
+      "matches": 1,
+      "last_match_at": "2026-12-17T09:00Z",
+      "avg_rating": 1.12,
+      "avg_adr": 76.4,
+      "avg_kast": 85.2,
+      "avg_swing": 0.19,
+      "kd": 1.371,
       "last10_avg_rating": 1.12
     },
     {
@@ -176605,17 +186053,17 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.07
     },
     {
-      "player_id": 19079,
-      "nick": "Fruitcupx",
-      "team": "Swole Patrol",
-      "country": "United States",
+      "player_id": 15831,
+      "nick": "D7",
+      "team": "Portugal fe",
+      "country": "Portugal",
       "matches": 1,
-      "last_match_at": "2026-12-06T02:00Z",
+      "last_match_at": "2026-12-17T09:00Z",
       "avg_rating": 1.07,
-      "avg_adr": 73.5,
-      "avg_kast": 73.2,
-      "avg_swing": -0.79,
-      "kd": 1.185,
+      "avg_adr": 74.3,
+      "avg_kast": 75.4,
+      "avg_swing": -0.04,
+      "kd": 0.872,
       "last10_avg_rating": 1.07
     },
     {
@@ -176728,6 +186176,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 69.6,
       "avg_swing": 0.45,
       "kd": 0.979,
+      "last10_avg_rating": 1.05
+    },
+    {
+      "player_id": 17622,
+      "nick": "Wolffe",
+      "team": "Chicken Coop",
+      "country": "United States",
+      "matches": 1,
+      "last_match_at": "2026-12-17T02:00Z",
+      "avg_rating": 1.05,
+      "avg_adr": 69.9,
+      "avg_kast": 65.9,
+      "avg_swing": 0.1,
+      "kd": 0.963,
       "last10_avg_rating": 1.05
     },
     {
@@ -176871,6 +186333,48 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.0
     },
     {
+      "player_id": 22605,
+      "nick": "CatyJones",
+      "team": "Portugal fe",
+      "country": "Portugal",
+      "matches": 1,
+      "last_match_at": "2026-12-17T09:00Z",
+      "avg_rating": 1.0,
+      "avg_adr": 75.8,
+      "avg_kast": 59.0,
+      "avg_swing": -0.59,
+      "kd": 0.882,
+      "last10_avg_rating": 1.0
+    },
+    {
+      "player_id": 18677,
+      "nick": "Emerald",
+      "team": "France fe",
+      "country": "France",
+      "matches": 1,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 1.0,
+      "avg_adr": 75.1,
+      "avg_kast": 66.7,
+      "avg_swing": -1.7,
+      "kd": 0.931,
+      "last10_avg_rating": 1.0
+    },
+    {
+      "player_id": 16764,
+      "nick": "Zana",
+      "team": "Portugal fe",
+      "country": "Portugal",
+      "matches": 1,
+      "last_match_at": "2026-12-17T09:00Z",
+      "avg_rating": 0.99,
+      "avg_adr": 65.1,
+      "avg_kast": 68.9,
+      "avg_swing": 0.98,
+      "kd": 0.833,
+      "last10_avg_rating": 0.99
+    },
+    {
       "player_id": 25011,
       "nick": "dan4o",
       "team": "Omega",
@@ -176910,6 +186414,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 70.0,
       "avg_swing": -0.8,
       "kd": 1.091,
+      "last10_avg_rating": 0.98
+    },
+    {
+      "player_id": 27083,
+      "nick": "margeaux",
+      "team": "Indonesia fe",
+      "country": "Indonesia",
+      "matches": 1,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 0.98,
+      "avg_adr": 83.2,
+      "avg_kast": 64.9,
+      "avg_swing": -3.48,
+      "kd": 0.853,
       "last10_avg_rating": 0.98
     },
     {
@@ -176980,6 +186498,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 65.6,
       "avg_swing": -0.19,
       "kd": 0.787,
+      "last10_avg_rating": 0.96
+    },
+    {
+      "player_id": 21800,
+      "nick": "poppins",
+      "team": "Brazil fe",
+      "country": "Brazil",
+      "matches": 1,
+      "last_match_at": "2026-12-17T09:00Z",
+      "avg_rating": 0.96,
+      "avg_adr": 65.9,
+      "avg_kast": 83.6,
+      "avg_swing": -2.47,
+      "kd": 1.0,
       "last10_avg_rating": 0.96
     },
     {
@@ -177193,6 +186725,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.92
     },
     {
+      "player_id": 27081,
+      "nick": "kitosyy",
+      "team": "Kyrgyzstan fe",
+      "country": "Kyrgyzstan",
+      "matches": 1,
+      "last_match_at": "2026-12-17T09:10Z",
+      "avg_rating": 0.92,
+      "avg_adr": 69.4,
+      "avg_kast": 60.0,
+      "avg_swing": -0.95,
+      "kd": 0.759,
+      "last10_avg_rating": 0.92
+    },
+    {
       "player_id": 22759,
       "nick": "jocab",
       "team": "FOKUS",
@@ -177232,6 +186778,34 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 69.5,
       "avg_swing": -1.65,
       "kd": 0.795,
+      "last10_avg_rating": 0.9
+    },
+    {
+      "player_id": 1656,
+      "nick": "Monkey D Julie",
+      "team": "France fe",
+      "country": "France",
+      "matches": 1,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 0.9,
+      "avg_adr": 83.7,
+      "avg_kast": 69.4,
+      "avg_swing": -3.82,
+      "kd": 0.794,
+      "last10_avg_rating": 0.9
+    },
+    {
+      "player_id": 21727,
+      "nick": "LETi",
+      "team": "Poland fe",
+      "country": "Poland",
+      "matches": 1,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 0.9,
+      "avg_adr": 62.7,
+      "avg_kast": 83.8,
+      "avg_swing": -2.17,
+      "kd": 0.957,
       "last10_avg_rating": 0.9
     },
     {
@@ -177431,6 +187005,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.87
     },
     {
+      "player_id": 24527,
+      "nick": "jared",
+      "team": "Chicken Coop",
+      "country": "United States",
+      "matches": 1,
+      "last_match_at": "2026-12-17T02:00Z",
+      "avg_rating": 0.87,
+      "avg_adr": 51.3,
+      "avg_kast": 63.6,
+      "avg_swing": -0.16,
+      "kd": 0.8,
+      "last10_avg_rating": 0.87
+    },
+    {
       "player_id": 20432,
       "nick": "vAloN",
       "team": "Illyrians",
@@ -177456,20 +187044,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 62.7,
       "avg_swing": -2.67,
       "kd": 0.788,
-      "last10_avg_rating": 0.86
-    },
-    {
-      "player_id": 23338,
-      "nick": "Beccie",
-      "team": "9INE",
-      "country": "Denmark",
-      "matches": 1,
-      "last_match_at": "2026-12-16T12:00Z",
-      "avg_rating": 0.86,
-      "avg_adr": 55.6,
-      "avg_kast": 61.5,
-      "avg_swing": -0.69,
-      "kd": 0.643,
       "last10_avg_rating": 0.86
     },
     {
@@ -177526,6 +187100,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 63.8,
       "avg_swing": -3.39,
       "kd": 0.706,
+      "last10_avg_rating": 0.84
+    },
+    {
+      "player_id": 27077,
+      "nick": "lekas",
+      "team": "Portugal fe",
+      "country": "Portugal",
+      "matches": 1,
+      "last_match_at": "2026-12-17T09:00Z",
+      "avg_rating": 0.84,
+      "avg_adr": 62.1,
+      "avg_kast": 60.7,
+      "avg_swing": -1.8,
+      "kd": 0.647,
       "last10_avg_rating": 0.84
     },
     {
@@ -177739,6 +187327,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.8
     },
     {
+      "player_id": 9984,
+      "nick": "Missy",
+      "team": "Netherlands fe",
+      "country": "Netherlands",
+      "matches": 1,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 0.8,
+      "avg_adr": 55.1,
+      "avg_kast": 66.7,
+      "avg_swing": -1.71,
+      "kd": 0.64,
+      "last10_avg_rating": 0.8
+    },
+    {
       "player_id": 25880,
       "nick": "ryn",
       "team": "Celestial",
@@ -177764,20 +187366,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 58.2,
       "avg_swing": -3.43,
       "kd": 0.733,
-      "last10_avg_rating": 0.79
-    },
-    {
-      "player_id": 2898,
-      "nick": "raalz",
-      "team": "9INE",
-      "country": "Denmark",
-      "matches": 1,
-      "last_match_at": "2026-12-16T12:00Z",
-      "avg_rating": 0.79,
-      "avg_adr": 60.3,
-      "avg_kast": 59.0,
-      "avg_swing": -4.49,
-      "kd": 0.793,
       "last10_avg_rating": 0.79
     },
     {
@@ -177949,6 +187537,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.77
     },
     {
+      "player_id": 27087,
+      "nick": "SiA",
+      "team": "France fe",
+      "country": "France",
+      "matches": 1,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 0.77,
+      "avg_adr": 67.3,
+      "avg_kast": 52.8,
+      "avg_swing": -3.76,
+      "kd": 0.625,
+      "last10_avg_rating": 0.77
+    },
+    {
       "player_id": 21093,
       "nick": "sava9e",
       "team": "FarmVille",
@@ -178103,6 +187705,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.74
     },
     {
+      "player_id": 27078,
+      "nick": "nomercyvec",
+      "team": "Kyrgyzstan fe",
+      "country": "Kyrgyzstan",
+      "matches": 1,
+      "last_match_at": "2026-12-17T09:10Z",
+      "avg_rating": 0.74,
+      "avg_adr": 63.7,
+      "avg_kast": 62.9,
+      "avg_swing": -5.21,
+      "kd": 0.724,
+      "last10_avg_rating": 0.74
+    },
+    {
       "player_id": 24149,
       "nick": "Schwarz",
       "team": "ex-ENCE",
@@ -178145,17 +187761,31 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.73
     },
     {
-      "player_id": 22762,
-      "nick": "TIMhehe",
-      "team": "Brandbergen Shooters",
-      "country": "Sweden",
+      "player_id": 21793,
+      "nick": "Kaoday",
+      "team": "France fe",
+      "country": "France",
       "matches": 1,
-      "last_match_at": "2026-12-16T13:00Z",
+      "last_match_at": "2026-12-17T12:00Z",
       "avg_rating": 0.73,
-      "avg_adr": 72.1,
-      "avg_kast": 56.2,
-      "avg_swing": -4.16,
-      "kd": 0.556,
+      "avg_adr": 72.5,
+      "avg_kast": 61.1,
+      "avg_swing": -4.51,
+      "kd": 0.69,
+      "last10_avg_rating": 0.73
+    },
+    {
+      "player_id": 27084,
+      "nick": "aphrolyn",
+      "team": "Indonesia fe",
+      "country": "Indonesia",
+      "matches": 1,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 0.73,
+      "avg_adr": 49.4,
+      "avg_kast": 51.4,
+      "avg_swing": -1.07,
+      "kd": 0.471,
       "last10_avg_rating": 0.73
     },
     {
@@ -178187,6 +187817,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.72
     },
     {
+      "player_id": 7253,
+      "nick": "steel",
+      "team": "Without a Roof",
+      "country": "Canada",
+      "matches": 1,
+      "last_match_at": "2026-12-16T23:35Z",
+      "avg_rating": 0.72,
+      "avg_adr": 47.9,
+      "avg_kast": 70.0,
+      "avg_swing": -4.03,
+      "kd": 0.651,
+      "last10_avg_rating": 0.72
+    },
+    {
       "player_id": 21115,
       "nick": "Sprayy",
       "team": "Fuzos",
@@ -178198,6 +187842,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 52.8,
       "avg_swing": -5.64,
       "kd": 0.517,
+      "last10_avg_rating": 0.71
+    },
+    {
+      "player_id": 24679,
+      "nick": "Crisp",
+      "team": "Chicken Coop",
+      "country": "United States",
+      "matches": 1,
+      "last_match_at": "2026-12-17T02:00Z",
+      "avg_rating": 0.71,
+      "avg_adr": 58.9,
+      "avg_kast": 65.9,
+      "avg_swing": -4.98,
+      "kd": 0.667,
       "last10_avg_rating": 0.71
     },
     {
@@ -178226,6 +187884,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 57.7,
       "avg_swing": -3.97,
       "kd": 0.789,
+      "last10_avg_rating": 0.7
+    },
+    {
+      "player_id": 21849,
+      "nick": "ASTRA",
+      "team": "France fe",
+      "country": "France",
+      "matches": 1,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 0.7,
+      "avg_adr": 69.7,
+      "avg_kast": 52.8,
+      "avg_swing": -4.17,
+      "kd": 0.633,
       "last10_avg_rating": 0.7
     },
     {
@@ -178285,34 +187957,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.67
     },
     {
-      "player_id": 20637,
-      "nick": "b1elany",
-      "team": "9INE",
-      "country": "Poland",
-      "matches": 1,
-      "last_match_at": "2026-12-16T12:00Z",
-      "avg_rating": 0.67,
-      "avg_adr": 52.0,
-      "avg_kast": 59.0,
-      "avg_swing": -3.47,
-      "kd": 0.536,
-      "last10_avg_rating": 0.67
-    },
-    {
-      "player_id": 22060,
-      "nick": "delle",
-      "team": "Brandbergen Shooters",
-      "country": "Sweden",
-      "matches": 1,
-      "last_match_at": "2026-12-16T13:00Z",
-      "avg_rating": 0.67,
-      "avg_adr": 70.4,
-      "avg_kast": 53.1,
-      "avg_swing": -5.48,
-      "kd": 0.483,
-      "last10_avg_rating": 0.67
-    },
-    {
       "player_id": 21265,
       "nick": "sNx",
       "team": "Walczaki",
@@ -178369,20 +188013,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.65
     },
     {
-      "player_id": 12571,
-      "nick": "kurtaliz",
-      "team": "Brandbergen Shooters",
-      "country": "Sweden",
-      "matches": 1,
-      "last_match_at": "2026-12-16T13:00Z",
-      "avg_rating": 0.65,
-      "avg_adr": 49.3,
-      "avg_kast": 53.1,
-      "avg_swing": -3.53,
-      "kd": 0.556,
-      "last10_avg_rating": 0.65
-    },
-    {
       "player_id": 14294,
       "nick": "hazr",
       "team": "Ground Zero",
@@ -178395,20 +188025,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -4.8,
       "kd": 0.538,
       "last10_avg_rating": 0.65
-    },
-    {
-      "player_id": 20090,
-      "nick": "Zyphon",
-      "team": "9INE",
-      "country": "Denmark",
-      "matches": 1,
-      "last_match_at": "2026-12-16T12:00Z",
-      "avg_rating": 0.64,
-      "avg_adr": 61.7,
-      "avg_kast": 56.4,
-      "avg_swing": -2.85,
-      "kd": 0.441,
-      "last10_avg_rating": 0.64
     },
     {
       "player_id": 21841,
@@ -178481,6 +188097,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.62
     },
     {
+      "player_id": 22794,
+      "nick": "Drop",
+      "team": "Chicken Coop",
+      "country": "Canada",
+      "matches": 1,
+      "last_match_at": "2026-12-17T02:00Z",
+      "avg_rating": 0.62,
+      "avg_adr": 59.2,
+      "avg_kast": 61.4,
+      "avg_swing": -6.18,
+      "kd": 0.636,
+      "last10_avg_rating": 0.62
+    },
+    {
       "player_id": 25667,
       "nick": "ledzh1t",
       "team": "Azuolas",
@@ -178534,6 +188164,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 63.9,
       "avg_swing": -7.32,
       "kd": 0.633,
+      "last10_avg_rating": 0.6
+    },
+    {
+      "player_id": 20166,
+      "nick": "Aida",
+      "team": "Portugal fe",
+      "country": "Portugal",
+      "matches": 1,
+      "last_match_at": "2026-12-17T09:00Z",
+      "avg_rating": 0.6,
+      "avg_adr": 55.0,
+      "avg_kast": 67.2,
+      "avg_swing": -5.94,
+      "kd": 0.481,
       "last10_avg_rating": 0.6
     },
     {
@@ -178663,6 +188307,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.54
     },
     {
+      "player_id": 27080,
+      "nick": "Destroy zloy",
+      "team": "Kyrgyzstan fe",
+      "country": "Kyrgyzstan",
+      "matches": 1,
+      "last_match_at": "2026-12-17T09:10Z",
+      "avg_rating": 0.54,
+      "avg_adr": 52.9,
+      "avg_kast": 48.6,
+      "avg_swing": -4.98,
+      "kd": 0.452,
+      "last10_avg_rating": 0.54
+    },
+    {
       "player_id": 24835,
       "nick": "n0rths",
       "team": "Lazer Cats",
@@ -178705,6 +188363,34 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.52
     },
     {
+      "player_id": 27079,
+      "nick": "rumethis",
+      "team": "Kyrgyzstan fe",
+      "country": "Kyrgyzstan",
+      "matches": 1,
+      "last_match_at": "2026-12-17T09:10Z",
+      "avg_rating": 0.52,
+      "avg_adr": 60.0,
+      "avg_kast": 48.6,
+      "avg_swing": -6.76,
+      "kd": 0.419,
+      "last10_avg_rating": 0.52
+    },
+    {
+      "player_id": 27086,
+      "nick": "crescents",
+      "team": "Indonesia fe",
+      "country": "Indonesia",
+      "matches": 1,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 0.52,
+      "avg_adr": 48.4,
+      "avg_kast": 51.4,
+      "avg_swing": -4.4,
+      "kd": 0.394,
+      "last10_avg_rating": 0.52
+    },
+    {
       "player_id": 16668,
       "nick": "Kingfisher",
       "team": "MARKandLARRY",
@@ -178744,6 +188430,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 54.8,
       "avg_swing": -9.62,
       "kd": 0.333,
+      "last10_avg_rating": 0.45
+    },
+    {
+      "player_id": 27085,
+      "nick": "Naove",
+      "team": "Indonesia fe",
+      "country": "Indonesia",
+      "matches": 1,
+      "last_match_at": "2026-12-17T12:00Z",
+      "avg_rating": 0.45,
+      "avg_adr": 54.2,
+      "avg_kast": 54.1,
+      "avg_swing": -8.87,
+      "kd": 0.382,
       "last10_avg_rating": 0.45
     },
     {
