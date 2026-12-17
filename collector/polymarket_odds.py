@@ -83,6 +83,11 @@ def market_key(market: dict[str, Any]) -> str | None:
     if kind == "child_moneyline":
         found = MAP_TITLE.search(str(market.get("groupItemTitle") or market.get("question") or ""))
         return f"map{found.group(1)}" if found else None
+    if kind == "totals":  # number of maps played, e.g. "O/U 2.5 Games"
+        line = _num(market.get("line"))
+        outcomes = [str(o).lower() for o in _list(market.get("outcomes"))]
+        if line is not None and outcomes == ["over", "under"]:
+            return f"total{line:g}"
     return None
 
 
@@ -129,7 +134,7 @@ def normalize_event(event: dict[str, Any], now: datetime) -> dict[str, Any] | No
         return None
     # a map market lists the teams in its own order; flip it to the match market's order
     for key, m in list(markets.items()):
-        if key == "match":
+        if key == "match" or key.startswith("total"):
             continue
         if m["outcomes"] == [team_b, team_a]:
             m["outcomes"] = [team_a, team_b]

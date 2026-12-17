@@ -115,3 +115,82 @@ body { font-size: 15.5px; line-height: 1.45; }
 .sticky-head { max-height: 78vh; overflow: auto; }
 .sticky-head thead th { position: sticky; top: 0; z-index: 2; background: #f6f9fd; box-shadow: inset 0 -1px 0 #e3eaf3; }
 .sticky-head thead th small { display: block; font-size: 10.5px; font-weight: 600; letter-spacing: .3px; color: #9aa7b7; text-transform: none; }
+
+/* ---- tidy tables: header aligned with its column, steady column widths ---- */
+.compare-table { table-layout: fixed; }
+.compare-table th:first-child, .compare-table td:first-child { width: 34%; text-align: left; }
+.compare-table th, .compare-table td { vertical-align: middle; }
+.compare-table td:not(:first-child), .compare-table th:not(:first-child) { text-align: center; }
+.compare-table td:first-child { color: #4a6280; font-weight: 600; }
+.compare-table td:first-child small { font-weight: 400; }
+.value-table th, .history-table th { white-space: nowrap; }
+.src-ok { color: #2f4a6b; }
+.src-bad { color: #c4524f; }
+.src-neutral { color: #8b99ab; font-weight: 500 !important; }
+.show-more { text-align: center; padding: 12px 0 2px; }
+.price-line-wrap { margin-top: 10px; background: #f8fbff; border-radius: 8px; padding: 8px 10px 4px; }
+.price-line-labels { display: flex; justify-content: space-between; font-size: 11.5px; color: #8b99ab; }
+.price-line-labels b { margin-left: 6px; color: #2b4565; font-size: 13px; }
+.price-line { width: 100%; height: 64px; background: none; margin: 0; }
+.outcome-grid > div b { font-size: 17px; }
+
+/* ---- phones: wide tables become stacked cards ---- */
+@media (max-width: 760px) {
+  .main-area { padding: 0 14px 24px; }
+  .detail-tabs { margin-right: 0; padding-right: 0; }
+  .match-table, .value-table, .history-table { min-width: 0 !important; }
+  .match-table thead, .value-table thead, .history-table thead { display: none; }
+  .match-table tbody tr, .value-table tbody tr, .history-table tbody tr { display: grid; gap: 6px 12px; padding: 12px 4px; border-bottom: 1px solid #edf1f6; }
+  .match-table td, .value-table td, .history-table td { display: block; padding: 0 !important; border: 0 !important; }
+  .sticky-head { max-height: none; overflow: visible; }
+
+  .match-table tbody tr { grid-template-columns: 58px 1fr; }
+  .match-table td:nth-child(1) { grid-row: 1 / 3; }
+  .match-table td:nth-child(2) { grid-column: 2; }
+  .match-table td:nth-child(3) { grid-column: 2; }
+  .match-table td:nth-child(4) { display: none; }
+  .match-table td:nth-child(5), .match-table td:nth-child(6) { grid-column: 1 / -1; }
+  .match-table td:nth-child(6) .odds-stack { flex-direction: row; flex-wrap: wrap; align-items: center; }
+  .match-table td:nth-child(7) { display: none; }
+  .match-table .team-pair { white-space: normal; flex-wrap: wrap; }
+
+  .value-table tbody tr { grid-template-columns: repeat(3, 1fr); }
+  .value-table td:nth-child(1) { grid-column: 1; }
+  .value-table td:nth-child(2) { grid-column: 2 / -1; }
+  .value-table td:nth-child(3) { grid-column: 1 / -1; color: #6d7f95; font-size: 13px; }
+  .value-table td:nth-child(7) { grid-column: 1 / -1; }
+  .value-table td:nth-child(4)::before, .value-table td:nth-child(5)::before, .value-table td:nth-child(6)::before,
+  .history-table td:nth-child(3)::before, .history-table td:nth-child(4)::before, .history-table td:nth-child(5)::before,
+  .history-table td:nth-child(6)::before, .history-table td:nth-child(7)::before {
+    display: block; font-size: 10.5px; font-weight: 800; letter-spacing: .6px; color: #9aa7b7; text-transform: uppercase; margin-bottom: 2px; }
+  .value-table td:nth-child(4)::before { content: 'Odds'; }
+  .value-table td:nth-child(5)::before { content: 'Model odds'; }
+  .value-table td:nth-child(6)::before { content: 'Value'; }
+
+  .history-table tbody tr { grid-template-columns: repeat(3, 1fr); }
+  .history-table td:nth-child(1) { grid-column: 1; }
+  .history-table td:nth-child(2) { grid-column: 2 / -1; }
+  .history-table td:nth-child(6), .history-table td:nth-child(7) { grid-column: span 3; }
+  .history-table td:nth-child(8) { grid-column: 1 / -1; }
+  .history-table td:nth-child(3)::before { content: 'Model'; }
+  .history-table td:nth-child(4)::before { content: 'Polymarket'; }
+  .history-table td:nth-child(5)::before { content: 'Bookmaker'; }
+  .history-table td:nth-child(6)::before { content: 'Result'; }
+  .history-table td:nth-child(7)::before { content: 'Value bet'; }
+
+  .compare-table th, .compare-table td { padding: 9px 5px !important; font-size: 12.5px; white-space: normal !important; }
+  .compare-table { table-layout: auto; }
+  .compare-table th { font-size: 10.5px !important; letter-spacing: .3px; }
+  .compare-table th:first-child, .compare-table td:first-child { width: 30%; }
+  #view-match-detail .map-table:not(.map-pool-table) { min-width: 0 !important; }
+  .detail-top-grid { grid-template-columns: 1fr !important; }
+  .team-compare { grid-template-columns: 1fr 1fr; }
+  .flow-grid, .map-chance-grid, .map-gallery { grid-template-columns: 1fr 1fr; }
+  .filter-bar select { flex: 1 1 45%; }
+}
+@media (max-width: 420px) {
+  .flow-grid, .map-chance-grid { grid-template-columns: 1fr; }
+}
+#view-match-detail .compare-table th:not(:first-child), #view-match-detail .compare-table td:not(:first-child),
+.workspace-content .compare-table th:not(:first-child) { text-align: center; }
+#view-match-detail .compare-table th:first-child { text-align: left; }

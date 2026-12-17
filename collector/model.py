@@ -379,7 +379,7 @@ def cached_tuning(root: Path, results: list[dict[str, Any]], rankings: list[dict
     so it runs once per UTC day; the other runs of the day reuse its choice and its holdout numbers."""
     path = root / TUNING_CACHE
     signature = {"version": MODEL_VERSION, "grid": [list(g) for g in BT_GRID], "slopes": list(RANK_SLOPES),
-                 "ranking_weeks": len(rankings or [])}
+                 "ranking_weeks": len(rankings or []), "checks": 1}
     cached = read_json(path)
     if (isinstance(cached, dict) and cached.get("day") == now.strftime("%Y-%m-%d")
             and cached.get("signature") == signature and cached.get("result")):
@@ -388,12 +388,30 @@ def cached_tuning(root: Path, results: list[dict[str, Any]], rankings: list[dict
         return tuple(r["params"]), r["backtest"], info, r["split_index"]
     params, backtest, tuning, split = tune_bt(results, rankings)
     try:
+        tuning["deciders"] = decider_check(results, params)
+    except Exception as exc:  # a diagnostic only; never block the build
+        LOG.warning("Decider check failed: %s", exc)
+    try:
         path.write_text(json.dumps({"day": now.strftime("%Y-%m-%d"), "computed_at": iso(now), "signature": signature,
                                     "result": {"params": list(params), "backtest": backtest, "tuning": tuning,
                                                "split_index": split}}, indent=1) + "\n", encoding="utf-8")
     except OSError as exc:
         LOG.warning("Could not write %s: %s", path, exc)
     return params, backtest, tuning, split
+
+
+def decider_check(results: list[dict[str, Any]], params) -> dict[str, Any]:
+    """How often finished BO3s went to a third map vs the model's prediction (maps treated as independent),
+    on the later 40% of matches, each predicted only from earlier results."""
+    half_life, prior_sd = params[0], params[1]
+    start = int(len(results) * 0.6)
+    evals = chronological(results, half_life, prior_sd, MIN_GAMES, start, p_series)
+    rows = [(e["pm"], e["row"]["score_a"] + e["row"]["score_b"] == 3) for e in evals
+            if e["row"].get("best_of") == 3 and (e["row"].get("score_a"), e["row"].get("score_b")) in ((2, 0), (2, 1), (1, 2), (0, 2))]
+    if not rows:
+        return {"matches": 0}
+    return {"matches": len(rows), "predicted_rate": round(sum(2 * pm * (1 - pm) for pm, _ in rows) / len(rows), 3),
+            "actual_rate": round(sum(d for _, d in rows) / len(rows), 3)}
 
 
 def _summary(m: dict[str, Any]) -> dict[str, Any]:
@@ -433,6 +451,21 @@ def orient_market(market: dict[str, Any], flipped: bool) -> dict[str, Any]:
         out["ask_a"] = round(1 - bid, 4) if bid is not None else None
         out["mid_a"] = round(1 - mid, 4) if mid is not None else None
     return out
+
+
+def over_probability(outcomes: dict[str, float], line: float) -> float | None:
+    """P(more maps than `line`) from the series score distribution, e.g. {'2-0': .4, '2-1': .25, ...}."""
+    if not outcomes:
+        return None
+    total = 0.0
+    for score, prob in outcomes.items():
+        try:
+            a, b = (int(x) for x in score.split("-"))
+        except ValueError:
+            return None
+        if a + b > line:
+            total += prob
+    return round(total, 4)
 
 
 def value_of(p_a: float, market: dict[str, Any]) -> dict[str, Any] | None:
@@ -499,11 +532,16 @@ def attach_markets(fixtures: list[dict[str, Any]], odds: Any, history: Any = Non
         history_ = orient_history(hist.get(event.get("id")), event, flipped)
         markets = {}
         for key, raw in (event.get("markets") or {}).items():
-            m = orient_market(raw, flipped)
+            total = key.startswith("total")
+            m = orient_market(raw, False if total else flipped)   # totals: side a is "Over", independent of teams
             m["in_play"] = in_play
             pred = fixture.get("prediction")
-            if pred:
+            p = None
+            if pred and total:
+                p = over_probability(pred.get("outcomes") or {}, float(key[5:]))
+            elif pred:
                 p = pred["series_a"] if key == "match" else pred["map_a"]
+            if p is not None:
                 m["model_a"] = round(p, 4)
                 # the model is a pre-match number: in-play prices are never compared with it
                 m["value"] = None if in_play else value_of(p, m)
@@ -681,8 +719,12 @@ def opportunities(fixtures: list[dict[str, Any]], now: datetime) -> list[dict[st
             side = v["pick"]
             if v[side]["edge"] < VALUE_MIN_EDGE or not value_allowed(v[side]["decimal_odds"], f):
                 continue
-            out.append({"fixture_id": f["id"], "market": key, "source": "polymarket", "team": f["team_a"] if side == "a" else f["team_b"],
-                        "opponent": f["team_b"] if side == "a" else f["team_a"], "side": side,
+            if key.startswith("total"):
+                team, opponent = ("Over " if side == "a" else "Under ") + key[5:] + " maps", f["team_a"] + " vs " + f["team_b"]
+            else:
+                team, opponent = (f["team_a"], f["team_b"]) if side == "a" else (f["team_b"], f["team_a"])
+            out.append({"fixture_id": f["id"], "market": key, "source": "polymarket", "team": team,
+                        "opponent": opponent, "side": side,
                         "model": round(m["model_a"] if side == "a" else 1 - m["model_a"], 4),
                         "mid": (m["mid_a"] if side == "a" else round(1 - m["mid_a"], 4)) if m.get("mid_a") is not None else None,
                         **v[side], "liquidity": m.get("liquidity"), "starts_at": f.get("starts_at"),
