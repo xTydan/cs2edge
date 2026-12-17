@@ -2,7 +2,7 @@ window.CS2EDGE_HLTV_DATA = {
   "schema_version": 3,
   "project": "CS2EDGE",
   "source": "HLTV owner-supplied exports",
-  "collected_at": "2026-12-17T20:35:15+00:00",
+  "collected_at": "2026-12-17T21:26:40+00:00",
   "data_status": "imported_snapshot",
   "match_count": 850,
   "team_count": 222,
@@ -274,7 +274,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400165",
@@ -477,7 +477,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400166",
@@ -680,7 +680,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400167",
@@ -877,7 +877,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400257",
@@ -1074,7 +1074,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400258",
@@ -1271,7 +1271,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400259",
@@ -1340,7 +1340,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400260",
@@ -1543,7 +1543,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400261",
@@ -1740,7 +1740,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400262",
@@ -1937,7 +1937,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400263",
@@ -2134,7 +2134,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400264",
@@ -2331,7 +2331,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400265",
@@ -2534,7 +2534,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400266",
@@ -2737,7 +2737,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400267",
@@ -2934,7 +2934,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400268",
@@ -3137,7 +3137,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400269",
@@ -3334,7 +3334,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400270",
@@ -3542,7 +3542,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400271",
@@ -3739,7 +3739,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400272",
@@ -3942,7 +3942,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400273",
@@ -4139,7 +4139,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400274",
@@ -4342,7 +4342,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400275",
@@ -4539,7 +4539,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400276",
@@ -4742,7 +4742,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400277",
@@ -4939,7 +4939,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400278",
@@ -5136,7 +5136,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400279",
@@ -5339,7 +5339,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400280",
@@ -5536,7 +5536,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400283",
@@ -5733,7 +5733,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400284",
@@ -5930,7 +5930,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400285",
@@ -6127,7 +6127,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400286",
@@ -6330,7 +6330,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400351",
@@ -6533,7 +6533,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400352",
@@ -6736,7 +6736,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400353",
@@ -6939,7 +6939,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400354",
@@ -7136,7 +7136,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400355",
@@ -7339,7 +7339,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400356",
@@ -7542,7 +7542,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400357",
@@ -7739,7 +7739,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400358",
@@ -7936,7 +7936,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400359",
@@ -8139,7 +8139,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400360",
@@ -8347,7 +8347,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400361",
@@ -8550,7 +8550,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400362",
@@ -8753,7 +8753,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400363",
@@ -8950,7 +8950,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400364",
@@ -9147,7 +9147,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400365",
@@ -9344,7 +9344,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400366",
@@ -9535,7 +9535,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400367",
@@ -9732,7 +9732,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400368",
@@ -9935,7 +9935,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400369",
@@ -10132,7 +10132,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400370",
@@ -10329,7 +10329,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400371",
@@ -10355,7 +10355,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400372",
@@ -10558,7 +10558,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400373",
@@ -10755,7 +10755,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400374",
@@ -10952,7 +10952,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400399",
@@ -11155,7 +11155,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400400",
@@ -11358,7 +11358,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400401",
@@ -11555,7 +11555,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400402",
@@ -11758,7 +11758,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400403",
@@ -11972,7 +11972,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400404",
@@ -12175,7 +12175,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400405",
@@ -12372,7 +12372,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400406",
@@ -12575,7 +12575,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400407",
@@ -12772,7 +12772,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400408",
@@ -12975,7 +12975,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400409",
@@ -13172,7 +13172,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400410",
@@ -13375,7 +13375,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400419",
@@ -13572,7 +13572,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400420",
@@ -13769,7 +13769,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400421",
@@ -13972,7 +13972,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400422",
@@ -14169,7 +14169,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400423",
@@ -14366,7 +14366,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400440",
@@ -14563,7 +14563,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400441",
@@ -14766,7 +14766,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400442",
@@ -14963,7 +14963,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400443",
@@ -15160,7 +15160,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400444",
@@ -15363,7 +15363,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400445",
@@ -15566,7 +15566,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400446",
@@ -15763,7 +15763,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400447",
@@ -15966,7 +15966,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400448",
@@ -16169,7 +16169,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400449",
@@ -16378,7 +16378,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400494",
@@ -16569,7 +16569,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400495",
@@ -16760,7 +16760,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400496",
@@ -16951,7 +16951,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400497",
@@ -17142,7 +17142,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400498",
@@ -17333,7 +17333,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400499",
@@ -17524,7 +17524,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400500",
@@ -17715,7 +17715,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400501",
@@ -17906,7 +17906,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400502",
@@ -18109,7 +18109,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400518",
@@ -18306,7 +18306,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400519",
@@ -18503,7 +18503,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400520",
@@ -18706,7 +18706,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400521",
@@ -18909,7 +18909,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400522",
@@ -19106,7 +19106,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400523",
@@ -19309,7 +19309,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400524",
@@ -19512,7 +19512,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400525",
@@ -19715,7 +19715,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400526",
@@ -19918,7 +19918,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400527",
@@ -20115,7 +20115,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400528",
@@ -20318,7 +20318,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400529",
@@ -20521,7 +20521,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400530",
@@ -20724,7 +20724,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400539",
@@ -20927,7 +20927,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400544",
@@ -21124,7 +21124,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400545",
@@ -21321,7 +21321,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400546",
@@ -21518,7 +21518,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400547",
@@ -21721,7 +21721,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400548",
@@ -21918,7 +21918,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400549",
@@ -22133,7 +22133,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400550",
@@ -22330,7 +22330,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400551",
@@ -22533,7 +22533,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400552",
@@ -22730,7 +22730,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400553",
@@ -22933,7 +22933,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400554",
@@ -23136,7 +23136,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400555",
@@ -23333,7 +23333,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400556",
@@ -23530,7 +23530,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400557",
@@ -23721,7 +23721,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400558",
@@ -23912,7 +23912,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400559",
@@ -24103,7 +24103,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400560",
@@ -24294,7 +24294,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400561",
@@ -24485,7 +24485,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400562",
@@ -24676,7 +24676,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400563",
@@ -24867,7 +24867,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400564",
@@ -25058,7 +25058,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400565",
@@ -25249,7 +25249,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400566",
@@ -25440,7 +25440,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400567",
@@ -25631,7 +25631,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400568",
@@ -25822,7 +25822,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400569",
@@ -26019,7 +26019,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400570",
@@ -26216,7 +26216,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400571",
@@ -26413,7 +26413,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400572",
@@ -26616,7 +26616,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400573",
@@ -26819,7 +26819,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400574",
@@ -27022,7 +27022,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400575",
@@ -27219,7 +27219,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400576",
@@ -27422,7 +27422,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400577",
@@ -27619,7 +27619,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400578",
@@ -27822,7 +27822,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400579",
@@ -28019,7 +28019,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400580",
@@ -28222,7 +28222,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400581",
@@ -28425,7 +28425,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400582",
@@ -28616,7 +28616,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400583",
@@ -28807,7 +28807,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400584",
@@ -28998,7 +28998,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400585",
@@ -29189,7 +29189,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400586",
@@ -29380,7 +29380,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400587",
@@ -29571,7 +29571,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400588",
@@ -29762,7 +29762,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400589",
@@ -29953,7 +29953,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400590",
@@ -30144,7 +30144,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400591",
@@ -30335,7 +30335,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400592",
@@ -30526,7 +30526,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400593",
@@ -30717,7 +30717,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400594",
@@ -30908,7 +30908,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400595",
@@ -31099,7 +31099,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400596",
@@ -31290,7 +31290,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400597",
@@ -31481,7 +31481,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400598",
@@ -31672,7 +31672,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400599",
@@ -31863,7 +31863,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400600",
@@ -32054,7 +32054,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400601",
@@ -32245,7 +32245,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400602",
@@ -32442,7 +32442,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400603",
@@ -32639,7 +32639,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400604",
@@ -32836,7 +32836,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400605",
@@ -33039,7 +33039,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400606",
@@ -33242,7 +33242,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400607",
@@ -33439,7 +33439,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400608",
@@ -33642,7 +33642,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400609",
@@ -33845,7 +33845,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400610",
@@ -34048,7 +34048,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400611",
@@ -34245,7 +34245,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400612",
@@ -34442,7 +34442,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400613",
@@ -34645,7 +34645,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400614",
@@ -34848,7 +34848,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400615",
@@ -35051,7 +35051,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400616",
@@ -35077,7 +35077,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": true,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400617",
@@ -35274,7 +35274,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400618",
@@ -35300,7 +35300,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": true,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400619",
@@ -35497,7 +35497,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400620",
@@ -35694,7 +35694,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400621",
@@ -35891,7 +35891,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400622",
@@ -36088,7 +36088,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400623",
@@ -36285,7 +36285,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400624",
@@ -36482,7 +36482,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400625",
@@ -36679,7 +36679,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400626",
@@ -36882,7 +36882,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400627",
@@ -37079,7 +37079,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400628",
@@ -37276,7 +37276,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400629",
@@ -37479,7 +37479,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400630",
@@ -37676,7 +37676,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400631",
@@ -37873,7 +37873,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400632",
@@ -38070,7 +38070,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400633",
@@ -38096,7 +38096,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400634",
@@ -38122,7 +38122,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400635",
@@ -38319,7 +38319,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400636",
@@ -38510,7 +38510,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400637",
@@ -38707,7 +38707,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400638",
@@ -38910,7 +38910,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400639",
@@ -39101,7 +39101,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400640",
@@ -39304,7 +39304,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400641",
@@ -39330,7 +39330,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400642",
@@ -39399,7 +39399,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400643",
@@ -39468,7 +39468,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400644",
@@ -39665,7 +39665,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400645",
@@ -39691,7 +39691,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400646",
@@ -39894,7 +39894,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400647",
@@ -40102,7 +40102,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400648",
@@ -40299,7 +40299,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400649",
@@ -40502,7 +40502,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400650",
@@ -40705,7 +40705,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400651",
@@ -40908,7 +40908,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400652",
@@ -41105,7 +41105,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400653",
@@ -41131,7 +41131,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400654",
@@ -41334,7 +41334,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400655",
@@ -41531,7 +41531,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400656",
@@ -41734,7 +41734,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400657",
@@ -41937,7 +41937,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400658",
@@ -42140,7 +42140,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400659",
@@ -42337,7 +42337,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400660",
@@ -42540,7 +42540,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400661",
@@ -42566,7 +42566,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400662",
@@ -42763,7 +42763,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400663",
@@ -42966,7 +42966,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400664",
@@ -43163,7 +43163,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400665",
@@ -43366,7 +43366,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400666",
@@ -43563,7 +43563,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400667",
@@ -43760,7 +43760,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400668",
@@ -43963,7 +43963,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400669",
@@ -43989,7 +43989,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400670",
@@ -44192,7 +44192,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400671",
@@ -44395,7 +44395,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400672",
@@ -44592,7 +44592,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400673",
@@ -44789,7 +44789,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400674",
@@ -44992,7 +44992,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400675",
@@ -45195,7 +45195,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400676",
@@ -45392,7 +45392,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400677",
@@ -45589,7 +45589,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400678",
@@ -45792,7 +45792,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400679",
@@ -45995,7 +45995,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400680",
@@ -46198,7 +46198,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400681",
@@ -46395,7 +46395,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400682",
@@ -46592,7 +46592,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400683",
@@ -46795,7 +46795,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400684",
@@ -46998,7 +46998,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400685",
@@ -47195,7 +47195,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400686",
@@ -47392,7 +47392,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400687",
@@ -47589,7 +47589,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400688",
@@ -47792,7 +47792,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400689",
@@ -47989,7 +47989,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400690",
@@ -48186,7 +48186,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400691",
@@ -48389,7 +48389,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400692",
@@ -48592,7 +48592,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400693",
@@ -48795,7 +48795,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400694",
@@ -48998,7 +48998,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400695",
@@ -49201,7 +49201,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400696",
@@ -49398,7 +49398,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400697",
@@ -49601,7 +49601,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400698",
@@ -49792,7 +49792,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400699",
@@ -49989,7 +49989,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400700",
@@ -50192,7 +50192,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400701",
@@ -50218,7 +50218,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": true,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400702",
@@ -50421,7 +50421,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400703",
@@ -50624,7 +50624,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400704",
@@ -50650,7 +50650,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": true,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400705",
@@ -50853,7 +50853,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400706",
@@ -51056,7 +51056,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400707",
@@ -51253,7 +51253,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400708",
@@ -51456,7 +51456,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400709",
@@ -51659,7 +51659,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400710",
@@ -51856,7 +51856,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400711",
@@ -52059,7 +52059,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400712",
@@ -52256,7 +52256,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400713",
@@ -52459,7 +52459,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400714",
@@ -52656,7 +52656,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400715",
@@ -52853,7 +52853,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400716",
@@ -53050,7 +53050,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400717",
@@ -53247,7 +53247,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400718",
@@ -53450,7 +53450,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400719",
@@ -53653,7 +53653,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400720",
@@ -53850,7 +53850,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400721",
@@ -54053,7 +54053,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400722",
@@ -54250,7 +54250,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400723",
@@ -54453,7 +54453,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400724",
@@ -54650,7 +54650,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400725",
@@ -54847,7 +54847,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400726",
@@ -55044,7 +55044,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400727",
@@ -55247,7 +55247,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400728",
@@ -55456,7 +55456,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400729",
@@ -55659,7 +55659,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400730",
@@ -55856,7 +55856,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400731",
@@ -56059,7 +56059,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400732",
@@ -56256,7 +56256,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400733",
@@ -56282,7 +56282,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400734",
@@ -56479,7 +56479,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400735",
@@ -56682,7 +56682,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400736",
@@ -56885,7 +56885,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400737",
@@ -57082,7 +57082,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400738",
@@ -57279,7 +57279,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400739",
@@ -57482,7 +57482,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400740",
@@ -57685,7 +57685,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400741",
@@ -57888,7 +57888,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400742",
@@ -58091,7 +58091,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400743",
@@ -58282,7 +58282,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400744",
@@ -58479,7 +58479,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400745",
@@ -58676,7 +58676,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400746",
@@ -58873,7 +58873,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400747",
@@ -59076,7 +59076,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400748",
@@ -59273,7 +59273,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400749",
@@ -59470,7 +59470,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400750",
@@ -59673,7 +59673,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400751",
@@ -59870,7 +59870,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400752",
@@ -60067,7 +60067,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400753",
@@ -60270,7 +60270,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400754",
@@ -60473,7 +60473,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400755",
@@ -60670,7 +60670,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400756",
@@ -60873,7 +60873,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400757",
@@ -61076,7 +61076,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400758",
@@ -61273,7 +61273,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400759",
@@ -61470,7 +61470,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400760",
@@ -61673,7 +61673,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400761",
@@ -61870,7 +61870,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400762",
@@ -62067,7 +62067,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400763",
@@ -62264,7 +62264,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400764",
@@ -62461,7 +62461,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400765",
@@ -62664,7 +62664,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400766",
@@ -62861,7 +62861,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400767",
@@ -63064,7 +63064,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400768",
@@ -63261,7 +63261,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400769",
@@ -63458,7 +63458,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400770",
@@ -63661,7 +63661,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400771",
@@ -63864,7 +63864,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400772",
@@ -64067,7 +64067,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400773",
@@ -64270,7 +64270,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400774",
@@ -64473,7 +64473,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400775",
@@ -64670,7 +64670,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400776",
@@ -64873,7 +64873,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400777",
@@ -65076,7 +65076,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400778",
@@ -65273,7 +65273,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400779",
@@ -65470,7 +65470,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400780",
@@ -65667,7 +65667,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400781",
@@ -65864,7 +65864,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400782",
@@ -66067,7 +66067,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400783",
@@ -66264,7 +66264,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400784",
@@ -66461,7 +66461,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400785",
@@ -66664,7 +66664,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400786",
@@ -66867,7 +66867,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400787",
@@ -67064,7 +67064,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400788",
@@ -67267,7 +67267,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400789",
@@ -67464,7 +67464,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400790",
@@ -67661,7 +67661,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400791",
@@ -67858,7 +67858,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400792",
@@ -68061,7 +68061,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400793",
@@ -68258,7 +68258,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400794",
@@ -68455,7 +68455,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400795",
@@ -68658,7 +68658,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400796",
@@ -68867,7 +68867,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400797",
@@ -69070,7 +69070,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400798",
@@ -69267,7 +69267,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400799",
@@ -69470,7 +69470,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400800",
@@ -69667,7 +69667,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400801",
@@ -69864,7 +69864,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400802",
@@ -70061,7 +70061,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400803",
@@ -70258,7 +70258,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400804",
@@ -70461,7 +70461,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400805",
@@ -70664,7 +70664,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400806",
@@ -70867,7 +70867,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400807",
@@ -71064,7 +71064,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400808",
@@ -71090,7 +71090,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400809",
@@ -71293,7 +71293,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400810",
@@ -71319,7 +71319,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400811",
@@ -71345,7 +71345,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400812",
@@ -71548,7 +71548,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400813",
@@ -71751,7 +71751,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400814",
@@ -71954,7 +71954,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400815",
@@ -72151,7 +72151,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400816",
@@ -72354,7 +72354,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400817",
@@ -72557,7 +72557,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400818",
@@ -72760,7 +72760,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400819",
@@ -72963,7 +72963,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400820",
@@ -73032,7 +73032,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400821",
@@ -73229,7 +73229,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400822",
@@ -73426,7 +73426,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400823",
@@ -73629,7 +73629,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400824",
@@ -73826,7 +73826,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400825",
@@ -74023,7 +74023,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400826",
@@ -74226,7 +74226,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400827",
@@ -74429,7 +74429,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400828",
@@ -74626,7 +74626,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400829",
@@ -74829,7 +74829,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400830",
@@ -75026,7 +75026,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400831",
@@ -75223,7 +75223,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400832",
@@ -75420,7 +75420,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400833",
@@ -75617,7 +75617,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400834",
@@ -75814,7 +75814,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400835",
@@ -76011,7 +76011,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400836",
@@ -76208,7 +76208,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400837",
@@ -76234,7 +76234,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400838",
@@ -76431,7 +76431,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400839",
@@ -76628,7 +76628,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400840",
@@ -76825,7 +76825,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400841",
@@ -77028,7 +77028,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400842",
@@ -77225,7 +77225,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400843",
@@ -77422,7 +77422,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400844",
@@ -77619,7 +77619,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400845",
@@ -77822,7 +77822,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400846",
@@ -78019,7 +78019,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400847",
@@ -78222,7 +78222,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400848",
@@ -78425,7 +78425,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400849",
@@ -78622,7 +78622,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400850",
@@ -78819,7 +78819,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400851",
@@ -79022,7 +79022,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400852",
@@ -79225,7 +79225,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400853",
@@ -79428,7 +79428,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400854",
@@ -79625,7 +79625,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400855",
@@ -79828,7 +79828,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400856",
@@ -80025,7 +80025,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400857",
@@ -80222,7 +80222,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400858",
@@ -80425,7 +80425,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400859",
@@ -80622,7 +80622,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400860",
@@ -80825,7 +80825,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400861",
@@ -81022,7 +81022,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400862",
@@ -81219,7 +81219,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400863",
@@ -81422,7 +81422,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400864",
@@ -81619,7 +81619,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400865",
@@ -81816,7 +81816,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400866",
@@ -82013,7 +82013,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400867",
@@ -82216,7 +82216,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400868",
@@ -82419,7 +82419,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400869",
@@ -82622,7 +82622,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400870",
@@ -82825,7 +82825,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400871",
@@ -83028,7 +83028,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400872",
@@ -83225,7 +83225,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400873",
@@ -83428,7 +83428,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400874",
@@ -83631,7 +83631,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400875",
@@ -83834,7 +83834,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400876",
@@ -84031,7 +84031,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400877",
@@ -84234,7 +84234,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400878",
@@ -84431,7 +84431,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400879",
@@ -84628,7 +84628,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400880",
@@ -84825,7 +84825,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400881",
@@ -85022,7 +85022,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400882",
@@ -85219,7 +85219,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400883",
@@ -85410,7 +85410,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400884",
@@ -85613,7 +85613,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400885",
@@ -85816,7 +85816,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400886",
@@ -85842,7 +85842,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400887",
@@ -86045,7 +86045,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400888",
@@ -86248,7 +86248,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400889",
@@ -86451,7 +86451,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400890",
@@ -86654,7 +86654,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400891",
@@ -86851,7 +86851,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400892",
@@ -87048,7 +87048,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400893",
@@ -87245,7 +87245,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400894",
@@ -87442,7 +87442,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400895",
@@ -87639,7 +87639,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400896",
@@ -87836,7 +87836,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400897",
@@ -88033,7 +88033,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400898",
@@ -88230,7 +88230,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400899",
@@ -88427,7 +88427,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400900",
@@ -88624,7 +88624,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400901",
@@ -88827,7 +88827,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400902",
@@ -89030,7 +89030,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400903",
@@ -89227,7 +89227,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400904",
@@ -89430,7 +89430,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400905",
@@ -89627,7 +89627,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400906",
@@ -89830,7 +89830,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400907",
@@ -90033,7 +90033,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400908",
@@ -90230,7 +90230,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400909",
@@ -90427,7 +90427,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400910",
@@ -90624,7 +90624,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400911",
@@ -90827,7 +90827,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400912",
@@ -91030,7 +91030,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400913",
@@ -91227,7 +91227,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400914",
@@ -91424,7 +91424,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400915",
@@ -91621,7 +91621,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400916",
@@ -91835,7 +91835,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400917",
@@ -92038,7 +92038,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400918",
@@ -92235,7 +92235,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400919",
@@ -92432,7 +92432,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400920",
@@ -92629,7 +92629,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400921",
@@ -92826,7 +92826,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400922",
@@ -93023,7 +93023,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400923",
@@ -93226,7 +93226,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400924",
@@ -93423,7 +93423,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400925",
@@ -93626,7 +93626,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400926",
@@ -93823,7 +93823,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400927",
@@ -94026,7 +94026,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400928",
@@ -94229,7 +94229,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400929",
@@ -94432,7 +94432,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400930",
@@ -94629,7 +94629,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400931",
@@ -94826,7 +94826,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400932",
@@ -95023,7 +95023,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400933",
@@ -95092,7 +95092,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400934",
@@ -95295,7 +95295,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400935",
@@ -95492,7 +95492,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400936",
@@ -95689,7 +95689,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400937",
@@ -95892,7 +95892,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400938",
@@ -96089,7 +96089,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400939",
@@ -96286,7 +96286,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400940",
@@ -96489,7 +96489,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400941",
@@ -96686,7 +96686,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400942",
@@ -96883,7 +96883,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400943",
@@ -97080,7 +97080,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400944",
@@ -97283,7 +97283,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400945",
@@ -97486,7 +97486,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400946",
@@ -97689,7 +97689,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400947",
@@ -97903,7 +97903,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400948",
@@ -98100,7 +98100,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400949",
@@ -98303,7 +98303,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400950",
@@ -98500,7 +98500,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400951",
@@ -98697,7 +98697,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400952",
@@ -98900,7 +98900,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400953",
@@ -99103,7 +99103,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400954",
@@ -99300,7 +99300,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400955",
@@ -99503,7 +99503,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400956",
@@ -99700,7 +99700,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400957",
@@ -99897,7 +99897,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400958",
@@ -100100,7 +100100,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400959",
@@ -100303,7 +100303,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400960",
@@ -100506,7 +100506,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400961",
@@ -100532,7 +100532,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400962",
@@ -100729,7 +100729,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400963",
@@ -100926,7 +100926,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400964",
@@ -101129,7 +101129,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400965",
@@ -101332,7 +101332,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400966",
@@ -101529,7 +101529,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400967",
@@ -101732,7 +101732,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400968",
@@ -101929,7 +101929,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400969",
@@ -101955,7 +101955,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400970",
@@ -102152,7 +102152,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400971",
@@ -102349,7 +102349,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400972",
@@ -102552,7 +102552,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400973",
@@ -102749,7 +102749,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400974",
@@ -102952,7 +102952,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400975",
@@ -103155,7 +103155,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400976",
@@ -103352,7 +103352,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400977",
@@ -103555,7 +103555,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400978",
@@ -103758,7 +103758,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400979",
@@ -103955,7 +103955,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400980",
@@ -104152,7 +104152,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400981",
@@ -104349,7 +104349,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400982",
@@ -104552,7 +104552,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400983",
@@ -104755,7 +104755,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400984",
@@ -104952,7 +104952,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400985",
@@ -105149,7 +105149,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400986",
@@ -105352,7 +105352,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400987",
@@ -105549,7 +105549,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400988",
@@ -105752,7 +105752,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400989",
@@ -105949,7 +105949,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400990",
@@ -106146,7 +106146,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400991",
@@ -106343,7 +106343,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400992",
@@ -106540,7 +106540,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400993",
@@ -106743,7 +106743,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400994",
@@ -106940,7 +106940,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400995",
@@ -107137,7 +107137,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400996",
@@ -107334,7 +107334,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400997",
@@ -107537,7 +107537,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400998",
@@ -107734,7 +107734,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2400999",
@@ -107931,7 +107931,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401000",
@@ -108128,7 +108128,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401001",
@@ -108325,7 +108325,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401002",
@@ -108522,7 +108522,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401003",
@@ -108719,7 +108719,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401004",
@@ -108922,7 +108922,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401005",
@@ -109125,7 +109125,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401006",
@@ -109322,7 +109322,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401007",
@@ -109525,7 +109525,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401008",
@@ -109722,7 +109722,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401009",
@@ -109925,7 +109925,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401010",
@@ -110128,7 +110128,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401011",
@@ -110331,7 +110331,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401012",
@@ -110528,7 +110528,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401013",
@@ -110731,7 +110731,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401014",
@@ -110800,7 +110800,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401015",
@@ -110997,7 +110997,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401016",
@@ -111200,7 +111200,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401017",
@@ -111397,7 +111397,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401018",
@@ -111600,7 +111600,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401019",
@@ -111797,7 +111797,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401020",
@@ -111994,7 +111994,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401021",
@@ -112063,7 +112063,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401022",
@@ -112260,7 +112260,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401023",
@@ -112463,7 +112463,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401024",
@@ -112660,7 +112660,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401025",
@@ -112857,7 +112857,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401026",
@@ -113054,7 +113054,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401027",
@@ -113257,7 +113257,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401028",
@@ -113460,7 +113460,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401029",
@@ -113663,7 +113663,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401030",
@@ -113860,7 +113860,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401031",
@@ -114057,7 +114057,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401032",
@@ -114260,7 +114260,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401033",
@@ -114463,7 +114463,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401034",
@@ -114660,7 +114660,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401035",
@@ -114857,7 +114857,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401036",
@@ -115054,7 +115054,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401037",
@@ -115251,7 +115251,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401038",
@@ -115459,7 +115459,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401039",
@@ -115656,7 +115656,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401040",
@@ -115853,7 +115853,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401041",
@@ -116050,7 +116050,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401042",
@@ -116253,7 +116253,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401043",
@@ -116456,7 +116456,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401044",
@@ -116659,7 +116659,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401045",
@@ -116856,7 +116856,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401046",
@@ -117053,7 +117053,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401047",
@@ -117256,7 +117256,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401048",
@@ -117459,7 +117459,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401049",
@@ -117485,7 +117485,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401050",
@@ -117688,7 +117688,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401051",
@@ -117885,7 +117885,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401052",
@@ -118088,7 +118088,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401053",
@@ -118291,7 +118291,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401054",
@@ -118317,7 +118317,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401055",
@@ -118520,7 +118520,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401056",
@@ -118717,7 +118717,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401057",
@@ -118920,7 +118920,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401058",
@@ -119123,7 +119123,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401059",
@@ -119320,7 +119320,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401060",
@@ -119517,7 +119517,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401061",
@@ -119714,7 +119714,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401062",
@@ -119911,7 +119911,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401063",
@@ -120114,7 +120114,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401064",
@@ -120311,7 +120311,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401065",
@@ -120508,7 +120508,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401066",
@@ -120711,7 +120711,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401067",
@@ -120914,7 +120914,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401068",
@@ -121111,7 +121111,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401069",
@@ -121308,7 +121308,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401070",
@@ -121511,7 +121511,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401071",
@@ -121714,7 +121714,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401072",
@@ -121911,7 +121911,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401073",
@@ -122108,7 +122108,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401074",
@@ -122305,7 +122305,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401075",
@@ -122502,7 +122502,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401076",
@@ -122705,7 +122705,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401077",
@@ -122731,7 +122731,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401078",
@@ -122928,7 +122928,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401079",
@@ -123131,7 +123131,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401080",
@@ -123328,7 +123328,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401081",
@@ -123531,7 +123531,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401082",
@@ -123734,7 +123734,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401083",
@@ -123760,7 +123760,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401084",
@@ -123957,7 +123957,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401085",
@@ -124160,7 +124160,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401086",
@@ -124363,7 +124363,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401087",
@@ -124560,7 +124560,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401088",
@@ -124586,7 +124586,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401089",
@@ -124612,7 +124612,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401090",
@@ -124815,7 +124815,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401091",
@@ -125012,7 +125012,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401092",
@@ -125038,7 +125038,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401093",
@@ -125235,7 +125235,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401094",
@@ -125432,7 +125432,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401095",
@@ -125458,7 +125458,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401096",
@@ -125655,7 +125655,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401097",
@@ -125852,7 +125852,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401098",
@@ -125878,7 +125878,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401099",
@@ -126075,7 +126075,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401100",
@@ -126272,7 +126272,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401101",
@@ -126469,7 +126469,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401102",
@@ -126495,7 +126495,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401103",
@@ -126698,7 +126698,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401104",
@@ -126901,7 +126901,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401115",
@@ -127104,7 +127104,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401116",
@@ -127307,7 +127307,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401117",
@@ -127504,7 +127504,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401118",
@@ -127707,7 +127707,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401119",
@@ -127904,7 +127904,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401120",
@@ -128107,7 +128107,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401121",
@@ -128310,7 +128310,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401122",
@@ -128507,7 +128507,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401123",
@@ -128704,7 +128704,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401124",
@@ -128901,7 +128901,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401125",
@@ -129098,7 +129098,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401126",
@@ -129295,7 +129295,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401127",
@@ -129498,7 +129498,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401128",
@@ -129695,7 +129695,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401129",
@@ -129898,7 +129898,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401130",
@@ -130101,7 +130101,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401131",
@@ -130298,7 +130298,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401132",
@@ -130501,7 +130501,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401133",
@@ -130704,7 +130704,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401134",
@@ -130907,7 +130907,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401135",
@@ -131104,7 +131104,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401136",
@@ -131301,7 +131301,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401137",
@@ -131498,7 +131498,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401138",
@@ -131695,7 +131695,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401139",
@@ -131892,7 +131892,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401140",
@@ -132095,7 +132095,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401141",
@@ -132292,7 +132292,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401142",
@@ -132495,7 +132495,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401143",
@@ -132698,7 +132698,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401144",
@@ -132895,7 +132895,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401145",
@@ -133092,7 +133092,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401146",
@@ -133289,7 +133289,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401147",
@@ -133486,7 +133486,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401148",
@@ -133512,7 +133512,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": true,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401149",
@@ -133709,7 +133709,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401150",
@@ -133906,7 +133906,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401151",
@@ -134109,7 +134109,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401152",
@@ -134135,7 +134135,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": true,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401153",
@@ -134332,7 +134332,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401154",
@@ -134535,7 +134535,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401155",
@@ -134738,7 +134738,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401156",
@@ -134935,7 +134935,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401157",
@@ -135138,7 +135138,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401158",
@@ -135341,7 +135341,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401159",
@@ -135544,7 +135544,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401160",
@@ -135747,7 +135747,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401161",
@@ -135938,7 +135938,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401162",
@@ -136129,7 +136129,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401163",
@@ -136320,7 +136320,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401164",
@@ -136511,7 +136511,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401165",
@@ -136702,7 +136702,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401166",
@@ -136893,7 +136893,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401167",
@@ -137090,7 +137090,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401168",
@@ -137287,7 +137287,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401169",
@@ -137484,7 +137484,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401170",
@@ -137681,7 +137681,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401171",
@@ -137878,7 +137878,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401172",
@@ -138075,7 +138075,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401173",
@@ -138278,7 +138278,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401174",
@@ -138481,7 +138481,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401175",
@@ -138684,7 +138684,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401176",
@@ -138881,7 +138881,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401177",
@@ -139078,7 +139078,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401178",
@@ -139275,7 +139275,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401179",
@@ -139478,7 +139478,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401180",
@@ -139681,7 +139681,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401181",
@@ -139878,7 +139878,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401182",
@@ -140075,7 +140075,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401183",
@@ -140272,7 +140272,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401184",
@@ -140469,7 +140469,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401185",
@@ -140666,7 +140666,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401186",
@@ -140863,7 +140863,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401205",
@@ -141054,7 +141054,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401206",
@@ -141245,7 +141245,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401207",
@@ -141436,7 +141436,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401208",
@@ -141627,7 +141627,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401209",
@@ -141818,7 +141818,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401210",
@@ -142009,7 +142009,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401211",
@@ -142200,7 +142200,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401212",
@@ -142391,7 +142391,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401213",
@@ -142582,7 +142582,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401214",
@@ -142773,7 +142773,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401215",
@@ -142964,7 +142964,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401216",
@@ -143155,7 +143155,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401217",
@@ -143346,7 +143346,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401218",
@@ -143537,7 +143537,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401219",
@@ -143728,7 +143728,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401220",
@@ -143919,7 +143919,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401221",
@@ -144110,7 +144110,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401222",
@@ -144301,7 +144301,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401223",
@@ -144492,7 +144492,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401224",
@@ -144683,7 +144683,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401225",
@@ -144874,7 +144874,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401226",
@@ -145065,7 +145065,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401227",
@@ -145256,7 +145256,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401228",
@@ -145447,7 +145447,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401229",
@@ -145638,7 +145638,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401230",
@@ -145664,7 +145664,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": true,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401231",
@@ -145861,7 +145861,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401232",
@@ -146064,7 +146064,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401233",
@@ -146261,7 +146261,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401234",
@@ -146458,7 +146458,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401235",
@@ -146655,7 +146655,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401236",
@@ -146681,7 +146681,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": true,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401244",
@@ -146878,7 +146878,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401245",
@@ -147075,7 +147075,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401246",
@@ -147272,7 +147272,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401247",
@@ -147469,7 +147469,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401248",
@@ -147672,7 +147672,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401249",
@@ -147869,7 +147869,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401250",
@@ -148066,7 +148066,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401252",
@@ -148269,7 +148269,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401275",
@@ -148472,7 +148472,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401276",
@@ -148669,7 +148669,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401277",
@@ -148866,7 +148866,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401278",
@@ -149063,7 +149063,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401279",
@@ -149266,7 +149266,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401280",
@@ -149463,7 +149463,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401281",
@@ -149671,7 +149671,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401282",
@@ -149868,7 +149868,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401283",
@@ -149894,7 +149894,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401284",
@@ -150091,7 +150091,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401285",
@@ -150288,7 +150288,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401286",
@@ -150491,7 +150491,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401287",
@@ -150688,7 +150688,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401288",
@@ -150891,7 +150891,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401289",
@@ -151094,7 +151094,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401290",
@@ -151297,7 +151297,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401291",
@@ -151500,7 +151500,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401292",
@@ -151703,7 +151703,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401293",
@@ -151900,7 +151900,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401299",
@@ -152097,7 +152097,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401300",
@@ -152294,7 +152294,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401301",
@@ -152491,7 +152491,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401302",
@@ -152694,7 +152694,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401303",
@@ -152897,7 +152897,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401304",
@@ -152923,7 +152923,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401305",
@@ -153120,7 +153120,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401306",
@@ -153317,7 +153317,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401307",
@@ -153520,7 +153520,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401308",
@@ -153717,7 +153717,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401309",
@@ -153914,7 +153914,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401310",
@@ -154117,7 +154117,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401311",
@@ -154320,7 +154320,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401312",
@@ -154523,7 +154523,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401313",
@@ -154549,7 +154549,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401314",
@@ -154752,7 +154752,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401315",
@@ -154949,7 +154949,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401316",
@@ -155152,7 +155152,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401317",
@@ -155355,7 +155355,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401318",
@@ -155558,7 +155558,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401319",
@@ -155755,7 +155755,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401320",
@@ -155958,7 +155958,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401321",
@@ -155984,7 +155984,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401322",
@@ -156181,7 +156181,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401323",
@@ -156378,7 +156378,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401324",
@@ -156581,7 +156581,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401325",
@@ -156784,7 +156784,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401326",
@@ -156987,7 +156987,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401327",
@@ -157184,7 +157184,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401329",
@@ -157381,7 +157381,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401330",
@@ -157584,7 +157584,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401331",
@@ -157792,7 +157792,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401332",
@@ -157989,7 +157989,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401333",
@@ -158186,7 +158186,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401335",
@@ -158383,7 +158383,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401338",
@@ -158580,7 +158580,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401349",
@@ -158777,7 +158777,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401350",
@@ -158980,7 +158980,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401351",
@@ -159177,7 +159177,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401352",
@@ -159374,7 +159374,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401357",
@@ -159565,7 +159565,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401358",
@@ -159756,7 +159756,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401359",
@@ -159947,7 +159947,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401360",
@@ -160138,7 +160138,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401361",
@@ -160329,7 +160329,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401362",
@@ -160520,7 +160520,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401363",
@@ -160717,7 +160717,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401364",
@@ -160914,7 +160914,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401365",
@@ -161111,7 +161111,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401366",
@@ -161314,7 +161314,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401386",
@@ -161511,7 +161511,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "match_id": "hltv-2401387",
@@ -161714,7 +161714,7 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     }
   ],
   "teams": [
@@ -161744,7 +161744,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24923/nbl",
         "https://www.hltv.org/player/26861/flawix"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-ninjas-in-pyjamas",
@@ -161774,7 +161774,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20878/adamb",
         "https://www.hltv.org/player/23372/xkacpersky"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-mouz",
@@ -161803,7 +161803,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22279/pr",
         "https://www.hltv.org/player/24457/xelex"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-natus-vincere",
@@ -161833,7 +161833,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20127/w0nderful",
         "https://www.hltv.org/player/22673/makazze"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-pain",
@@ -161863,7 +161863,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24477/gtw",
         "https://www.hltv.org/player/25087/rkzinho"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-tyloo",
@@ -161892,7 +161892,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21825/l1hang",
         "https://www.hltv.org/player/24857/zero"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-fnatic",
@@ -161922,7 +161922,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24283/cairne",
         "https://www.hltv.org/player/25228/mazay"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-virtus-pro",
@@ -161950,7 +161950,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24950/aquars",
         "https://www.hltv.org/player/24952/to0ro"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-liquid",
@@ -161980,7 +161980,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/11630/jt",
         "https://www.hltv.org/player/24203/jorko"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-envy",
@@ -162009,7 +162009,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20482/kursy",
         "https://www.hltv.org/player/21969/graviti"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-g2",
@@ -162039,7 +162039,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20447/heavygod",
         "https://www.hltv.org/player/21062/matys"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-the-last-resort",
@@ -162069,7 +162069,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20908/bevve",
         "https://www.hltv.org/player/22192/vacancy"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-the-mongolz",
@@ -162098,7 +162098,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21809/910",
         "https://www.hltv.org/player/23402/cobrazera"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-luminosity",
@@ -162127,7 +162127,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22047/yxngstxr",
         "https://www.hltv.org/player/22106/azuwu"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-astralis",
@@ -162156,7 +162156,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20304/staehr",
         "https://www.hltv.org/player/21217/ryu"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-faze",
@@ -162185,7 +162185,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22383/jcobbb",
         "https://www.hltv.org/player/22866/jboen"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-nrg",
@@ -162214,7 +162214,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/13578/grim",
         "https://www.hltv.org/player/20333/jeorge"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-without-a-roof",
@@ -162242,7 +162242,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/9136/brehze",
         "https://www.hltv.org/player/13249/osee"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-spirit",
@@ -162271,7 +162271,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20423/zont1x",
         "https://www.hltv.org/player/21167/donk"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-heroic",
@@ -162300,7 +162300,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21239/martinezsa",
         "https://www.hltv.org/player/21983/chr1zn"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-nexus",
@@ -162329,7 +162329,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20872/nexius",
         "https://www.hltv.org/player/25331/holy"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-big",
@@ -162359,7 +162359,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/15165/blamef",
         "https://www.hltv.org/player/22884/gr1ks"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-havu",
@@ -162387,7 +162387,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22211/ottob",
         "https://www.hltv.org/player/24995/8juho8"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-spirit-academy",
@@ -162415,7 +162415,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25622/netrix",
         "https://www.hltv.org/player/25911/s1nside"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-nemiga",
@@ -162445,7 +162445,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23317/khan",
         "https://www.hltv.org/player/23319/syph0"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-furia",
@@ -162475,7 +162475,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/15631/kscerato",
         "https://www.hltv.org/player/24144/molodoy"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-100-thieves",
@@ -162505,7 +162505,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22695/sirah",
         "https://www.hltv.org/player/23397/poiii"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-ground-zero",
@@ -162534,7 +162534,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22629/omichella",
         "https://www.hltv.org/player/23346/vision"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-lynn-vision",
@@ -162563,7 +162563,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22922/emiliaqaq",
         "https://www.hltv.org/player/23100/c4llm3su3"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-xi",
@@ -162590,7 +162590,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24106/emili0",
         "https://www.hltv.org/player/24738/egelund"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-mibr",
@@ -162619,7 +162619,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21288/venomzera",
         "https://www.hltv.org/player/22570/tomaszin"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-imperial",
@@ -162648,7 +162648,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22564/noway",
         "https://www.hltv.org/player/22965/saadzin"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-vitality",
@@ -162677,7 +162677,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/16693/flamez",
         "https://www.hltv.org/player/18462/mezii"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-turma-do-pagode",
@@ -162707,7 +162707,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/17553/pesadelo",
         "https://www.hltv.org/player/20897/matios"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-lilmix",
@@ -162736,7 +162736,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25483/chucker",
         "https://www.hltv.org/player/26254/tqezo"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-rooster",
@@ -162764,7 +162764,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/17390/adk",
         "https://www.hltv.org/player/17392/rekonz"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-gamerlegion",
@@ -162794,7 +162794,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20994/fl4mus",
         "https://www.hltv.org/player/23766/hypex"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-9z",
@@ -162822,7 +162822,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20394/luchov",
         "https://www.hltv.org/player/22613/huasopeek"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-jijiehao",
@@ -162851,7 +162851,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/18790/cacanito",
         "https://www.hltv.org/player/22419/0samas"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-big-academy",
@@ -162879,7 +162879,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25119/aze",
         "https://www.hltv.org/player/25676/hrdina"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-9ine",
@@ -162906,7 +162906,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20637/b1elany",
         "https://www.hltv.org/player/21715/flayy"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-legion",
@@ -162933,7 +162933,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22456/bullet",
         "https://www.hltv.org/player/23744/hf"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-sangal",
@@ -162962,7 +162962,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25110/r4dyx",
         "https://www.hltv.org/player/25253/joey"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-navi-junior",
@@ -162990,7 +162990,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25478/skizzyee",
         "https://www.hltv.org/player/25675/kodak"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-arcred",
@@ -163018,7 +163018,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23386/kumao",
         "https://www.hltv.org/player/24919/arspower"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-og",
@@ -163047,7 +163047,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21779/nut-nut",
         "https://www.hltv.org/player/22481/chucky"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-saw",
@@ -163076,7 +163076,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23140/krazy",
         "https://www.hltv.org/player/24634/jayy2s"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-sinners",
@@ -163104,7 +163104,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21113/modo",
         "https://www.hltv.org/player/23459/stressarn"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-1win",
@@ -163133,7 +163133,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20101/fame",
         "https://www.hltv.org/player/21348/artfr0st"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-addice",
@@ -163162,7 +163162,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23226/panic",
         "https://www.hltv.org/player/23713/p3nny"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-infinite",
@@ -163191,7 +163191,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20358/volt",
         "https://www.hltv.org/player/20870/sl3nd"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-masonic",
@@ -163220,7 +163220,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23334/bukhavez",
         "https://www.hltv.org/player/24105/botman"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-procyon",
@@ -163250,7 +163250,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23549/maxoff",
         "https://www.hltv.org/player/25106/next"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-megoshort",
@@ -163279,7 +163279,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/14316/zen",
         "https://www.hltv.org/player/17769/twinkey"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-honv-d",
@@ -163308,7 +163308,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25055/martinez",
         "https://www.hltv.org/player/25059/zs0lt1"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-mouz-nxt",
@@ -163338,7 +163338,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25387/esx",
         "https://www.hltv.org/player/25593/mixer"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-bth",
@@ -163367,7 +163367,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26955/adr",
         "https://www.hltv.org/player/26956/sai"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-b8",
@@ -163396,7 +163396,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23643/esenthial",
         "https://www.hltv.org/player/25619/s1zzi"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-saw-youngsters",
@@ -163424,7 +163424,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23559/snowiee",
         "https://www.hltv.org/player/25208/jerk0z"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-eternal-fire",
@@ -163453,7 +163453,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21452/kvem",
         "https://www.hltv.org/player/22361/jottaaa"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-falcons",
@@ -163481,7 +163481,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/12018/teses",
         "https://www.hltv.org/player/19230/m0nesy"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-quazar",
@@ -163510,7 +163510,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24900/newt",
         "https://www.hltv.org/player/25077/kaiori"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-detonate",
@@ -163539,7 +163539,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23410/coolcoms",
         "https://www.hltv.org/player/24681/sercera"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-leo",
@@ -163568,7 +163568,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21780/next1me",
         "https://www.hltv.org/player/24474/aimy"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-hotu",
@@ -163597,7 +163597,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22535/dwushka",
         "https://www.hltv.org/player/24806/frontales"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-genone",
@@ -163626,7 +163626,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21971/brooxsy",
         "https://www.hltv.org/player/25388/bl4sez"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-metizport",
@@ -163655,7 +163655,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19069/forsyy",
         "https://www.hltv.org/player/24083/mail09"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-baks",
@@ -163671,7 +163671,7 @@ window.CS2EDGE_HLTV_DATA = {
       "map_winrates": {},
       "coach_url": null,
       "player_urls": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-illyrians",
@@ -163701,7 +163701,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22199/lewis",
         "https://www.hltv.org/player/23300/rosoneriii"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-eyeballers",
@@ -163730,7 +163730,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20879/maxster",
         "https://www.hltv.org/player/21012/ro1f"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-villainous",
@@ -163758,7 +163758,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25646/bright",
         "https://www.hltv.org/player/25874/burglar"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-monte",
@@ -163786,7 +163786,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/18571/cypher",
         "https://www.hltv.org/player/24281/st0m4k"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-aurora",
@@ -163815,7 +163815,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19677/kyxsan",
         "https://www.hltv.org/player/21243/wicadia"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-lag",
@@ -163844,7 +163844,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19128/slight",
         "https://www.hltv.org/player/22552/sandman"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-lazer-cats",
@@ -163872,7 +163872,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24204/kiy0o",
         "https://www.hltv.org/player/24325/tripex17"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-bestia",
@@ -163901,7 +163901,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20607/buda",
         "https://www.hltv.org/player/24863/timo"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-kzg",
@@ -163929,7 +163929,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21463/mechanical",
         "https://www.hltv.org/player/24016/kras"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-rune-eaters",
@@ -163957,7 +163957,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23543/demente",
         "https://www.hltv.org/player/23598/noni"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-wildcard",
@@ -163985,7 +163985,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/17378/reck",
         "https://www.hltv.org/player/18838/hext"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-unity",
@@ -164014,7 +164014,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21165/m1key",
         "https://www.hltv.org/player/24584/sn0w"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-flyquest-red",
@@ -164042,7 +164042,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22111/vanessa",
         "https://www.hltv.org/player/23391/fawx"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-aurora-young-blud",
@@ -164067,7 +164067,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25324/meetyoxanaji",
         "https://www.hltv.org/player/26925/ms2180"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-m80",
@@ -164096,7 +164096,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21665/jba",
         "https://www.hltv.org/player/22921/lake"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-betboom",
@@ -164126,7 +164126,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20357/d1ledez",
         "https://www.hltv.org/player/21667/magnojez"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-parivision",
@@ -164155,7 +164155,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22471/xielo",
         "https://www.hltv.org/player/23685/zweih"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-legacy",
@@ -164183,7 +164183,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19045/latto",
         "https://www.hltv.org/player/19869/try"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-the-huns",
@@ -164212,7 +164212,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26013/darkmeister",
         "https://www.hltv.org/player/26124/bexyz"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-regain",
@@ -164241,7 +164241,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23138/sasha",
         "https://www.hltv.org/player/24667/fuzenko"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-galaxy",
@@ -164267,7 +164267,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23738/onix",
         "https://www.hltv.org/player/24998/gopster"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-koi",
@@ -164296,7 +164296,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19509/dav1g",
         "https://www.hltv.org/player/21014/ag1l"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-johnny-speeds",
@@ -164325,7 +164325,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22380/bsover",
         "https://www.hltv.org/player/22914/dex"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-lavked",
@@ -164354,7 +164354,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24817/jakekes",
         "https://www.hltv.org/player/26937/frexemp"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-rbls",
@@ -164383,7 +164383,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21136/shr",
         "https://www.hltv.org/player/22807/aragornn"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-chinggis-warriors",
@@ -164412,7 +164412,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21428/fury5k",
         "https://www.hltv.org/player/25510/tikuak"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-galorys",
@@ -164441,7 +164441,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20522/gbb",
         "https://www.hltv.org/player/23551/tomate"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-abt",
@@ -164469,7 +164469,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25040/hk",
         "https://www.hltv.org/player/25041/blaze"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-flyquest",
@@ -164498,7 +164498,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/17384/vexite",
         "https://www.hltv.org/player/18214/nettik"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-spirit-hu",
@@ -164523,7 +164523,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22286/nons3ns",
         "https://www.hltv.org/player/25455/valtr1x"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-forze-reload",
@@ -164551,7 +164551,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23628/kusme",
         "https://www.hltv.org/player/25609/heckbnk"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-bc-game",
@@ -164580,7 +164580,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20903/senzu",
         "https://www.hltv.org/player/21001/mzinho"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-k27",
@@ -164609,7 +164609,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23686/kashl1d",
         "https://www.hltv.org/player/24725/qw1nk1"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-betclic",
@@ -164638,7 +164638,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22473/qlocuu",
         "https://www.hltv.org/player/23294/brain47"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-revenge",
@@ -164665,7 +164665,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22691/aron",
         "https://www.hltv.org/player/23004/imygdx"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-shinden",
@@ -164694,7 +164694,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21155/naz",
         "https://www.hltv.org/player/24749/guty"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-fire-flux",
@@ -164724,7 +164724,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25500/xeternalxx",
         "https://www.hltv.org/player/25540/zemix"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-ww",
@@ -164753,7 +164753,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23048/kelien",
         "https://www.hltv.org/player/23682/m3wsu"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-wanted-goons",
@@ -164783,7 +164783,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24664/killerpandas",
         "https://www.hltv.org/player/26098/hibui"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-nutorious",
@@ -164811,7 +164811,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24524/bones",
         "https://www.hltv.org/player/24946/cmrn"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-bestia-academy",
@@ -164841,7 +164841,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24560/lekzi",
         "https://www.hltv.org/player/24563/agt"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-nuclear-tigeres",
@@ -164871,7 +164871,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25807/ayuki",
         "https://www.hltv.org/player/26180/tronic"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-red-canids-academy",
@@ -164899,7 +164899,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25681/nk",
         "https://www.hltv.org/player/25768/rafa"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-pcific",
@@ -164928,7 +164928,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25076/rim3",
         "https://www.hltv.org/player/25890/oyesil"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-inner-circle",
@@ -164956,7 +164956,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23415/zerrofix",
         "https://www.hltv.org/player/24282/dawy"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-marsborne",
@@ -164985,7 +164985,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22967/ogwizard",
         "https://www.hltv.org/player/25524/wumbo"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-prestige",
@@ -165014,7 +165014,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19996/jelo",
         "https://www.hltv.org/player/24276/n4xx1s"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-phantom",
@@ -165043,7 +165043,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19114/kylar",
         "https://www.hltv.org/player/25104/kunai"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-basement-boys",
@@ -165072,7 +165072,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22945/tr0uble",
         "https://www.hltv.org/player/24246/maggent"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-martians",
@@ -165100,7 +165100,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25998/ght",
         "https://www.hltv.org/player/26891/fhz"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-jumbo",
@@ -165129,7 +165129,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26123/str0ngl",
         "https://www.hltv.org/player/26704/yummy"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-lph",
@@ -165158,7 +165158,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24555/d0mz1k",
         "https://www.hltv.org/player/25063/fajr"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-bushido-wildcats",
@@ -165186,7 +165186,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24843/cadnyx",
         "https://www.hltv.org/player/25007/cacan"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-fut",
@@ -165215,7 +165215,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22203/krabeni",
         "https://www.hltv.org/player/23553/dziugss"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-33",
@@ -165244,7 +165244,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22927/executor",
         "https://www.hltv.org/player/23302/bluewh1te"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-kaleido",
@@ -165274,7 +165274,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23596/expsasiki",
         "https://www.hltv.org/player/24747/suki"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-nemesis",
@@ -165303,7 +165303,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22930/tex1y",
         "https://www.hltv.org/player/23047/sdaim"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-famalic-o",
@@ -165331,7 +165331,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20054/rafaxf",
         "https://www.hltv.org/player/23141/seabraez"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-omega",
@@ -165361,7 +165361,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25010/botpa1",
         "https://www.hltv.org/player/25011/dan4o"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-voca",
@@ -165389,7 +165389,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19710/dare",
         "https://www.hltv.org/player/19711/snav"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-acend",
@@ -165418,7 +165418,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21371/awayken",
         "https://www.hltv.org/player/21657/skrimo"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-four-magic",
@@ -165446,7 +165446,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25333/lks",
         "https://www.hltv.org/player/26812/sensey"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-misa",
@@ -165476,7 +165476,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25575/zuedsta",
         "https://www.hltv.org/player/25730/souv"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-sinqu",
@@ -165504,7 +165504,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26416/mikone",
         "https://www.hltv.org/player/26519/doivo"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-club-333",
@@ -165532,7 +165532,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19918/b1",
         "https://www.hltv.org/player/21492/marro"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-magic",
@@ -165562,7 +165562,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22076/aw",
         "https://www.hltv.org/player/24173/tenzy"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-benched-gods",
@@ -165591,7 +165591,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26059/norescue",
         "https://www.hltv.org/player/26646/yoyos2"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-morningstar",
@@ -165620,7 +165620,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23783/fineshine52",
         "https://www.hltv.org/player/26667/apraki"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-state",
@@ -165649,7 +165649,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21381/zanto",
         "https://www.hltv.org/player/22950/sl1m3"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-fortress",
@@ -165677,7 +165677,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25818/k1ngshield",
         "https://www.hltv.org/player/25819/grennie"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-farmville",
@@ -165706,7 +165706,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24238/s3rum",
         "https://www.hltv.org/player/25582/signal"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-nexvoid",
@@ -165735,7 +165735,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22415/accuracytg",
         "https://www.hltv.org/player/23457/zesta"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-fokus",
@@ -165764,7 +165764,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22759/jocab",
         "https://www.hltv.org/player/24332/matheos"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-inner-circle-academy",
@@ -165793,7 +165793,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25503/l1seyoung",
         "https://www.hltv.org/player/26197/tamefear"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-wbt",
@@ -165823,7 +165823,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19733/demqq",
         "https://www.hltv.org/player/25588/tyr1k"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-abyssal",
@@ -165851,7 +165851,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25143/vinhy",
         "https://www.hltv.org/player/25596/blood"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-damajuana",
@@ -165881,7 +165881,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25926/dunn",
         "https://www.hltv.org/player/26898/gon"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-drama",
@@ -165910,7 +165910,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19786/depreshn",
         "https://www.hltv.org/player/20685/choiv7"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-donstu",
@@ -165939,7 +165939,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25167/gleb86rus",
         "https://www.hltv.org/player/26413/phorate"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-hacha",
@@ -165968,7 +165968,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25229/busan",
         "https://www.hltv.org/player/25993/superex"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-5star",
@@ -165997,7 +165997,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21396/ariucle",
         "https://www.hltv.org/player/24303/hoolig4n"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-desi-boyz",
@@ -166026,7 +166026,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23199/mason",
         "https://www.hltv.org/player/26008/taqi"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-empire",
@@ -166053,7 +166053,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20572/kmrn",
         "https://www.hltv.org/player/24660/bagel"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-b8-academy",
@@ -166082,7 +166082,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26002/sherman",
         "https://www.hltv.org/player/26361/oju"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-kuusamo",
@@ -166111,7 +166111,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26044/epik",
         "https://www.hltv.org/player/27067/kala666"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-ex-ence",
@@ -166140,7 +166140,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24149/schwarz",
         "https://www.hltv.org/player/24911/joeski"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-alka",
@@ -166168,7 +166168,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22109/vinaabeast",
         "https://www.hltv.org/player/22404/cerolzin"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-mellren",
@@ -166197,7 +166197,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26058/shootic",
         "https://www.hltv.org/player/26060/maksilvl"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-vexar",
@@ -166225,7 +166225,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26065/keembo",
         "https://www.hltv.org/player/26066/adntz"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-phantom-academy",
@@ -166241,7 +166241,7 @@ window.CS2EDGE_HLTV_DATA = {
       "map_winrates": {},
       "coach_url": null,
       "player_urls": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-pure",
@@ -166271,7 +166271,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22680/polbandana",
         "https://www.hltv.org/player/24734/tein"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-bojong",
@@ -166298,7 +166298,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26183/jkzin",
         "https://www.hltv.org/player/26184/blngb0ng"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-young-tigeres",
@@ -166327,7 +166327,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26521/motya",
         "https://www.hltv.org/player/26848/c0ldzy"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-zotix",
@@ -166357,7 +166357,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26339/flee",
         "https://www.hltv.org/player/26699/certa1n"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-psychoface",
@@ -166384,7 +166384,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23835/psychodoctor",
         "https://www.hltv.org/player/24607/swetsi"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-dnk",
@@ -166413,7 +166413,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26654/coolezw",
         "https://www.hltv.org/player/26655/jtski557"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-walczaki",
@@ -166441,7 +166441,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21263/olimp",
         "https://www.hltv.org/player/21265/snx"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-quintess-ncia",
@@ -166471,7 +166471,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26218/prozinszsz",
         "https://www.hltv.org/player/26219/cz1k4"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-vitality-academy",
@@ -166497,7 +166497,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26214/lucaz",
         "https://www.hltv.org/player/26215/patrenzo"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-nas",
@@ -166525,7 +166525,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24980/mort1s",
         "https://www.hltv.org/player/24982/corazz"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-zetta",
@@ -166554,7 +166554,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21643/babyrage",
         "https://www.hltv.org/player/23673/antuanette"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-eac",
@@ -166576,7 +166576,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25931/z1noz",
         "https://www.hltv.org/player/26194/fallis"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-overtake-sector",
@@ -166606,7 +166606,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21120/jason",
         "https://www.hltv.org/player/22135/peeping"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-iowa-stormboar",
@@ -166636,7 +166636,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24234/aelor",
         "https://www.hltv.org/player/24669/valter0k"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-ninefly",
@@ -166660,7 +166660,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25907/rmv1207",
         "https://www.hltv.org/player/25909/specter"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-noir-verse",
@@ -166689,7 +166689,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26178/xenji",
         "https://www.hltv.org/player/26400/wh1temink"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-olympus",
@@ -166718,7 +166718,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26721/awayy",
         "https://www.hltv.org/player/26722/sanzh1k33"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-ex-rustec",
@@ -166746,7 +166746,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24190/youka",
         "https://www.hltv.org/player/24485/yiksrezo"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-borracheiros",
@@ -166776,7 +166776,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25035/lacerda",
         "https://www.hltv.org/player/25326/k9izer"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-rush",
@@ -166805,7 +166805,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22423/clon7",
         "https://www.hltv.org/player/24716/cld"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-butterfly",
@@ -166821,7 +166821,7 @@ window.CS2EDGE_HLTV_DATA = {
       "map_winrates": {},
       "coach_url": null,
       "player_urls": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-gr-mio",
@@ -166850,7 +166850,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25465/balencyy",
         "https://www.hltv.org/player/25553/s1lent"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-privateer",
@@ -166879,7 +166879,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25923/m1n1mal",
         "https://www.hltv.org/player/26878/amqn"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-black-phoenix",
@@ -166909,7 +166909,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24824/mrcreed",
         "https://www.hltv.org/player/25349/salazar"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-dendele",
@@ -166938,7 +166938,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21921/rdnzao",
         "https://www.hltv.org/player/22911/doc"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-orda",
@@ -166967,7 +166967,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26481/skif",
         "https://www.hltv.org/player/26484/blackout"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-nordic-partners",
@@ -166997,7 +166997,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25585/muciek",
         "https://www.hltv.org/player/25896/bavar1n"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-meia-noite",
@@ -167026,7 +167026,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21099/bsd",
         "https://www.hltv.org/player/23169/jerr1"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-maybe",
@@ -167056,7 +167056,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26537/awi4",
         "https://www.hltv.org/player/26538/shallthing"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-revise",
@@ -167085,7 +167085,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26651/kanode",
         "https://www.hltv.org/player/26652/nikson"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-ryvex",
@@ -167114,7 +167114,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21976/oskvr",
         "https://www.hltv.org/player/22518/wfn"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-trafficpills",
@@ -167141,7 +167141,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22885/kenhy",
         "https://www.hltv.org/player/24428/greatest"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-elusive",
@@ -167170,7 +167170,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22133/littlebeer",
         "https://www.hltv.org/player/25352/treehen"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-azuolas",
@@ -167199,7 +167199,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21216/yakuza",
         "https://www.hltv.org/player/23077/streakn"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-toobisie",
@@ -167227,7 +167227,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/16848/hades",
         "https://www.hltv.org/player/21142/masked"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-kodex",
@@ -167256,7 +167256,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24528/scorchyy",
         "https://www.hltv.org/player/26681/celery"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-bbl",
@@ -167285,7 +167285,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21571/leakz",
         "https://www.hltv.org/player/24104/nickyb"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-wbt-academy",
@@ -167314,7 +167314,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25902/tired73",
         "https://www.hltv.org/player/26422/nxstep"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-spirit-academy-green",
@@ -167343,7 +167343,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26697/flytex",
         "https://www.hltv.org/player/26698/sae"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-5dads",
@@ -167372,7 +167372,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23405/pufnstuf",
         "https://www.hltv.org/player/26686/tajne"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-nt",
@@ -167402,7 +167402,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25955/ta9z",
         "https://www.hltv.org/player/26688/ryuzak1"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-your-end",
@@ -167432,7 +167432,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25033/cr1a",
         "https://www.hltv.org/player/25034/ghost1"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-private",
@@ -167461,7 +167461,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22459/sh1nejezzz",
         "https://www.hltv.org/player/23762/z1k4"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-low-cortisol",
@@ -167491,7 +167491,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22371/levi",
         "https://www.hltv.org/player/22964/stormzyn"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-glitch",
@@ -167521,7 +167521,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20437/brillo",
         "https://www.hltv.org/player/21512/rud"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-6yubojlbl",
@@ -167549,7 +167549,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23292/pump",
         "https://www.hltv.org/player/26683/stratefly"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-lfo-10",
@@ -167576,7 +167576,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/13174/flaw",
         "https://www.hltv.org/player/18788/dan1"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-los-ninos",
@@ -167604,7 +167604,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24641/protado",
         "https://www.hltv.org/player/25552/space"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-off-chops",
@@ -167632,7 +167632,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/10588/liazz",
         "https://www.hltv.org/player/19906/damyo"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-xmeta",
@@ -167661,7 +167661,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22327/something",
         "https://www.hltv.org/player/25322/temny-prince"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-barca",
@@ -167690,7 +167690,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21284/happ",
         "https://www.hltv.org/player/23550/divine"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-ex-inox",
@@ -167719,7 +167719,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22880/m1quse",
         "https://www.hltv.org/player/22961/finw"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-lunacy",
@@ -167748,7 +167748,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24818/k4nfuz",
         "https://www.hltv.org/player/26540/saizius"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-axorfy",
@@ -167777,7 +167777,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22956/lash",
         "https://www.hltv.org/player/24561/ruan-pablo"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-balkan-outlaws",
@@ -167805,7 +167805,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21337/starplajerz",
         "https://www.hltv.org/player/25332/grecu"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-luntiki",
@@ -167834,7 +167834,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25712/tw1sterzaza",
         "https://www.hltv.org/player/26073/dan9armatura"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-lvlt",
@@ -167862,7 +167862,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25665/whiplash1",
         "https://www.hltv.org/player/26151/oxfrog"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-hype-tech",
@@ -167892,7 +167892,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21302/cjoffo",
         "https://www.hltv.org/player/21783/brutmonster"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-alienn-academy",
@@ -167918,7 +167918,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26485/al1enn",
         "https://www.hltv.org/player/26487/dakoto"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-ic-prospect",
@@ -167944,7 +167944,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/27013/fr1s",
         "https://www.hltv.org/player/27014/mitssy"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-northforge",
@@ -167970,7 +167970,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23675/evan",
         "https://www.hltv.org/player/25364/wetwillie"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-spectre",
@@ -167999,7 +167999,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24425/bekker",
         "https://www.hltv.org/player/27030/golle"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-avengers",
@@ -168027,7 +168027,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23906/prokiller",
         "https://www.hltv.org/player/24306/3gl"
       ],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     },
     {
       "team_key": "hltv-name-velqor",
@@ -168043,7 +168043,7 @@ window.CS2EDGE_HLTV_DATA = {
       "map_winrates": {},
       "coach_url": null,
       "player_urls": [],
-      "retrieved_at": "2026-12-17T20:35:15+00:00"
+      "retrieved_at": "2026-12-17T21:26:40+00:00"
     }
   ],
   "players": [],
