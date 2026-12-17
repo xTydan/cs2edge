@@ -10,12 +10,14 @@
    "starts_at": "2026-12-19T11:30:00Z",
    "best_of": 3,
    "event": "Group B",
-   "prob_a": 0.4726,
+   "prob_a": 0.4722,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T12:30:51Z",
+   "predicted_at": "2026-12-17T16:26:46Z",
    "first_predicted_at": "2026-12-17T11:11:00Z",
    "status": "pending",
    "market_a": null,
+   "games_a": 44,
+   "games_b": 83,
    "pm_odds": null,
    "bk_odds": null
   },
@@ -27,12 +29,14 @@
    "starts_at": "2026-12-19T11:30:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.6491,
+   "prob_a": 0.6484,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T12:30:51Z",
+   "predicted_at": "2026-12-17T16:26:46Z",
    "first_predicted_at": "2026-12-17T12:30:51Z",
    "status": "pending",
    "market_a": 0.685,
+   "games_a": 92,
+   "games_b": 143,
    "pm_odds": [
     1.449,
     3.125
@@ -47,12 +51,14 @@
    "starts_at": "2026-12-19T09:00:00Z",
    "best_of": 3,
    "event": "Group A",
-   "prob_a": 0.8403,
+   "prob_a": 0.8405,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T12:30:51Z",
+   "predicted_at": "2026-12-17T16:26:46Z",
    "first_predicted_at": "2026-12-17T10:17:30Z",
    "status": "pending",
    "market_a": null,
+   "games_a": 83,
+   "games_b": 17,
    "pm_odds": null,
    "bk_odds": null
   },
@@ -64,16 +70,37 @@
    "starts_at": "2026-12-19T09:00:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.5791,
+   "prob_a": 0.5785,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T12:30:51Z",
+   "predicted_at": "2026-12-17T16:26:46Z",
    "first_predicted_at": "2026-12-17T10:44:23Z",
    "status": "pending",
-   "market_a": 0.44,
+   "market_a": 0.47,
+   "games_a": 137,
+   "games_b": 44,
    "pm_odds": [
-    2.174,
-    1.724
+    2.083,
+    1.852
    ],
+   "bk_odds": null
+  },
+  {
+   "id": "pandascore-1876559",
+   "source": "PandaScore",
+   "team_a": "BC.Game Esports",
+   "team_b": "6yuBoJlbl",
+   "starts_at": "2026-12-19T05:00:00Z",
+   "best_of": 1,
+   "event": "Group B",
+   "prob_a": 0.6447,
+   "model_version": "bt-map-v2",
+   "predicted_at": "2026-12-17T16:26:46Z",
+   "first_predicted_at": "2026-12-17T16:26:46Z",
+   "status": "pending",
+   "market_a": null,
+   "games_a": 41,
+   "games_b": 15,
+   "pm_odds": null,
    "bk_odds": null
   },
   {
@@ -86,13 +113,15 @@
    "event": "Playoffs",
    "prob_a": 0.3677,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T12:30:51Z",
+   "predicted_at": "2026-12-17T16:26:46Z",
    "first_predicted_at": "2026-12-17T06:41:12Z",
    "status": "pending",
-   "market_a": 0.37,
+   "market_a": 0.36,
+   "games_a": 42,
+   "games_b": 79,
    "pm_odds": [
-    2.632,
-    1.562
+    2.703,
+    1.538
    ],
    "bk_odds": null
   },
@@ -106,11 +135,16 @@
    "event": "Playoffs",
    "prob_a": 0.4728,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T12:30:51Z",
+   "predicted_at": "2026-12-17T16:26:46Z",
    "first_predicted_at": "2026-12-17T06:14:26Z",
    "status": "pending",
-   "market_a": null,
-   "pm_odds": null,
+   "market_a": 0.35,
+   "games_a": 43,
+   "games_b": 46,
+   "pm_odds": [
+    2.564,
+    1.449
+   ],
    "bk_odds": null
   },
   {
@@ -121,12 +155,14 @@
    "starts_at": "2026-12-18T21:45:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.4152,
+   "prob_a": 0.4156,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T12:30:51Z",
+   "predicted_at": "2026-12-17T16:26:46Z",
    "first_predicted_at": "2026-12-17T06:14:26Z",
    "status": "pending",
    "market_a": null,
+   "games_a": 83,
+   "games_b": 44,
    "pm_odds": null,
    "bk_odds": null
   },
@@ -138,16 +174,37 @@
    "starts_at": "2026-12-18T11:30:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.7325,
+   "prob_a": 0.7335,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T12:30:51Z",
+   "predicted_at": "2026-12-17T16:26:46Z",
    "first_predicted_at": "2026-12-16T19:21:12Z",
    "status": "pending",
    "market_a": 0.665,
+   "games_a": 74,
+   "games_b": 13,
    "pm_odds": [
     1.493,
     2.941
    ],
+   "bk_odds": null
+  },
+  {
+   "id": "pandascore-1865629",
+   "source": "PandaScore",
+   "team_a": "ABT Esports",
+   "team_b": "FC Famalicão Esports",
+   "starts_at": "2026-12-18T11:00:00Z",
+   "best_of": 3,
+   "event": "Playoffs",
+   "prob_a": 0.5318,
+   "model_version": "bt-map-v2",
+   "predicted_at": "2026-12-17T16:26:46Z",
+   "first_predicted_at": "2026-12-17T16:26:46Z",
+   "status": "pending",
+   "market_a": null,
+   "games_a": 19,
+   "games_b": 59,
+   "pm_odds": null,
    "bk_odds": null
   },
   {
@@ -158,15 +215,39 @@
    "starts_at": "2026-12-18T09:00:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.6262,
+   "prob_a": 0.6255,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T12:30:51Z",
+   "predicted_at": "2026-12-17T16:26:46Z",
    "first_predicted_at": "2026-12-16T18:45:41Z",
    "status": "pending",
    "market_a": 0.645,
+   "games_a": 84,
+   "games_b": 100,
    "pm_odds": [
-    1.515,
-    2.703
+    1.538,
+    2.778
+   ],
+   "bk_odds": null
+  },
+  {
+   "id": "pandascore-1876554",
+   "source": "PandaScore",
+   "team_a": "Chinggis Warriors",
+   "team_b": "TYLOO",
+   "starts_at": "2026-12-18T05:00:00Z",
+   "best_of": 1,
+   "event": "Group A",
+   "prob_a": 0.3465,
+   "model_version": "bt-map-v2",
+   "predicted_at": "2026-12-17T16:26:46Z",
+   "first_predicted_at": "2026-12-17T16:26:46Z",
+   "status": "pending",
+   "market_a": 0.275,
+   "games_a": 55,
+   "games_b": 71,
+   "pm_odds": [
+    3.571,
+    1.37
    ],
    "bk_odds": null
   },
@@ -180,13 +261,15 @@
    "event": "Playoffs",
    "prob_a": 0.3774,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T12:30:51Z",
+   "predicted_at": "2026-12-17T16:26:46Z",
    "first_predicted_at": "2026-12-16T15:33:26Z",
    "status": "pending",
-   "market_a": 0.345,
+   "market_a": 0.265,
+   "games_a": 74,
+   "games_b": 79,
    "pm_odds": [
-    2.857,
-    1.515
+    3.704,
+    1.351
    ],
    "bk_odds": [
     2.44,
@@ -203,13 +286,15 @@
    "event": "Playoffs",
    "prob_a": 0.2718,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T12:30:51Z",
+   "predicted_at": "2026-12-17T16:26:46Z",
    "first_predicted_at": "2026-12-16T15:06:15Z",
    "status": "pending",
-   "market_a": 0.265,
+   "market_a": 0.255,
+   "games_a": 19,
+   "games_b": 92,
    "pm_odds": [
-    3.704,
-    1.351
+    3.846,
+    1.333
    ],
    "bk_odds": [
     3.4,
@@ -224,12 +309,14 @@
    "starts_at": "2026-12-17T21:45:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.4278,
+   "prob_a": 0.4279,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T12:30:51Z",
+   "predicted_at": "2026-12-17T16:26:46Z",
    "first_predicted_at": "2026-12-16T20:47:26Z",
    "status": "pending",
    "market_a": null,
+   "games_a": 12,
+   "games_b": 20,
    "pm_odds": null,
    "bk_odds": null
   },
@@ -241,13 +328,18 @@
    "starts_at": "2026-12-17T21:45:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.4216,
+   "prob_a": 0.422,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T12:30:51Z",
+   "predicted_at": "2026-12-17T16:26:46Z",
    "first_predicted_at": "2026-12-17T00:54:05Z",
    "status": "pending",
-   "market_a": null,
-   "pm_odds": null,
+   "market_a": 0.53,
+   "games_a": 11,
+   "games_b": 9,
+   "pm_odds": [
+    1.852,
+    2.083
+   ],
    "bk_odds": null
   },
   {
@@ -258,12 +350,14 @@
    "starts_at": "2026-12-17T19:00:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.6891,
+   "prob_a": 0.6878,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T12:30:51Z",
+   "predicted_at": "2026-12-17T16:26:46Z",
    "first_predicted_at": "2026-12-16T22:02:31Z",
    "status": "pending",
    "market_a": 0.705,
+   "games_a": 76,
+   "games_b": 46,
    "pm_odds": [
     1.408,
     3.333
@@ -278,15 +372,61 @@
    "starts_at": "2026-12-17T19:00:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.6946,
+   "prob_a": 0.6951,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T12:30:51Z",
+   "predicted_at": "2026-12-17T16:26:46Z",
    "first_predicted_at": "2026-12-16T22:10:55Z",
    "status": "pending",
    "market_a": 0.675,
+   "games_a": 65,
+   "games_b": 63,
    "pm_odds": [
     1.471,
     3.03
+   ],
+   "bk_odds": null
+  },
+  {
+   "id": "pandascore-1865413",
+   "source": "PandaScore",
+   "team_a": "Envy",
+   "team_b": "B8",
+   "starts_at": "2026-12-17T19:00:00Z",
+   "best_of": 3,
+   "event": "Playoffs",
+   "prob_a": 0.3733,
+   "model_version": "bt-map-v2",
+   "predicted_at": "2026-12-17T16:26:46Z",
+   "first_predicted_at": "2026-12-17T16:26:46Z",
+   "status": "pending",
+   "market_a": 0.465,
+   "games_a": 22,
+   "games_b": 82,
+   "pm_odds": [
+    2.128,
+    1.852
+   ],
+   "bk_odds": null
+  },
+  {
+   "id": "pandascore-1865415",
+   "source": "PandaScore",
+   "team_a": "STATE",
+   "team_b": "Luminosity",
+   "starts_at": "2026-12-17T19:00:00Z",
+   "best_of": 3,
+   "event": "Playoffs",
+   "prob_a": 0.351,
+   "model_version": "bt-map-v2",
+   "predicted_at": "2026-12-17T16:26:46Z",
+   "first_predicted_at": "2026-12-17T16:26:46Z",
+   "status": "pending",
+   "market_a": 0.205,
+   "games_a": 130,
+   "games_b": 33,
+   "pm_odds": [
+    4.762,
+    1.25
    ],
    "bk_odds": null
   },
@@ -298,13 +438,103 @@
    "starts_at": "2026-12-17T18:30:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.6567,
+   "prob_a": 0.6565,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T12:30:51Z",
+   "predicted_at": "2026-12-17T16:26:46Z",
    "first_predicted_at": "2026-12-16T21:14:41Z",
    "status": "pending",
    "market_a": null,
+   "games_a": 20,
+   "games_b": 26,
    "pm_odds": null,
+   "bk_odds": null
+  },
+  {
+   "id": "pandascore-1865087",
+   "source": "PandaScore",
+   "team_a": "EYEBALLERS",
+   "team_b": "Lilmix",
+   "starts_at": "2026-12-17T18:00:00Z",
+   "best_of": 3,
+   "event": "Group B",
+   "prob_a": 0.897,
+   "model_version": "bt-map-v2",
+   "predicted_at": "2026-12-17T16:26:46Z",
+   "first_predicted_at": "2026-12-17T16:26:46Z",
+   "status": "pending",
+   "market_a": 0.9,
+   "games_a": 58,
+   "games_b": 74,
+   "pm_odds": [
+    1.099,
+    9.091
+   ],
+   "bk_odds": null
+  },
+  {
+   "id": "pandascore-1865620",
+   "source": "PandaScore",
+   "team_a": "SAW",
+   "team_b": "Lazer Cats",
+   "starts_at": "2026-12-17T17:00:00Z",
+   "best_of": 3,
+   "event": "Playoffs",
+   "prob_a": 0.5901,
+   "model_version": "bt-map-v2",
+   "predicted_at": "2026-12-17T16:26:46Z",
+   "first_predicted_at": "2026-12-17T16:26:46Z",
+   "status": "pending",
+   "market_a": 0.665,
+   "games_a": 75,
+   "games_b": 43,
+   "pm_odds": [
+    1.471,
+    2.857
+   ],
+   "bk_odds": null
+  },
+  {
+   "id": "pandascore-1865419",
+   "source": "PandaScore",
+   "team_a": "PURE",
+   "team_b": "HOTU",
+   "starts_at": "2026-12-17T16:30:00Z",
+   "best_of": 3,
+   "event": "Playoffs",
+   "prob_a": 0.1474,
+   "model_version": "bt-map-v2",
+   "predicted_at": "2026-12-17T16:26:46Z",
+   "first_predicted_at": "2026-12-16T22:10:55Z",
+   "status": "pending",
+   "market_a": 0.185,
+   "games_a": 57,
+   "games_b": 82,
+   "pm_odds": [
+    5.263,
+    1.22
+   ],
+   "bk_odds": null
+  },
+  {
+   "id": "pandascore-1865420",
+   "source": "PandaScore",
+   "team_a": "Eternal Fire",
+   "team_b": "Monte",
+   "starts_at": "2026-12-17T16:30:00Z",
+   "best_of": 3,
+   "event": "Playoffs",
+   "prob_a": 0.4675,
+   "model_version": "bt-map-v2",
+   "predicted_at": "2026-12-17T16:26:46Z",
+   "first_predicted_at": "2026-12-17T16:26:46Z",
+   "status": "pending",
+   "market_a": 0.705,
+   "games_a": 93,
+   "games_b": 35,
+   "pm_odds": [
+    1.408,
+    3.333
+   ],
    "bk_odds": null
   },
   {
@@ -324,26 +554,6 @@
    "pm_odds": [
     3.125,
     1.449
-   ],
-   "bk_odds": null
-  },
-  {
-   "id": "pandascore-1865419",
-   "source": "PandaScore",
-   "team_a": "PURE",
-   "team_b": "HOTU",
-   "starts_at": "2026-12-17T15:30:00Z",
-   "best_of": 3,
-   "event": "Playoffs",
-   "prob_a": 0.1477,
-   "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T12:30:51Z",
-   "first_predicted_at": "2026-12-16T22:10:55Z",
-   "status": "pending",
-   "market_a": 0.185,
-   "pm_odds": [
-    5.263,
-    1.22
    ],
    "bk_odds": null
   },
@@ -439,13 +649,30 @@
    "model_version": "bt-map-v2",
    "predicted_at": "2026-12-17T12:30:51Z",
    "first_predicted_at": "2026-12-17T00:40:04Z",
-   "status": "pending",
+   "status": "settled",
    "market_a": 0.335,
    "pm_odds": [
     2.941,
     1.493
    ],
-   "bk_odds": null
+   "bk_odds": null,
+   "market_brier": 0.1122,
+   "value_bets": [
+    {
+     "source": "polymarket",
+     "side": "b",
+     "odds": 1.493,
+     "edge": 0.0321,
+     "won": true,
+     "profit": 0.493
+    }
+   ],
+   "winner": "Lazer Cats",
+   "correct": true,
+   "brier": 0.0889,
+   "score": "0-2",
+   "settled_at": "2026-12-17T16:26:46Z",
+   "result_source": "PandaScore"
   },
   {
    "id": "pandascore-1856460",
@@ -459,10 +686,17 @@
    "model_version": "bt-map-v2",
    "predicted_at": "2026-12-17T12:04:11Z",
    "first_predicted_at": "2026-12-16T09:09:24Z",
-   "status": "pending",
+   "status": "settled",
    "market_a": null,
    "pm_odds": null,
-   "bk_odds": null
+   "bk_odds": null,
+   "value_bets": [],
+   "winner": "Glitch Agency",
+   "correct": true,
+   "brier": 0.1831,
+   "score": "1-2",
+   "settled_at": "2026-12-17T16:26:46Z",
+   "result_source": "PandaScore"
   },
   {
    "id": "pandascore-1865408",
@@ -476,7 +710,7 @@
    "model_version": "bt-map-v2",
    "predicted_at": "2026-12-17T12:04:11Z",
    "first_predicted_at": "2026-12-16T19:21:12Z",
-   "status": "pending",
+   "status": "settled",
    "market_a": 0.455,
    "pm_odds": [
     2.174,
@@ -485,7 +719,24 @@
    "bk_odds": [
     2.12,
     1.68
-   ]
+   ],
+   "market_brier": 0.297,
+   "value_bets": [
+    {
+     "source": "polymarket",
+     "side": "b",
+     "odds": 1.818,
+     "edge": 0.0739,
+     "won": false,
+     "profit": -1.0
+    }
+   ],
+   "winner": "Envy",
+   "correct": false,
+   "brier": 0.3894,
+   "score": "2-1",
+   "settled_at": "2026-12-17T16:26:46Z",
+   "result_source": "PandaScore"
   },
   {
    "id": "pandascore-1865410",
@@ -499,7 +750,7 @@
    "model_version": "bt-map-v2",
    "predicted_at": "2026-12-17T12:04:11Z",
    "first_predicted_at": "2026-12-16T19:21:12Z",
-   "status": "pending",
+   "status": "settled",
    "market_a": 0.785,
    "pm_odds": [
     1.266,
@@ -508,7 +759,15 @@
    "bk_odds": [
     1.12,
     5.6
-   ]
+   ],
+   "market_brier": 0.0462,
+   "value_bets": [],
+   "winner": "STATE",
+   "correct": true,
+   "brier": 0.0579,
+   "score": "2-0",
+   "settled_at": "2026-12-17T16:26:46Z",
+   "result_source": "PandaScore"
   },
   {
    "id": "pandascore-1865409",
@@ -522,7 +781,7 @@
    "model_version": "bt-map-v2",
    "predicted_at": "2026-12-17T12:04:11Z",
    "first_predicted_at": "2026-12-16T19:48:33Z",
-   "status": "pending",
+   "status": "settled",
    "market_a": 0.675,
    "pm_odds": [
     1.471,
@@ -531,7 +790,32 @@
    "bk_odds": [
     1.52,
     2.44
-   ]
+   ],
+   "market_brier": 0.1056,
+   "value_bets": [
+    {
+     "source": "polymarket",
+     "side": "b",
+     "odds": 3.03,
+     "edge": 0.1986,
+     "won": false,
+     "profit": -1.0
+    },
+    {
+     "source": "bookmaker",
+     "side": "b",
+     "odds": 2.44,
+     "edge": 0.1188,
+     "won": false,
+     "profit": -1.0
+    }
+   ],
+   "winner": "B8",
+   "correct": false,
+   "brier": 0.2794,
+   "score": "2-1",
+   "settled_at": "2026-12-17T16:26:46Z",
+   "result_source": "PandaScore"
   },
   {
    "id": "pandascore-1865411",
@@ -545,13 +829,30 @@
    "model_version": "bt-map-v2",
    "predicted_at": "2026-12-17T12:04:11Z",
    "first_predicted_at": "2026-12-16T19:48:33Z",
-   "status": "pending",
+   "status": "settled",
    "market_a": 0.755,
    "pm_odds": [
     1.316,
     4.0
    ],
-   "bk_odds": null
+   "bk_odds": null,
+   "market_brier": 0.06,
+   "value_bets": [
+    {
+     "source": "polymarket",
+     "side": "b",
+     "odds": 4.0,
+     "edge": 0.035,
+     "won": false,
+     "profit": -1.0
+    }
+   ],
+   "winner": "Luminosity",
+   "correct": true,
+   "brier": 0.0812,
+   "score": "2-0",
+   "settled_at": "2026-12-17T16:26:46Z",
+   "result_source": "PandaScore"
   },
   {
    "id": "pandascore-1865615",
@@ -585,13 +886,21 @@
    "model_version": "bt-map-v2",
    "predicted_at": "2026-12-17T10:44:23Z",
    "first_predicted_at": "2026-12-17T00:40:04Z",
-   "status": "pending",
+   "status": "settled",
    "market_a": 0.915,
    "pm_odds": [
     1.087,
     11.111
    ],
-   "bk_odds": null
+   "bk_odds": null,
+   "market_brier": 0.0072,
+   "value_bets": [],
+   "winner": "SAW",
+   "correct": true,
+   "brier": 0.0653,
+   "score": "2-0",
+   "settled_at": "2026-12-17T16:26:46Z",
+   "result_source": "PandaScore"
   },
   {
    "id": "pandascore-1872496",
@@ -613,16 +922,7 @@
    ],
    "bk_odds": null,
    "market_brier": 0.0306,
-   "value_bets": [
-    {
-     "source": "polymarket",
-     "side": "a",
-     "odds": 5.556,
-     "edge": 0.1802,
-     "won": false,
-     "profit": -1.0
-    }
-   ],
+   "value_bets": [],
    "winner": "TYLOO",
    "correct": true,
    "brier": 0.1297,
@@ -724,16 +1024,7 @@
    ],
    "bk_odds": null,
    "market_brier": 0.011,
-   "value_bets": [
-    {
-     "source": "polymarket",
-     "side": "b",
-     "odds": 9.091,
-     "edge": 0.0961,
-     "won": false,
-     "profit": -1.0
-    }
-   ],
+   "value_bets": [],
    "winner": "Marsborne",
    "correct": true,
    "brier": 0.0425,
@@ -764,16 +1055,7 @@
     6.4
    ],
    "market_brier": 0.0132,
-   "value_bets": [
-    {
-     "source": "polymarket",
-     "side": "b",
-     "odds": 8.333,
-     "edge": 0.0626,
-     "won": false,
-     "profit": -1.0
-    }
-   ],
+   "value_bets": [],
    "winner": "Voca",
    "correct": true,
    "brier": 0.0333,
@@ -822,7 +1104,8 @@
    "brier": 0.2665,
    "score": "1-2",
    "settled_at": "2026-12-16T23:32:42Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1875958",
@@ -905,7 +1188,8 @@
    "brier": 0.0681,
    "score": "2-0",
    "settled_at": "2026-12-16T23:53:02Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865592",
@@ -925,7 +1209,8 @@
    "brier": 0.282,
    "score": "1-0",
    "settled_at": "2026-12-16T22:54:30Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865593",
@@ -945,7 +1230,8 @@
    "brier": 0.109,
    "score": "1-0",
    "settled_at": "2026-12-16T23:25:18Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1873577",
@@ -988,7 +1274,8 @@
    "brier": 0.4572,
    "score": "0-1",
    "settled_at": "2026-12-16T22:02:31Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865591",
@@ -1008,7 +1295,8 @@
    "brier": 0.5037,
    "score": "1-0",
    "settled_at": "2026-12-16T21:43:01Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865583",
@@ -1028,7 +1316,8 @@
    "brier": 0.1105,
    "score": "0-1",
    "settled_at": "2026-12-16T20:19:53Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865578",
@@ -1048,7 +1337,8 @@
    "brier": 0.1662,
    "score": "1-0",
    "settled_at": "2026-12-16T20:47:26Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865407",
@@ -1068,7 +1358,8 @@
    "brier": 0.0943,
    "score": "2-0",
    "settled_at": "2026-12-16T22:02:31Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865406",
@@ -1088,7 +1379,8 @@
    "brier": 0.0134,
    "score": "2-0",
    "settled_at": "2026-12-16T21:14:41Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1873580",
@@ -1122,7 +1414,8 @@
    "brier": 0.4265,
    "score": "1-2",
    "settled_at": "2026-12-16T22:36:42Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865404",
@@ -1142,7 +1435,8 @@
    "brier": 0.0413,
    "score": "2-1",
    "settled_at": "2026-12-16T22:10:55Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865405",
@@ -1162,7 +1456,8 @@
    "brier": 0.6472,
    "score": "0-2",
    "settled_at": "2026-12-16T21:14:41Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865568",
@@ -1182,7 +1477,8 @@
    "brier": 0.2676,
    "score": "1-0",
    "settled_at": "2026-12-16T19:21:12Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865577",
@@ -1202,7 +1498,8 @@
    "brier": 0.4032,
    "score": "1-0",
    "settled_at": "2026-12-16T19:48:33Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1871195",
@@ -1222,7 +1519,8 @@
    "brier": 0.4167,
    "score": "0-2",
    "settled_at": "2026-12-16T19:52:10Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1871196",
@@ -1242,7 +1540,8 @@
    "brier": 0.6571,
    "score": "1-2",
    "settled_at": "2026-12-16T22:54:30Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865076",
@@ -1262,7 +1561,8 @@
    "brier": 0.0371,
    "score": "2-1",
    "settled_at": "2026-12-16T18:45:41Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865349",
@@ -1282,7 +1582,8 @@
    "brier": 0.0456,
    "score": "2-0",
    "settled_at": "2026-12-16T17:23:28Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865386",
@@ -1302,7 +1603,8 @@
    "brier": 0.5125,
    "score": "0-2",
    "settled_at": "2026-12-16T18:18:06Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865387",
@@ -1322,7 +1624,8 @@
    "brier": 0.0504,
    "score": "2-1",
    "settled_at": "2026-12-16T19:21:12Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865395",
@@ -1342,7 +1645,8 @@
    "brier": 0.0495,
    "score": "1-0",
    "settled_at": "2026-12-16T15:33:26Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865612",
@@ -1362,7 +1666,8 @@
    "brier": 0.1343,
    "score": "0-1",
    "settled_at": "2026-12-16T17:23:28Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865613",
@@ -1382,7 +1687,8 @@
    "brier": 0.0864,
    "score": "0-1",
    "settled_at": "2026-12-16T17:23:28Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865610",
@@ -1402,7 +1708,8 @@
    "brier": 0.1927,
    "score": "1-0",
    "settled_at": "2026-12-16T16:00:59Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865609",
@@ -1422,7 +1729,8 @@
    "brier": 0.0349,
    "score": "0-1",
    "settled_at": "2026-12-16T16:00:59Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1871191",
@@ -1442,7 +1750,8 @@
    "brier": 0.1067,
    "score": "0-2",
    "settled_at": "2026-12-16T16:00:59Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1871192",
@@ -1462,7 +1771,8 @@
    "brier": 0.1799,
    "score": "1-2",
    "settled_at": "2026-12-16T17:23:28Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1871193",
@@ -1496,7 +1806,8 @@
    "brier": 0.4181,
    "score": "2-0",
    "settled_at": "2026-12-16T16:28:13Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865606",
@@ -1516,7 +1827,8 @@
    "brier": 0.1321,
    "score": "1-0",
    "settled_at": "2026-12-16T14:38:44Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865607",
@@ -1536,7 +1848,8 @@
    "brier": 0.1245,
    "score": "1-0",
    "settled_at": "2026-12-16T14:38:44Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865084",
@@ -1556,7 +1869,8 @@
    "brier": 0.0295,
    "score": "2-1",
    "settled_at": "2026-12-16T16:00:59Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1868402",
@@ -1576,7 +1890,8 @@
    "brier": 0.6093,
    "score": "2-0",
    "settled_at": "2026-12-16T14:38:44Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865338",
@@ -1596,7 +1911,8 @@
    "brier": 0.0465,
    "score": "2-0",
    "settled_at": "2026-12-16T14:38:44Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865339",
@@ -1616,7 +1932,8 @@
    "brier": 0.015,
    "score": "2-0",
    "settled_at": "2026-12-16T14:11:14Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865623",
@@ -1636,7 +1953,8 @@
    "brier": 0.0378,
    "score": "2-0",
    "settled_at": "2026-12-16T13:43:35Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865604",
@@ -1656,7 +1974,8 @@
    "brier": 0.2663,
    "score": "1-0",
    "settled_at": "2026-12-16T13:16:21Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1856458",
@@ -1690,7 +2009,8 @@
    "brier": 0.0977,
    "score": "1-0",
    "settled_at": "2026-12-16T12:49:09Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865597",
@@ -1710,7 +2030,8 @@
    "brier": 0.3273,
    "score": "0-1",
    "settled_at": "2026-12-16T11:53:46Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865596",
@@ -1730,7 +2051,8 @@
    "brier": 0.0957,
    "score": "1-0",
    "settled_at": "2026-12-16T11:26:10Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1856457",
@@ -1750,7 +2072,8 @@
    "brier": 0.2265,
    "score": "2-0",
    "settled_at": "2026-12-16T11:53:46Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1875952",
@@ -1770,7 +2093,8 @@
    "brier": 0.2487,
    "score": "2-0",
    "settled_at": "2026-12-16T04:01:57Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1875951",
@@ -1790,7 +2114,8 @@
    "brier": 0.0818,
    "score": "2-0",
    "settled_at": "2026-12-16T02:40:48Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865394",
@@ -1810,7 +2135,8 @@
    "brier": 0.2416,
    "score": "1-0",
    "settled_at": "2026-12-16T01:07:36Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1871189",
@@ -1830,7 +2156,8 @@
    "brier": 0.2156,
    "score": "1-2",
    "settled_at": "2026-12-16T01:07:36Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1865343",
@@ -1850,7 +2177,8 @@
    "brier": 0.1668,
    "score": "1-0",
    "settled_at": "2026-12-16T01:07:36Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1871184",
@@ -1870,7 +2198,8 @@
    "brier": 0.1559,
    "score": "1-2",
    "settled_at": "2026-12-16T01:07:36Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1871185",
@@ -1890,7 +2219,8 @@
    "brier": 0.1472,
    "score": "2-1",
    "settled_at": "2026-12-16T01:07:36Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1871186",
@@ -1924,7 +2254,8 @@
    "brier": 0.2465,
    "score": "2-0",
    "settled_at": "2026-12-15T16:14:21Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   },
   {
    "id": "pandascore-1856455",
@@ -1944,7 +2275,8 @@
    "brier": 0.3234,
    "score": "2-0",
    "settled_at": "2026-12-15T16:14:21Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "value_bets": []
   }
  ]
 }
