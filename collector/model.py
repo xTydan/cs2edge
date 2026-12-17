@@ -583,9 +583,62 @@ def read_bookmaker_odds(path: Path) -> list[dict[str, Any]]:
                 except ValueError:
                     return None
                 return v if v > 1 else None
-            rows.append({**row, **{k: num(k) for k in ("open_1", "open_2", "close_1", "close_2", "live_1", "live_2")},
-                         "live": str(row.get("live")).lower() == "true"})
+            parsed = {**row, **{k: num(k) for k in ("open_1", "open_2", "close_1", "close_2", "live_1", "live_2")},
+                      "live": str(row.get("live")).lower() == "true"}
+            parsed["has_odds"] = any(parsed[k] for k in ("open_1", "close_1", "live_1"))
+            rows.append(parsed)
     return rows
+
+
+HLTV_LISTING_MAX_AGE_HOURS = 36  # an older HLTV /matches snapshot no longer decides which matches are shown
+
+
+def _key_like(x: str | None, y: str | None) -> bool:
+    """Same team under slightly different names ('inner circle' / 'inner circle esports')."""
+    if not x or not y:
+        return False
+    if x == y:
+        return True
+    short, long_ = sorted((x, y), key=len)
+    return len(short) >= 4 and long_.startswith(short)
+
+
+def attach_hltv_listing(fixtures: list[dict[str, Any]], rows: list[dict[str, Any]], now: datetime) -> dict[str, Any]:
+    """Mark each fixture as listed on HLTV /matches or not (owner's scraper saves the full list).
+
+    on_hltv is True or False only while the newest full snapshot is recent and the fixture starts before the
+    last match that snapshot listed; otherwise None (unknown, the fixture stays visible)."""
+    full = [r for r in rows if str(r.get("listing") or "") == "full"]
+    seen = [t for t in (parse_time(r.get("last_seen")) for r in full) if t]
+    info: dict[str, Any] = {"snapshot_at": None, "listed": 0, "window_end": None, "active": False}
+    for f in fixtures:
+        f["on_hltv"], f["hltv_url"] = None, None
+    if not seen:
+        return info
+    snap = max(seen)
+    latest = [r for r in full if parse_time(r.get("last_seen")) == snap]
+    ends = [t for t in (parse_time(r.get("start_utc")) for r in latest) if t]
+    window_end = max(ends) if ends else snap
+    active = now - snap <= timedelta(hours=HLTV_LISTING_MAX_AGE_HOURS)
+    info.update(snapshot_at=iso(snap), listed=len(latest), window_end=iso(window_end), active=active)
+    for f in fixtures:
+        ka, kb = f.get("_ka"), f.get("_kb")
+        start = parse_time(f.get("starts_at"))
+        hit = None
+        for r in full:
+            k1, k2 = team_key(r.get("team_1")), team_key(r.get("team_2"))
+            both = (_key_like(ka, k1) and _key_like(kb, k2)) or (_key_like(ka, k2) and _key_like(kb, k1))
+            one = _key_like(ka, k1) or _key_like(ka, k2) or _key_like(kb, k1) or _key_like(kb, k2)
+            when = parse_time(r.get("start_utc"))
+            gap = abs((when - start).total_seconds()) / 3600 if when and start else (0.0 if r.get("live") else 99)
+            if (both and gap <= ODDS_MATCH_HOURS) or (one and gap <= 1):
+                hit = r
+                break
+        if hit:
+            f["on_hltv"], f["hltv_url"] = True, hit.get("match_url") or None
+        elif active and start and start <= window_end + timedelta(hours=1):
+            f["on_hltv"] = False
+    return info
 
 
 def attach_bookmaker(fixtures: list[dict[str, Any]], rows: list[dict[str, Any]], now: datetime) -> int:
@@ -597,6 +650,8 @@ def attach_bookmaker(fixtures: list[dict[str, Any]], rows: list[dict[str, Any]],
         start = parse_time(f.get("starts_at"))
         best = None
         for r in rows:
+            if r.get("has_odds") is False:
+                continue
             k1, k2 = team_key(r.get("team_1")), team_key(r.get("team_2"))
             if {k1, k2} != {ka, kb} or not ka or not kb:
                 continue
@@ -962,8 +1017,10 @@ def build(root: Path, now: datetime | None = None) -> tuple[dict[str, Any], list
     flow_data = read_json(root / "data/flow-polymarket.json")
     market_info = attach_markets(fixtures, read_json(root / "data/odds-polymarket.json"),
                                  read_json(root / "data/odds-history.json"), flow_data, now)
-    bookmaker_matched = attach_bookmaker(fixtures, read_bookmaker_odds(root / "data/hltv/import/bookmaker_odds.csv"), now)
+    hltv_rows = read_bookmaker_odds(root / "data/hltv/import/bookmaker_odds.csv")
+    bookmaker_matched = attach_bookmaker(fixtures, hltv_rows, now)
     market_info["bookmaker_matched"] = bookmaker_matched
+    market_info["hltv_listing"] = attach_hltv_listing(fixtures, hltv_rows, now)
     for fixture in fixtures:
         fixture["anomaly"] = market_anomaly(fixture, now)
     for fixture in fixtures:

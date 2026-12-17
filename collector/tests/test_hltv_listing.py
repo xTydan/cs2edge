@@ -1,0 +1,52 @@
+from __future__ import annotations
+
+import unittest
+from datetime import datetime, timezone
+
+from collector.model import attach_bookmaker, attach_hltv_listing, team_key
+
+NOW = datetime(2026, 12, 17, 21, 0, tzinfo=timezone.utc)
+
+
+def fx(fid, a, b, start):
+    return {"id": fid, "team_a": a, "team_b": b, "_ka": team_key(a), "_kb": team_key(b), "starts_at": start, "status": "upcoming"}
+
+
+def row(a, b, start, seen="2026-12-17T20:00Z", odds=None, listing="full", live=False):
+    r = {"team_1": a, "team_2": b, "start_utc": start, "last_seen": seen, "listing": listing, "live": live,
+         "match_url": f"https://www.hltv.org/matches/1/{a}-vs-{b}", "open_1": None, "open_2": None, "close_1": None, "close_2": None,
+         "live_1": None, "live_2": None}
+    if odds:
+        r.update(close_1=odds[0], close_2=odds[1], close_seen=seen)
+    r["has_odds"] = bool(odds)
+    return r
+
+
+class HltvListingTest(unittest.TestCase):
+    def test_listed_unlisted_and_outside_window(self):
+        f = [fx(1, "Inner Circle Esports", "WBT", "2026-12-18T15:30:00Z"),   # HLTV calls it "Inner Circle"
+             fx(2, "kairo", "Milk", "2026-12-18T01:30:00Z"),                  # not on HLTV
+             fx(3, "Somebody", "Else", "2026-12-30T10:00:00Z")]               # after the last listed match: unknown
+        info = attach_hltv_listing(f, [row("Inner Circle", "WBT", "2026-12-18T15:30Z"), row("BARCA", "Imperial", "2026-12-25T09:00Z")], NOW)
+        self.assertTrue(info["active"])
+        self.assertEqual([x["on_hltv"] for x in f], [True, False, None])
+        self.assertTrue(f[0]["hltv_url"].startswith("https://www.hltv.org/"))
+
+    def test_no_full_listing_or_old_listing_hides_nothing(self):
+        f = [fx(2, "kairo", "Milk", "2026-12-18T01:30:00Z")]
+        attach_hltv_listing(f, [row("BARCA", "Imperial", "2026-12-25T09:00Z", listing="")], NOW)
+        self.assertIsNone(f[0]["on_hltv"])
+        info = attach_hltv_listing(f, [row("BARCA", "Imperial", "2026-12-25T09:00Z", seen="2026-12-15T08:00Z")], NOW)
+        self.assertFalse(info["active"])
+        self.assertIsNone(f[0]["on_hltv"])
+
+    def test_rows_without_odds_are_not_bookmaker_odds(self):
+        f = [fx(1, "BARCA", "Imperial", "2026-12-17T22:00:00Z"), fx(2, "Envy", "B8", "2026-12-17T20:00:00Z")]
+        n = attach_bookmaker(f, [row("BARCA", "Imperial", "2026-12-17T22:00Z"), row("Envy", "B8", "2026-12-17T20:00Z", odds=(1.98, 1.77))], NOW)
+        self.assertEqual(n, 1)
+        self.assertIsNone(f[0]["bookmaker"])
+        self.assertEqual(f[1]["bookmaker"]["close"]["a"], 1.98)
+
+
+if __name__ == "__main__":
+    unittest.main()

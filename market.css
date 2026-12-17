@@ -194,3 +194,36 @@ body { font-size: 15.5px; line-height: 1.45; }
 #view-match-detail .compare-table th:not(:first-child), #view-match-detail .compare-table td:not(:first-child),
 .workspace-content .compare-table th:not(:first-child) { text-align: center; }
 #view-match-detail .compare-table th:first-child { text-align: left; }
+
+/* ---- whole row opens the match ---- */
+.row-link { cursor: pointer; }
+tr.row-link:hover td { background: #f5f9ff; }
+.match-row.row-link:hover { background: #f8fbff; }
+
+/* ---- odds chips line up: label | odds A | · | odds B ---- */
+.odds-stack { align-items: stretch; }
+.odds-stack .odds-stack { display: contents; }
+.odds-chip { display: inline-grid; grid-template-columns: 28px 44px 8px 44px; align-items: center; justify-items: center; gap: 0; font-variant-numeric: tabular-nums; padding: 5px 6px; }
+.odds-chip em { justify-self: start; margin: 0; }
+.odds-chip.is-thin { display: inline-flex; justify-content: center; }
+.odds-stack small.odds-move { text-align: center; }
+.row-odds, .match-table td:nth-child(6) { min-width: 150px; }
+@media (max-width: 760px) {
+  .match-table td:nth-child(6) .odds-stack { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+}
+
+/* ---- one maps table ---- */
+.maps-table td { vertical-align: middle; }
+.maps-table td small { display: block; color: #8b99ab; font-size: 12px; margin-top: 3px; font-weight: 400; }
+.maps-table em[class^="veto-"], .maps-table em[class^="rec-"] { font-style: normal; font-size: 12px; font-weight: 700; border-radius: 5px; padding: 2px 6px; }
+.maps-table th:nth-child(n+5), .maps-table td:nth-child(n+5) { text-align: center; }
+.map-edge { display: inline-block; font-weight: 800; font-size: 13px; border-radius: 6px; padding: 3px 8px; white-space: nowrap; }
+.map-edge.is-a { background: #e8f2ff; color: #1f63b8; }
+.map-edge.is-b { background: #fff3e4; color: #b8701f; }
+.map-edge.is-even { background: #f1f4f8; color: #7d8ea3; }
+@media (max-width: 760px) {
+  #view-match-detail .maps-table thead { display: none; }
+  #view-match-detail .maps-table tbody tr { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 12px; padding: 14px 2px; border-bottom: 1px solid #edf1f6; }
+  #view-match-detail .maps-table td { display: block; padding: 0 !important; border: 0 !important; text-align: left !important; }
+  #view-match-detail .maps-table td[data-label]::before { content: attr(data-label); display: block; font-size: 10.5px; font-weight: 800; letter-spacing: .6px; color: #9aa7b7; text-transform: uppercase; margin-bottom: 3px; }
+}
