@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "source": "Polymarket Gamma API",
- "collected_at": "2026-12-17T23:02:30Z",
+ "collected_at": "2026-12-17T23:04:05Z",
  "max_spread": 0.12,
  "min_liquidity": 50.0,
  "event_count": 51,
