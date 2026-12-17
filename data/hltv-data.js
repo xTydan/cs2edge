@@ -2,12 +2,12 @@ window.CS2EDGE_HLTV_DATA = {
   "schema_version": 3,
   "project": "CS2EDGE",
   "source": "HLTV owner-supplied exports",
-  "collected_at": "2026-12-17T22:26:14+00:00",
+  "collected_at": "2026-12-17T22:34:58+00:00",
   "data_status": "imported_snapshot",
-  "match_count": 850,
+  "match_count": 856,
   "team_count": 222,
   "player_count": 0,
-  "player_form_count": 1458,
+  "player_form_count": 1459,
   "ranking_weeks": 26,
   "coverage": {
     "matches": "recent_match_data.csv",
@@ -275,7 +275,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400165",
@@ -479,7 +479,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400166",
@@ -683,7 +683,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400167",
@@ -881,7 +881,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400257",
@@ -1079,7 +1079,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400258",
@@ -1277,7 +1277,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400259",
@@ -1347,7 +1347,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400260",
@@ -1551,7 +1551,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400261",
@@ -1749,7 +1749,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400262",
@@ -1947,7 +1947,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400263",
@@ -2144,8 +2144,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.4
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.46,
+          "odds_b": 2.45
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400264",
@@ -2342,8 +2353,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.1,
+          "odds_b": 5.7
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.1,
+          "odds_b": 5.4
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400265",
@@ -2546,8 +2568,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.66,
+          "odds_b": 2.02
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400266",
@@ -2750,8 +2778,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.33,
+          "odds_b": 2.95
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400267",
@@ -2949,7 +2983,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400268",
@@ -3152,8 +3186,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.47,
+          "odds_b": 1.45
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400269",
@@ -3350,8 +3390,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.55,
+          "odds_b": 1.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.5,
+          "odds_b": 1.24
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.6,
+          "odds_b": 1.26
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400270",
@@ -3560,7 +3616,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400271",
@@ -3757,8 +3813,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.6,
+          "odds_b": 1.4
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400272",
@@ -3961,8 +4023,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.25,
+          "odds_b": 1.28
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400273",
@@ -4159,8 +4227,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.45,
+          "odds_b": 1.47
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.52,
+          "odds_b": 1.43
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.42,
+          "odds_b": 1.52
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400274",
@@ -4363,8 +4447,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.35,
+          "odds_b": 1.28
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.8,
+          "odds_b": 1.35
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400275",
@@ -4562,7 +4657,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400276",
@@ -4765,8 +4860,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.07,
+          "odds_b": 1.65
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.17,
+          "odds_b": 1.57
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400277",
@@ -4963,8 +5069,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.92,
+          "odds_b": 1.75
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400278",
@@ -5161,8 +5273,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.55,
+          "odds_b": 2.27
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400279",
@@ -5366,7 +5484,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400280",
@@ -5564,7 +5682,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400283",
@@ -5761,8 +5879,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.77,
+          "odds_b": 2.02
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400284",
@@ -5959,8 +6083,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.57,
+          "odds_b": 2.27
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.54,
+          "odds_b": 2.27
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.56,
+          "odds_b": 2.36
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400285",
@@ -6157,8 +6297,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.18,
+          "odds_b": 4.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.17,
+          "odds_b": 4.35
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.18,
+          "odds_b": 4.5
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400286",
@@ -6361,8 +6517,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.65,
+          "odds_b": 2.12
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.62,
+          "odds_b": 2.15
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.65,
+          "odds_b": 2.18
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400351",
@@ -6566,7 +6738,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400352",
@@ -6770,7 +6942,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400353",
@@ -6974,7 +7146,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400354",
@@ -7172,7 +7344,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400355",
@@ -7376,7 +7548,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400356",
@@ -7580,7 +7752,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400357",
@@ -7778,7 +7950,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400358",
@@ -7975,8 +8147,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.47,
+          "odds_b": 2.42
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400359",
@@ -8179,8 +8357,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.47,
+          "odds_b": 2.42
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400360",
@@ -8388,8 +8572,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.52,
+          "odds_b": 2.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400361",
@@ -8592,8 +8782,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.8,
+          "odds_b": 1.88
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400362",
@@ -8797,7 +8993,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400363",
@@ -8994,8 +9190,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.47,
+          "odds_b": 1.45
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.4,
+          "odds_b": 1.47
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400364",
@@ -9192,8 +9399,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.8,
+          "odds_b": 1.88
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.83,
+          "odds_b": 1.82
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400365",
@@ -9391,7 +9609,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400366",
@@ -9582,8 +9800,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.7,
+          "odds_b": 1.4
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.65,
+          "odds_b": 1.39
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400367",
@@ -9781,7 +10010,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400368",
@@ -9984,8 +10213,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.05,
+          "odds_b": 1.67
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400369",
@@ -10182,8 +10417,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.25,
+          "odds_b": 3.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.21,
+          "odds_b": 3.85
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400370",
@@ -10381,7 +10627,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400371",
@@ -10408,7 +10654,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400372",
@@ -10612,7 +10858,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400373",
@@ -10809,8 +11055,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.4
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.46,
+          "odds_b": 2.5
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400374",
@@ -11008,7 +11265,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400399",
@@ -11212,7 +11469,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400400",
@@ -11416,7 +11673,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400401",
@@ -11614,7 +11871,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400402",
@@ -11817,8 +12074,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.4,
+          "odds_b": 2.7
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.41,
+          "odds_b": 2.66
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400403",
@@ -12033,7 +12301,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400404",
@@ -12236,8 +12504,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.26,
+          "odds_b": 3.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400405",
@@ -12435,7 +12709,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400406",
@@ -12638,8 +12912,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.4
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.35,
+          "odds_b": 2.82
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.51,
+          "odds_b": 2.36
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400407",
@@ -12836,8 +13126,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.35,
+          "odds_b": 1.28
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400408",
@@ -13040,8 +13336,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.82,
+          "odds_b": 1.85
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400409",
@@ -13238,8 +13540,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.0,
+          "odds_b": 1.33
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400410",
@@ -13442,8 +13750,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.55
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.36,
+          "odds_b": 2.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400419",
@@ -13641,7 +13960,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400420",
@@ -13839,7 +14158,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400421",
@@ -14043,7 +14362,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400422",
@@ -14241,7 +14560,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400423",
@@ -14439,7 +14758,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400440",
@@ -14636,8 +14955,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.68,
+          "odds_b": 1.45
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400441",
@@ -14840,8 +15165,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.5,
+          "odds_b": 1.28
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.6,
+          "odds_b": 1.25
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.55,
+          "odds_b": 1.28
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400442",
@@ -15038,8 +15379,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.52,
+          "odds_b": 2.4
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.66,
+          "odds_b": 2.1
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.6,
+          "odds_b": 2.28
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400443",
@@ -15236,8 +15593,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.55
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.43,
+          "odds_b": 2.65
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.43,
+          "odds_b": 2.72
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400444",
@@ -15440,8 +15813,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.55,
+          "odds_b": 2.3
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.63,
+          "odds_b": 2.17
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.51,
+          "odds_b": 2.48
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400445",
@@ -15644,8 +16033,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.15,
+          "odds_b": 1.65
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.12,
+          "odds_b": 1.65
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.22,
+          "odds_b": 1.63
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400446",
@@ -15842,8 +16247,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.35,
+          "odds_b": 1.55
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.07,
+          "odds_b": 1.69
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.28,
+          "odds_b": 1.6
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400447",
@@ -16046,8 +16467,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.85,
+          "odds_b": 1.88
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.88,
+          "odds_b": 1.85
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.86,
+          "odds_b": 1.9
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400448",
@@ -16250,8 +16687,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.05,
+          "odds_b": 1.7
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.02,
+          "odds_b": 1.71
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.14,
+          "odds_b": 1.68
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400449",
@@ -16460,8 +16913,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.98,
+          "odds_b": 1.77
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.17,
+          "odds_b": 1.63
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.12,
+          "odds_b": 1.69
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400494",
@@ -16652,8 +17121,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.65
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.43,
+          "odds_b": 2.65
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.43,
+          "odds_b": 2.84
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400495",
@@ -16844,8 +17329,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.5
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.59,
+          "odds_b": 2.22
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.52,
+          "odds_b": 2.54
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400496",
@@ -17036,8 +17537,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.67,
+          "odds_b": 2.1
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.67,
+          "odds_b": 2.1
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.69,
+          "odds_b": 2.18
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400497",
@@ -17228,8 +17745,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.16,
+          "odds_b": 4.5
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.12,
+          "odds_b": 5.45
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.17,
+          "odds_b": 5.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400498",
@@ -17420,8 +17953,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.62,
+          "odds_b": 2.17
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.7,
+          "odds_b": 2.16
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400499",
@@ -17613,7 +18157,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400500",
@@ -17804,8 +18348,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.4,
+          "odds_b": 2.77
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.37,
+          "odds_b": 3.1
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400501",
@@ -17996,8 +18556,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.62,
+          "odds_b": 2.15
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.68,
+          "odds_b": 2.1
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.65,
+          "odds_b": 2.24
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400502",
@@ -18201,7 +18777,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400518",
@@ -18398,8 +18974,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.3,
+          "odds_b": 3.05
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.31,
+          "odds_b": 3.25
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400519",
@@ -18596,8 +19188,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.62,
+          "odds_b": 2.12
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.64,
+          "odds_b": 2.05
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.65,
+          "odds_b": 2.16
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400520",
@@ -18800,8 +19408,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.55
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.43,
+          "odds_b": 2.52
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.46,
+          "odds_b": 2.62
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400521",
@@ -19004,8 +19628,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.67,
+          "odds_b": 2.05
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.69,
+          "odds_b": 2.0
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.69,
+          "odds_b": 2.08
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400522",
@@ -19202,8 +19842,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.12,
+          "odds_b": 1.62
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.15,
+          "odds_b": 1.62
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.2,
+          "odds_b": 1.62
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400523",
@@ -19406,8 +20062,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.7,
+          "odds_b": 1.98
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.8,
+          "odds_b": 1.9
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400524",
@@ -19610,8 +20277,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.57,
+          "odds_b": 2.22
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.58,
+          "odds_b": 2.2
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.56,
+          "odds_b": 2.34
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400525",
@@ -19814,8 +20497,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.92,
+          "odds_b": 1.75
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.87,
+          "odds_b": 1.82
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.0,
+          "odds_b": 1.76
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400526",
@@ -20018,8 +20717,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.55,
+          "odds_b": 1.45
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.37,
+          "odds_b": 1.5
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.6,
+          "odds_b": 1.46
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400527",
@@ -20216,8 +20931,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.47
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.44,
+          "odds_b": 2.55
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.46,
+          "odds_b": 2.6
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400528",
@@ -20420,8 +21151,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.9,
+          "odds_b": 1.77
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.95,
+          "odds_b": 1.74
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.95,
+          "odds_b": 1.79
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400529",
@@ -20624,8 +21371,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.27,
+          "odds_b": 1.55
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.22,
+          "odds_b": 1.57
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.36,
+          "odds_b": 1.55
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400530",
@@ -20828,8 +21591,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.1,
+          "odds_b": 1.65
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.07,
+          "odds_b": 1.65
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.14,
+          "odds_b": 1.66
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400539",
@@ -21033,7 +21812,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400544",
@@ -21230,8 +22009,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 4.0,
+          "odds_b": 1.18
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 4.25,
+          "odds_b": 1.16
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 4.3,
+          "odds_b": 1.17
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400545",
@@ -21429,7 +22224,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400546",
@@ -21627,7 +22422,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400547",
@@ -21831,7 +22626,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400548",
@@ -22028,8 +22823,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.16,
+          "odds_b": 4.1
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.15,
+          "odds_b": 4.35
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400549",
@@ -22245,7 +23051,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400550",
@@ -22443,7 +23249,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400551",
@@ -22646,8 +23452,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.24,
+          "odds_b": 3.5
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400552",
@@ -22845,7 +23657,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400553",
@@ -23049,7 +23861,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400554",
@@ -23252,8 +24064,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.09,
+          "odds_b": 5.6
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400555",
@@ -23451,7 +24269,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400556",
@@ -23649,7 +24467,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400557",
@@ -23840,8 +24658,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.4,
+          "odds_b": 2.77
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400558",
@@ -24032,8 +24856,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.16,
+          "odds_b": 4.7
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.15,
+          "odds_b": 4.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400559",
@@ -24224,8 +25059,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.45
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.51,
+          "odds_b": 2.42
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.49,
+          "odds_b": 2.62
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400560",
@@ -24416,8 +25267,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.88,
+          "odds_b": 1.85
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.9,
+          "odds_b": 1.82
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.92,
+          "odds_b": 1.88
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400561",
@@ -24608,8 +25475,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.4,
+          "odds_b": 2.75
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.41,
+          "odds_b": 2.94
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400562",
@@ -24800,8 +25678,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.76,
+          "odds_b": 1.97
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400563",
@@ -24992,8 +25876,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.38,
+          "odds_b": 2.9
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.32,
+          "odds_b": 3.15
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.37,
+          "odds_b": 3.1
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400564",
@@ -25185,7 +26085,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400565",
@@ -25376,8 +26276,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.55,
+          "odds_b": 2.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.53,
+          "odds_b": 2.37
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.58,
+          "odds_b": 2.38
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400566",
@@ -25568,8 +26484,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.25,
+          "odds_b": 1.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.22,
+          "odds_b": 1.59
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.38,
+          "odds_b": 1.58
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400567",
@@ -25760,8 +26692,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.7,
+          "odds_b": 2.07
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.71,
+          "odds_b": 2.14
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400568",
@@ -25952,8 +26895,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.88,
+          "odds_b": 1.85
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.87,
+          "odds_b": 1.85
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.86,
+          "odds_b": 1.94
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400569",
@@ -26150,8 +27109,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.75,
+          "odds_b": 1.98
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.92,
+          "odds_b": 1.8
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.82,
+          "odds_b": 1.99
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400570",
@@ -26348,8 +27323,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.85,
+          "odds_b": 1.88
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400571",
@@ -26546,8 +27527,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.95,
+          "odds_b": 1.77
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.97,
+          "odds_b": 1.76
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.02,
+          "odds_b": 1.79
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400572",
@@ -26751,7 +27748,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400573",
@@ -26954,8 +27951,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.88,
+          "odds_b": 1.85
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.95,
+          "odds_b": 1.77
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.0,
+          "odds_b": 1.81
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400574",
@@ -27158,8 +28171,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.8,
+          "odds_b": 1.92
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.87,
+          "odds_b": 1.85
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.87,
+          "odds_b": 1.93
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400575",
@@ -27356,8 +28385,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.65,
+          "odds_b": 1.25
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 5.8,
+          "odds_b": 1.13
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400576",
@@ -27560,8 +28600,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.6,
+          "odds_b": 2.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.58,
+          "odds_b": 2.27
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.61,
+          "odds_b": 2.32
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400577",
@@ -27758,8 +28814,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.5,
+          "odds_b": 1.47
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.52,
+          "odds_b": 1.47
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.74,
+          "odds_b": 1.45
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400578",
@@ -27962,8 +29034,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.38,
+          "odds_b": 2.85
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.35,
+          "odds_b": 3.0
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.41,
+          "odds_b": 2.94
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400579",
@@ -28160,8 +29248,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.35,
+          "odds_b": 1.28
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.75,
+          "odds_b": 1.23
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.95,
+          "odds_b": 1.25
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400580",
@@ -28364,8 +29468,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.55,
+          "odds_b": 2.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.45,
+          "odds_b": 2.6
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.52,
+          "odds_b": 2.54
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400581",
@@ -28568,8 +29688,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.42,
+          "odds_b": 1.5
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.57,
+          "odds_b": 1.46
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.62,
+          "odds_b": 1.49
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400582",
@@ -28760,8 +29896,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.34,
+          "odds_b": 3.05
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.3,
+          "odds_b": 3.5
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400583",
@@ -28952,8 +30104,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.38,
+          "odds_b": 2.85
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.39,
+          "odds_b": 3.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400584",
@@ -29144,8 +30307,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.7,
+          "odds_b": 2.07
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.72,
+          "odds_b": 2.02
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.71,
+          "odds_b": 2.14
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400585",
@@ -29336,8 +30515,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.8,
+          "odds_b": 1.92
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.7,
+          "odds_b": 2.05
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.79,
+          "odds_b": 2.02
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400586",
@@ -29528,8 +30723,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.6,
+          "odds_b": 2.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.67,
+          "odds_b": 2.1
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.62,
+          "odds_b": 2.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400587",
@@ -29720,8 +30931,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.75,
+          "odds_b": 2.08
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400588",
@@ -29912,8 +31129,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.42
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.52,
+          "odds_b": 2.54
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400589",
@@ -30104,8 +31332,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.82,
+          "odds_b": 1.88
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.8,
+          "odds_b": 1.92
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400590",
@@ -30296,8 +31535,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.72,
+          "odds_b": 2.02
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.7,
+          "odds_b": 2.05
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400591",
@@ -30488,8 +31738,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.35,
+          "odds_b": 2.9
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.36,
+          "odds_b": 2.92
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400592",
@@ -30680,8 +31941,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.18,
+          "odds_b": 1.69
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400593",
@@ -30872,8 +32139,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.75,
+          "odds_b": 1.98
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.7,
+          "odds_b": 2.05
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.76,
+          "odds_b": 2.06
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400594",
@@ -31064,8 +32347,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.45
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.46,
+          "odds_b": 2.55
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400595",
@@ -31256,8 +32550,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.45
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.52,
+          "odds_b": 2.4
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.54,
+          "odds_b": 2.48
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400596",
@@ -31448,8 +32758,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.35,
+          "odds_b": 3.0
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.31,
+          "odds_b": 3.2
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.36,
+          "odds_b": 3.15
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400597",
@@ -31640,8 +32966,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.8,
+          "odds_b": 1.4
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.76,
+          "odds_b": 1.45
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400598",
@@ -31832,8 +33169,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.02,
+          "odds_b": 1.72
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.17,
+          "odds_b": 1.62
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400599",
@@ -32024,8 +33372,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.7,
+          "odds_b": 2.05
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.6,
+          "odds_b": 2.22
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.68,
+          "odds_b": 2.18
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400600",
@@ -32216,8 +33580,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.35,
+          "odds_b": 2.9
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.41,
+          "odds_b": 2.72
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.41,
+          "odds_b": 2.94
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400601",
@@ -32408,8 +33788,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.65
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.44,
+          "odds_b": 2.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400602",
@@ -32606,8 +33997,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.55,
+          "odds_b": 2.46
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400603",
@@ -32804,8 +34201,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.4,
+          "odds_b": 2.75
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.3,
+          "odds_b": 3.3
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.36,
+          "odds_b": 3.15
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400604",
@@ -33002,8 +34415,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.33,
+          "odds_b": 3.05
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.28,
+          "odds_b": 3.45
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.33,
+          "odds_b": 3.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400605",
@@ -33206,8 +34635,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.95,
+          "odds_b": 1.35
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.05,
+          "odds_b": 1.37
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400606",
@@ -33410,8 +34850,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.4,
+          "odds_b": 1.57
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400607",
@@ -33608,8 +35054,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.85,
+          "odds_b": 1.88
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.87,
+          "odds_b": 1.85
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.9,
+          "odds_b": 1.9
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400608",
@@ -33812,8 +35274,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.32,
+          "odds_b": 1.55
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.38,
+          "odds_b": 1.58
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400609",
@@ -34016,8 +35489,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.37,
+          "odds_b": 1.52
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.37,
+          "odds_b": 1.53
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.5,
+          "odds_b": 1.54
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400610",
@@ -34220,8 +35709,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.1,
+          "odds_b": 1.33
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.2,
+          "odds_b": 1.31
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.2,
+          "odds_b": 1.35
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400611",
@@ -34418,8 +35923,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.95,
+          "odds_b": 1.77
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.98,
+          "odds_b": 1.82
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400612",
@@ -34616,8 +36132,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.7,
+          "odds_b": 2.05
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.66,
+          "odds_b": 2.12
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.65,
+          "odds_b": 2.24
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400613",
@@ -34820,8 +36352,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.4,
+          "odds_b": 2.75
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.38,
+          "odds_b": 2.82
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.41,
+          "odds_b": 2.9
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400614",
@@ -35024,8 +36572,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.75,
+          "odds_b": 1.4
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.92,
+          "odds_b": 1.41
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400615",
@@ -35228,8 +36787,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.1,
+          "odds_b": 5.7
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.07,
+          "odds_b": 6.4
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400616",
@@ -35256,7 +36826,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": true,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400617",
@@ -35454,7 +37024,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400618",
@@ -35481,7 +37051,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": true,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400619",
@@ -35678,8 +37248,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.67,
+          "odds_b": 2.02
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.64,
+          "odds_b": 2.05
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400620",
@@ -35876,8 +37457,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.75,
+          "odds_b": 1.95
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.54,
+          "odds_b": 2.25
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400621",
@@ -36074,8 +37666,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.65,
+          "odds_b": 1.4
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.42,
+          "odds_b": 1.46
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400622",
@@ -36272,8 +37875,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.0,
+          "odds_b": 1.33
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.8,
+          "odds_b": 1.35
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400623",
@@ -36470,8 +38084,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.69,
+          "odds_b": 2.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400624",
@@ -36668,8 +38288,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 4.0,
+          "odds_b": 1.18
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400625",
@@ -36867,7 +38493,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400626",
@@ -37070,8 +38696,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.22,
+          "odds_b": 3.7
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.24,
+          "odds_b": 3.4
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400627",
@@ -37269,7 +38906,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400628",
@@ -37467,7 +39104,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400629",
@@ -37670,8 +39307,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.45,
+          "odds_b": 2.45
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400630",
@@ -37869,7 +39512,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400631",
@@ -38067,7 +39710,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400632",
@@ -38265,7 +39908,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400633",
@@ -38292,7 +39935,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400634",
@@ -38319,7 +39962,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400635",
@@ -38517,7 +40160,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400636",
@@ -38709,7 +40352,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400637",
@@ -38906,8 +40549,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.75,
+          "odds_b": 1.38
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400638",
@@ -39110,8 +40759,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.65,
+          "odds_b": 2.05
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.54,
+          "odds_b": 2.22
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.58,
+          "odds_b": 2.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400639",
@@ -39303,7 +40968,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400640",
@@ -39506,8 +41171,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.22,
+          "odds_b": 3.7
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.22,
+          "odds_b": 3.7
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400641",
@@ -39534,7 +41210,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400642",
@@ -39604,7 +41280,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400643",
@@ -39673,8 +41349,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.4,
+          "odds_b": 2.7
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.39,
+          "odds_b": 2.67
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400644",
@@ -39871,8 +41558,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.22,
+          "odds_b": 1.55
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.05,
+          "odds_b": 1.64
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.56,
+          "odds_b": 1.44
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400645",
@@ -39899,7 +41602,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400646",
@@ -40103,7 +41806,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400647",
@@ -40311,8 +42014,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.52,
+          "odds_b": 2.32
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.54,
+          "odds_b": 2.22
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400648",
@@ -40509,8 +42223,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.15,
+          "odds_b": 1.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.12,
+          "odds_b": 1.6
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.99,
+          "odds_b": 1.71
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400649",
@@ -40714,7 +42444,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400650",
@@ -40917,8 +42647,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.47,
+          "odds_b": 2.45
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400651",
@@ -41121,8 +42857,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.22,
+          "odds_b": 1.57
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400652",
@@ -41320,7 +43062,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400653",
@@ -41346,8 +43088,14 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.99,
+          "odds_b": 1.76
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400654",
@@ -41550,8 +43298,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.25
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400655",
@@ -41749,7 +43503,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400656",
@@ -41953,7 +43707,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400657",
@@ -42156,8 +43910,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.13,
+          "odds_b": 5.0
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.16,
+          "odds_b": 4.25
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400658",
@@ -42360,8 +44125,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.4,
+          "odds_b": 2.7
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.38,
+          "odds_b": 2.7
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400659",
@@ -42558,8 +44334,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.25,
+          "odds_b": 3.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.27,
+          "odds_b": 3.25
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400660",
@@ -42762,8 +44549,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.75,
+          "odds_b": 1.38
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.7,
+          "odds_b": 1.38
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400661",
@@ -42790,7 +44588,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400662",
@@ -42987,8 +44785,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.88,
+          "odds_b": 1.8
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.92,
+          "odds_b": 1.82
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400663",
@@ -43191,8 +45000,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.5,
+          "odds_b": 1.45
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.35,
+          "odds_b": 1.49
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.56,
+          "odds_b": 1.47
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400664",
@@ -43390,7 +45215,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400665",
@@ -43593,8 +45418,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.37
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.54,
+          "odds_b": 2.22
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400666",
@@ -43792,7 +45628,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400667",
@@ -43989,8 +45825,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.92,
+          "odds_b": 1.75
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.92,
+          "odds_b": 1.74
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400668",
@@ -44193,8 +46040,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.65,
+          "odds_b": 1.4
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.62,
+          "odds_b": 1.4
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400669",
@@ -44221,7 +46079,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400670",
@@ -44424,8 +46282,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.1,
+          "odds_b": 1.65
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.06,
+          "odds_b": 1.71
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400671",
@@ -44628,8 +46497,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.37
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400672",
@@ -44826,8 +46701,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.28,
+          "odds_b": 3.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400673",
@@ -45024,8 +46910,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.98,
+          "odds_b": 1.7
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.02,
+          "odds_b": 1.67
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.04,
+          "odds_b": 1.72
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400674",
@@ -45229,7 +47131,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400675",
@@ -45432,8 +47334,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.15,
+          "odds_b": 1.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.12,
+          "odds_b": 1.6
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400676",
@@ -45630,8 +47543,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.47,
+          "odds_b": 2.42
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.57,
+          "odds_b": 2.17
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400677",
@@ -45829,7 +47753,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400678",
@@ -46033,7 +47957,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400679",
@@ -46236,8 +48160,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.25,
+          "odds_b": 3.55
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.25,
+          "odds_b": 3.35
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400680",
@@ -46441,7 +48376,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400681",
@@ -46639,7 +48574,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400682",
@@ -46836,8 +48771,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.62,
+          "odds_b": 2.12
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.6,
+          "odds_b": 2.12
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400683",
@@ -47040,8 +48986,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.7,
+          "odds_b": 1.98
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.72,
+          "odds_b": 2.04
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400684",
@@ -47245,7 +49202,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400685",
@@ -47443,7 +49400,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400686",
@@ -47640,8 +49597,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.62,
+          "odds_b": 2.12
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.64,
+          "odds_b": 2.18
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400687",
@@ -47838,8 +49806,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.8,
+          "odds_b": 1.88
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.78,
+          "odds_b": 1.87
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400688",
@@ -48042,8 +50021,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.65,
+          "odds_b": 2.07
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.65,
+          "odds_b": 2.05
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400689",
@@ -48240,8 +50230,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.52,
+          "odds_b": 2.3
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.57,
+          "odds_b": 2.2
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.57,
+          "odds_b": 2.32
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400690",
@@ -48438,8 +50444,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.7,
+          "odds_b": 1.4
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.9,
+          "odds_b": 1.33
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.05,
+          "odds_b": 1.34
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400691",
@@ -48642,8 +50664,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.98,
+          "odds_b": 1.72
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.0,
+          "odds_b": 1.68
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400692",
@@ -48847,7 +50880,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400693",
@@ -49051,7 +51084,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400694",
@@ -49254,8 +51287,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.55,
+          "odds_b": 2.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.56,
+          "odds_b": 2.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400695",
@@ -49458,8 +51502,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.15,
+          "odds_b": 1.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.12,
+          "odds_b": 1.61
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.18,
+          "odds_b": 1.64
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400696",
@@ -49656,8 +51716,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.67,
+          "odds_b": 2.02
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.64,
+          "odds_b": 2.05
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400697",
@@ -49860,8 +51931,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.15,
+          "odds_b": 1.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.1,
+          "odds_b": 1.62
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.18,
+          "odds_b": 1.64
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400698",
@@ -50052,8 +52139,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.29,
+          "odds_b": 3.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400699",
@@ -50250,8 +52348,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.6,
+          "odds_b": 2.15
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.77,
+          "odds_b": 1.92
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.63,
+          "odds_b": 2.18
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400700",
@@ -50454,8 +52568,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.71,
+          "odds_b": 2.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400701",
@@ -50481,8 +52601,24 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": true,
       "veto": [],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.07,
+          "odds_b": 6.5
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.09,
+          "odds_b": 5.8
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.1,
+          "odds_b": 6.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400702",
@@ -50685,8 +52821,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.26,
+          "odds_b": 1.6
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400703",
@@ -50889,8 +53031,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.24,
+          "odds_b": 3.55
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400704",
@@ -50917,7 +53065,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": true,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400705",
@@ -51121,7 +53269,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400706",
@@ -51324,8 +53472,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.18,
+          "odds_b": 4.1
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.19,
+          "odds_b": 4.1
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.2,
+          "odds_b": 4.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400707",
@@ -51522,8 +53686,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.49,
+          "odds_b": 2.42
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.56,
+          "odds_b": 2.32
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400708",
@@ -51726,8 +53906,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.22,
+          "odds_b": 1.57
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400709",
@@ -51930,8 +54116,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.33,
+          "odds_b": 2.95
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400710",
@@ -52128,8 +54320,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.72,
+          "odds_b": 1.98
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.78,
+          "odds_b": 1.9
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400711",
@@ -52332,8 +54535,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.5
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.45,
+          "odds_b": 2.52
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.47,
+          "odds_b": 2.58
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400712",
@@ -52530,8 +54749,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.57,
+          "odds_b": 2.2
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.58,
+          "odds_b": 2.2
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.59,
+          "odds_b": 2.28
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400713",
@@ -52734,8 +54969,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.43,
+          "odds_b": 2.6
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.54,
+          "odds_b": 2.38
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400714",
@@ -52932,8 +55178,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.52,
+          "odds_b": 1.45
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.58,
+          "odds_b": 1.47
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400715",
@@ -53130,8 +55387,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.75,
+          "odds_b": 1.92
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.8,
+          "odds_b": 1.9
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400716",
@@ -53328,8 +55596,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.25,
+          "odds_b": 3.45
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.29,
+          "odds_b": 3.2
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.31,
+          "odds_b": 3.25
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400717",
@@ -53526,8 +55810,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.18,
+          "odds_b": 4.15
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.22,
+          "odds_b": 3.7
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.23,
+          "odds_b": 3.9
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400718",
@@ -53730,8 +56030,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.0,
+          "odds_b": 1.7
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.0,
+          "odds_b": 1.72
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400719",
@@ -53934,8 +56245,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.15,
+          "odds_b": 1.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.02,
+          "odds_b": 1.7
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.28,
+          "odds_b": 1.58
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400720",
@@ -54132,8 +56459,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.27,
+          "odds_b": 3.4
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400721",
@@ -54336,8 +56669,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.35,
+          "odds_b": 2.9
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.35,
+          "odds_b": 2.9
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.39,
+          "odds_b": 2.86
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400722",
@@ -54534,8 +56883,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.25,
+          "odds_b": 3.45
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.29,
+          "odds_b": 3.2
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.29,
+          "odds_b": 3.4
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400723",
@@ -54738,8 +57103,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.47
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.39,
+          "odds_b": 2.75
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.42,
+          "odds_b": 2.74
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400724",
@@ -54937,7 +57318,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400725",
@@ -55134,8 +57515,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.88,
+          "odds_b": 1.8
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.76,
+          "odds_b": 1.95
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.89,
+          "odds_b": 1.85
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400726",
@@ -55332,8 +57729,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.3,
+          "odds_b": 1.28
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.25,
+          "odds_b": 1.29
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.2,
+          "odds_b": 1.32
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400727",
@@ -55536,8 +57949,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.35,
+          "odds_b": 2.85
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.32,
+          "odds_b": 3.05
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.34,
+          "odds_b": 3.05
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400728",
@@ -55747,7 +58176,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400729",
@@ -55950,8 +58379,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.13,
+          "odds_b": 5.0
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.12,
+          "odds_b": 5.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400730",
@@ -56148,8 +58588,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.04,
+          "odds_b": 8.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.03,
+          "odds_b": 8.9
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400731",
@@ -56352,8 +58803,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.95,
+          "odds_b": 1.75
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.92,
+          "odds_b": 1.73
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400732",
@@ -56550,8 +59012,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.05,
+          "odds_b": 7.5
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.03,
+          "odds_b": 8.9
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400733",
@@ -56578,7 +59051,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400734",
@@ -56775,8 +59248,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.75,
+          "odds_b": 1.95
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.73,
+          "odds_b": 1.92
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400735",
@@ -56979,8 +59463,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.04,
+          "odds_b": 8.25
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400736",
@@ -57183,8 +59673,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.52,
+          "odds_b": 2.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400737",
@@ -57381,8 +59877,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.25
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400738",
@@ -57580,7 +60082,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400739",
@@ -57783,8 +60285,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.12,
+          "odds_b": 5.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400740",
@@ -57988,7 +60496,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400741",
@@ -58191,8 +60699,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.42,
+          "odds_b": 1.46
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400742",
@@ -58396,7 +60910,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400743",
@@ -58588,7 +61102,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400744",
@@ -58786,7 +61300,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400745",
@@ -58984,7 +61498,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400746",
@@ -59182,7 +61696,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400747",
@@ -59385,8 +61899,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.85,
+          "odds_b": 1.82
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.87,
+          "odds_b": 1.78
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400748",
@@ -59583,8 +62108,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.65,
+          "odds_b": 1.4
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400749",
@@ -59781,8 +62312,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.16,
+          "odds_b": 4.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.18,
+          "odds_b": 4.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400750",
@@ -59985,8 +62527,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.25,
+          "odds_b": 3.6
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400751",
@@ -60183,8 +62731,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.04,
+          "odds_b": 8.0
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.03,
+          "odds_b": 8.9
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400752",
@@ -60381,8 +62940,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.55
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.35,
+          "odds_b": 2.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400753",
@@ -60586,7 +63156,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400754",
@@ -60790,7 +63360,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400755",
@@ -60988,7 +63558,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400756",
@@ -61191,8 +63761,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.38,
+          "odds_b": 2.85
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.36,
+          "odds_b": 2.95
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400757",
@@ -61396,7 +63977,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400758",
@@ -61593,8 +64174,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.18,
+          "odds_b": 4.2
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.18,
+          "odds_b": 4.35
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.19,
+          "odds_b": 4.7
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400759",
@@ -61791,8 +64388,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.47,
+          "odds_b": 2.55
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.47,
+          "odds_b": 2.52
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.51,
+          "odds_b": 2.58
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400760",
@@ -61995,8 +64608,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.45
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.22,
+          "odds_b": 3.9
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.23,
+          "odds_b": 4.1
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400761",
@@ -62193,8 +64822,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.85,
+          "odds_b": 1.38
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.35,
+          "odds_b": 1.28
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.35,
+          "odds_b": 1.32
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400762",
@@ -62391,8 +65036,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.22,
+          "odds_b": 3.9
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.23,
+          "odds_b": 3.85
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.25,
+          "odds_b": 3.95
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400763",
@@ -62589,8 +65250,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.49,
+          "odds_b": 2.6
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400764",
@@ -62787,8 +65454,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.28,
+          "odds_b": 3.35
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.27,
+          "odds_b": 3.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400765",
@@ -62991,8 +65674,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.22,
+          "odds_b": 3.8
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.19,
+          "odds_b": 4.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400766",
@@ -63189,8 +65883,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.57,
+          "odds_b": 2.27
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.62,
+          "odds_b": 2.2
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.6,
+          "odds_b": 2.34
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400767",
@@ -63394,7 +66104,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400768",
@@ -63591,8 +66301,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.3,
+          "odds_b": 3.5
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400769",
@@ -63789,8 +66505,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.13,
+          "odds_b": 5.2
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.13,
+          "odds_b": 5.25
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.12,
+          "odds_b": 6.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400770",
@@ -63993,8 +66725,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.62,
+          "odds_b": 2.2
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.66,
+          "odds_b": 2.12
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.67,
+          "odds_b": 2.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400771",
@@ -64197,8 +66945,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.62,
+          "odds_b": 2.17
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.64,
+          "odds_b": 2.15
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.66,
+          "odds_b": 2.22
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400772",
@@ -64401,8 +67165,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.33,
+          "odds_b": 3.1
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.29,
+          "odds_b": 3.3
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.31,
+          "odds_b": 3.5
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400773",
@@ -64605,8 +67385,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.55,
+          "odds_b": 2.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.53,
+          "odds_b": 2.35
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.53,
+          "odds_b": 2.52
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400774",
@@ -64809,8 +67605,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.5,
+          "odds_b": 1.47
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.55,
+          "odds_b": 1.46
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.58,
+          "odds_b": 1.5
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400775",
@@ -65007,8 +67819,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.65
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.37,
+          "odds_b": 2.87
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.43,
+          "odds_b": 2.84
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400776",
@@ -65211,8 +68039,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.2,
+          "odds_b": 1.62
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.2,
+          "odds_b": 1.61
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.38,
+          "odds_b": 1.58
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400777",
@@ -65416,7 +68260,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400778",
@@ -65613,8 +68457,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.22,
+          "odds_b": 4.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400779",
@@ -65811,8 +68661,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.65,
+          "odds_b": 2.12
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.62,
+          "odds_b": 2.17
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400780",
@@ -66009,8 +68870,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 4.0,
+          "odds_b": 1.2
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 4.2,
+          "odds_b": 1.19
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 4.4,
+          "odds_b": 1.21
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400781",
@@ -66207,8 +69084,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.62,
+          "odds_b": 2.17
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.56,
+          "odds_b": 2.3
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.57,
+          "odds_b": 2.4
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400782",
@@ -66411,8 +69304,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 4.9,
+          "odds_b": 1.18
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400783",
@@ -66610,7 +69509,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400784",
@@ -66807,8 +69706,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.5,
+          "odds_b": 1.28
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.6,
+          "odds_b": 1.25
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.5,
+          "odds_b": 1.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400785",
@@ -67011,8 +69926,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.22,
+          "odds_b": 1.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.3,
+          "odds_b": 1.56
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.24,
+          "odds_b": 1.65
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400786",
@@ -67215,8 +70146,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.65,
+          "odds_b": 2.15
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.58,
+          "odds_b": 2.25
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.69,
+          "odds_b": 2.18
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400787",
@@ -67413,8 +70360,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.55
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.47,
+          "odds_b": 2.52
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.47,
+          "odds_b": 2.68
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400788",
@@ -67617,8 +70580,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.88,
+          "odds_b": 1.85
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.88,
+          "odds_b": 1.85
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.99,
+          "odds_b": 1.81
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400789",
@@ -67815,8 +70794,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.6,
+          "odds_b": 2.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.58,
+          "odds_b": 2.25
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.6,
+          "odds_b": 2.34
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400790",
@@ -68013,8 +71008,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.9,
+          "odds_b": 1.82
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.75,
+          "odds_b": 1.97
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.87,
+          "odds_b": 1.93
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400791",
@@ -68211,8 +71222,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.13,
+          "odds_b": 6.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400792",
@@ -68415,8 +71432,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.85,
+          "odds_b": 1.85
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.75,
+          "odds_b": 2.0
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.8,
+          "odds_b": 2.02
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400793",
@@ -68613,8 +71646,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.35,
+          "odds_b": 1.55
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.52,
+          "odds_b": 1.47
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.62,
+          "odds_b": 1.49
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400794",
@@ -68811,8 +71860,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 4.5,
+          "odds_b": 1.21
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400795",
@@ -69015,8 +72070,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.53,
+          "odds_b": 2.52
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400796",
@@ -69225,8 +72286,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.25,
+          "odds_b": 1.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.35,
+          "odds_b": 1.54
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.46,
+          "odds_b": 1.55
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400797",
@@ -69430,7 +72507,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400798",
@@ -69628,7 +72705,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400799",
@@ -69832,7 +72909,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400800",
@@ -70029,8 +73106,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.67,
+          "odds_b": 2.05
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.62,
+          "odds_b": 2.1
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400801",
@@ -70227,8 +73315,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.0,
+          "odds_b": 1.7
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400802",
@@ -70426,7 +73520,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400803",
@@ -70623,8 +73717,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.1,
+          "odds_b": 1.62
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.06,
+          "odds_b": 1.67
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400804",
@@ -70828,7 +73933,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400805",
@@ -71031,8 +74136,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.05,
+          "odds_b": 1.67
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400806",
@@ -71235,8 +74346,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.52,
+          "odds_b": 2.32
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.5,
+          "odds_b": 2.32
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.54,
+          "odds_b": 2.28
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400807",
@@ -71434,7 +74561,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400808",
@@ -71461,7 +74588,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400809",
@@ -71664,8 +74791,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.47
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400810",
@@ -71691,8 +74824,14 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.55,
+          "odds_b": 2.25
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400811",
@@ -71719,7 +74858,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400812",
@@ -71923,7 +75062,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400813",
@@ -72127,7 +75266,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400814",
@@ -72331,7 +75470,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400815",
@@ -72528,8 +75667,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.62,
+          "odds_b": 2.12
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400816",
@@ -72733,7 +75878,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400817",
@@ -72936,8 +76081,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.8,
+          "odds_b": 1.38
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400818",
@@ -73141,7 +76292,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400819",
@@ -73344,8 +76495,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.4,
+          "odds_b": 2.65
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.46,
+          "odds_b": 2.42
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400820",
@@ -73415,7 +76577,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400821",
@@ -73612,8 +76774,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.55,
+          "odds_b": 2.25
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.58,
+          "odds_b": 2.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400822",
@@ -73810,8 +76983,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.52,
+          "odds_b": 2.32
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.51,
+          "odds_b": 2.32
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400823",
@@ -74014,8 +77198,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.85,
+          "odds_b": 1.85
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400824",
@@ -74212,8 +77402,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.4,
+          "odds_b": 2.65
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.4,
+          "odds_b": 2.6
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400825",
@@ -74411,7 +77612,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400826",
@@ -74614,8 +77815,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.28,
+          "odds_b": 3.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400827",
@@ -74818,8 +78030,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.15,
+          "odds_b": 1.6
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400828",
@@ -75017,7 +78235,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400829",
@@ -75220,8 +78438,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.42,
+          "odds_b": 2.65
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400830",
@@ -75418,8 +78642,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.3,
+          "odds_b": 3.05
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.3,
+          "odds_b": 3.05
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400831",
@@ -75616,8 +78851,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.67,
+          "odds_b": 2.05
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.63,
+          "odds_b": 2.07
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400832",
@@ -75814,8 +79060,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.75,
+          "odds_b": 1.95
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.69,
+          "odds_b": 2.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400833",
@@ -76012,8 +79269,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.55,
+          "odds_b": 2.27
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.57,
+          "odds_b": 2.17
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.64,
+          "odds_b": 2.18
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400834",
@@ -76210,8 +79483,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.09,
+          "odds_b": 6.0
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.06,
+          "odds_b": 6.5
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.08,
+          "odds_b": 6.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400835",
@@ -76409,7 +79698,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400836",
@@ -76606,8 +79895,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.35
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400837",
@@ -76633,8 +79928,14 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.75,
+          "odds_b": 1.95
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400838",
@@ -76831,8 +80132,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.49,
+          "odds_b": 2.37
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400839",
@@ -77030,7 +80342,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400840",
@@ -77227,8 +80539,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.5
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.42,
+          "odds_b": 2.57
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.46,
+          "odds_b": 2.6
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400841",
@@ -77431,8 +80759,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.16,
+          "odds_b": 4.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.19,
+          "odds_b": 3.9
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400842",
@@ -77630,7 +80969,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400843",
@@ -77827,8 +81166,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.63,
+          "odds_b": 2.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400844",
@@ -78025,8 +81370,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.47
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.53,
+          "odds_b": 2.27
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400845",
@@ -78229,8 +81585,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.85,
+          "odds_b": 1.85
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400846",
@@ -78427,8 +81789,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.35
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.36,
+          "odds_b": 2.98
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400847",
@@ -78631,8 +82004,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.85,
+          "odds_b": 1.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.9,
+          "odds_b": 1.35
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400848",
@@ -78835,8 +82219,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.42,
+          "odds_b": 2.65
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.42,
+          "odds_b": 2.6
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400849",
@@ -79034,7 +82429,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400850",
@@ -79231,8 +82626,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.35,
+          "odds_b": 2.85
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.33,
+          "odds_b": 2.95
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400851",
@@ -79435,8 +82841,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.3,
+          "odds_b": 3.05
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400852",
@@ -79639,8 +83051,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.32,
+          "odds_b": 1.52
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.25,
+          "odds_b": 1.55
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.38,
+          "odds_b": 1.54
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400853",
@@ -79843,8 +83271,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.4
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.45,
+          "odds_b": 2.62
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400854",
@@ -80041,8 +83480,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.6,
+          "odds_b": 2.15
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400855",
@@ -80246,7 +83691,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400856",
@@ -80443,8 +83888,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.8,
+          "odds_b": 1.38
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.67,
+          "odds_b": 1.41
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400857",
@@ -80641,8 +84097,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.3
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.28,
+          "odds_b": 3.45
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400858",
@@ -80845,8 +84312,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.27,
+          "odds_b": 3.55
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400859",
@@ -81043,8 +84516,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400860",
@@ -81247,8 +84726,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.37,
+          "odds_b": 1.5
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.42,
+          "odds_b": 1.49
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.54,
+          "odds_b": 1.48
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400861",
@@ -81445,8 +84940,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.2,
+          "odds_b": 1.57
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.25,
+          "odds_b": 1.57
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400862",
@@ -81643,8 +85149,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.28,
+          "odds_b": 3.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400863",
@@ -81847,8 +85364,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.22,
+          "odds_b": 3.8
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.23,
+          "odds_b": 3.7
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400864",
@@ -82045,8 +85573,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.35,
+          "odds_b": 2.85
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.41,
+          "odds_b": 2.65
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.41,
+          "odds_b": 2.76
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400865",
@@ -82244,7 +85788,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400866",
@@ -82441,8 +85985,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.37,
+          "odds_b": 1.5
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.47,
+          "odds_b": 1.47
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.4,
+          "odds_b": 1.53
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400867",
@@ -82645,8 +86205,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.3,
+          "odds_b": 3.05
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.31,
+          "odds_b": 3.1
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.32,
+          "odds_b": 3.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400868",
@@ -82849,8 +86425,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.47
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.44,
+          "odds_b": 2.55
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400869",
@@ -83053,8 +86640,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.35,
+          "odds_b": 1.52
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400870",
@@ -83257,8 +86850,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.22,
+          "odds_b": 3.7
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.29,
+          "odds_b": 3.1
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400871",
@@ -83462,7 +87066,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400872",
@@ -83659,8 +87263,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 4.35,
+          "odds_b": 1.16
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400873",
@@ -83863,8 +87473,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.92,
+          "odds_b": 1.75
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.92,
+          "odds_b": 1.73
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400874",
@@ -84067,8 +87688,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.12,
+          "odds_b": 4.85
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.11,
+          "odds_b": 5.15
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400875",
@@ -84271,8 +87903,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.08,
+          "odds_b": 5.65
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.14,
+          "odds_b": 4.55
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.11,
+          "odds_b": 5.4
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400876",
@@ -84469,8 +88117,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.67,
+          "odds_b": 2.0
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.73,
+          "odds_b": 1.92
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.68,
+          "odds_b": 2.02
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400877",
@@ -84673,8 +88337,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.15,
+          "odds_b": 1.57
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.36,
+          "odds_b": 1.51
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400878",
@@ -84871,8 +88546,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.75,
+          "odds_b": 1.2
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 4.25,
+          "odds_b": 1.16
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 4.3,
+          "odds_b": 1.17
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400879",
@@ -85070,7 +88761,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400880",
@@ -85267,8 +88958,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.35,
+          "odds_b": 2.85
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400881",
@@ -85465,8 +89162,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.22,
+          "odds_b": 3.8
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.18,
+          "odds_b": 4.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400882",
@@ -85664,7 +89372,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400883",
@@ -85856,7 +89564,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400884",
@@ -86059,8 +89767,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.55,
+          "odds_b": 2.25
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400885",
@@ -86263,8 +89977,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.23,
+          "odds_b": 3.55
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.26,
+          "odds_b": 3.4
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400886",
@@ -86291,7 +90021,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400887",
@@ -86495,7 +90225,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400888",
@@ -86698,8 +90428,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.55,
+          "odds_b": 2.26
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400889",
@@ -86903,7 +90639,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400890",
@@ -87107,7 +90843,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400891",
@@ -87305,7 +91041,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400892",
@@ -87503,7 +91239,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400893",
@@ -87700,8 +91436,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.3,
+          "odds_b": 1.5
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400894",
@@ -87898,8 +91640,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.85,
+          "odds_b": 1.8
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.82,
+          "odds_b": 1.82
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400895",
@@ -88096,8 +91849,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.42,
+          "odds_b": 2.55
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.4,
+          "odds_b": 2.6
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.43,
+          "odds_b": 2.58
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400896",
@@ -88294,8 +92063,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.26,
+          "odds_b": 3.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400897",
@@ -88493,7 +92268,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400898",
@@ -88690,8 +92465,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.26,
+          "odds_b": 3.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400899",
@@ -88889,7 +92670,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400900",
@@ -89087,7 +92868,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400901",
@@ -89290,8 +93071,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.47,
+          "odds_b": 1.45
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400902",
@@ -89494,8 +93281,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.65,
+          "odds_b": 1.4
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.5,
+          "odds_b": 1.45
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400903",
@@ -89693,7 +93491,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400904",
@@ -89896,8 +93694,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.2,
+          "odds_b": 1.57
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400905",
@@ -90095,7 +93899,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400906",
@@ -90299,7 +94103,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400907",
@@ -90502,8 +94306,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.07,
+          "odds_b": 1.65
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.05,
+          "odds_b": 1.64
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400908",
@@ -90700,8 +94515,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.15,
+          "odds_b": 1.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.12,
+          "odds_b": 1.6
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.14,
+          "odds_b": 1.61
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400909",
@@ -90898,8 +94729,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.67,
+          "odds_b": 2.02
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.64,
+          "odds_b": 2.05
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400910",
@@ -91096,8 +94938,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.25,
+          "odds_b": 3.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.2,
+          "odds_b": 3.85
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400911",
@@ -91300,8 +95153,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.7,
+          "odds_b": 2.0
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.68,
+          "odds_b": 2.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400912",
@@ -91504,8 +95368,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.25,
+          "odds_b": 3.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.24,
+          "odds_b": 3.5
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400913",
@@ -91702,8 +95577,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.05,
+          "odds_b": 7.5
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400914",
@@ -91901,7 +95782,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400915",
@@ -92098,8 +95979,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.65,
+          "odds_b": 2.07
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400916",
@@ -92313,8 +96200,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.16,
+          "odds_b": 4.5
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400917",
@@ -92518,7 +96411,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400918",
@@ -92716,7 +96609,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400919",
@@ -92914,7 +96807,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400920",
@@ -93112,7 +97005,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400921",
@@ -93310,7 +97203,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400922",
@@ -93508,7 +97401,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400923",
@@ -93712,7 +97605,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400924",
@@ -93910,7 +97803,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400925",
@@ -94114,7 +98007,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400926",
@@ -94311,8 +98204,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.52,
+          "odds_b": 1.43
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400927",
@@ -94516,7 +98415,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400928",
@@ -94720,7 +98619,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400929",
@@ -94924,7 +98823,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400930",
@@ -95122,7 +99021,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400931",
@@ -95320,7 +99219,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400932",
@@ -95518,7 +99417,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400933",
@@ -95587,8 +99486,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.5,
+          "odds_b": 1.22
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.55,
+          "odds_b": 1.25
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400934",
@@ -95792,7 +99702,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400935",
@@ -95989,8 +99899,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.75,
+          "odds_b": 1.39
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400936",
@@ -96187,8 +100103,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.15
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.31,
+          "odds_b": 3.1
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400937",
@@ -96391,8 +100318,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.7,
+          "odds_b": 1.22
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400938",
@@ -96589,8 +100522,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.27,
+          "odds_b": 3.4
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400939",
@@ -96787,8 +100731,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.22,
+          "odds_b": 3.8
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.16,
+          "odds_b": 4.25
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400940",
@@ -96992,7 +100947,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400941",
@@ -97189,8 +101144,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.06,
+          "odds_b": 7.0
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.05,
+          "odds_b": 7.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400942",
@@ -97387,8 +101353,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 4.0,
+          "odds_b": 1.2
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 4.3,
+          "odds_b": 1.17
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400943",
@@ -97585,8 +101562,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 6.75,
+          "odds_b": 1.07
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 8.2,
+          "odds_b": 1.04
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400944",
@@ -97789,8 +101777,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.16,
+          "odds_b": 4.4
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400945",
@@ -97993,8 +101987,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.25,
+          "odds_b": 1.55
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.17,
+          "odds_b": 1.57
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.24,
+          "odds_b": 1.56
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400946",
@@ -98197,8 +102207,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 4.5,
+          "odds_b": 1.16
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 4.0,
+          "odds_b": 1.18
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 4.4,
+          "odds_b": 1.16
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400947",
@@ -98412,8 +102438,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.33,
+          "odds_b": 2.9
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.38,
+          "odds_b": 2.7
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.38,
+          "odds_b": 2.76
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400948",
@@ -98610,8 +102652,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.5
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.41,
+          "odds_b": 2.57
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.39,
+          "odds_b": 2.72
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400949",
@@ -98814,8 +102872,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.66,
+          "odds_b": 2.02
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.57,
+          "odds_b": 2.24
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400950",
@@ -99012,8 +103081,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.15,
+          "odds_b": 1.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.05,
+          "odds_b": 1.64
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.12,
+          "odds_b": 1.62
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400951",
@@ -99210,8 +103295,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.11,
+          "odds_b": 5.1
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.13,
+          "odds_b": 5.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400952",
@@ -99414,8 +103510,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.85,
+          "odds_b": 1.82
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.0,
+          "odds_b": 1.69
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.89,
+          "odds_b": 1.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400953",
@@ -99618,8 +103730,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.5
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.47,
+          "odds_b": 2.42
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.42,
+          "odds_b": 2.62
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400954",
@@ -99816,8 +103944,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.04,
+          "odds_b": 8.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400955",
@@ -100020,8 +104154,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.57,
+          "odds_b": 2.2
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.56,
+          "odds_b": 2.25
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400956",
@@ -100218,8 +104363,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.09,
+          "odds_b": 5.85
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.06,
+          "odds_b": 7.2
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.09,
+          "odds_b": 6.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400957",
@@ -100416,8 +104577,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 6.0,
+          "odds_b": 1.09
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 5.8,
+          "odds_b": 1.09
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400958",
@@ -100620,8 +104792,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.12,
+          "odds_b": 5.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.11,
+          "odds_b": 5.45
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.09,
+          "odds_b": 6.4
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400959",
@@ -100824,8 +105012,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.25,
+          "odds_b": 1.28
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.55,
+          "odds_b": 1.25
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.9,
+          "odds_b": 1.23
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400960",
@@ -101028,8 +105232,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.66,
+          "odds_b": 2.07
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.81,
+          "odds_b": 1.93
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400961",
@@ -101055,8 +105270,14 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 4.65,
+          "odds_b": 1.15
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400962",
@@ -101253,8 +105474,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.04,
+          "odds_b": 9.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400963",
@@ -101451,8 +105678,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.75,
+          "odds_b": 1.95
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.73,
+          "odds_b": 1.97
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.78,
+          "odds_b": 1.97
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400964",
@@ -101655,8 +105898,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.27,
+          "odds_b": 1.55
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.22,
+          "odds_b": 1.58
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.42,
+          "odds_b": 1.52
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400965",
@@ -101859,8 +106118,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.05,
+          "odds_b": 1.3
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.4,
+          "odds_b": 1.26
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.35,
+          "odds_b": 1.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400966",
@@ -102057,8 +106332,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 5.75,
+          "odds_b": 1.1
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400967",
@@ -102261,8 +106542,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.3,
+          "odds_b": 1.52
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.22,
+          "odds_b": 1.58
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400968",
@@ -102459,8 +106751,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.38,
+          "odds_b": 2.8
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.45,
+          "odds_b": 2.52
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.42,
+          "odds_b": 2.76
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400969",
@@ -102487,7 +106795,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400970",
@@ -102684,8 +106992,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.85,
+          "odds_b": 1.2
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 4.1,
+          "odds_b": 1.19
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400971",
@@ -102882,8 +107201,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.8,
+          "odds_b": 1.22
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 4.1,
+          "odds_b": 1.19
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400972",
@@ -103086,8 +107416,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.7,
+          "odds_b": 1.22
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 4.1,
+          "odds_b": 1.19
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 4.8,
+          "odds_b": 1.16
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400973",
@@ -103284,8 +107630,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.8,
+          "odds_b": 1.9
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.36,
+          "odds_b": 3.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400974",
@@ -103488,8 +107845,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.3,
+          "odds_b": 3.15
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400975",
@@ -103692,8 +108055,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.4,
+          "odds_b": 2.7
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.42,
+          "odds_b": 2.6
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.42,
+          "odds_b": 2.74
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400976",
@@ -103890,8 +108269,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.55
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.44,
+          "odds_b": 2.55
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400977",
@@ -104094,8 +108484,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.55,
+          "odds_b": 1.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.55,
+          "odds_b": 1.24
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.85,
+          "odds_b": 1.24
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400978",
@@ -104298,8 +108704,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 6.7,
+          "odds_b": 1.07
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400979",
@@ -104496,8 +108908,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.47,
+          "odds_b": 1.45
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.45,
+          "odds_b": 1.48
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.49,
+          "odds_b": 1.47
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400980",
@@ -104694,8 +109122,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.9,
+          "odds_b": 1.77
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.07,
+          "odds_b": 1.66
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.96,
+          "odds_b": 1.79
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400981",
@@ -104892,8 +109336,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.2,
+          "odds_b": 1.29
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400982",
@@ -105096,8 +109546,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.28,
+          "odds_b": 3.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400983",
@@ -105300,8 +109756,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.37,
+          "odds_b": 1.51
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400984",
@@ -105498,8 +109960,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.04,
+          "odds_b": 8.0
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.03,
+          "odds_b": 9.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400985",
@@ -105696,8 +110169,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.57,
+          "odds_b": 2.2
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.62,
+          "odds_b": 2.15
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.51,
+          "odds_b": 2.46
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400986",
@@ -105900,8 +110389,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.47,
+          "odds_b": 2.42
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.48,
+          "odds_b": 2.52
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400987",
@@ -106098,8 +110598,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 6.75,
+          "odds_b": 1.07
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 7.2,
+          "odds_b": 1.06
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 7.0,
+          "odds_b": 1.08
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400988",
@@ -106302,8 +110818,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.11,
+          "odds_b": 5.45
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.1,
+          "odds_b": 5.75
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.12,
+          "odds_b": 5.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400989",
@@ -106500,8 +111032,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.8,
+          "odds_b": 1.22
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.7,
+          "odds_b": 1.22
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.55,
+          "odds_b": 1.27
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400990",
@@ -106698,8 +111246,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.95,
+          "odds_b": 1.75
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400991",
@@ -106896,8 +111450,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 5.7,
+          "odds_b": 1.1
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 7.8,
+          "odds_b": 1.05
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 7.2,
+          "odds_b": 1.07
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400992",
@@ -107094,8 +111664,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.05,
+          "odds_b": 7.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.05,
+          "odds_b": 7.0
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.06,
+          "odds_b": 8.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400993",
@@ -107298,8 +111884,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 4.65,
+          "odds_b": 1.15
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 4.3,
+          "odds_b": 1.19
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400994",
@@ -107496,8 +112093,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.35,
+          "odds_b": 1.28
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.3,
+          "odds_b": 1.26
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.2,
+          "odds_b": 1.32
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400995",
@@ -107694,8 +112307,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 8.0,
+          "odds_b": 1.04
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 7.8,
+          "odds_b": 1.06
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400996",
@@ -107892,8 +112516,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.0,
+          "odds_b": 1.33
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.95,
+          "odds_b": 1.32
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400997",
@@ -108096,8 +112731,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.88,
+          "odds_b": 1.8
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.85,
+          "odds_b": 1.8
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.87,
+          "odds_b": 1.87
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400998",
@@ -108294,8 +112945,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.37,
+          "odds_b": 1.5
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.35,
+          "odds_b": 1.5
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.4,
+          "odds_b": 1.53
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2400999",
@@ -108492,8 +113159,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.42,
+          "odds_b": 2.65
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.4,
+          "odds_b": 2.6
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401000",
@@ -108690,8 +113368,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.9,
+          "odds_b": 1.77
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.93,
+          "odds_b": 1.81
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401001",
@@ -108888,8 +113577,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.6,
+          "odds_b": 2.17
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.62,
+          "odds_b": 2.1
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.58,
+          "odds_b": 2.28
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401002",
@@ -109086,8 +113791,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 9.0,
+          "odds_b": 1.02
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 8.9,
+          "odds_b": 1.03
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401003",
@@ -109284,8 +114000,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.6,
+          "odds_b": 2.17
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.6,
+          "odds_b": 2.12
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401004",
@@ -109488,8 +114215,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.08,
+          "odds_b": 6.25
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.09,
+          "odds_b": 6.6
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401005",
@@ -109692,8 +114430,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.15,
+          "odds_b": 1.3
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.92,
+          "odds_b": 1.33
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.65,
+          "odds_b": 1.26
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401006",
@@ -109890,8 +114644,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.8,
+          "odds_b": 1.88
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.43,
+          "odds_b": 2.52
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.89,
+          "odds_b": 1.85
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401007",
@@ -110094,8 +114864,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.13,
+          "odds_b": 5.0
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.12,
+          "odds_b": 4.9
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.17,
+          "odds_b": 4.7
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401008",
@@ -110292,8 +115078,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.0,
+          "odds_b": 1.7
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.02,
+          "odds_b": 1.74
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401009",
@@ -110496,8 +115293,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.55,
+          "odds_b": 2.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.57,
+          "odds_b": 2.17
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.64,
+          "odds_b": 2.18
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401010",
@@ -110700,8 +115513,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.2,
+          "odds_b": 3.85
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.18,
+          "odds_b": 4.0
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.21,
+          "odds_b": 4.1
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401011",
@@ -110904,8 +115733,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.85,
+          "odds_b": 1.2
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 4.2,
+          "odds_b": 1.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401012",
@@ -111102,8 +115942,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.5,
+          "odds_b": 2.35
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.53,
+          "odds_b": 2.4
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401013",
@@ -111306,8 +116162,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.8,
+          "odds_b": 1.22
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.8,
+          "odds_b": 1.2
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 4.4,
+          "odds_b": 1.19
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401014",
@@ -111377,7 +116249,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401015",
@@ -111574,8 +116446,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.05,
+          "odds_b": 1.65
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.05,
+          "odds_b": 1.64
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401016",
@@ -111778,8 +116661,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.12,
+          "odds_b": 1.61
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401017",
@@ -111976,8 +116865,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.6,
+          "odds_b": 1.4
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.65,
+          "odds_b": 1.41
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401018",
@@ -112181,7 +117081,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401019",
@@ -112379,7 +117279,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401020",
@@ -112576,8 +117476,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.0,
+          "odds_b": 1.69
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401021",
@@ -112646,8 +117552,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 5.8,
+          "odds_b": 1.08
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 6.0,
+          "odds_b": 1.08
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401022",
@@ -112845,7 +117762,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401023",
@@ -113049,7 +117966,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401024",
@@ -113247,7 +118164,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401025",
@@ -113444,8 +118361,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.02,
+          "odds_b": 8.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.03,
+          "odds_b": 9.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401026",
@@ -113642,8 +118570,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.3,
+          "odds_b": 1.5
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.27,
+          "odds_b": 1.53
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401027",
@@ -113846,8 +118785,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.57,
+          "odds_b": 2.17
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401028",
@@ -114051,7 +118996,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401029",
@@ -114254,8 +119199,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.75,
+          "odds_b": 1.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.85,
+          "odds_b": 1.36
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401030",
@@ -114453,7 +119409,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401031",
@@ -114650,8 +119606,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.08,
+          "odds_b": 5.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.15,
+          "odds_b": 4.65
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401032",
@@ -114855,7 +119822,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401033",
@@ -115059,7 +120026,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401034",
@@ -115256,8 +120223,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.1,
+          "odds_b": 5.2
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.12,
+          "odds_b": 5.15
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401035",
@@ -115454,8 +120432,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.06,
+          "odds_b": 7.0
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.04,
+          "odds_b": 8.8
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.04,
+          "odds_b": 8.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401036",
@@ -115652,8 +120646,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.47,
+          "odds_b": 2.45
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.51,
+          "odds_b": 2.36
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401037",
@@ -115850,8 +120855,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.3
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.29,
+          "odds_b": 3.25
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401038",
@@ -116059,8 +121075,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.55,
+          "odds_b": 1.42
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.35,
+          "odds_b": 1.52
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401039",
@@ -116257,8 +121284,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.2,
+          "odds_b": 1.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401040",
@@ -116455,8 +121488,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.33,
+          "odds_b": 2.9
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401041",
@@ -116653,8 +121692,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.2,
+          "odds_b": 3.85
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401042",
@@ -116858,7 +121903,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401043",
@@ -117061,8 +122106,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 4.35,
+          "odds_b": 1.16
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401044",
@@ -117265,8 +122316,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.8,
+          "odds_b": 1.35
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401045",
@@ -117463,8 +122520,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.22,
+          "odds_b": 3.7
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.23,
+          "odds_b": 3.55
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401046",
@@ -117661,8 +122729,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.64,
+          "odds_b": 2.1
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401047",
@@ -117865,8 +122939,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.22,
+          "odds_b": 1.57
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.3,
+          "odds_b": 1.51
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401048",
@@ -118070,7 +123155,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401049",
@@ -118097,7 +123182,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401050",
@@ -118301,7 +123386,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401051",
@@ -118498,8 +123583,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.3,
+          "odds_b": 3.15
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.28,
+          "odds_b": 3.25
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401052",
@@ -118702,8 +123798,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.5,
+          "odds_b": 1.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.6,
+          "odds_b": 1.22
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401053",
@@ -118906,8 +124013,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.66,
+          "odds_b": 2.07
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.69,
+          "odds_b": 2.02
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401054",
@@ -118934,7 +124052,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401055",
@@ -119137,8 +124255,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.12,
+          "odds_b": 4.9
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401056",
@@ -119335,8 +124464,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.55,
+          "odds_b": 2.27
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401057",
@@ -119540,7 +124675,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401058",
@@ -119744,7 +124879,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401059",
@@ -119941,8 +125076,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.65,
+          "odds_b": 1.4
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.62,
+          "odds_b": 1.4
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.74,
+          "odds_b": 1.39
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401060",
@@ -120139,8 +125290,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.25,
+          "odds_b": 1.55
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.22,
+          "odds_b": 1.57
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401061",
@@ -120338,7 +125500,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401062",
@@ -120535,8 +125697,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.21,
+          "odds_b": 3.7
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401063",
@@ -120740,7 +125908,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401064",
@@ -120937,8 +126105,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.8,
+          "odds_b": 1.85
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.69,
+          "odds_b": 2.0
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.8,
+          "odds_b": 1.89
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401065",
@@ -121135,8 +126319,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 6.0,
+          "odds_b": 1.09
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401066",
@@ -121340,7 +126530,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401067",
@@ -121543,8 +126733,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.5,
+          "odds_b": 1.45
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401068",
@@ -121741,8 +126937,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.14,
+          "odds_b": 4.8
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.13,
+          "odds_b": 4.7
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401069",
@@ -121939,8 +127146,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.18,
+          "odds_b": 3.9
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401070",
@@ -122144,7 +127357,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401071",
@@ -122347,8 +127560,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.65,
+          "odds_b": 2.05
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.64,
+          "odds_b": 2.05
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401072",
@@ -122545,8 +127769,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.57,
+          "odds_b": 2.15
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401073",
@@ -122744,7 +127974,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401074",
@@ -122941,8 +128171,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.22,
+          "odds_b": 3.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401075",
@@ -123139,8 +128375,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.5
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401076",
@@ -123343,8 +128585,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.35
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401077",
@@ -123370,8 +128618,14 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.47,
+          "odds_b": 2.45
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401078",
@@ -123568,8 +128822,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.38,
+          "odds_b": 2.8
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.33,
+          "odds_b": 2.92
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.34,
+          "odds_b": 2.92
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401079",
@@ -123772,8 +129042,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.06,
+          "odds_b": 7.0
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.04,
+          "odds_b": 7.8
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.06,
+          "odds_b": 7.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401080",
@@ -123970,8 +129256,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.75,
+          "odds_b": 1.92
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.82,
+          "odds_b": 1.82
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.8,
+          "odds_b": 1.89
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401081",
@@ -124174,8 +129476,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.47
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401082",
@@ -124379,7 +129687,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401083",
@@ -124406,7 +129714,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401084",
@@ -124603,8 +129911,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.48,
+          "odds_b": 2.42
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401085",
@@ -124808,7 +130122,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401086",
@@ -125011,8 +130325,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.75,
+          "odds_b": 1.95
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.77,
+          "odds_b": 1.88
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.84,
+          "odds_b": 1.84
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401087",
@@ -125209,8 +130539,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.65,
+          "odds_b": 2.1
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.62,
+          "odds_b": 2.1
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.64,
+          "odds_b": 2.1
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401088",
@@ -125236,8 +130582,14 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.25,
+          "odds_b": 1.28
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401089",
@@ -125264,7 +130616,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401090",
@@ -125467,8 +130819,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.4,
+          "odds_b": 2.65
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.41,
+          "odds_b": 2.57
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401091",
@@ -125666,7 +131029,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401092",
@@ -125693,7 +131056,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401093",
@@ -125890,8 +131253,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.42,
+          "odds_b": 2.55
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.38,
+          "odds_b": 2.76
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401094",
@@ -126088,8 +131462,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.8,
+          "odds_b": 1.38
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.58,
+          "odds_b": 1.43
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401095",
@@ -126115,8 +131500,19 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.85,
+          "odds_b": 1.85
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.82,
+          "odds_b": 1.82
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401096",
@@ -126313,8 +131709,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.65,
+          "odds_b": 2.05
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.73,
+          "odds_b": 1.92
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.67,
+          "odds_b": 2.06
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401097",
@@ -126511,8 +131923,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.75,
+          "odds_b": 1.95
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.85,
+          "odds_b": 1.8
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.81,
+          "odds_b": 1.87
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401098",
@@ -126539,7 +131967,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401099",
@@ -126736,8 +132164,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.85,
+          "odds_b": 1.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401100",
@@ -126935,7 +132369,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401101",
@@ -127132,8 +132566,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.22,
+          "odds_b": 3.7
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.2,
+          "odds_b": 3.85
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401102",
@@ -127160,7 +132605,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401103",
@@ -127363,8 +132808,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.25,
+          "odds_b": 3.45
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.22,
+          "odds_b": 3.65
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401104",
@@ -127568,7 +133024,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401115",
@@ -127771,8 +133227,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.18,
+          "odds_b": 4.2
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.12,
+          "odds_b": 5.0
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.14,
+          "odds_b": 4.7
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401116",
@@ -127976,7 +133448,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401117",
@@ -128173,8 +133645,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.2,
+          "odds_b": 3.85
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401118",
@@ -128377,8 +133855,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.75,
+          "odds_b": 1.95
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.02,
+          "odds_b": 1.68
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.85,
+          "odds_b": 1.83
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401119",
@@ -128575,8 +134069,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.25,
+          "odds_b": 3.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.22,
+          "odds_b": 3.7
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401120",
@@ -128779,8 +134284,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.45,
+          "odds_b": 1.47
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.22,
+          "odds_b": 1.55
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401121",
@@ -128983,8 +134499,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.16,
+          "odds_b": 4.5
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.18,
+          "odds_b": 4.0
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.15,
+          "odds_b": 4.7
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401122",
@@ -129181,8 +134713,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.6,
+          "odds_b": 1.22
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.45,
+          "odds_b": 1.26
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401123",
@@ -129379,8 +134922,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.55,
+          "odds_b": 2.27
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.54,
+          "odds_b": 2.22
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401124",
@@ -129578,7 +135132,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401125",
@@ -129775,8 +135329,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.14,
+          "odds_b": 4.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401126",
@@ -129974,7 +135534,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401127",
@@ -130177,8 +135737,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.8,
+          "odds_b": 1.36
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401128",
@@ -130375,8 +135941,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.57,
+          "odds_b": 2.17
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401129",
@@ -130579,8 +136151,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 4.85,
+          "odds_b": 1.12
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 4.8,
+          "odds_b": 1.14
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401130",
@@ -130783,8 +136366,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.38,
+          "odds_b": 2.75
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.4,
+          "odds_b": 2.62
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.38,
+          "odds_b": 2.74
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401131",
@@ -130982,7 +136581,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401132",
@@ -131186,7 +136785,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401133",
@@ -131389,8 +136988,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.7,
+          "odds_b": 1.98
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.83,
+          "odds_b": 1.85
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.73,
+          "odds_b": 1.97
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401134",
@@ -131593,8 +137208,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.27,
+          "odds_b": 3.35
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401135",
@@ -131791,8 +137417,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.2,
+          "odds_b": 1.57
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.24,
+          "odds_b": 1.56
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401136",
@@ -131989,8 +137626,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.58,
+          "odds_b": 2.15
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401137",
@@ -132187,8 +137835,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.25,
+          "odds_b": 3.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.24,
+          "odds_b": 3.5
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401138",
@@ -132386,7 +138045,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401139",
@@ -132583,8 +138242,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.18,
+          "odds_b": 4.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.14,
+          "odds_b": 4.65
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401140",
@@ -132787,8 +138457,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.57,
+          "odds_b": 2.2
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.58,
+          "odds_b": 2.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401141",
@@ -132985,8 +138666,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.85,
+          "odds_b": 1.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.57,
+          "odds_b": 1.41
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401142",
@@ -133189,8 +138881,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.3,
+          "odds_b": 3.05
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.32,
+          "odds_b": 3.05
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401143",
@@ -133393,8 +139096,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.95,
+          "odds_b": 1.72
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401144",
@@ -133591,8 +139300,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.25,
+          "odds_b": 1.54
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401145",
@@ -133789,8 +139504,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.28,
+          "odds_b": 3.15
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401146",
@@ -133987,8 +139708,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.25,
+          "odds_b": 3.35
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401147",
@@ -134185,8 +139912,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.73,
+          "odds_b": 1.92
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401148",
@@ -134213,7 +139946,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": true,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401149",
@@ -134410,8 +140143,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.15,
+          "odds_b": 1.59
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401150",
@@ -134608,8 +140347,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.22,
+          "odds_b": 1.54
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401151",
@@ -134813,7 +140558,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401152",
@@ -134840,7 +140585,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": true,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401153",
@@ -135037,8 +140782,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.5,
+          "odds_b": 1.24
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401154",
@@ -135242,7 +140993,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401155",
@@ -135445,8 +141196,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.45,
+          "odds_b": 2.47
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401156",
@@ -135643,8 +141400,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.41,
+          "odds_b": 2.57
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401157",
@@ -135847,8 +141610,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.92,
+          "odds_b": 1.33
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401158",
@@ -136051,8 +141820,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.62,
+          "odds_b": 2.1
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401159",
@@ -136255,8 +142030,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.37,
+          "odds_b": 1.5
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.35,
+          "odds_b": 1.5
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401160",
@@ -136459,8 +142245,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.13,
+          "odds_b": 5.0
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.12,
+          "odds_b": 5.0
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.13,
+          "odds_b": 5.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401161",
@@ -136651,8 +142453,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.1,
+          "odds_b": 5.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.13,
+          "odds_b": 5.25
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.11,
+          "odds_b": 5.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401162",
@@ -136843,8 +142661,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.45,
+          "odds_b": 2.45
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.41,
+          "odds_b": 2.72
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.53,
+          "odds_b": 2.42
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401163",
@@ -137035,8 +142869,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 5.1,
+          "odds_b": 1.11
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 4.8,
+          "odds_b": 1.15
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 4.8,
+          "odds_b": 1.16
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401164",
@@ -137227,8 +143077,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.7,
+          "odds_b": 1.95
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.59,
+          "odds_b": 2.22
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.63,
+          "odds_b": 2.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401165",
@@ -137419,8 +143285,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.3,
+          "odds_b": 3.05
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.33,
+          "odds_b": 3.1
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.34,
+          "odds_b": 3.05
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401166",
@@ -137611,8 +143493,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.15
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.28,
+          "odds_b": 3.45
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.32,
+          "odds_b": 3.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401167",
@@ -137809,8 +143707,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.1,
+          "odds_b": 5.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.12,
+          "odds_b": 5.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401168",
@@ -138007,8 +143916,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.15,
+          "odds_b": 4.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.17,
+          "odds_b": 4.3
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.12,
+          "odds_b": 5.6
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401169",
@@ -138205,8 +144130,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.1
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.31,
+          "odds_b": 3.1
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401170",
@@ -138403,8 +144339,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.02,
+          "odds_b": 8.75
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.03,
+          "odds_b": 9.4
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.04,
+          "odds_b": 9.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401171",
@@ -138601,8 +144553,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.02,
+          "odds_b": 8.25
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.07,
+          "odds_b": 7.4
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401172",
@@ -138799,8 +144762,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.15,
+          "odds_b": 4.65
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.13,
+          "odds_b": 5.4
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401173",
@@ -139003,8 +144977,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.2,
+          "odds_b": 3.7
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.25,
+          "odds_b": 3.45
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401174",
@@ -139207,8 +145192,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.49,
+          "odds_b": 2.42
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.61,
+          "odds_b": 2.22
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401175",
@@ -139411,8 +145412,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.28,
+          "odds_b": 3.15
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.33,
+          "odds_b": 2.95
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.3,
+          "odds_b": 3.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401176",
@@ -139609,8 +145626,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.18,
+          "odds_b": 4.0
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.17,
+          "odds_b": 4.35
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401177",
@@ -139807,8 +145835,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.01,
+          "odds_b": 9.25
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401178",
@@ -140005,8 +146039,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.39,
+          "odds_b": 2.75
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.33,
+          "odds_b": 3.15
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401179",
@@ -140209,8 +146259,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.0,
+          "odds_b": 1.67
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.15,
+          "odds_b": 1.61
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.1,
+          "odds_b": 1.69
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401180",
@@ -140413,8 +146479,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.4,
+          "odds_b": 2.55
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.48,
+          "odds_b": 2.45
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.45,
+          "odds_b": 2.64
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401181",
@@ -140611,8 +146693,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.18,
+          "odds_b": 4.0
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.2,
+          "odds_b": 4.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401182",
@@ -140809,8 +146902,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.25,
+          "odds_b": 3.3
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.22,
+          "odds_b": 3.7
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401183",
@@ -141007,8 +147111,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.15,
+          "odds_b": 4.4
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.11,
+          "odds_b": 5.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401184",
@@ -141205,8 +147320,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.42,
+          "odds_b": 2.5
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.42,
+          "odds_b": 2.6
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.41,
+          "odds_b": 2.76
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401185",
@@ -141403,8 +147534,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.0,
+          "odds_b": 1.3
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.15,
+          "odds_b": 1.28
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401186",
@@ -141601,8 +147743,883 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.9,
+          "odds_b": 1.18
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
+    },
+    {
+      "match_id": "hltv-2401187",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401187,
+      "hltv_url": "https://www.hltv.org/matches/2401187/wbt-vs-inner-circle-digital-crusade-draculan-season-8",
+      "team_a": "WBT",
+      "team_b": "Inner Circle",
+      "team_a_id": 13683,
+      "team_b_id": 13117,
+      "score_team_a": 0,
+      "score_team_b": 2,
+      "winner": "Inner Circle",
+      "date": "2026-12-17",
+      "hour": 20,
+      "played_at": "2026-12-17T19:00Z",
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": 9488,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Dust2",
+          "picked_by": "WBT",
+          "winner": "Inner Circle",
+          "score": "6:13"
+        },
+        {
+          "map": "Cache",
+          "picked_by": "Inner Circle",
+          "winner": "Inner Circle",
+          "score": "3:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 19733,
+            "nick": "DemQQ",
+            "country": "Ukraine",
+            "kills": 22,
+            "deaths": 26,
+            "adr": 76.2,
+            "kast": 65.7,
+            "swing": -2.26,
+            "rating": 0.93
+          },
+          {
+            "player_id": 19614,
+            "nick": "s4ltovsk1yy",
+            "country": "Ukraine",
+            "kills": 20,
+            "deaths": 29,
+            "adr": 68.3,
+            "kast": 71.4,
+            "swing": -1.53,
+            "rating": 0.8
+          },
+          {
+            "player_id": 25588,
+            "nick": "tyr1k",
+            "country": "Ukraine",
+            "kills": 22,
+            "deaths": 26,
+            "adr": 63.9,
+            "kast": 68.6,
+            "swing": -2.96,
+            "rating": 0.78
+          },
+          {
+            "player_id": 16563,
+            "nick": "Psycho",
+            "country": "Ukraine",
+            "kills": 15,
+            "deaths": 30,
+            "adr": 60.3,
+            "kast": 57.1,
+            "swing": -4.34,
+            "rating": 0.69
+          },
+          {
+            "player_id": 18240,
+            "nick": "Smash",
+            "country": "Ukraine",
+            "kills": 8,
+            "deaths": 28,
+            "adr": 33.5,
+            "kast": 57.1,
+            "swing": -8.39,
+            "rating": 0.45
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 16147,
+            "nick": "cptkurtka023",
+            "country": "Ukraine",
+            "kills": 39,
+            "deaths": 17,
+            "adr": 110.4,
+            "kast": 82.9,
+            "swing": 8.79,
+            "rating": 1.96
+          },
+          {
+            "player_id": 19592,
+            "nick": "headtr1ck",
+            "country": "Ukraine",
+            "kills": 26,
+            "deaths": 10,
+            "adr": 79.5,
+            "kast": 80,
+            "swing": 7.12,
+            "rating": 1.62
+          },
+          {
+            "player_id": 23415,
+            "nick": "zeRRoFIX",
+            "country": "Ukraine",
+            "kills": 27,
+            "deaths": 14,
+            "adr": 69.6,
+            "kast": 88.6,
+            "swing": 3.43,
+            "rating": 1.34
+          },
+          {
+            "player_id": 24282,
+            "nick": "Dawy",
+            "country": "Ukraine",
+            "kills": 23,
+            "deaths": 25,
+            "adr": 80.5,
+            "kast": 77.1,
+            "swing": 1.1,
+            "rating": 1.12
+          },
+          {
+            "player_id": 24245,
+            "nick": "3ippoch",
+            "country": "Ukraine",
+            "kills": 24,
+            "deaths": 21,
+            "adr": 80.7,
+            "kast": 85.7,
+            "swing": -0.97,
+            "rating": 1.1
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "WBT",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 2,
+          "team": "Inner Circle",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 3,
+          "team": "WBT",
+          "action": "pick",
+          "map": "Dust2"
+        },
+        {
+          "step": 4,
+          "team": "Inner Circle",
+          "action": "pick",
+          "map": "Cache"
+        },
+        {
+          "step": 5,
+          "team": "Inner Circle",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 6,
+          "team": "WBT",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Nuke"
+        }
+      ],
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.8,
+          "odds_b": 1.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.45,
+          "odds_b": 1.47
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.58,
+          "odds_b": 1.47
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
+    },
+    {
+      "match_id": "hltv-2401188",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401188,
+      "hltv_url": "https://www.hltv.org/matches/2401188/envy-vs-b8-digital-crusade-draculan-season-8",
+      "team_a": "Envy",
+      "team_b": "B8",
+      "team_a_id": 5991,
+      "team_b_id": 11241,
+      "score_team_a": 1,
+      "score_team_b": 2,
+      "winner": "B8",
+      "date": "2026-12-17",
+      "hour": 20,
+      "played_at": "2026-12-17T19:10Z",
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": 9488,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Inferno",
+          "picked_by": "Envy",
+          "winner": "Envy",
+          "score": "13:11"
+        },
+        {
+          "map": "Ancient",
+          "picked_by": "B8",
+          "winner": "B8",
+          "score": "9:13"
+        },
+        {
+          "map": "Cache",
+          "picked_by": "N/A",
+          "winner": "B8",
+          "score": "9:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 20482,
+            "nick": "Kursy",
+            "country": "France",
+            "kills": 54,
+            "deaths": 48,
+            "adr": 81.1,
+            "kast": 69.1,
+            "swing": 0.84,
+            "rating": 1.19
+          },
+          {
+            "player_id": 13497,
+            "nick": "Lucky",
+            "country": "France",
+            "kills": 46,
+            "deaths": 47,
+            "adr": 78.1,
+            "kast": 79.4,
+            "swing": 0.93,
+            "rating": 1.11
+          },
+          {
+            "player_id": 13138,
+            "nick": "Maka",
+            "country": "France",
+            "kills": 40,
+            "deaths": 43,
+            "adr": 66.5,
+            "kast": 64.7,
+            "swing": 0.36,
+            "rating": 0.95
+          },
+          {
+            "player_id": 14176,
+            "nick": "misutaaa",
+            "country": "France",
+            "kills": 33,
+            "deaths": 47,
+            "adr": 59.7,
+            "kast": 64.7,
+            "swing": -0.41,
+            "rating": 0.88
+          },
+          {
+            "player_id": 21969,
+            "nick": "Graviti",
+            "country": "France",
+            "kills": 44,
+            "deaths": 49,
+            "adr": 61.2,
+            "kast": 69.1,
+            "swing": -4.24,
+            "rating": 0.82
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 21708,
+            "nick": "npl",
+            "country": "Ukraine",
+            "kills": 55,
+            "deaths": 41,
+            "adr": 92.6,
+            "kast": 75,
+            "swing": 2.02,
+            "rating": 1.3
+          },
+          {
+            "player_id": 22842,
+            "nick": "kensizor",
+            "country": "Ukraine",
+            "kills": 50,
+            "deaths": 40,
+            "adr": 66.2,
+            "kast": 76.5,
+            "swing": 2.21,
+            "rating": 1.17
+          },
+          {
+            "player_id": 25619,
+            "nick": "s1zzi",
+            "country": "Ukraine",
+            "kills": 45,
+            "deaths": 39,
+            "adr": 65.2,
+            "kast": 73.5,
+            "swing": 2.82,
+            "rating": 1.14
+          },
+          {
+            "player_id": 20112,
+            "nick": "alex666",
+            "country": "Ukraine",
+            "kills": 42,
+            "deaths": 51,
+            "adr": 67.5,
+            "kast": 70.6,
+            "swing": -1.94,
+            "rating": 0.89
+          },
+          {
+            "player_id": 23643,
+            "nick": "esenthial",
+            "country": "Ukraine",
+            "kills": 42,
+            "deaths": 49,
+            "adr": 75.9,
+            "kast": 70.6,
+            "swing": -2.79,
+            "rating": 0.86
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Envy",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 2,
+          "team": "B8",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 3,
+          "team": "Envy",
+          "action": "pick",
+          "map": "Inferno"
+        },
+        {
+          "step": 4,
+          "team": "B8",
+          "action": "pick",
+          "map": "Ancient"
+        },
+        {
+          "step": 5,
+          "team": "B8",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 6,
+          "team": "Envy",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Cache"
+        }
+      ],
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.98,
+          "odds_b": 1.7
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.87,
+          "odds_b": 1.82
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.98,
+          "odds_b": 1.77
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
+    },
+    {
+      "match_id": "hltv-2401189",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401189,
+      "hltv_url": "https://www.hltv.org/matches/2401189/heroic-vs-bbl-digital-crusade-draculan-season-8",
+      "team_a": "HEROIC",
+      "team_b": "BBL",
+      "team_a_id": 7175,
+      "team_b_id": 13996,
+      "score_team_a": 2,
+      "score_team_b": 1,
+      "winner": "HEROIC",
+      "date": "2026-12-17",
+      "hour": 20,
+      "played_at": "2026-12-17T19:20Z",
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": 9488,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Nuke",
+          "picked_by": "BBL",
+          "winner": "BBL",
+          "score": "5:13"
+        },
+        {
+          "map": "Cache",
+          "picked_by": "HEROIC",
+          "winner": "HEROIC",
+          "score": "13:7"
+        },
+        {
+          "map": "Ancient",
+          "picked_by": "N/A",
+          "winner": "HEROIC",
+          "score": "13:9"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 21239,
+            "nick": "MartinezSa",
+            "country": "Spain",
+            "kills": 47,
+            "deaths": 37,
+            "adr": 78.4,
+            "kast": 80,
+            "swing": 1.99,
+            "rating": 1.31
+          },
+          {
+            "player_id": 20119,
+            "nick": "nilo",
+            "country": "Sweden",
+            "kills": 52,
+            "deaths": 35,
+            "adr": 89.5,
+            "kast": 78.3,
+            "swing": 1.13,
+            "rating": 1.31
+          },
+          {
+            "player_id": 21983,
+            "nick": "Chr1zN",
+            "country": "Denmark",
+            "kills": 38,
+            "deaths": 38,
+            "adr": 77.2,
+            "kast": 73.3,
+            "swing": 2.92,
+            "rating": 1.24
+          },
+          {
+            "player_id": 21163,
+            "nick": "susp",
+            "country": "Sweden",
+            "kills": 38,
+            "deaths": 38,
+            "adr": 67,
+            "kast": 76.7,
+            "swing": -0.95,
+            "rating": 0.94
+          },
+          {
+            "player_id": 13666,
+            "nick": "Brollan",
+            "country": "Sweden",
+            "kills": 33,
+            "deaths": 40,
+            "adr": 61.5,
+            "kast": 71.7,
+            "swing": -2.5,
+            "rating": 0.84
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 21199,
+            "nick": "MistR",
+            "country": "Denmark",
+            "kills": 43,
+            "deaths": 41,
+            "adr": 78.6,
+            "kast": 71.7,
+            "swing": 2.3,
+            "rating": 1.19
+          },
+          {
+            "player_id": 21379,
+            "nick": "salazar",
+            "country": "Denmark",
+            "kills": 37,
+            "deaths": 43,
+            "adr": 69.9,
+            "kast": 71.7,
+            "swing": 1.41,
+            "rating": 1.04
+          },
+          {
+            "player_id": 21571,
+            "nick": "leakz",
+            "country": "Denmark",
+            "kills": 43,
+            "deaths": 42,
+            "adr": 74,
+            "kast": 73.3,
+            "swing": -1.32,
+            "rating": 0.99
+          },
+          {
+            "player_id": 16731,
+            "nick": "IceBerg",
+            "country": "Denmark",
+            "kills": 38,
+            "deaths": 42,
+            "adr": 65.7,
+            "kast": 58.3,
+            "swing": -3.08,
+            "rating": 0.82
+          },
+          {
+            "player_id": 24104,
+            "nick": "NickyB",
+            "country": "Denmark",
+            "kills": 26,
+            "deaths": 41,
+            "adr": 59.1,
+            "kast": 68.3,
+            "swing": -1.92,
+            "rating": 0.79
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "BBL",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 2,
+          "team": "HEROIC",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 3,
+          "team": "BBL",
+          "action": "pick",
+          "map": "Nuke"
+        },
+        {
+          "step": 4,
+          "team": "HEROIC",
+          "action": "pick",
+          "map": "Cache"
+        },
+        {
+          "step": 5,
+          "team": "HEROIC",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 6,
+          "team": "BBL",
+          "action": "ban",
+          "map": "Mirage"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Ancient"
+        }
+      ],
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.35,
+          "odds_b": 2.75
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.37,
+          "odds_b": 2.8
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.36,
+          "odds_b": 2.96
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
+    },
+    {
+      "match_id": "hltv-2401190",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401190,
+      "hltv_url": "https://www.hltv.org/matches/2401190/state-vs-luminosity-digital-crusade-draculan-season-8",
+      "team_a": "STATE",
+      "team_b": "Luminosity",
+      "team_a_id": 13623,
+      "team_b_id": 6290,
+      "score_team_a": 2,
+      "score_team_b": 1,
+      "winner": "STATE",
+      "date": "2026-12-17",
+      "hour": 20,
+      "played_at": "2026-12-17T19:00Z",
+      "event": "Digital Crusade DraculaN Season 8",
+      "event_id": 9488,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Ancient",
+          "picked_by": "STATE",
+          "winner": "STATE",
+          "score": "13:8"
+        },
+        {
+          "map": "Mirage",
+          "picked_by": "Luminosity",
+          "winner": "Luminosity",
+          "score": "1:13"
+        },
+        {
+          "map": "Nuke",
+          "picked_by": "N/A",
+          "winner": "STATE",
+          "score": "13:9"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 13170,
+            "nick": "kwezz",
+            "country": "Denmark",
+            "kills": 43,
+            "deaths": 40,
+            "adr": 76.8,
+            "kast": 68.4,
+            "swing": -0.26,
+            "rating": 1.03
+          },
+          {
+            "player_id": 13749,
+            "nick": "Queenix",
+            "country": "Denmark",
+            "kills": 37,
+            "deaths": 45,
+            "adr": 69.2,
+            "kast": 77.2,
+            "swing": -0.34,
+            "rating": 1.01
+          },
+          {
+            "player_id": 21381,
+            "nick": "Zanto",
+            "country": "Denmark",
+            "kills": 30,
+            "deaths": 35,
+            "adr": 62.8,
+            "kast": 70.2,
+            "swing": 0.84,
+            "rating": 1
+          },
+          {
+            "player_id": 22950,
+            "nick": "sL1m3",
+            "country": "Denmark",
+            "kills": 36,
+            "deaths": 39,
+            "adr": 62.9,
+            "kast": 66.7,
+            "swing": -0.36,
+            "rating": 0.93
+          },
+          {
+            "player_id": 16705,
+            "nick": "Altekz",
+            "country": "Denmark",
+            "kills": 36,
+            "deaths": 43,
+            "adr": 78.3,
+            "kast": 73.7,
+            "swing": -1.88,
+            "rating": 0.93
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 19926,
+            "nick": "afro",
+            "country": "France",
+            "kills": 45,
+            "deaths": 28,
+            "adr": 80.2,
+            "kast": 78.9,
+            "swing": 2.78,
+            "rating": 1.29
+          },
+          {
+            "player_id": 17145,
+            "nick": "Rainwaker",
+            "country": "Bulgaria",
+            "kills": 40,
+            "deaths": 37,
+            "adr": 88.7,
+            "kast": 77.2,
+            "swing": 0.72,
+            "rating": 1.12
+          },
+          {
+            "player_id": 22047,
+            "nick": "yxngstxr",
+            "country": "Sweden",
+            "kills": 42,
+            "deaths": 39,
+            "adr": 77.8,
+            "kast": 71.9,
+            "swing": 0.38,
+            "rating": 1.1
+          },
+          {
+            "player_id": 20563,
+            "nick": "lux",
+            "country": "Brazil",
+            "kills": 31,
+            "deaths": 40,
+            "adr": 58.1,
+            "kast": 64.9,
+            "swing": 0.14,
+            "rating": 0.91
+          },
+          {
+            "player_id": 22106,
+            "nick": "AZUWU",
+            "country": "United Kingdom",
+            "kills": 39,
+            "deaths": 42,
+            "adr": 64.6,
+            "kast": 68.4,
+            "swing": -2.38,
+            "rating": 0.89
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "STATE",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 2,
+          "team": "Luminosity",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 3,
+          "team": "STATE",
+          "action": "pick",
+          "map": "Ancient"
+        },
+        {
+          "step": 4,
+          "team": "Luminosity",
+          "action": "pick",
+          "map": "Mirage"
+        },
+        {
+          "step": 5,
+          "team": "Luminosity",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 6,
+          "team": "STATE",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Nuke"
+        }
+      ],
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.75,
+          "odds_b": 1.22
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 4.1,
+          "odds_b": 1.21
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401205",
@@ -141793,8 +148810,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.29,
+          "odds_b": 3.15
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.3,
+          "odds_b": 3.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401206",
@@ -141985,8 +149013,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.19,
+          "odds_b": 3.9
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.22,
+          "odds_b": 3.95
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401207",
@@ -142178,7 +149217,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401208",
@@ -142369,8 +149408,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.21,
+          "odds_b": 3.65
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.22,
+          "odds_b": 3.95
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401209",
@@ -142561,8 +149611,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.92,
+          "odds_b": 1.73
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.95,
+          "odds_b": 1.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401210",
@@ -142754,7 +149815,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401211",
@@ -142945,8 +150006,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.36,
+          "odds_b": 2.77
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.39,
+          "odds_b": 2.88
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401212",
@@ -143137,8 +150209,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.52,
+          "odds_b": 2.27
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.54,
+          "odds_b": 2.38
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401213",
@@ -143330,7 +150413,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401214",
@@ -143521,8 +150604,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 4.6,
+          "odds_b": 1.14
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 4.2,
+          "odds_b": 1.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401215",
@@ -143713,8 +150807,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.36,
+          "odds_b": 2.77
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.35,
+          "odds_b": 3.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401216",
@@ -143906,7 +151011,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401217",
@@ -144097,8 +151202,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.27,
+          "odds_b": 1.52
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.42,
+          "odds_b": 1.53
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401218",
@@ -144289,8 +151405,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.15,
+          "odds_b": 1.29
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.3,
+          "odds_b": 1.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401219",
@@ -144481,8 +151608,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.04,
+          "odds_b": 9.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401220",
@@ -144673,8 +151806,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.67,
+          "odds_b": 2.0
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.63,
+          "odds_b": 2.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401221",
@@ -144866,7 +152010,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401222",
@@ -145057,8 +152201,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.3,
+          "odds_b": 3.05
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.39,
+          "odds_b": 2.88
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401223",
@@ -145249,8 +152404,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.05,
+          "odds_b": 1.3
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 4.1,
+          "odds_b": 1.21
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401224",
@@ -145441,8 +152607,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.3,
+          "odds_b": 3.05
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.31,
+          "odds_b": 3.25
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401225",
@@ -145634,7 +152811,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401226",
@@ -145826,7 +153003,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401227",
@@ -146017,8 +153194,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.4,
+          "odds_b": 2.62
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.39,
+          "odds_b": 2.88
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401228",
@@ -146210,7 +153398,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401229",
@@ -146401,8 +153589,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.1,
+          "odds_b": 1.62
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.14,
+          "odds_b": 1.66
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401230",
@@ -146428,8 +153627,19 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": true,
       "veto": [],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.03,
+          "odds_b": 8.9
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.05,
+          "odds_b": 8.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401231",
@@ -146626,8 +153836,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.04,
+          "odds_b": 7.9
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.06,
+          "odds_b": 8.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401232",
@@ -146830,8 +154051,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.33,
+          "odds_b": 2.9
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.37,
+          "odds_b": 2.96
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401233",
@@ -147029,7 +154261,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401234",
@@ -147226,8 +154458,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 5.55,
+          "odds_b": 1.09
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401235",
@@ -147424,8 +154662,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.35,
+          "odds_b": 1.26
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401236",
@@ -147452,7 +154696,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": true,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401244",
@@ -147650,7 +154894,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401245",
@@ -147848,7 +155092,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401246",
@@ -148046,7 +155290,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401247",
@@ -148244,7 +155488,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401248",
@@ -148448,7 +155692,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401249",
@@ -148646,7 +155890,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401250",
@@ -148844,7 +156088,211 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
+    },
+    {
+      "match_id": "hltv-2401251",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401251,
+      "hltv_url": "https://www.hltv.org/matches/2401251/kuusamo-vs-vsters-ar3na-epicbet-open-season-2",
+      "team_a": "KUUSAMO",
+      "team_b": "Västerås",
+      "team_a_id": 13745,
+      "team_b_id": 13727,
+      "score_team_a": 1,
+      "score_team_b": 2,
+      "winner": "Västerås",
+      "date": "2026-12-17",
+      "hour": 18,
+      "played_at": "2026-12-17T17:25Z",
+      "event": "AR3NA Epicbet Open Season 2",
+      "event_id": 9538,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Mirage",
+          "picked_by": "KUUSAMO",
+          "winner": "Västerås",
+          "score": "13:16"
+        },
+        {
+          "map": "Dust2",
+          "picked_by": "Västerås",
+          "winner": "KUUSAMO",
+          "score": "13:7"
+        },
+        {
+          "map": "Ancient",
+          "picked_by": "N/A",
+          "winner": "Västerås",
+          "score": "9:13"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 26043,
+            "nick": "osku",
+            "country": "Finland",
+            "kills": 60,
+            "deaths": 38,
+            "adr": 82.2,
+            "kast": 85.9,
+            "swing": 2.78,
+            "rating": 1.32
+          },
+          {
+            "player_id": 25677,
+            "nick": "Lene",
+            "country": "Finland",
+            "kills": 52,
+            "deaths": 49,
+            "adr": 91.2,
+            "kast": 69,
+            "swing": -0.26,
+            "rating": 1.04
+          },
+          {
+            "player_id": 21962,
+            "nick": "rbm",
+            "country": "Finland",
+            "kills": 46,
+            "deaths": 50,
+            "adr": 75.6,
+            "kast": 66.2,
+            "swing": -1.87,
+            "rating": 0.97
+          },
+          {
+            "player_id": 27067,
+            "nick": "Kala666",
+            "country": "Finland",
+            "kills": 41,
+            "deaths": 51,
+            "adr": 64.3,
+            "kast": 70.4,
+            "swing": -1.28,
+            "rating": 0.89
+          },
+          {
+            "player_id": 26044,
+            "nick": "epik",
+            "country": "Finland",
+            "kills": 47,
+            "deaths": 51,
+            "adr": 74.1,
+            "kast": 62,
+            "swing": -2.9,
+            "rating": 0.87
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 27071,
+            "nick": "ballik",
+            "country": "Sweden",
+            "kills": 60,
+            "deaths": 51,
+            "adr": 91.3,
+            "kast": 69,
+            "swing": 2.42,
+            "rating": 1.3
+          },
+          {
+            "player_id": 27069,
+            "nick": "rogue",
+            "country": "Sweden",
+            "kills": 56,
+            "deaths": 49,
+            "adr": 84.6,
+            "kast": 69,
+            "swing": 3.18,
+            "rating": 1.3
+          },
+          {
+            "player_id": 27068,
+            "nick": "Gabzz",
+            "country": "Sweden",
+            "kills": 44,
+            "deaths": 51,
+            "adr": 64.7,
+            "kast": 73.2,
+            "swing": -2.15,
+            "rating": 0.95
+          },
+          {
+            "player_id": 27070,
+            "nick": "shiela",
+            "country": "Sweden",
+            "kills": 37,
+            "deaths": 47,
+            "adr": 58.8,
+            "kast": 66.2,
+            "swing": -0.27,
+            "rating": 0.94
+          },
+          {
+            "player_id": 19647,
+            "nick": "k0bra",
+            "country": "Denmark",
+            "kills": 40,
+            "deaths": 50,
+            "adr": 59.5,
+            "kast": 60.6,
+            "swing": 0.23,
+            "rating": 0.86
+          }
+        ]
+      },
+      "lan": false,
+      "veto": [
+        {
+          "step": 1,
+          "team": "KUUSAMO",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 2,
+          "team": "Västerås",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 3,
+          "team": "KUUSAMO",
+          "action": "pick",
+          "map": "Mirage"
+        },
+        {
+          "step": 4,
+          "team": "Västerås",
+          "action": "pick",
+          "map": "Dust2"
+        },
+        {
+          "step": 5,
+          "team": "Västerås",
+          "action": "ban",
+          "map": "Cache"
+        },
+        {
+          "step": 6,
+          "team": "KUUSAMO",
+          "action": "ban",
+          "map": "Inferno"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Ancient"
+        }
+      ],
+      "closing_odds": [],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401252",
@@ -149048,7 +156496,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401275",
@@ -149251,8 +156699,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.95,
+          "odds_b": 1.33
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.92,
+          "odds_b": 1.33
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401276",
@@ -149450,7 +156909,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401277",
@@ -149648,7 +157107,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401278",
@@ -149845,8 +157304,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.6,
+          "odds_b": 1.22
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401279",
@@ -150049,8 +157514,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.75,
+          "odds_b": 1.9
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.78,
+          "odds_b": 1.87
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401280",
@@ -150248,7 +157724,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401281",
@@ -150457,7 +157933,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401282",
@@ -150654,8 +158130,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.6,
+          "odds_b": 2.15
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401283",
@@ -150681,8 +158163,14 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.3,
+          "odds_b": 1.28
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401284",
@@ -150879,8 +158367,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.55,
+          "odds_b": 1.45
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401285",
@@ -151078,7 +158572,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401286",
@@ -151281,8 +158775,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.33,
+          "odds_b": 3.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401287",
@@ -151480,7 +158980,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401288",
@@ -151683,8 +159183,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.05,
+          "odds_b": 7.25
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.06,
+          "odds_b": 8.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401289",
@@ -151887,8 +159398,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.06,
+          "odds_b": 7.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401290",
@@ -152091,8 +159608,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.42,
+          "odds_b": 2.65
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.4,
+          "odds_b": 2.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401291",
@@ -152296,7 +159824,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401292",
@@ -152500,7 +160028,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401293",
@@ -152698,7 +160226,222 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
+    },
+    {
+      "match_id": "hltv-2401294",
+      "source": "HLTV (owner-supplied export)",
+      "source_match_id": 2401294,
+      "hltv_url": "https://www.hltv.org/matches/2401294/eyeballers-vs-lilmix-svenska-cupen-2026",
+      "team_a": "EYEBALLERS",
+      "team_b": "Lilmix",
+      "team_a_id": 11737,
+      "team_b_id": 9735,
+      "score_team_a": 2,
+      "score_team_b": 1,
+      "winner": "EYEBALLERS",
+      "date": "2026-12-17",
+      "hour": 19,
+      "played_at": "2026-12-17T18:00Z",
+      "event": "Svenska Cupen 2026",
+      "event_id": 9482,
+      "format": "Bo3",
+      "best_of": 3,
+      "forfeit": false,
+      "maps": [
+        {
+          "map": "Cache",
+          "picked_by": "Lilmix",
+          "winner": "EYEBALLERS",
+          "score": "13:5"
+        },
+        {
+          "map": "Mirage",
+          "picked_by": "EYEBALLERS",
+          "winner": "Lilmix",
+          "score": "9:13"
+        },
+        {
+          "map": "Inferno",
+          "picked_by": "N/A",
+          "winner": "EYEBALLERS",
+          "score": "13:6"
+        }
+      ],
+      "lineups": {
+        "team_1": [
+          {
+            "player_id": 15569,
+            "nick": "Sapec",
+            "country": "Sweden",
+            "kills": 52,
+            "deaths": 41,
+            "adr": 97.3,
+            "kast": 74.6,
+            "swing": 1.93,
+            "rating": 1.35
+          },
+          {
+            "player_id": 21012,
+            "nick": "Ro1f",
+            "country": "Sweden",
+            "kills": 45,
+            "deaths": 38,
+            "adr": 85,
+            "kast": 74.6,
+            "swing": 3.96,
+            "rating": 1.31
+          },
+          {
+            "player_id": 7528,
+            "nick": "KRIMZ",
+            "country": "Sweden",
+            "kills": 46,
+            "deaths": 29,
+            "adr": 71.7,
+            "kast": 76.3,
+            "swing": 1.92,
+            "rating": 1.17
+          },
+          {
+            "player_id": 20879,
+            "nick": "maxster",
+            "country": "Sweden",
+            "kills": 40,
+            "deaths": 31,
+            "adr": 67.7,
+            "kast": 79.7,
+            "swing": 0.92,
+            "rating": 1.16
+          },
+          {
+            "player_id": 3849,
+            "nick": "JW",
+            "country": "Sweden",
+            "kills": 40,
+            "deaths": 33,
+            "adr": 73.7,
+            "kast": 76.3,
+            "swing": -0.84,
+            "rating": 1.02
+          }
+        ],
+        "team_2": [
+          {
+            "player_id": 23696,
+            "nick": "Wonder",
+            "country": "Sweden",
+            "kills": 45,
+            "deaths": 38,
+            "adr": 80,
+            "kast": 71.2,
+            "swing": 2.7,
+            "rating": 1.26
+          },
+          {
+            "player_id": 26254,
+            "nick": "Tqezo",
+            "country": "Sweden",
+            "kills": 42,
+            "deaths": 50,
+            "adr": 81.9,
+            "kast": 67.8,
+            "swing": 2.26,
+            "rating": 1.12
+          },
+          {
+            "player_id": 24112,
+            "nick": "p1ke",
+            "country": "Sweden",
+            "kills": 27,
+            "deaths": 43,
+            "adr": 66.8,
+            "kast": 61,
+            "swing": -3.38,
+            "rating": 0.79
+          },
+          {
+            "player_id": 25483,
+            "nick": "chucker",
+            "country": "Sweden",
+            "kills": 32,
+            "deaths": 48,
+            "adr": 56.7,
+            "kast": 61,
+            "swing": -4.86,
+            "rating": 0.67
+          },
+          {
+            "player_id": 24515,
+            "nick": "macke",
+            "country": "Sweden",
+            "kills": 25,
+            "deaths": 44,
+            "adr": 46.8,
+            "kast": 52.5,
+            "swing": -4.61,
+            "rating": 0.61
+          }
+        ]
+      },
+      "lan": true,
+      "veto": [
+        {
+          "step": 1,
+          "team": "Lilmix",
+          "action": "ban",
+          "map": "Nuke"
+        },
+        {
+          "step": 2,
+          "team": "EYEBALLERS",
+          "action": "ban",
+          "map": "Ancient"
+        },
+        {
+          "step": 3,
+          "team": "Lilmix",
+          "action": "pick",
+          "map": "Cache"
+        },
+        {
+          "step": 4,
+          "team": "EYEBALLERS",
+          "action": "pick",
+          "map": "Mirage"
+        },
+        {
+          "step": 5,
+          "team": "Lilmix",
+          "action": "ban",
+          "map": "Anubis"
+        },
+        {
+          "step": 6,
+          "team": "EYEBALLERS",
+          "action": "ban",
+          "map": "Dust2"
+        },
+        {
+          "step": 7,
+          "team": null,
+          "action": "left",
+          "map": "Inferno"
+        }
+      ],
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.02,
+          "odds_b": 9.0
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.04,
+          "odds_b": 9.6
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401299",
@@ -152895,8 +160638,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.03,
+          "odds_b": 8.0
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.06,
+          "odds_b": 7.8
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401300",
@@ -153093,8 +160847,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.88,
+          "odds_b": 1.75
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401301",
@@ -153291,8 +161051,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.4,
+          "odds_b": 2.55
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.41,
+          "odds_b": 2.57
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.45,
+          "odds_b": 2.62
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401302",
@@ -153495,8 +161271,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.15,
+          "odds_b": 1.28
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.2,
+          "odds_b": 1.28
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.5,
+          "odds_b": 1.28
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401303",
@@ -153699,8 +161491,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.14,
+          "odds_b": 4.55
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401304",
@@ -153727,7 +161525,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401305",
@@ -153924,8 +161722,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.3,
+          "odds_b": 3.05
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.24,
+          "odds_b": 3.45
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.32,
+          "odds_b": 3.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401306",
@@ -154122,8 +161936,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 6.75,
+          "odds_b": 1.05
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 8.1,
+          "odds_b": 1.04
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 8.2,
+          "odds_b": 1.05
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401307",
@@ -154327,7 +162157,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401308",
@@ -154524,8 +162354,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.35,
+          "odds_b": 1.49
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401309",
@@ -154722,8 +162558,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.8,
+          "odds_b": 1.35
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.0,
+          "odds_b": 1.31
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401310",
@@ -154926,8 +162773,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.24,
+          "odds_b": 3.5
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.23,
+          "odds_b": 3.95
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401311",
@@ -155131,7 +162989,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401312",
@@ -155334,8 +163192,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.45,
+          "odds_b": 1.45
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.85,
+          "odds_b": 1.36
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.58,
+          "odds_b": 1.47
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401313",
@@ -155362,7 +163236,7 @@ window.CS2EDGE_HLTV_DATA = {
       "lan": false,
       "veto": [],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401314",
@@ -155565,8 +163439,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.5,
+          "odds_b": 1.42
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.3,
+          "odds_b": 1.54
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.46,
+          "odds_b": 1.51
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401315",
@@ -155763,8 +163653,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.37,
+          "odds_b": 2.72
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401316",
@@ -155967,8 +163863,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.44,
+          "odds_b": 2.5
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.48,
+          "odds_b": 2.52
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401317",
@@ -156172,7 +164079,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401318",
@@ -156375,8 +164282,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.37,
+          "odds_b": 2.92
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401319",
@@ -156573,8 +164486,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.9,
+          "odds_b": 1.33
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.5,
+          "odds_b": 1.25
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.3,
+          "odds_b": 1.31
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401320",
@@ -156777,8 +164706,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.3,
+          "odds_b": 1.5
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.17,
+          "odds_b": 1.6
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401321",
@@ -156804,8 +164744,24 @@ window.CS2EDGE_HLTV_DATA = {
       "lineups": {},
       "lan": false,
       "veto": [],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.5,
+          "odds_b": 2.27
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.43,
+          "odds_b": 2.52
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.5,
+          "odds_b": 2.48
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401322",
@@ -157002,8 +164958,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.95,
+          "odds_b": 1.3
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401323",
@@ -157200,8 +165162,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.35,
+          "odds_b": 1.47
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.5,
+          "odds_b": 1.44
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.62,
+          "odds_b": 1.45
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401324",
@@ -157405,7 +165383,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401325",
@@ -157608,8 +165586,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.77,
+          "odds_b": 1.88
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.62,
+          "odds_b": 2.12
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.77,
+          "odds_b": 1.98
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401326",
@@ -157812,8 +165806,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.38,
+          "odds_b": 2.75
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.38,
+          "odds_b": 2.9
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401327",
@@ -158011,7 +166016,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401329",
@@ -158208,8 +166213,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.3,
+          "odds_b": 1.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.65,
+          "odds_b": 1.22
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 4.4,
+          "odds_b": 1.18
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401330",
@@ -158412,8 +166433,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.8,
+          "odds_b": 1.85
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.85,
+          "odds_b": 1.83
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.82,
+          "odds_b": 1.92
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401331",
@@ -158622,7 +166659,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401332",
@@ -158819,8 +166856,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.2,
+          "odds_b": 3.7
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.2,
+          "odds_b": 3.75
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.23,
+          "odds_b": 3.95
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401333",
@@ -159017,8 +167070,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 3.5,
+          "odds_b": 1.22
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 3.85,
+          "odds_b": 1.19
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 3.9,
+          "odds_b": 1.23
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401335",
@@ -159215,8 +167284,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.08,
+          "odds_b": 5.6
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.07,
+          "odds_b": 6.4
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.1,
+          "odds_b": 6.4
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401338",
@@ -159413,8 +167498,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.18,
+          "odds_b": 4.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401349",
@@ -159612,7 +167703,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401350",
@@ -159816,7 +167907,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401351",
@@ -160014,7 +168105,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401352",
@@ -160212,7 +168303,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401357",
@@ -160403,8 +168494,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Anubis"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.02,
+          "odds_b": 8.25
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.03,
+          "odds_b": 9.0
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401358",
@@ -160595,8 +168697,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.22,
+          "odds_b": 3.6
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401359",
@@ -160788,7 +168896,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401360",
@@ -160979,8 +169087,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Cache"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.65,
+          "odds_b": 2.02
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.62,
+          "odds_b": 2.1
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.63,
+          "odds_b": 2.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401361",
@@ -161172,7 +169296,7 @@ window.CS2EDGE_HLTV_DATA = {
         }
       ],
       "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401362",
@@ -161363,8 +169487,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Dust2"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.25,
+          "odds_b": 3.3
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.24,
+          "odds_b": 3.45
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401363",
@@ -161561,8 +169696,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 1.75,
+          "odds_b": 1.88
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401364",
@@ -161759,8 +169900,24 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "lvbet",
+          "odds_a": 2.5,
+          "odds_b": 1.42
+        },
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 2.35,
+          "odds_b": 1.5
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 2.94,
+          "odds_b": 1.37
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401365",
@@ -161957,8 +170114,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Inferno"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.2,
+          "odds_b": 3.85
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401366",
@@ -162161,8 +170324,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Nuke"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.5,
+          "odds_b": 2.35
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401386",
@@ -162359,8 +170528,19 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Mirage"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.3,
+          "odds_b": 3.05
+        },
+        {
+          "bookmaker": "Betters",
+          "odds_a": 1.3,
+          "odds_b": 3.2
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "match_id": "hltv-2401387",
@@ -162563,8 +170743,14 @@ window.CS2EDGE_HLTV_DATA = {
           "map": "Ancient"
         }
       ],
-      "closing_odds": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "closing_odds": [
+        {
+          "bookmaker": "SuperBet",
+          "odds_a": 1.09,
+          "odds_b": 5.6
+        }
+      ],
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     }
   ],
   "teams": [
@@ -162594,7 +170780,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24923/nbl",
         "https://www.hltv.org/player/26861/flawix"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-ninjas-in-pyjamas",
@@ -162624,7 +170810,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20878/adamb",
         "https://www.hltv.org/player/23372/xkacpersky"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-mouz",
@@ -162653,7 +170839,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22279/pr",
         "https://www.hltv.org/player/24457/xelex"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-natus-vincere",
@@ -162683,7 +170869,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20127/w0nderful",
         "https://www.hltv.org/player/22673/makazze"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-pain",
@@ -162713,7 +170899,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24477/gtw",
         "https://www.hltv.org/player/25087/rkzinho"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-tyloo",
@@ -162742,7 +170928,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21825/l1hang",
         "https://www.hltv.org/player/24857/zero"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-fnatic",
@@ -162772,7 +170958,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24283/cairne",
         "https://www.hltv.org/player/25228/mazay"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-virtus-pro",
@@ -162800,7 +170986,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24950/aquars",
         "https://www.hltv.org/player/24952/to0ro"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-liquid",
@@ -162830,7 +171016,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/11630/jt",
         "https://www.hltv.org/player/24203/jorko"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-envy",
@@ -162859,7 +171045,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20482/kursy",
         "https://www.hltv.org/player/21969/graviti"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-g2",
@@ -162889,7 +171075,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20447/heavygod",
         "https://www.hltv.org/player/21062/matys"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-the-last-resort",
@@ -162919,7 +171105,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20908/bevve",
         "https://www.hltv.org/player/22192/vacancy"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-the-mongolz",
@@ -162948,7 +171134,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21809/910",
         "https://www.hltv.org/player/23402/cobrazera"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-luminosity",
@@ -162977,7 +171163,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22047/yxngstxr",
         "https://www.hltv.org/player/22106/azuwu"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-astralis",
@@ -163006,7 +171192,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20304/staehr",
         "https://www.hltv.org/player/21217/ryu"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-faze",
@@ -163035,7 +171221,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22383/jcobbb",
         "https://www.hltv.org/player/22866/jboen"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-nrg",
@@ -163064,7 +171250,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/13578/grim",
         "https://www.hltv.org/player/20333/jeorge"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-without-a-roof",
@@ -163092,7 +171278,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/9136/brehze",
         "https://www.hltv.org/player/13249/osee"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-spirit",
@@ -163121,7 +171307,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20423/zont1x",
         "https://www.hltv.org/player/21167/donk"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-heroic",
@@ -163150,7 +171336,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21239/martinezsa",
         "https://www.hltv.org/player/21983/chr1zn"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-nexus",
@@ -163179,7 +171365,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20872/nexius",
         "https://www.hltv.org/player/25331/holy"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-big",
@@ -163209,7 +171395,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/15165/blamef",
         "https://www.hltv.org/player/22884/gr1ks"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-havu",
@@ -163237,7 +171423,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22211/ottob",
         "https://www.hltv.org/player/24995/8juho8"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-spirit-academy",
@@ -163265,7 +171451,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25622/netrix",
         "https://www.hltv.org/player/25911/s1nside"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-nemiga",
@@ -163295,7 +171481,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23317/khan",
         "https://www.hltv.org/player/23319/syph0"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-furia",
@@ -163325,7 +171511,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/15631/kscerato",
         "https://www.hltv.org/player/24144/molodoy"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-100-thieves",
@@ -163355,7 +171541,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22695/sirah",
         "https://www.hltv.org/player/23397/poiii"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-ground-zero",
@@ -163384,7 +171570,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22629/omichella",
         "https://www.hltv.org/player/23346/vision"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-lynn-vision",
@@ -163413,7 +171599,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22922/emiliaqaq",
         "https://www.hltv.org/player/23100/c4llm3su3"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-xi",
@@ -163440,7 +171626,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24106/emili0",
         "https://www.hltv.org/player/24738/egelund"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-mibr",
@@ -163469,7 +171655,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21288/venomzera",
         "https://www.hltv.org/player/22570/tomaszin"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-imperial",
@@ -163498,7 +171684,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22564/noway",
         "https://www.hltv.org/player/22965/saadzin"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-vitality",
@@ -163527,7 +171713,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/16693/flamez",
         "https://www.hltv.org/player/18462/mezii"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-turma-do-pagode",
@@ -163557,7 +171743,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/17553/pesadelo",
         "https://www.hltv.org/player/20897/matios"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-lilmix",
@@ -163586,7 +171772,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25483/chucker",
         "https://www.hltv.org/player/26254/tqezo"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-rooster",
@@ -163614,7 +171800,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/17390/adk",
         "https://www.hltv.org/player/17392/rekonz"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-gamerlegion",
@@ -163644,7 +171830,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20994/fl4mus",
         "https://www.hltv.org/player/23766/hypex"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-9z",
@@ -163672,7 +171858,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20394/luchov",
         "https://www.hltv.org/player/22613/huasopeek"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-jijiehao",
@@ -163701,7 +171887,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/18790/cacanito",
         "https://www.hltv.org/player/22419/0samas"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-big-academy",
@@ -163729,7 +171915,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25119/aze",
         "https://www.hltv.org/player/25676/hrdina"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-9ine",
@@ -163756,7 +171942,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20637/b1elany",
         "https://www.hltv.org/player/21715/flayy"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-legion",
@@ -163783,7 +171969,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22456/bullet",
         "https://www.hltv.org/player/23744/hf"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-sangal",
@@ -163812,7 +171998,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25110/r4dyx",
         "https://www.hltv.org/player/25253/joey"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-navi-junior",
@@ -163840,7 +172026,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25478/skizzyee",
         "https://www.hltv.org/player/25675/kodak"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-arcred",
@@ -163868,7 +172054,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23386/kumao",
         "https://www.hltv.org/player/24919/arspower"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-og",
@@ -163897,7 +172083,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21779/nut-nut",
         "https://www.hltv.org/player/22481/chucky"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-saw",
@@ -163926,7 +172112,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23140/krazy",
         "https://www.hltv.org/player/24634/jayy2s"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-sinners",
@@ -163954,7 +172140,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21113/modo",
         "https://www.hltv.org/player/23459/stressarn"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-1win",
@@ -163983,7 +172169,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20101/fame",
         "https://www.hltv.org/player/21348/artfr0st"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-addice",
@@ -164012,7 +172198,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23226/panic",
         "https://www.hltv.org/player/23713/p3nny"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-infinite",
@@ -164041,7 +172227,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20358/volt",
         "https://www.hltv.org/player/20870/sl3nd"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-masonic",
@@ -164070,7 +172256,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23334/bukhavez",
         "https://www.hltv.org/player/24105/botman"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-procyon",
@@ -164100,7 +172286,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23549/maxoff",
         "https://www.hltv.org/player/25106/next"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-megoshort",
@@ -164129,7 +172315,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/14316/zen",
         "https://www.hltv.org/player/17769/twinkey"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-honv-d",
@@ -164158,7 +172344,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25055/martinez",
         "https://www.hltv.org/player/25059/zs0lt1"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-mouz-nxt",
@@ -164188,7 +172374,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25387/esx",
         "https://www.hltv.org/player/25593/mixer"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-bth",
@@ -164217,7 +172403,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26955/adr",
         "https://www.hltv.org/player/26956/sai"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-b8",
@@ -164246,7 +172432,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23643/esenthial",
         "https://www.hltv.org/player/25619/s1zzi"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-saw-youngsters",
@@ -164274,7 +172460,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23559/snowiee",
         "https://www.hltv.org/player/25208/jerk0z"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-eternal-fire",
@@ -164303,7 +172489,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21452/kvem",
         "https://www.hltv.org/player/22361/jottaaa"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-falcons",
@@ -164331,7 +172517,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/12018/teses",
         "https://www.hltv.org/player/19230/m0nesy"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-quazar",
@@ -164360,7 +172546,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24900/newt",
         "https://www.hltv.org/player/25077/kaiori"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-detonate",
@@ -164389,7 +172575,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23410/coolcoms",
         "https://www.hltv.org/player/24681/sercera"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-leo",
@@ -164418,7 +172604,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21780/next1me",
         "https://www.hltv.org/player/24474/aimy"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-hotu",
@@ -164447,7 +172633,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22535/dwushka",
         "https://www.hltv.org/player/24806/frontales"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-genone",
@@ -164476,7 +172662,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21971/brooxsy",
         "https://www.hltv.org/player/25388/bl4sez"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-metizport",
@@ -164505,7 +172691,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19069/forsyy",
         "https://www.hltv.org/player/24083/mail09"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-baks",
@@ -164521,7 +172707,7 @@ window.CS2EDGE_HLTV_DATA = {
       "map_winrates": {},
       "coach_url": null,
       "player_urls": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-illyrians",
@@ -164551,7 +172737,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22199/lewis",
         "https://www.hltv.org/player/23300/rosoneriii"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-eyeballers",
@@ -164580,7 +172766,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20879/maxster",
         "https://www.hltv.org/player/21012/ro1f"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-villainous",
@@ -164608,7 +172794,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25646/bright",
         "https://www.hltv.org/player/25874/burglar"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-monte",
@@ -164636,7 +172822,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/18571/cypher",
         "https://www.hltv.org/player/24281/st0m4k"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-aurora",
@@ -164665,7 +172851,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19677/kyxsan",
         "https://www.hltv.org/player/21243/wicadia"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-lag",
@@ -164694,7 +172880,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19128/slight",
         "https://www.hltv.org/player/22552/sandman"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-lazer-cats",
@@ -164722,7 +172908,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24204/kiy0o",
         "https://www.hltv.org/player/24325/tripex17"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-bestia",
@@ -164751,7 +172937,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20607/buda",
         "https://www.hltv.org/player/24863/timo"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-kzg",
@@ -164779,7 +172965,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21463/mechanical",
         "https://www.hltv.org/player/24016/kras"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-rune-eaters",
@@ -164807,7 +172993,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23543/demente",
         "https://www.hltv.org/player/23598/noni"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-wildcard",
@@ -164835,7 +173021,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/17378/reck",
         "https://www.hltv.org/player/18838/hext"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-unity",
@@ -164864,7 +173050,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21165/m1key",
         "https://www.hltv.org/player/24584/sn0w"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-flyquest-red",
@@ -164892,7 +173078,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22111/vanessa",
         "https://www.hltv.org/player/23391/fawx"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-aurora-young-blud",
@@ -164917,7 +173103,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25324/meetyoxanaji",
         "https://www.hltv.org/player/26925/ms2180"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-m80",
@@ -164946,7 +173132,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21665/jba",
         "https://www.hltv.org/player/22921/lake"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-betboom",
@@ -164976,7 +173162,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20357/d1ledez",
         "https://www.hltv.org/player/21667/magnojez"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-parivision",
@@ -165005,7 +173191,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22471/xielo",
         "https://www.hltv.org/player/23685/zweih"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-legacy",
@@ -165033,7 +173219,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19045/latto",
         "https://www.hltv.org/player/19869/try"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-the-huns",
@@ -165062,7 +173248,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26013/darkmeister",
         "https://www.hltv.org/player/26124/bexyz"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-regain",
@@ -165091,7 +173277,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23138/sasha",
         "https://www.hltv.org/player/24667/fuzenko"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-galaxy",
@@ -165117,7 +173303,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23738/onix",
         "https://www.hltv.org/player/24998/gopster"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-koi",
@@ -165146,7 +173332,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19509/dav1g",
         "https://www.hltv.org/player/21014/ag1l"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-johnny-speeds",
@@ -165175,7 +173361,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22380/bsover",
         "https://www.hltv.org/player/22914/dex"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-lavked",
@@ -165204,7 +173390,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24817/jakekes",
         "https://www.hltv.org/player/26937/frexemp"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-rbls",
@@ -165233,7 +173419,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21136/shr",
         "https://www.hltv.org/player/22807/aragornn"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-chinggis-warriors",
@@ -165262,7 +173448,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21428/fury5k",
         "https://www.hltv.org/player/25510/tikuak"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-galorys",
@@ -165291,7 +173477,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20522/gbb",
         "https://www.hltv.org/player/23551/tomate"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-abt",
@@ -165319,7 +173505,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25040/hk",
         "https://www.hltv.org/player/25041/blaze"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-flyquest",
@@ -165348,7 +173534,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/17384/vexite",
         "https://www.hltv.org/player/18214/nettik"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-spirit-hu",
@@ -165373,7 +173559,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22286/nons3ns",
         "https://www.hltv.org/player/25455/valtr1x"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-forze-reload",
@@ -165401,7 +173587,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23628/kusme",
         "https://www.hltv.org/player/25609/heckbnk"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-bc-game",
@@ -165430,7 +173616,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20903/senzu",
         "https://www.hltv.org/player/21001/mzinho"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-k27",
@@ -165459,7 +173645,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23686/kashl1d",
         "https://www.hltv.org/player/24725/qw1nk1"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-betclic",
@@ -165488,7 +173674,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22473/qlocuu",
         "https://www.hltv.org/player/23294/brain47"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-revenge",
@@ -165515,7 +173701,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22691/aron",
         "https://www.hltv.org/player/23004/imygdx"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-shinden",
@@ -165544,7 +173730,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21155/naz",
         "https://www.hltv.org/player/24749/guty"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-fire-flux",
@@ -165574,7 +173760,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25500/xeternalxx",
         "https://www.hltv.org/player/25540/zemix"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-ww",
@@ -165603,7 +173789,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23048/kelien",
         "https://www.hltv.org/player/23682/m3wsu"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-wanted-goons",
@@ -165633,7 +173819,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24664/killerpandas",
         "https://www.hltv.org/player/26098/hibui"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-nutorious",
@@ -165661,7 +173847,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24524/bones",
         "https://www.hltv.org/player/24946/cmrn"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-bestia-academy",
@@ -165691,7 +173877,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24560/lekzi",
         "https://www.hltv.org/player/24563/agt"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-nuclear-tigeres",
@@ -165721,7 +173907,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25807/ayuki",
         "https://www.hltv.org/player/26180/tronic"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-red-canids-academy",
@@ -165749,7 +173935,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25681/nk",
         "https://www.hltv.org/player/25768/rafa"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-pcific",
@@ -165778,7 +173964,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25076/rim3",
         "https://www.hltv.org/player/25890/oyesil"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-inner-circle",
@@ -165806,7 +173992,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23415/zerrofix",
         "https://www.hltv.org/player/24282/dawy"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-marsborne",
@@ -165835,7 +174021,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22967/ogwizard",
         "https://www.hltv.org/player/25524/wumbo"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-prestige",
@@ -165864,7 +174050,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19996/jelo",
         "https://www.hltv.org/player/24276/n4xx1s"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-phantom",
@@ -165893,7 +174079,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19114/kylar",
         "https://www.hltv.org/player/25104/kunai"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-basement-boys",
@@ -165922,7 +174108,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22945/tr0uble",
         "https://www.hltv.org/player/24246/maggent"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-martians",
@@ -165950,7 +174136,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25998/ght",
         "https://www.hltv.org/player/26891/fhz"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-jumbo",
@@ -165979,7 +174165,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26123/str0ngl",
         "https://www.hltv.org/player/26704/yummy"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-lph",
@@ -166008,7 +174194,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24555/d0mz1k",
         "https://www.hltv.org/player/25063/fajr"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-bushido-wildcats",
@@ -166036,7 +174222,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24843/cadnyx",
         "https://www.hltv.org/player/25007/cacan"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-fut",
@@ -166065,7 +174251,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22203/krabeni",
         "https://www.hltv.org/player/23553/dziugss"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-33",
@@ -166094,7 +174280,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22927/executor",
         "https://www.hltv.org/player/23302/bluewh1te"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-kaleido",
@@ -166124,7 +174310,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23596/expsasiki",
         "https://www.hltv.org/player/24747/suki"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-nemesis",
@@ -166153,7 +174339,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22930/tex1y",
         "https://www.hltv.org/player/23047/sdaim"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-famalic-o",
@@ -166181,7 +174367,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20054/rafaxf",
         "https://www.hltv.org/player/23141/seabraez"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-omega",
@@ -166211,7 +174397,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25010/botpa1",
         "https://www.hltv.org/player/25011/dan4o"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-voca",
@@ -166239,7 +174425,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19710/dare",
         "https://www.hltv.org/player/19711/snav"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-acend",
@@ -166268,7 +174454,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21371/awayken",
         "https://www.hltv.org/player/21657/skrimo"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-four-magic",
@@ -166296,7 +174482,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25333/lks",
         "https://www.hltv.org/player/26812/sensey"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-misa",
@@ -166326,7 +174512,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25575/zuedsta",
         "https://www.hltv.org/player/25730/souv"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-sinqu",
@@ -166354,7 +174540,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26416/mikone",
         "https://www.hltv.org/player/26519/doivo"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-club-333",
@@ -166382,7 +174568,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19918/b1",
         "https://www.hltv.org/player/21492/marro"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-magic",
@@ -166412,7 +174598,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22076/aw",
         "https://www.hltv.org/player/24173/tenzy"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-benched-gods",
@@ -166441,7 +174627,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26059/norescue",
         "https://www.hltv.org/player/26646/yoyos2"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-morningstar",
@@ -166470,7 +174656,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23783/fineshine52",
         "https://www.hltv.org/player/26667/apraki"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-state",
@@ -166499,7 +174685,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21381/zanto",
         "https://www.hltv.org/player/22950/sl1m3"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-fortress",
@@ -166527,7 +174713,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25818/k1ngshield",
         "https://www.hltv.org/player/25819/grennie"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-farmville",
@@ -166556,7 +174742,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24238/s3rum",
         "https://www.hltv.org/player/25582/signal"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-nexvoid",
@@ -166585,7 +174771,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22415/accuracytg",
         "https://www.hltv.org/player/23457/zesta"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-fokus",
@@ -166614,7 +174800,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22759/jocab",
         "https://www.hltv.org/player/24332/matheos"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-inner-circle-academy",
@@ -166643,7 +174829,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25503/l1seyoung",
         "https://www.hltv.org/player/26197/tamefear"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-wbt",
@@ -166673,7 +174859,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19733/demqq",
         "https://www.hltv.org/player/25588/tyr1k"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-abyssal",
@@ -166701,7 +174887,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25143/vinhy",
         "https://www.hltv.org/player/25596/blood"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-damajuana",
@@ -166731,7 +174917,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25926/dunn",
         "https://www.hltv.org/player/26898/gon"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-drama",
@@ -166760,7 +174946,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/19786/depreshn",
         "https://www.hltv.org/player/20685/choiv7"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-donstu",
@@ -166789,7 +174975,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25167/gleb86rus",
         "https://www.hltv.org/player/26413/phorate"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-hacha",
@@ -166818,7 +175004,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25229/busan",
         "https://www.hltv.org/player/25993/superex"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-5star",
@@ -166847,7 +175033,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21396/ariucle",
         "https://www.hltv.org/player/24303/hoolig4n"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-desi-boyz",
@@ -166876,7 +175062,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23199/mason",
         "https://www.hltv.org/player/26008/taqi"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-empire",
@@ -166903,7 +175089,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20572/kmrn",
         "https://www.hltv.org/player/24660/bagel"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-b8-academy",
@@ -166932,7 +175118,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26002/sherman",
         "https://www.hltv.org/player/26361/oju"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-kuusamo",
@@ -166961,7 +175147,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26044/epik",
         "https://www.hltv.org/player/27067/kala666"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-ex-ence",
@@ -166990,7 +175176,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24149/schwarz",
         "https://www.hltv.org/player/24911/joeski"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-alka",
@@ -167018,7 +175204,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22109/vinaabeast",
         "https://www.hltv.org/player/22404/cerolzin"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-mellren",
@@ -167047,7 +175233,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26058/shootic",
         "https://www.hltv.org/player/26060/maksilvl"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-vexar",
@@ -167075,7 +175261,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26065/keembo",
         "https://www.hltv.org/player/26066/adntz"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-phantom-academy",
@@ -167091,7 +175277,7 @@ window.CS2EDGE_HLTV_DATA = {
       "map_winrates": {},
       "coach_url": null,
       "player_urls": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-pure",
@@ -167121,7 +175307,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22680/polbandana",
         "https://www.hltv.org/player/24734/tein"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-bojong",
@@ -167148,7 +175334,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26183/jkzin",
         "https://www.hltv.org/player/26184/blngb0ng"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-young-tigeres",
@@ -167177,7 +175363,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26521/motya",
         "https://www.hltv.org/player/26848/c0ldzy"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-zotix",
@@ -167207,7 +175393,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26339/flee",
         "https://www.hltv.org/player/26699/certa1n"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-psychoface",
@@ -167234,7 +175420,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23835/psychodoctor",
         "https://www.hltv.org/player/24607/swetsi"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-dnk",
@@ -167263,7 +175449,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26654/coolezw",
         "https://www.hltv.org/player/26655/jtski557"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-walczaki",
@@ -167291,7 +175477,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21263/olimp",
         "https://www.hltv.org/player/21265/snx"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-quintess-ncia",
@@ -167321,7 +175507,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26218/prozinszsz",
         "https://www.hltv.org/player/26219/cz1k4"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-vitality-academy",
@@ -167347,7 +175533,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26214/lucaz",
         "https://www.hltv.org/player/26215/patrenzo"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-nas",
@@ -167375,7 +175561,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24980/mort1s",
         "https://www.hltv.org/player/24982/corazz"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-zetta",
@@ -167404,7 +175590,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21643/babyrage",
         "https://www.hltv.org/player/23673/antuanette"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-eac",
@@ -167426,7 +175612,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25931/z1noz",
         "https://www.hltv.org/player/26194/fallis"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-overtake-sector",
@@ -167456,7 +175642,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21120/jason",
         "https://www.hltv.org/player/22135/peeping"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-iowa-stormboar",
@@ -167486,7 +175672,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24234/aelor",
         "https://www.hltv.org/player/24669/valter0k"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-ninefly",
@@ -167510,7 +175696,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25907/rmv1207",
         "https://www.hltv.org/player/25909/specter"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-noir-verse",
@@ -167539,7 +175725,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26178/xenji",
         "https://www.hltv.org/player/26400/wh1temink"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-olympus",
@@ -167568,7 +175754,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26721/awayy",
         "https://www.hltv.org/player/26722/sanzh1k33"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-ex-rustec",
@@ -167596,7 +175782,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24190/youka",
         "https://www.hltv.org/player/24485/yiksrezo"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-borracheiros",
@@ -167626,7 +175812,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25035/lacerda",
         "https://www.hltv.org/player/25326/k9izer"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-rush",
@@ -167655,7 +175841,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22423/clon7",
         "https://www.hltv.org/player/24716/cld"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-butterfly",
@@ -167671,7 +175857,7 @@ window.CS2EDGE_HLTV_DATA = {
       "map_winrates": {},
       "coach_url": null,
       "player_urls": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-gr-mio",
@@ -167700,7 +175886,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25465/balencyy",
         "https://www.hltv.org/player/25553/s1lent"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-privateer",
@@ -167729,7 +175915,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25923/m1n1mal",
         "https://www.hltv.org/player/26878/amqn"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-black-phoenix",
@@ -167759,7 +175945,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24824/mrcreed",
         "https://www.hltv.org/player/25349/salazar"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-dendele",
@@ -167788,7 +175974,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21921/rdnzao",
         "https://www.hltv.org/player/22911/doc"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-orda",
@@ -167817,7 +176003,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26481/skif",
         "https://www.hltv.org/player/26484/blackout"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-nordic-partners",
@@ -167847,7 +176033,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25585/muciek",
         "https://www.hltv.org/player/25896/bavar1n"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-meia-noite",
@@ -167876,7 +176062,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21099/bsd",
         "https://www.hltv.org/player/23169/jerr1"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-maybe",
@@ -167906,7 +176092,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26537/awi4",
         "https://www.hltv.org/player/26538/shallthing"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-revise",
@@ -167935,7 +176121,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26651/kanode",
         "https://www.hltv.org/player/26652/nikson"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-ryvex",
@@ -167964,7 +176150,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21976/oskvr",
         "https://www.hltv.org/player/22518/wfn"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-trafficpills",
@@ -167991,7 +176177,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22885/kenhy",
         "https://www.hltv.org/player/24428/greatest"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-elusive",
@@ -168020,7 +176206,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22133/littlebeer",
         "https://www.hltv.org/player/25352/treehen"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-azuolas",
@@ -168049,7 +176235,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21216/yakuza",
         "https://www.hltv.org/player/23077/streakn"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-toobisie",
@@ -168077,7 +176263,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/16848/hades",
         "https://www.hltv.org/player/21142/masked"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-kodex",
@@ -168106,7 +176292,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24528/scorchyy",
         "https://www.hltv.org/player/26681/celery"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-bbl",
@@ -168135,7 +176321,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21571/leakz",
         "https://www.hltv.org/player/24104/nickyb"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-wbt-academy",
@@ -168164,7 +176350,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25902/tired73",
         "https://www.hltv.org/player/26422/nxstep"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-spirit-academy-green",
@@ -168193,7 +176379,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26697/flytex",
         "https://www.hltv.org/player/26698/sae"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-5dads",
@@ -168222,7 +176408,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23405/pufnstuf",
         "https://www.hltv.org/player/26686/tajne"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-nt",
@@ -168252,7 +176438,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25955/ta9z",
         "https://www.hltv.org/player/26688/ryuzak1"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-your-end",
@@ -168282,7 +176468,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25033/cr1a",
         "https://www.hltv.org/player/25034/ghost1"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-private",
@@ -168311,7 +176497,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22459/sh1nejezzz",
         "https://www.hltv.org/player/23762/z1k4"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-low-cortisol",
@@ -168341,7 +176527,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22371/levi",
         "https://www.hltv.org/player/22964/stormzyn"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-glitch",
@@ -168371,7 +176557,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/20437/brillo",
         "https://www.hltv.org/player/21512/rud"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-6yubojlbl",
@@ -168399,7 +176585,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23292/pump",
         "https://www.hltv.org/player/26683/stratefly"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-lfo-10",
@@ -168426,7 +176612,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/13174/flaw",
         "https://www.hltv.org/player/18788/dan1"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-los-ninos",
@@ -168454,7 +176640,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24641/protado",
         "https://www.hltv.org/player/25552/space"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-off-chops",
@@ -168482,7 +176668,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/10588/liazz",
         "https://www.hltv.org/player/19906/damyo"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-xmeta",
@@ -168511,7 +176697,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22327/something",
         "https://www.hltv.org/player/25322/temny-prince"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-barca",
@@ -168540,7 +176726,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21284/happ",
         "https://www.hltv.org/player/23550/divine"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-ex-inox",
@@ -168569,7 +176755,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22880/m1quse",
         "https://www.hltv.org/player/22961/finw"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-lunacy",
@@ -168598,7 +176784,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24818/k4nfuz",
         "https://www.hltv.org/player/26540/saizius"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-axorfy",
@@ -168627,7 +176813,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/22956/lash",
         "https://www.hltv.org/player/24561/ruan-pablo"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-balkan-outlaws",
@@ -168655,7 +176841,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21337/starplajerz",
         "https://www.hltv.org/player/25332/grecu"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-luntiki",
@@ -168684,7 +176870,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25712/tw1sterzaza",
         "https://www.hltv.org/player/26073/dan9armatura"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-lvlt",
@@ -168712,7 +176898,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/25665/whiplash1",
         "https://www.hltv.org/player/26151/oxfrog"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-hype-tech",
@@ -168742,7 +176928,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/21302/cjoffo",
         "https://www.hltv.org/player/21783/brutmonster"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-alienn-academy",
@@ -168768,7 +176954,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/26485/al1enn",
         "https://www.hltv.org/player/26487/dakoto"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-ic-prospect",
@@ -168794,7 +176980,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/27013/fr1s",
         "https://www.hltv.org/player/27014/mitssy"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-northforge",
@@ -168820,7 +177006,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23675/evan",
         "https://www.hltv.org/player/25364/wetwillie"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-spectre",
@@ -168849,7 +177035,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/24425/bekker",
         "https://www.hltv.org/player/27030/golle"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-avengers",
@@ -168877,7 +177063,7 @@ window.CS2EDGE_HLTV_DATA = {
         "https://www.hltv.org/player/23906/prokiller",
         "https://www.hltv.org/player/24306/3gl"
       ],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     },
     {
       "team_key": "hltv-name-velqor",
@@ -168893,7 +177079,7 @@ window.CS2EDGE_HLTV_DATA = {
       "map_winrates": {},
       "coach_url": null,
       "player_urls": [],
-      "retrieved_at": "2026-12-17T22:26:14+00:00"
+      "retrieved_at": "2026-12-17T22:34:58+00:00"
     }
   ],
   "players": [],
@@ -169865,6 +178051,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.189
     },
     {
+      "player_id": 13497,
+      "nick": "Lucky",
+      "team": "Envy",
+      "country": "France",
+      "matches": 15,
+      "last_match_at": "2026-12-17T19:10Z",
+      "avg_rating": 1.15,
+      "avg_adr": 77.987,
+      "avg_kast": 76.607,
+      "avg_swing": 0.855,
+      "kd": 1.098,
+      "last10_avg_rating": 1.14
+    },
+    {
       "player_id": 22473,
       "nick": "Qlocuu",
       "team": "Betclic",
@@ -169921,6 +178121,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.09
     },
     {
+      "player_id": 14176,
+      "nick": "misutaaa",
+      "team": "Envy",
+      "country": "France",
+      "matches": 15,
+      "last_match_at": "2026-12-17T19:10Z",
+      "avg_rating": 1.099,
+      "avg_adr": 71.18,
+      "avg_kast": 73.913,
+      "avg_swing": 0.625,
+      "kd": 1.017,
+      "last10_avg_rating": 1.132
+    },
+    {
       "player_id": 20960,
       "nick": "ex1st",
       "team": "Betclic",
@@ -169933,6 +178147,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.177,
       "kd": 0.995,
       "last10_avg_rating": 1.083
+    },
+    {
+      "player_id": 13138,
+      "nick": "Maka",
+      "team": "Envy",
+      "country": "France",
+      "matches": 15,
+      "last_match_at": "2026-12-17T19:10Z",
+      "avg_rating": 1.083,
+      "avg_adr": 72.573,
+      "avg_kast": 72.653,
+      "avg_swing": 0.87,
+      "kd": 1.082,
+      "last10_avg_rating": 1.089
     },
     {
       "player_id": 22947,
@@ -169949,6 +178177,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.129
     },
     {
+      "player_id": 21969,
+      "nick": "Graviti",
+      "team": "Envy",
+      "country": "France",
+      "matches": 15,
+      "last_match_at": "2026-12-17T19:10Z",
+      "avg_rating": 1.077,
+      "avg_adr": 72.727,
+      "avg_kast": 73.8,
+      "avg_swing": -0.196,
+      "kd": 0.998,
+      "last10_avg_rating": 1.117
+    },
+    {
       "player_id": 21513,
       "nick": "4X1s",
       "team": "Black Phoenix",
@@ -169961,6 +178203,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.205,
       "kd": 0.911,
       "last10_avg_rating": 1.079
+    },
+    {
+      "player_id": 20482,
+      "nick": "Kursy",
+      "team": "Envy",
+      "country": "France",
+      "matches": 15,
+      "last_match_at": "2026-12-17T19:10Z",
+      "avg_rating": 1.065,
+      "avg_adr": 77.127,
+      "avg_kast": 74.38,
+      "avg_swing": -0.6,
+      "kd": 1.035,
+      "last10_avg_rating": 1.136
     },
     {
       "player_id": 25349,
@@ -170173,20 +178429,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.133
     },
     {
-      "player_id": 13497,
-      "nick": "Lucky",
-      "team": "Envy",
-      "country": "France",
-      "matches": 14,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 1.153,
-      "avg_adr": 77.979,
-      "avg_kast": 76.407,
-      "avg_swing": 0.85,
-      "kd": 1.109,
-      "last10_avg_rating": 1.105
-    },
-    {
       "player_id": 24474,
       "nick": "aimy",
       "team": "Leo",
@@ -170213,20 +178455,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.928,
       "kd": 1.116,
       "last10_avg_rating": 1.152
-    },
-    {
-      "player_id": 14176,
-      "nick": "misutaaa",
-      "team": "Envy",
-      "country": "France",
-      "matches": 14,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 1.115,
-      "avg_adr": 72.0,
-      "avg_kast": 74.571,
-      "avg_swing": 0.699,
-      "kd": 1.044,
-      "last10_avg_rating": 1.138
     },
     {
       "player_id": 20794,
@@ -170257,34 +178485,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.111
     },
     {
-      "player_id": 21969,
-      "nick": "Graviti",
-      "team": "Envy",
-      "country": "France",
-      "matches": 14,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 1.096,
-      "avg_adr": 73.55,
-      "avg_kast": 74.136,
-      "avg_swing": 0.093,
-      "kd": 1.007,
-      "last10_avg_rating": 1.129
-    },
-    {
-      "player_id": 13138,
-      "nick": "Maka",
-      "team": "Envy",
-      "country": "France",
-      "matches": 14,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 1.093,
-      "avg_adr": 73.007,
-      "avg_kast": 73.221,
-      "avg_swing": 0.906,
-      "kd": 1.095,
-      "last10_avg_rating": 1.103
-    },
-    {
       "player_id": 19742,
       "nick": "drac",
       "team": "Leo",
@@ -170297,20 +178497,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.304,
       "kd": 1.04,
       "last10_avg_rating": 1.147
-    },
-    {
-      "player_id": 20482,
-      "nick": "Kursy",
-      "team": "Envy",
-      "country": "France",
-      "matches": 14,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 1.056,
-      "avg_adr": 76.843,
-      "avg_kast": 74.757,
-      "avg_swing": -0.703,
-      "kd": 1.028,
-      "last10_avg_rating": 1.099
     },
     {
       "player_id": 21816,
@@ -170481,6 +178667,34 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.263
     },
     {
+      "player_id": 19614,
+      "nick": "s4ltovsk1yy",
+      "team": "WBT",
+      "country": "Ukraine",
+      "matches": 13,
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 1.2,
+      "avg_adr": 73.454,
+      "avg_kast": 78.523,
+      "avg_swing": 2.318,
+      "kd": 1.309,
+      "last10_avg_rating": 1.188
+    },
+    {
+      "player_id": 18240,
+      "nick": "Smash",
+      "team": "WBT",
+      "country": "Ukraine",
+      "matches": 13,
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 1.189,
+      "avg_adr": 77.238,
+      "avg_kast": 75.846,
+      "avg_swing": 1.098,
+      "kd": 1.112,
+      "last10_avg_rating": 1.138
+    },
+    {
       "player_id": 20127,
       "nick": "w0nderful",
       "team": "Natus Vincere",
@@ -170535,6 +178749,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.155,
       "kd": 1.0,
       "last10_avg_rating": 1.199
+    },
+    {
+      "player_id": 19733,
+      "nick": "DemQQ",
+      "team": "WBT",
+      "country": "Ukraine",
+      "matches": 13,
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 1.145,
+      "avg_adr": 77.569,
+      "avg_kast": 73.523,
+      "avg_swing": 0.505,
+      "kd": 1.17,
+      "last10_avg_rating": 1.128
     },
     {
       "player_id": 20215,
@@ -170619,6 +178847,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.731,
       "kd": 0.965,
       "last10_avg_rating": 1.108
+    },
+    {
+      "player_id": 25588,
+      "nick": "tyr1k",
+      "team": "WBT",
+      "country": "Ukraine",
+      "matches": 13,
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 1.083,
+      "avg_adr": 77.723,
+      "avg_kast": 73.885,
+      "avg_swing": -0.331,
+      "kd": 1.087,
+      "last10_avg_rating": 1.014
     },
     {
       "player_id": 16647,
@@ -170817,32 +179059,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.962
     },
     {
-      "player_id": 18240,
-      "nick": "Smash",
+      "player_id": 16563,
+      "nick": "Psycho",
       "team": "WBT",
       "country": "Ukraine",
-      "matches": 12,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 1.251,
-      "avg_adr": 80.883,
-      "avg_kast": 77.408,
-      "avg_swing": 1.889,
-      "kd": 1.183,
-      "last10_avg_rating": 1.228
-    },
-    {
-      "player_id": 19614,
-      "nick": "s4ltovsk1yy",
-      "team": "WBT",
-      "country": "Ukraine",
-      "matches": 12,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 1.233,
-      "avg_adr": 73.883,
-      "avg_kast": 79.117,
-      "avg_swing": 2.638,
-      "kd": 1.369,
-      "last10_avg_rating": 1.226
+      "matches": 13,
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 0.935,
+      "avg_adr": 62.323,
+      "avg_kast": 70.062,
+      "avg_swing": -1.512,
+      "kd": 0.832,
+      "last10_avg_rating": 0.973
     },
     {
       "player_id": 22361,
@@ -170871,20 +179099,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 1.015,
       "kd": 1.068,
       "last10_avg_rating": 1.17
-    },
-    {
-      "player_id": 19733,
-      "nick": "DemQQ",
-      "team": "WBT",
-      "country": "Ukraine",
-      "matches": 12,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 1.163,
-      "avg_adr": 77.683,
-      "avg_kast": 74.175,
-      "avg_swing": 0.736,
-      "kd": 1.196,
-      "last10_avg_rating": 1.16
     },
     {
       "player_id": 24083,
@@ -170941,20 +179155,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 1.081,
       "kd": 1.222,
       "last10_avg_rating": 1.149
-    },
-    {
-      "player_id": 25588,
-      "nick": "tyr1k",
-      "team": "WBT",
-      "country": "Ukraine",
-      "matches": 12,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 1.108,
-      "avg_adr": 78.875,
-      "avg_kast": 74.325,
-      "avg_swing": -0.112,
-      "kd": 1.104,
-      "last10_avg_rating": 1.044
     },
     {
       "player_id": 19069,
@@ -171095,20 +179295,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.082,
       "kd": 0.945,
       "last10_avg_rating": 0.967
-    },
-    {
-      "player_id": 16563,
-      "nick": "Psycho",
-      "team": "WBT",
-      "country": "Ukraine",
-      "matches": 12,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 0.955,
-      "avg_adr": 62.492,
-      "avg_kast": 71.142,
-      "avg_swing": -1.276,
-      "kd": 0.86,
-      "last10_avg_rating": 0.974
     },
     {
       "player_id": 14218,
@@ -171769,6 +179955,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.295
     },
     {
+      "player_id": 20119,
+      "nick": "nilo",
+      "team": "HEROIC",
+      "country": "Sweden",
+      "matches": 10,
+      "last_match_at": "2026-12-17T19:20Z",
+      "avg_rating": 1.293,
+      "avg_adr": 83.92,
+      "avg_kast": 75.95,
+      "avg_swing": 1.519,
+      "kd": 1.276,
+      "last10_avg_rating": 1.293
+    },
+    {
       "player_id": 17384,
       "nick": "Vexite",
       "team": "FlyQuest",
@@ -171867,6 +180067,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.2
     },
     {
+      "player_id": 21983,
+      "nick": "Chr1zN",
+      "team": "HEROIC",
+      "country": "Denmark",
+      "matches": 10,
+      "last_match_at": "2026-12-17T19:20Z",
+      "avg_rating": 1.193,
+      "avg_adr": 77.12,
+      "avg_kast": 75.31,
+      "avg_swing": 0.74,
+      "kd": 1.067,
+      "last10_avg_rating": 1.193
+    },
+    {
       "player_id": 25807,
       "nick": "ayuki",
       "team": "Nuclear TigeRES",
@@ -171935,6 +180149,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.591,
       "kd": 1.13,
       "last10_avg_rating": 1.166
+    },
+    {
+      "player_id": 21163,
+      "nick": "susp",
+      "team": "HEROIC",
+      "country": "Sweden",
+      "matches": 10,
+      "last_match_at": "2026-12-17T19:20Z",
+      "avg_rating": 1.158,
+      "avg_adr": 72.92,
+      "avg_kast": 77.21,
+      "avg_swing": 1.159,
+      "kd": 1.121,
+      "last10_avg_rating": 1.158
     },
     {
       "player_id": 14929,
@@ -172189,6 +180417,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.095
     },
     {
+      "player_id": 13666,
+      "nick": "Brollan",
+      "team": "HEROIC",
+      "country": "Sweden",
+      "matches": 10,
+      "last_match_at": "2026-12-17T19:20Z",
+      "avg_rating": 1.093,
+      "avg_adr": 76.02,
+      "avg_kast": 76.67,
+      "avg_swing": 0.187,
+      "kd": 1.062,
+      "last10_avg_rating": 1.093
+    },
+    {
       "player_id": 24171,
       "nick": "Djon8",
       "team": "Nuclear TigeRES",
@@ -172201,6 +180443,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.176,
       "kd": 1.012,
       "last10_avg_rating": 1.079
+    },
+    {
+      "player_id": 21239,
+      "nick": "MartinezSa",
+      "team": "HEROIC",
+      "country": "Spain",
+      "matches": 10,
+      "last_match_at": "2026-12-17T19:20Z",
+      "avg_rating": 1.078,
+      "avg_adr": 68.25,
+      "avg_kast": 72.59,
+      "avg_swing": 0.776,
+      "kd": 1.242,
+      "last10_avg_rating": 1.078
     },
     {
       "player_id": 21584,
@@ -172609,6 +180865,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.839
     },
     {
+      "player_id": 22047,
+      "nick": "yxngstxr",
+      "team": "Luminosity",
+      "country": "Sweden",
+      "matches": 9,
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 1.327,
+      "avg_adr": 84.211,
+      "avg_kast": 76.556,
+      "avg_swing": 2.617,
+      "kd": 1.17,
+      "last10_avg_rating": 1.327
+    },
+    {
       "player_id": 25390,
       "nick": "Kiryasoo",
       "team": "Spirit Academy",
@@ -172621,20 +180891,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 2.434,
       "kd": 1.373,
       "last10_avg_rating": 1.294
-    },
-    {
-      "player_id": 20119,
-      "nick": "nilo",
-      "team": "HEROIC",
-      "country": "Sweden",
-      "matches": 9,
-      "last_match_at": "2026-12-16T19:25Z",
-      "avg_rating": 1.291,
-      "avg_adr": 83.3,
-      "avg_kast": 75.689,
-      "avg_swing": 1.562,
-      "kd": 1.237,
-      "last10_avg_rating": 1.291
     },
     {
       "player_id": 13249,
@@ -172763,32 +181019,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.193
     },
     {
-      "player_id": 21983,
-      "nick": "Chr1zN",
-      "team": "HEROIC",
-      "country": "Denmark",
+      "player_id": 19926,
+      "nick": "afro",
+      "team": "Luminosity",
+      "country": "France",
       "matches": 9,
-      "last_match_at": "2026-12-16T19:25Z",
-      "avg_rating": 1.188,
-      "avg_adr": 77.111,
-      "avg_kast": 75.533,
-      "avg_swing": 0.498,
-      "kd": 1.081,
-      "last10_avg_rating": 1.188
-    },
-    {
-      "player_id": 21163,
-      "nick": "susp",
-      "team": "HEROIC",
-      "country": "Sweden",
-      "matches": 9,
-      "last_match_at": "2026-12-16T19:25Z",
-      "avg_rating": 1.182,
-      "avg_adr": 73.578,
-      "avg_kast": 77.267,
-      "avg_swing": 1.393,
-      "kd": 1.148,
-      "last10_avg_rating": 1.182
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 1.189,
+      "avg_adr": 73.4,
+      "avg_kast": 76.278,
+      "avg_swing": 1.548,
+      "kd": 1.324,
+      "last10_avg_rating": 1.189
     },
     {
       "player_id": 19920,
@@ -172831,6 +181073,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 1.6,
       "kd": 1.272,
       "last10_avg_rating": 1.174
+    },
+    {
+      "player_id": 17145,
+      "nick": "Rainwaker",
+      "team": "Luminosity",
+      "country": "Bulgaria",
+      "matches": 9,
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 1.169,
+      "avg_adr": 78.911,
+      "avg_kast": 77.889,
+      "avg_swing": 1.53,
+      "kd": 1.114,
+      "last10_avg_rating": 1.169
     },
     {
       "player_id": 24634,
@@ -172887,20 +181143,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 1.082,
       "kd": 1.013,
       "last10_avg_rating": 1.13
-    },
-    {
-      "player_id": 13666,
-      "nick": "Brollan",
-      "team": "HEROIC",
-      "country": "Sweden",
-      "matches": 9,
-      "last_match_at": "2026-12-16T19:25Z",
-      "avg_rating": 1.121,
-      "avg_adr": 77.633,
-      "avg_kast": 77.222,
-      "avg_swing": 0.486,
-      "kd": 1.112,
-      "last10_avg_rating": 1.121
     },
     {
       "player_id": 23544,
@@ -173085,20 +181327,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.052
     },
     {
-      "player_id": 21239,
-      "nick": "MartinezSa",
-      "team": "HEROIC",
-      "country": "Spain",
-      "matches": 9,
-      "last_match_at": "2026-12-16T19:25Z",
-      "avg_rating": 1.052,
-      "avg_adr": 67.122,
-      "avg_kast": 71.767,
-      "avg_swing": 0.641,
-      "kd": 1.235,
-      "last10_avg_rating": 1.052
-    },
-    {
       "player_id": 20387,
       "nick": "Xant3r",
       "team": "Nemiga",
@@ -173211,6 +181439,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.007
     },
     {
+      "player_id": 22106,
+      "nick": "AZUWU",
+      "team": "Luminosity",
+      "country": "United Kingdom",
+      "matches": 9,
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 1.001,
+      "avg_adr": 69.144,
+      "avg_kast": 73.922,
+      "avg_swing": -0.527,
+      "kd": 0.979,
+      "last10_avg_rating": 1.001
+    },
+    {
       "player_id": 24584,
       "nick": "Sn0w",
       "team": "UNiTY",
@@ -173279,6 +181521,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -2.159,
       "kd": 0.837,
       "last10_avg_rating": 0.927
+    },
+    {
+      "player_id": 20563,
+      "nick": "lux",
+      "team": "Luminosity",
+      "country": "Brazil",
+      "matches": 9,
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 0.922,
+      "avg_adr": 68.022,
+      "avg_kast": 69.189,
+      "avg_swing": -1.236,
+      "kd": 0.862,
+      "last10_avg_rating": 0.922
     },
     {
       "player_id": 16551,
@@ -173449,18 +181705,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.389
     },
     {
-      "player_id": 22047,
-      "nick": "yxngstxr",
-      "team": "Luminosity",
-      "country": "Sweden",
+      "player_id": 16147,
+      "nick": "cptkurtka023",
+      "team": "Inner Circle",
+      "country": "Ukraine",
       "matches": 8,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 1.355,
-      "avg_adr": 85.013,
-      "avg_kast": 77.138,
-      "avg_swing": 2.896,
-      "kd": 1.185,
-      "last10_avg_rating": 1.355
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 1.335,
+      "avg_adr": 82.975,
+      "avg_kast": 73.425,
+      "avg_swing": 2.115,
+      "kd": 1.076,
+      "last10_avg_rating": 1.335
     },
     {
       "player_id": 22965,
@@ -173503,6 +181759,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 2.056,
       "kd": 1.185,
       "last10_avg_rating": 1.289
+    },
+    {
+      "player_id": 23696,
+      "nick": "Wonder",
+      "team": "Lilmix",
+      "country": "Sweden",
+      "matches": 8,
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 1.256,
+      "avg_adr": 85.55,
+      "avg_kast": 75.713,
+      "avg_swing": 1.229,
+      "kd": 1.175,
+      "last10_avg_rating": 1.256
     },
     {
       "player_id": 10892,
@@ -173603,34 +181873,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.179
     },
     {
-      "player_id": 19926,
-      "nick": "afro",
-      "team": "Luminosity",
-      "country": "France",
-      "matches": 8,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 1.176,
-      "avg_adr": 72.55,
-      "avg_kast": 75.95,
-      "avg_swing": 1.394,
-      "kd": 1.287,
-      "last10_avg_rating": 1.176
-    },
-    {
-      "player_id": 17145,
-      "nick": "Rainwaker",
-      "team": "Luminosity",
-      "country": "Bulgaria",
-      "matches": 8,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 1.175,
-      "avg_adr": 77.688,
-      "avg_kast": 77.975,
-      "avg_swing": 1.631,
-      "kd": 1.119,
-      "last10_avg_rating": 1.175
-    },
-    {
       "player_id": 23141,
       "nick": "seabraez",
       "team": "Famalicão",
@@ -173671,6 +181913,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.362,
       "kd": 0.953,
       "last10_avg_rating": 1.146
+    },
+    {
+      "player_id": 24515,
+      "nick": "macke",
+      "team": "Lilmix",
+      "country": "Sweden",
+      "matches": 8,
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 1.135,
+      "avg_adr": 74.312,
+      "avg_kast": 72.1,
+      "avg_swing": 1.099,
+      "kd": 1.003,
+      "last10_avg_rating": 1.135
     },
     {
       "player_id": 24669,
@@ -173757,6 +182013,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.111
     },
     {
+      "player_id": 19592,
+      "nick": "headtr1ck",
+      "team": "Inner Circle",
+      "country": "Ukraine",
+      "matches": 8,
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 1.096,
+      "avg_adr": 68.05,
+      "avg_kast": 76.812,
+      "avg_swing": 1.374,
+      "kd": 1.203,
+      "last10_avg_rating": 1.096
+    },
+    {
       "player_id": 24203,
       "nick": "Jorko",
       "team": "Liquid",
@@ -173769,6 +182039,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.199,
       "kd": 1.095,
       "last10_avg_rating": 1.09
+    },
+    {
+      "player_id": 24282,
+      "nick": "Dawy",
+      "team": "Inner Circle",
+      "country": "Ukraine",
+      "matches": 8,
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 1.089,
+      "avg_adr": 76.963,
+      "avg_kast": 75.662,
+      "avg_swing": -0.406,
+      "kd": 1.032,
+      "last10_avg_rating": 1.089
     },
     {
       "player_id": 11343,
@@ -173813,6 +182097,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.074
     },
     {
+      "player_id": 23415,
+      "nick": "zeRRoFIX",
+      "team": "Inner Circle",
+      "country": "Ukraine",
+      "matches": 8,
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 1.07,
+      "avg_adr": 70.037,
+      "avg_kast": 74.275,
+      "avg_swing": 0.241,
+      "kd": 1.091,
+      "last10_avg_rating": 1.07
+    },
+    {
       "player_id": 24139,
       "nick": "Moretz",
       "team": "Famalicão",
@@ -173855,6 +182153,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.05
     },
     {
+      "player_id": 24112,
+      "nick": "p1ke",
+      "team": "Lilmix",
+      "country": "Sweden",
+      "matches": 8,
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 1.048,
+      "avg_adr": 72.263,
+      "avg_kast": 72.812,
+      "avg_swing": -0.076,
+      "kd": 0.896,
+      "last10_avg_rating": 1.048
+    },
+    {
       "player_id": 20183,
       "nick": "decenty",
       "team": "Imperial",
@@ -173867,6 +182179,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.435,
       "kd": 1.054,
       "last10_avg_rating": 1.046
+    },
+    {
+      "player_id": 25483,
+      "nick": "chucker",
+      "team": "Lilmix",
+      "country": "Sweden",
+      "matches": 8,
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 1.034,
+      "avg_adr": 67.188,
+      "avg_kast": 69.175,
+      "avg_swing": 0.358,
+      "kd": 0.952,
+      "last10_avg_rating": 1.034
     },
     {
       "player_id": 24246,
@@ -173911,20 +182237,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.016
     },
     {
-      "player_id": 22106,
-      "nick": "AZUWU",
-      "team": "Luminosity",
-      "country": "United Kingdom",
-      "matches": 8,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 1.015,
-      "avg_adr": 69.713,
-      "avg_kast": 74.612,
-      "avg_swing": -0.295,
-      "kd": 0.988,
-      "last10_avg_rating": 1.015
-    },
-    {
       "player_id": 21692,
       "nick": "kAlash",
       "team": "BASEMENT BOYS",
@@ -173937,6 +182249,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.188,
       "kd": 0.907,
       "last10_avg_rating": 0.995
+    },
+    {
+      "player_id": 26254,
+      "nick": "Tqezo",
+      "team": "Lilmix",
+      "country": "Sweden",
+      "matches": 8,
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 0.988,
+      "avg_adr": 73.5,
+      "avg_kast": 71.112,
+      "avg_swing": -0.68,
+      "kd": 0.832,
+      "last10_avg_rating": 0.988
     },
     {
       "player_id": 21192,
@@ -174035,20 +182361,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.03,
       "kd": 0.81,
       "last10_avg_rating": 0.925
-    },
-    {
-      "player_id": 20563,
-      "nick": "lux",
-      "team": "Luminosity",
-      "country": "Brazil",
-      "matches": 8,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 0.924,
-      "avg_adr": 69.262,
-      "avg_kast": 69.725,
-      "avg_swing": -1.407,
-      "kd": 0.875,
-      "last10_avg_rating": 0.924
     },
     {
       "player_id": 11630,
@@ -174177,6 +182489,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.36
     },
     {
+      "player_id": 21379,
+      "nick": "salazar",
+      "team": "BBL",
+      "country": "Denmark",
+      "matches": 7,
+      "last_match_at": "2026-12-17T19:20Z",
+      "avg_rating": 1.321,
+      "avg_adr": 70.857,
+      "avg_kast": 78.7,
+      "avg_swing": 3.756,
+      "kd": 1.163,
+      "last10_avg_rating": 1.321
+    },
+    {
       "player_id": 20584,
       "nick": "dem0n",
       "team": "FUT",
@@ -174219,34 +182545,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.256
     },
     {
-      "player_id": 23696,
-      "nick": "Wonder",
-      "team": "Lilmix",
-      "country": "Sweden",
-      "matches": 7,
-      "last_match_at": "2026-12-17T12:00Z",
-      "avg_rating": 1.256,
-      "avg_adr": 86.343,
-      "avg_kast": 76.357,
-      "avg_swing": 1.019,
-      "kd": 1.174,
-      "last10_avg_rating": 1.256
-    },
-    {
-      "player_id": 16147,
-      "nick": "cptkurtka023",
-      "team": "Inner Circle",
-      "country": "Ukraine",
-      "matches": 7,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 1.246,
-      "avg_adr": 79.057,
-      "avg_kast": 72.071,
-      "avg_swing": 1.161,
-      "kd": 0.996,
-      "last10_avg_rating": 1.246
-    },
-    {
       "player_id": 27043,
       "nick": "Liesr",
       "team": "WXM",
@@ -174275,18 +182573,18 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.233
     },
     {
-      "player_id": 24515,
-      "nick": "macke",
-      "team": "Lilmix",
-      "country": "Sweden",
+      "player_id": 21571,
+      "nick": "leakz",
+      "team": "BBL",
+      "country": "Denmark",
       "matches": 7,
-      "last_match_at": "2026-12-17T12:00Z",
-      "avg_rating": 1.21,
-      "avg_adr": 78.243,
-      "avg_kast": 74.9,
-      "avg_swing": 1.914,
-      "kd": 1.072,
-      "last10_avg_rating": 1.21
+      "last_match_at": "2026-12-17T19:20Z",
+      "avg_rating": 1.22,
+      "avg_adr": 80.6,
+      "avg_kast": 77.329,
+      "avg_swing": 2.14,
+      "kd": 1.077,
+      "last10_avg_rating": 1.22
     },
     {
       "player_id": 25632,
@@ -174315,6 +182613,34 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 1.087,
       "kd": 1.083,
       "last10_avg_rating": 1.203
+    },
+    {
+      "player_id": 21199,
+      "nick": "MistR",
+      "team": "BBL",
+      "country": "Denmark",
+      "matches": 7,
+      "last_match_at": "2026-12-17T19:20Z",
+      "avg_rating": 1.2,
+      "avg_adr": 76.643,
+      "avg_kast": 75.471,
+      "avg_swing": 1.871,
+      "kd": 1.119,
+      "last10_avg_rating": 1.2
+    },
+    {
+      "player_id": 22842,
+      "nick": "kensizor",
+      "team": "B8",
+      "country": "Ukraine",
+      "matches": 7,
+      "last_match_at": "2026-12-17T19:10Z",
+      "avg_rating": 1.194,
+      "avg_adr": 75.543,
+      "avg_kast": 72.2,
+      "avg_swing": 1.751,
+      "kd": 1.127,
+      "last10_avg_rating": 1.194
     },
     {
       "player_id": 12027,
@@ -174359,6 +182685,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.171
     },
     {
+      "player_id": 24104,
+      "nick": "NickyB",
+      "team": "BBL",
+      "country": "Denmark",
+      "matches": 7,
+      "last_match_at": "2026-12-17T19:20Z",
+      "avg_rating": 1.171,
+      "avg_adr": 81.186,
+      "avg_kast": 74.3,
+      "avg_swing": 1.177,
+      "kd": 0.953,
+      "last10_avg_rating": 1.171
+    },
+    {
       "player_id": 23550,
       "nick": "divine",
       "team": "BARCA",
@@ -174385,6 +182725,34 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 1.41,
       "kd": 1.158,
       "last10_avg_rating": 1.166
+    },
+    {
+      "player_id": 23643,
+      "nick": "esenthial",
+      "team": "B8",
+      "country": "Ukraine",
+      "matches": 7,
+      "last_match_at": "2026-12-17T19:10Z",
+      "avg_rating": 1.153,
+      "avg_adr": 81.1,
+      "avg_kast": 75.043,
+      "avg_swing": 0.379,
+      "kd": 1.2,
+      "last10_avg_rating": 1.153
+    },
+    {
+      "player_id": 21708,
+      "nick": "npl",
+      "team": "B8",
+      "country": "Ukraine",
+      "matches": 7,
+      "last_match_at": "2026-12-17T19:10Z",
+      "avg_rating": 1.15,
+      "avg_adr": 79.714,
+      "avg_kast": 71.8,
+      "avg_swing": 1.259,
+      "kd": 1.117,
+      "last10_avg_rating": 1.15
     },
     {
       "player_id": 24692,
@@ -174527,6 +182895,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.11
     },
     {
+      "player_id": 16731,
+      "nick": "IceBerg",
+      "team": "BBL",
+      "country": "Denmark",
+      "matches": 7,
+      "last_match_at": "2026-12-17T19:20Z",
+      "avg_rating": 1.101,
+      "avg_adr": 80.486,
+      "avg_kast": 74.443,
+      "avg_swing": 0.161,
+      "kd": 0.881,
+      "last10_avg_rating": 1.101
+    },
+    {
       "player_id": 22797,
       "nick": "TiiREX",
       "team": "Coinstep",
@@ -174567,48 +182949,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.809,
       "kd": 0.972,
       "last10_avg_rating": 1.087
-    },
-    {
-      "player_id": 25483,
-      "nick": "chucker",
-      "team": "Lilmix",
-      "country": "Sweden",
-      "matches": 7,
-      "last_match_at": "2026-12-17T12:00Z",
-      "avg_rating": 1.086,
-      "avg_adr": 68.686,
-      "avg_kast": 70.343,
-      "avg_swing": 1.103,
-      "kd": 1.0,
-      "last10_avg_rating": 1.086
-    },
-    {
-      "player_id": 24282,
-      "nick": "Dawy",
-      "team": "Inner Circle",
-      "country": "Ukraine",
-      "matches": 7,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 1.084,
-      "avg_adr": 76.457,
-      "avg_kast": 75.457,
-      "avg_swing": -0.621,
-      "kd": 1.043,
-      "last10_avg_rating": 1.084
-    },
-    {
-      "player_id": 24112,
-      "nick": "p1ke",
-      "team": "Lilmix",
-      "country": "Sweden",
-      "matches": 7,
-      "last_match_at": "2026-12-17T12:00Z",
-      "avg_rating": 1.084,
-      "avg_adr": 73.043,
-      "avg_kast": 74.5,
-      "avg_swing": 0.396,
-      "kd": 0.935,
-      "last10_avg_rating": 1.084
     },
     {
       "player_id": 24917,
@@ -174863,20 +183203,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.037
     },
     {
-      "player_id": 23415,
-      "nick": "zeRRoFIX",
-      "team": "Inner Circle",
-      "country": "Ukraine",
-      "matches": 7,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 1.031,
-      "avg_adr": 70.1,
-      "avg_kast": 72.229,
-      "avg_swing": -0.214,
-      "kd": 1.042,
-      "last10_avg_rating": 1.031
-    },
-    {
       "player_id": 25500,
       "nick": "xEternaLxx",
       "team": "Fire Flux",
@@ -174961,20 +183287,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.024
     },
     {
-      "player_id": 19592,
-      "nick": "headtr1ck",
-      "team": "Inner Circle",
-      "country": "Ukraine",
-      "matches": 7,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 1.021,
-      "avg_adr": 66.414,
-      "avg_kast": 76.357,
-      "avg_swing": 0.553,
-      "kd": 1.137,
-      "last10_avg_rating": 1.021
-    },
-    {
       "player_id": 26247,
       "nick": "1romma",
       "team": "WXM",
@@ -174987,6 +183299,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.156,
       "kd": 0.918,
       "last10_avg_rating": 1.021
+    },
+    {
+      "player_id": 25619,
+      "nick": "s1zzi",
+      "team": "B8",
+      "country": "Ukraine",
+      "matches": 7,
+      "last_match_at": "2026-12-17T19:10Z",
+      "avg_rating": 1.014,
+      "avg_adr": 65.629,
+      "avg_kast": 70.643,
+      "avg_swing": 0.463,
+      "kd": 1.12,
+      "last10_avg_rating": 1.014
     },
     {
       "player_id": 25896,
@@ -175143,20 +183469,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.991
     },
     {
-      "player_id": 26254,
-      "nick": "Tqezo",
-      "team": "Lilmix",
-      "country": "Sweden",
-      "matches": 7,
-      "last_match_at": "2026-12-17T12:00Z",
-      "avg_rating": 0.969,
-      "avg_adr": 72.3,
-      "avg_kast": 71.586,
-      "avg_swing": -1.1,
-      "kd": 0.831,
-      "last10_avg_rating": 0.969
-    },
-    {
       "player_id": 22404,
       "nick": "cerolzin",
       "team": "ALKA",
@@ -175283,6 +183595,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.906
     },
     {
+      "player_id": 20112,
+      "nick": "alex666",
+      "team": "B8",
+      "country": "Ukraine",
+      "matches": 7,
+      "last_match_at": "2026-12-17T19:10Z",
+      "avg_rating": 0.899,
+      "avg_adr": 66.8,
+      "avg_kast": 69.443,
+      "avg_swing": -2.007,
+      "kd": 0.791,
+      "last10_avg_rating": 0.899
+    },
+    {
       "player_id": 17011,
       "nick": "shalfey",
       "team": "GamerLegion",
@@ -175381,20 +183707,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.392
     },
     {
-      "player_id": 21379,
-      "nick": "salazar",
-      "team": "BBL",
-      "country": "Denmark",
-      "matches": 6,
-      "last_match_at": "2026-12-16T20:05Z",
-      "avg_rating": 1.368,
-      "avg_adr": 71.017,
-      "avg_kast": 79.867,
-      "avg_swing": 4.147,
-      "kd": 1.241,
-      "last10_avg_rating": 1.368
-    },
-    {
       "player_id": 19284,
       "nick": "prosus",
       "team": "BIG Academy",
@@ -175437,6 +183749,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.312
     },
     {
+      "player_id": 13170,
+      "nick": "kwezz",
+      "team": "STATE",
+      "country": "Denmark",
+      "matches": 6,
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 1.298,
+      "avg_adr": 84.7,
+      "avg_kast": 77.617,
+      "avg_swing": 1.962,
+      "kd": 1.339,
+      "last10_avg_rating": 1.298
+    },
+    {
       "player_id": 20003,
       "nick": "shadiy",
       "team": "ex-Alter Ego",
@@ -175465,32 +183791,32 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.26
     },
     {
-      "player_id": 21571,
-      "nick": "leakz",
-      "team": "BBL",
+      "player_id": 13749,
+      "nick": "Queenix",
+      "team": "STATE",
       "country": "Denmark",
       "matches": 6,
-      "last_match_at": "2026-12-16T20:05Z",
-      "avg_rating": 1.258,
-      "avg_adr": 81.7,
-      "avg_kast": 78.0,
-      "avg_swing": 2.717,
-      "kd": 1.088,
-      "last10_avg_rating": 1.258
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 1.23,
+      "avg_adr": 81.417,
+      "avg_kast": 78.9,
+      "avg_swing": 1.733,
+      "kd": 1.147,
+      "last10_avg_rating": 1.23
     },
     {
-      "player_id": 24104,
-      "nick": "NickyB",
-      "team": "BBL",
+      "player_id": 16705,
+      "nick": "Altekz",
+      "team": "STATE",
       "country": "Denmark",
       "matches": 6,
-      "last_match_at": "2026-12-16T20:05Z",
-      "avg_rating": 1.235,
-      "avg_adr": 84.867,
-      "avg_kast": 75.3,
-      "avg_swing": 1.693,
-      "kd": 1.014,
-      "last10_avg_rating": 1.235
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 1.222,
+      "avg_adr": 85.367,
+      "avg_kast": 76.0,
+      "avg_swing": 1.548,
+      "kd": 1.202,
+      "last10_avg_rating": 1.222
     },
     {
       "player_id": 20285,
@@ -175547,48 +183873,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 1.917,
       "kd": 1.169,
       "last10_avg_rating": 1.207
-    },
-    {
-      "player_id": 21199,
-      "nick": "MistR",
-      "team": "BBL",
-      "country": "Denmark",
-      "matches": 6,
-      "last_match_at": "2026-12-16T20:05Z",
-      "avg_rating": 1.202,
-      "avg_adr": 76.317,
-      "avg_kast": 76.1,
-      "avg_swing": 1.8,
-      "kd": 1.135,
-      "last10_avg_rating": 1.202
-    },
-    {
-      "player_id": 23643,
-      "nick": "esenthial",
-      "team": "B8",
-      "country": "Ukraine",
-      "matches": 6,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 1.202,
-      "avg_adr": 81.967,
-      "avg_kast": 75.783,
-      "avg_swing": 0.907,
-      "kd": 1.28,
-      "last10_avg_rating": 1.202
-    },
-    {
-      "player_id": 22842,
-      "nick": "kensizor",
-      "team": "B8",
-      "country": "Ukraine",
-      "matches": 6,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 1.198,
-      "avg_adr": 77.1,
-      "avg_kast": 71.483,
-      "avg_swing": 1.675,
-      "kd": 1.106,
-      "last10_avg_rating": 1.198
     },
     {
       "player_id": 23457,
@@ -175689,20 +183973,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.153
     },
     {
-      "player_id": 16731,
-      "nick": "IceBerg",
-      "team": "BBL",
-      "country": "Denmark",
-      "matches": 6,
-      "last_match_at": "2026-12-16T20:05Z",
-      "avg_rating": 1.148,
-      "avg_adr": 82.95,
-      "avg_kast": 77.133,
-      "avg_swing": 0.702,
-      "kd": 0.877,
-      "last10_avg_rating": 1.148
-    },
-    {
       "player_id": 26681,
       "nick": "celery",
       "team": "KODEX",
@@ -175743,20 +184013,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.355,
       "kd": 1.217,
       "last10_avg_rating": 1.128
-    },
-    {
-      "player_id": 21708,
-      "nick": "npl",
-      "team": "B8",
-      "country": "Ukraine",
-      "matches": 6,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 1.125,
-      "avg_adr": 77.567,
-      "avg_kast": 71.267,
-      "avg_swing": 1.132,
-      "kd": 1.078,
-      "last10_avg_rating": 1.125
     },
     {
       "player_id": 26073,
@@ -175827,6 +184083,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.195,
       "kd": 0.951,
       "last10_avg_rating": 1.093
+    },
+    {
+      "player_id": 21381,
+      "nick": "Zanto",
+      "team": "STATE",
+      "country": "Denmark",
+      "matches": 6,
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 1.088,
+      "avg_adr": 68.217,
+      "avg_kast": 76.783,
+      "avg_swing": 0.747,
+      "kd": 1.064,
+      "last10_avg_rating": 1.088
     },
     {
       "player_id": 2023,
@@ -175911,6 +184181,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.733,
       "kd": 0.979,
       "last10_avg_rating": 1.063
+    },
+    {
+      "player_id": 22950,
+      "nick": "sL1m3",
+      "team": "STATE",
+      "country": "Denmark",
+      "matches": 6,
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 1.058,
+      "avg_adr": 69.417,
+      "avg_kast": 75.0,
+      "avg_swing": 0.147,
+      "kd": 1.225,
+      "last10_avg_rating": 1.058
     },
     {
       "player_id": 20423,
@@ -176109,20 +184393,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.003
     },
     {
-      "player_id": 25619,
-      "nick": "s1zzi",
-      "team": "B8",
-      "country": "Ukraine",
-      "matches": 6,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 0.993,
-      "avg_adr": 65.7,
-      "avg_kast": 70.167,
-      "avg_swing": 0.07,
-      "kd": 1.114,
-      "last10_avg_rating": 0.993
-    },
-    {
       "player_id": 24528,
       "nick": "Scorchyy",
       "team": "KODEX",
@@ -176247,20 +184517,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.387,
       "kd": 0.875,
       "last10_avg_rating": 0.912
-    },
-    {
-      "player_id": 20112,
-      "nick": "alex666",
-      "team": "B8",
-      "country": "Ukraine",
-      "matches": 6,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 0.9,
-      "avg_adr": 66.683,
-      "avg_kast": 69.25,
-      "avg_swing": -2.018,
-      "kd": 0.784,
-      "last10_avg_rating": 0.9
     },
     {
       "player_id": 16971,
@@ -176417,20 +184673,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.352
     },
     {
-      "player_id": 13170,
-      "nick": "kwezz",
-      "team": "STATE",
-      "country": "Denmark",
-      "matches": 5,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 1.352,
-      "avg_adr": 86.28,
-      "avg_kast": 79.46,
-      "avg_swing": 2.406,
-      "kd": 1.414,
-      "last10_avg_rating": 1.352
-    },
-    {
       "player_id": 20451,
       "nick": "abizz",
       "team": "ShindeN",
@@ -176513,34 +184755,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 1.992,
       "kd": 1.269,
       "last10_avg_rating": 1.286
-    },
-    {
-      "player_id": 16705,
-      "nick": "Altekz",
-      "team": "STATE",
-      "country": "Denmark",
-      "matches": 5,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 1.28,
-      "avg_adr": 86.78,
-      "avg_kast": 76.46,
-      "avg_swing": 2.234,
-      "kd": 1.307,
-      "last10_avg_rating": 1.28
-    },
-    {
-      "player_id": 13749,
-      "nick": "Queenix",
-      "team": "STATE",
-      "country": "Denmark",
-      "matches": 5,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 1.274,
-      "avg_adr": 83.86,
-      "avg_kast": 79.24,
-      "avg_swing": 2.148,
-      "kd": 1.248,
-      "last10_avg_rating": 1.274
     },
     {
       "player_id": 20204,
@@ -176695,6 +184909,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 2.7,
       "kd": 1.232,
       "last10_avg_rating": 1.226
+    },
+    {
+      "player_id": 3849,
+      "nick": "JW",
+      "team": "EYEBALLERS",
+      "country": "Sweden",
+      "matches": 5,
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 1.224,
+      "avg_adr": 76.76,
+      "avg_kast": 72.26,
+      "avg_swing": 3.164,
+      "kd": 1.117,
+      "last10_avg_rating": 1.224
     },
     {
       "player_id": 24319,
@@ -176977,6 +185205,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.168
     },
     {
+      "player_id": 7528,
+      "nick": "KRIMZ",
+      "team": "EYEBALLERS",
+      "country": "Sweden",
+      "matches": 5,
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 1.166,
+      "avg_adr": 73.14,
+      "avg_kast": 75.56,
+      "avg_swing": 1.494,
+      "kd": 1.078,
+      "last10_avg_rating": 1.166
+    },
+    {
       "player_id": 13665,
       "nick": "Siz",
       "team": "Kappa Bar",
@@ -177201,6 +185443,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.122
     },
     {
+      "player_id": 20879,
+      "nick": "maxster",
+      "team": "EYEBALLERS",
+      "country": "Sweden",
+      "matches": 5,
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 1.112,
+      "avg_adr": 75.1,
+      "avg_kast": 76.5,
+      "avg_swing": -0.162,
+      "kd": 1.115,
+      "last10_avg_rating": 1.112
+    },
+    {
       "player_id": 19045,
       "nick": "latto",
       "team": "Legacy",
@@ -177241,20 +185497,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -0.472,
       "kd": 1.014,
       "last10_avg_rating": 1.108
-    },
-    {
-      "player_id": 21381,
-      "nick": "Zanto",
-      "team": "STATE",
-      "country": "Denmark",
-      "matches": 5,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 1.106,
-      "avg_adr": 69.3,
-      "avg_kast": 78.1,
-      "avg_swing": 0.728,
-      "kd": 1.118,
-      "last10_avg_rating": 1.106
     },
     {
       "player_id": 23345,
@@ -177439,20 +185681,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.086
     },
     {
-      "player_id": 22950,
-      "nick": "sL1m3",
-      "team": "STATE",
-      "country": "Denmark",
-      "matches": 5,
-      "last_match_at": "2026-12-17T12:30Z",
-      "avg_rating": 1.084,
-      "avg_adr": 70.72,
-      "avg_kast": 76.66,
-      "avg_swing": 0.248,
-      "kd": 1.313,
-      "last10_avg_rating": 1.084
-    },
-    {
       "player_id": 21037,
       "nick": "insani",
       "team": "MIBR",
@@ -177577,6 +185805,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 0.48,
       "kd": 1.017,
       "last10_avg_rating": 1.058
+    },
+    {
+      "player_id": 21012,
+      "nick": "Ro1f",
+      "team": "EYEBALLERS",
+      "country": "Sweden",
+      "matches": 5,
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 1.05,
+      "avg_adr": 78.7,
+      "avg_kast": 68.88,
+      "avg_swing": -0.866,
+      "kd": 0.92,
+      "last10_avg_rating": 1.05
     },
     {
       "player_id": 8311,
@@ -177898,6 +186140,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 71.82,
       "avg_swing": -1.124,
       "kd": 1.042,
+      "last10_avg_rating": 0.994
+    },
+    {
+      "player_id": 15569,
+      "nick": "Sapec",
+      "team": "EYEBALLERS",
+      "country": "Sweden",
+      "matches": 5,
+      "last_match_at": "2026-12-17T18:00Z",
+      "avg_rating": 0.994,
+      "avg_adr": 72.02,
+      "avg_kast": 68.94,
+      "avg_swing": -0.984,
+      "kd": 0.906,
       "last10_avg_rating": 0.994
     },
     {
@@ -178573,6 +186829,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.872
     },
     {
+      "player_id": 24245,
+      "nick": "3ippoch",
+      "team": "Inner Circle",
+      "country": "Ukraine",
+      "matches": 5,
+      "last_match_at": "2026-12-17T19:00Z",
+      "avg_rating": 0.872,
+      "avg_adr": 64.14,
+      "avg_kast": 71.22,
+      "avg_swing": -2.14,
+      "kd": 0.79,
+      "last10_avg_rating": 0.872
+    },
+    {
       "player_id": 19437,
       "nick": "Alvin",
       "team": "FarmVille",
@@ -178965,20 +187235,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.278
     },
     {
-      "player_id": 3849,
-      "nick": "JW",
-      "team": "EYEBALLERS",
-      "country": "Sweden",
-      "matches": 4,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 1.275,
-      "avg_adr": 77.525,
-      "avg_kast": 71.25,
-      "avg_swing": 4.165,
-      "kd": 1.096,
-      "last10_avg_rating": 1.275
-    },
-    {
       "player_id": 21069,
       "nick": "1NSERT2",
       "team": "Honvéd",
@@ -179061,6 +187317,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 1.453,
       "kd": 1.123,
       "last10_avg_rating": 1.23
+    },
+    {
+      "player_id": 26043,
+      "nick": "osku",
+      "team": "KUUSAMO",
+      "country": "Finland",
+      "matches": 4,
+      "last_match_at": "2026-12-17T17:25Z",
+      "avg_rating": 1.223,
+      "avg_adr": 78.075,
+      "avg_kast": 74.1,
+      "avg_swing": 1.195,
+      "kd": 1.262,
+      "last10_avg_rating": 1.223
     },
     {
       "player_id": 15203,
@@ -179172,20 +187442,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 68.35,
       "avg_swing": 0.587,
       "kd": 0.987,
-      "last10_avg_rating": 1.165
-    },
-    {
-      "player_id": 7528,
-      "nick": "KRIMZ",
-      "team": "EYEBALLERS",
-      "country": "Sweden",
-      "matches": 4,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 1.165,
-      "avg_adr": 73.5,
-      "avg_kast": 75.375,
-      "avg_swing": 1.387,
-      "kd": 0.98,
       "last10_avg_rating": 1.165
     },
     {
@@ -179383,20 +187639,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": 1.152,
       "kd": 0.911,
       "last10_avg_rating": 1.105
-    },
-    {
-      "player_id": 20879,
-      "nick": "maxster",
-      "team": "EYEBALLERS",
-      "country": "Sweden",
-      "matches": 4,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 1.1,
-      "avg_adr": 76.95,
-      "avg_kast": 75.7,
-      "avg_swing": -0.432,
-      "kd": 1.079,
-      "last10_avg_rating": 1.1
     },
     {
       "player_id": 18638,
@@ -179805,6 +188047,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.018
     },
     {
+      "player_id": 26044,
+      "nick": "epik",
+      "team": "KUUSAMO",
+      "country": "Finland",
+      "matches": 4,
+      "last_match_at": "2026-12-17T17:25Z",
+      "avg_rating": 1.012,
+      "avg_adr": 74.85,
+      "avg_kast": 65.4,
+      "avg_swing": -0.865,
+      "kd": 1.025,
+      "last10_avg_rating": 1.012
+    },
+    {
       "player_id": 19972,
       "nick": "ckzao",
       "team": "AXORFY",
@@ -179929,20 +188185,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.315,
       "kd": 0.956,
       "last10_avg_rating": 0.988
-    },
-    {
-      "player_id": 21012,
-      "nick": "Ro1f",
-      "team": "EYEBALLERS",
-      "country": "Sweden",
-      "matches": 4,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 0.985,
-      "avg_adr": 77.125,
-      "avg_kast": 67.45,
-      "avg_swing": -2.073,
-      "kd": 0.859,
-      "last10_avg_rating": 0.985
     },
     {
       "player_id": 20357,
@@ -180295,20 +188537,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.905
     },
     {
-      "player_id": 15569,
-      "nick": "Sapec",
-      "team": "EYEBALLERS",
-      "country": "Sweden",
-      "matches": 4,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 0.905,
-      "avg_adr": 65.7,
-      "avg_kast": 67.525,
-      "avg_swing": -1.712,
-      "kd": 0.815,
-      "last10_avg_rating": 0.905
-    },
-    {
       "player_id": 26902,
       "nick": "fudzhy",
       "team": "VP.Future",
@@ -180335,6 +188563,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -2.647,
       "kd": 0.885,
       "last10_avg_rating": 0.897
+    },
+    {
+      "player_id": 21962,
+      "nick": "rbm",
+      "team": "KUUSAMO",
+      "country": "Finland",
+      "matches": 4,
+      "last_match_at": "2026-12-17T17:25Z",
+      "avg_rating": 0.895,
+      "avg_adr": 69.15,
+      "avg_kast": 68.625,
+      "avg_swing": -2.355,
+      "kd": 0.9,
+      "last10_avg_rating": 0.895
     },
     {
       "player_id": 26195,
@@ -180461,20 +188703,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -3.067,
       "kd": 0.764,
       "last10_avg_rating": 0.82
-    },
-    {
-      "player_id": 24245,
-      "nick": "3ippoch",
-      "team": "Inner Circle",
-      "country": "Ukraine",
-      "matches": 4,
-      "last_match_at": "2026-12-16T19:00Z",
-      "avg_rating": 0.815,
-      "avg_adr": 60.0,
-      "avg_kast": 67.6,
-      "avg_swing": -2.433,
-      "kd": 0.74,
-      "last10_avg_rating": 0.815
     },
     {
       "player_id": 14956,
@@ -181205,20 +189433,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.2
     },
     {
-      "player_id": 26043,
-      "nick": "osku",
-      "team": "KUUSAMO",
-      "country": "Finland",
-      "matches": 3,
-      "last_match_at": "2026-12-16T16:00Z",
-      "avg_rating": 1.19,
-      "avg_adr": 76.7,
-      "avg_kast": 70.167,
-      "avg_swing": 0.667,
-      "kd": 1.15,
-      "last10_avg_rating": 1.19
-    },
-    {
       "player_id": 24716,
       "nick": "cLd",
       "team": "RUSH",
@@ -181804,20 +190018,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 67.433,
       "avg_swing": 0.723,
       "kd": 0.977,
-      "last10_avg_rating": 1.06
-    },
-    {
-      "player_id": 26044,
-      "nick": "epik",
-      "team": "KUUSAMO",
-      "country": "Finland",
-      "matches": 3,
-      "last_match_at": "2026-12-16T16:00Z",
-      "avg_rating": 1.06,
-      "avg_adr": 75.1,
-      "avg_kast": 66.533,
-      "avg_swing": -0.187,
-      "kd": 1.073,
       "last10_avg_rating": 1.06
     },
     {
@@ -182532,20 +190732,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 65.8,
       "avg_swing": -1.567,
       "kd": 0.741,
-      "last10_avg_rating": 0.87
-    },
-    {
-      "player_id": 21962,
-      "nick": "rbm",
-      "team": "KUUSAMO",
-      "country": "Finland",
-      "matches": 3,
-      "last_match_at": "2026-12-16T16:00Z",
-      "avg_rating": 0.87,
-      "avg_adr": 67.0,
-      "avg_kast": 69.433,
-      "avg_swing": -2.517,
-      "kd": 0.891,
       "last10_avg_rating": 0.87
     },
     {
@@ -183781,6 +191967,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 1.085
     },
     {
+      "player_id": 27069,
+      "nick": "rogue",
+      "team": "Västerås",
+      "country": "Sweden",
+      "matches": 2,
+      "last_match_at": "2026-12-17T17:25Z",
+      "avg_rating": 1.085,
+      "avg_adr": 77.8,
+      "avg_kast": 66.8,
+      "avg_swing": 0.285,
+      "kd": 1.011,
+      "last10_avg_rating": 1.085
+    },
+    {
       "player_id": 19512,
       "nick": "Nivera",
       "team": "OldBoys FR",
@@ -183806,6 +192006,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 62.55,
       "avg_swing": 2.095,
       "kd": 0.887,
+      "last10_avg_rating": 1.08
+    },
+    {
+      "player_id": 27071,
+      "nick": "ballik",
+      "team": "Västerås",
+      "country": "Sweden",
+      "matches": 2,
+      "last_match_at": "2026-12-17T17:25Z",
+      "avg_rating": 1.08,
+      "avg_adr": 76.7,
+      "avg_kast": 70.95,
+      "avg_swing": 0.37,
+      "kd": 1.0,
       "last10_avg_rating": 1.08
     },
     {
@@ -184831,6 +193045,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.875
     },
     {
+      "player_id": 25677,
+      "nick": "Lene",
+      "team": "KUUSAMO",
+      "country": "Finland",
+      "matches": 2,
+      "last_match_at": "2026-12-17T17:25Z",
+      "avg_rating": 0.87,
+      "avg_adr": 76.6,
+      "avg_kast": 63.35,
+      "avg_swing": -2.115,
+      "kd": 0.943,
+      "last10_avg_rating": 0.87
+    },
+    {
       "player_id": 27011,
       "nick": "defly",
       "team": "IC Prospect",
@@ -184926,6 +193154,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 65.75,
       "avg_swing": -3.635,
       "kd": 0.765,
+      "last10_avg_rating": 0.855
+    },
+    {
+      "player_id": 27068,
+      "nick": "Gabzz",
+      "team": "Västerås",
+      "country": "Sweden",
+      "matches": 2,
+      "last_match_at": "2026-12-17T17:25Z",
+      "avg_rating": 0.855,
+      "avg_adr": 63.15,
+      "avg_kast": 71.0,
+      "avg_swing": -3.275,
+      "kd": 0.787,
       "last10_avg_rating": 0.855
     },
     {
@@ -185055,6 +193297,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.82
     },
     {
+      "player_id": 19647,
+      "nick": "k0bra",
+      "team": "Västerås",
+      "country": "Denmark",
+      "matches": 2,
+      "last_match_at": "2026-12-17T17:25Z",
+      "avg_rating": 0.82,
+      "avg_adr": 59.2,
+      "avg_kast": 57.4,
+      "avg_swing": -1.07,
+      "kd": 0.831,
+      "last10_avg_rating": 0.82
+    },
+    {
       "player_id": 26646,
       "nick": "yoyoS2",
       "team": "benched gods",
@@ -185123,6 +193379,20 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_swing": -1.82,
       "kd": 0.68,
       "last10_avg_rating": 0.815
+    },
+    {
+      "player_id": 27067,
+      "nick": "Kala666",
+      "team": "KUUSAMO",
+      "country": "Finland",
+      "matches": 2,
+      "last_match_at": "2026-12-17T17:25Z",
+      "avg_rating": 0.81,
+      "avg_adr": 61.05,
+      "avg_kast": 65.95,
+      "avg_swing": -1.77,
+      "kd": 0.747,
+      "last10_avg_rating": 0.81
     },
     {
       "player_id": 26718,
@@ -187477,6 +195747,20 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.94
     },
     {
+      "player_id": 27070,
+      "nick": "shiela",
+      "team": "Västerås",
+      "country": "Sweden",
+      "matches": 1,
+      "last_match_at": "2026-12-17T17:25Z",
+      "avg_rating": 0.94,
+      "avg_adr": 58.8,
+      "avg_kast": 66.2,
+      "avg_swing": -0.27,
+      "kd": 0.787,
+      "last10_avg_rating": 0.94
+    },
+    {
       "player_id": 27024,
       "nick": "olkp666",
       "team": "NZ",
@@ -187841,20 +196125,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.87
     },
     {
-      "player_id": 27069,
-      "nick": "rogue",
-      "team": "Västerås",
-      "country": "Sweden",
-      "matches": 1,
-      "last_match_at": "2026-12-16T16:00Z",
-      "avg_rating": 0.87,
-      "avg_adr": 71.0,
-      "avg_kast": 64.6,
-      "avg_swing": -2.61,
-      "kd": 0.846,
-      "last10_avg_rating": 0.87
-    },
-    {
       "player_id": 24527,
       "nick": "jared",
       "team": "Chicken Coop",
@@ -187894,20 +196164,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 62.7,
       "avg_swing": -2.67,
       "kd": 0.788,
-      "last10_avg_rating": 0.86
-    },
-    {
-      "player_id": 27071,
-      "nick": "ballik",
-      "team": "Västerås",
-      "country": "Sweden",
-      "matches": 1,
-      "last_match_at": "2026-12-16T16:00Z",
-      "avg_rating": 0.86,
-      "avg_adr": 62.1,
-      "avg_kast": 72.9,
-      "avg_swing": -1.68,
-      "kd": 0.75,
       "last10_avg_rating": 0.86
     },
     {
@@ -188275,20 +196531,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.78
     },
     {
-      "player_id": 19647,
-      "nick": "k0bra",
-      "team": "Västerås",
-      "country": "Denmark",
-      "matches": 1,
-      "last_match_at": "2026-12-16T16:00Z",
-      "avg_rating": 0.78,
-      "avg_adr": 58.9,
-      "avg_kast": 54.2,
-      "avg_swing": -2.37,
-      "kd": 0.879,
-      "last10_avg_rating": 0.78
-    },
-    {
       "player_id": 21987,
       "nick": "Sil3nT",
       "team": "SEGA DLL",
@@ -188426,20 +196668,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 71.2,
       "avg_swing": -3.59,
       "kd": 0.698,
-      "last10_avg_rating": 0.76
-    },
-    {
-      "player_id": 27068,
-      "nick": "Gabzz",
-      "team": "Västerås",
-      "country": "Sweden",
-      "matches": 1,
-      "last_match_at": "2026-12-16T16:00Z",
-      "avg_rating": 0.76,
-      "avg_adr": 61.6,
-      "avg_kast": 68.8,
-      "avg_swing": -4.4,
-      "kd": 0.684,
       "last10_avg_rating": 0.76
     },
     {
@@ -188597,20 +196825,6 @@ window.CS2EDGE_HLTV_DATA = {
       "last10_avg_rating": 0.73
     },
     {
-      "player_id": 27067,
-      "nick": "Kala666",
-      "team": "KUUSAMO",
-      "country": "Finland",
-      "matches": 1,
-      "last_match_at": "2026-12-16T16:00Z",
-      "avg_rating": 0.73,
-      "avg_adr": 57.8,
-      "avg_kast": 61.5,
-      "avg_swing": -2.26,
-      "kd": 0.675,
-      "last10_avg_rating": 0.73
-    },
-    {
       "player_id": 21793,
       "nick": "Kaoday",
       "team": "France fe",
@@ -188720,20 +196934,6 @@ window.CS2EDGE_HLTV_DATA = {
       "avg_kast": 76.9,
       "avg_swing": -4.97,
       "kd": 0.6,
-      "last10_avg_rating": 0.7
-    },
-    {
-      "player_id": 25677,
-      "nick": "Lene",
-      "team": "KUUSAMO",
-      "country": "Finland",
-      "matches": 1,
-      "last_match_at": "2026-12-16T16:00Z",
-      "avg_rating": 0.7,
-      "avg_adr": 62.0,
-      "avg_kast": 57.7,
-      "avg_swing": -3.97,
-      "kd": 0.789,
       "last10_avg_rating": 0.7
     },
     {
