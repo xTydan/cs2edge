@@ -12,7 +12,7 @@
    "event": "Playoffs",
    "prob_a": 0.4939,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T19:07:11Z",
    "status": "pending",
    "market_a": null,
@@ -31,7 +31,7 @@
    "event": "Group B",
    "prob_a": 0.4686,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T11:11:00Z",
    "status": "pending",
    "market_a": null,
@@ -50,7 +50,7 @@
    "event": "Playoffs",
    "prob_a": 0.6514,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T12:30:51Z",
    "status": "pending",
    "market_a": 0.685,
@@ -72,7 +72,7 @@
    "event": "Group A",
    "prob_a": 0.8397,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T10:17:30Z",
    "status": "pending",
    "market_a": null,
@@ -91,7 +91,7 @@
    "event": "Playoffs",
    "prob_a": 0.5789,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T10:44:23Z",
    "status": "pending",
    "market_a": 0.44,
@@ -113,15 +113,15 @@
    "event": "Group B",
    "prob_a": 0.6433,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T16:26:46Z",
    "status": "pending",
-   "market_a": 0.755,
+   "market_a": 0.75,
    "games_a": 41,
    "games_b": 15,
    "pm_odds": [
     1.316,
-    4.0
+    3.846
    ],
    "bk_odds": null
   },
@@ -135,15 +135,15 @@
    "event": "Playoffs",
    "prob_a": 0.3676,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T06:41:12Z",
    "status": "pending",
-   "market_a": 0.36,
+   "market_a": 0.365,
    "games_a": 42,
    "games_b": 79,
    "pm_odds": [
     2.703,
-    1.538
+    1.562
    ],
    "bk_odds": [
     2.18,
@@ -160,15 +160,15 @@
    "event": "Playoffs",
    "prob_a": 0.4729,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T06:14:26Z",
    "status": "pending",
-   "market_a": 0.38,
+   "market_a": 0.375,
    "games_a": 43,
    "games_b": 46,
    "pm_odds": [
-    2.5,
-    1.562
+    2.381,
+    1.493
    ],
    "bk_odds": null
   },
@@ -182,15 +182,15 @@
    "event": "Playoffs",
    "prob_a": 0.5809,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T06:14:26Z",
    "status": "pending",
-   "market_a": 0.525,
+   "market_a": 0.53,
    "games_a": 44,
    "games_b": 83,
    "pm_odds": [
     1.754,
-    1.923
+    1.961
    ],
    "bk_odds": null
   },
@@ -204,7 +204,7 @@
    "event": "Playoffs",
    "prob_a": 0.5466,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T21:06:37Z",
    "status": "pending",
    "market_a": null,
@@ -223,7 +223,7 @@
    "event": "Playoffs",
    "prob_a": 0.6561,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T20:12:04Z",
    "status": "pending",
    "market_a": null,
@@ -242,7 +242,7 @@
    "event": "Playoffs",
    "prob_a": 0.616,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T20:37:04Z",
    "status": "pending",
    "market_a": null,
@@ -261,15 +261,15 @@
    "event": "Playoffs",
    "prob_a": 0.5463,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T20:12:04Z",
    "status": "pending",
-   "market_a": 0.455,
+   "market_a": 0.465,
    "games_a": 80,
    "games_b": 97,
    "pm_odds": [
-    2.174,
-    1.818
+    2.128,
+    1.852
    ],
    "bk_odds": null
   },
@@ -283,7 +283,7 @@
    "event": "Playoffs",
    "prob_a": 0.6065,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T19:45:17Z",
    "status": "pending",
    "market_a": 0.475,
@@ -305,7 +305,7 @@
    "event": "Playoffs",
    "prob_a": 0.5424,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T21:06:37Z",
    "status": "pending",
    "market_a": null,
@@ -324,7 +324,7 @@
    "event": "Playoffs",
    "prob_a": 0.7615,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T22:03:08Z",
    "status": "pending",
    "market_a": null,
@@ -343,13 +343,16 @@
    "event": "Playoffs",
    "prob_a": 0.4175,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T22:28:54Z",
    "status": "pending",
-   "market_a": null,
+   "market_a": 0.425,
    "games_a": 66,
    "games_b": 83,
-   "pm_odds": null,
+   "pm_odds": [
+    2.273,
+    1.695
+   ],
    "bk_odds": null
   },
   {
@@ -362,7 +365,7 @@
    "event": "Playoffs",
    "prob_a": 0.4666,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T20:12:04Z",
    "status": "pending",
    "market_a": 0.545,
@@ -384,15 +387,15 @@
    "event": "Playoffs",
    "prob_a": 0.5023,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T21:04:35Z",
    "status": "pending",
-   "market_a": 0.485,
+   "market_a": 0.49,
    "games_a": 64,
    "games_b": 23,
    "pm_odds": [
-    1.852,
-    1.754
+    1.923,
+    1.852
    ],
    "bk_odds": null
   },
@@ -406,14 +409,14 @@
    "event": "Playoffs",
    "prob_a": 0.4032,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T21:55:13Z",
    "status": "pending",
-   "market_a": 0.54,
+   "market_a": 0.52,
    "games_a": 34,
    "games_b": 83,
    "pm_odds": [
-    1.724,
+    1.852,
     2.0
    ],
    "bk_odds": null
@@ -428,13 +431,16 @@
    "event": "Playoffs",
    "prob_a": 0.349,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T22:03:08Z",
    "status": "pending",
-   "market_a": null,
+   "market_a": 0.535,
    "games_a": 47,
    "games_b": 36,
-   "pm_odds": null,
+   "pm_odds": [
+    1.786,
+    2.041
+   ],
    "bk_odds": null
   },
   {
@@ -447,15 +453,15 @@
    "event": "Playoffs",
    "prob_a": 0.6894,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T22:28:54Z",
    "status": "pending",
-   "market_a": 0.69,
+   "market_a": 0.71,
    "games_a": 23,
    "games_b": 53,
    "pm_odds": [
-    1.37,
-    2.857
+    1.389,
+    3.333
    ],
    "bk_odds": null
   },
@@ -469,7 +475,7 @@
    "event": "Playoffs",
    "prob_a": 0.7321,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-16T19:21:12Z",
    "status": "pending",
    "market_a": 0.665,
@@ -491,7 +497,7 @@
    "event": "Playoffs",
    "prob_a": 0.4584,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T16:26:46Z",
    "status": "pending",
    "market_a": 0.755,
@@ -535,7 +541,7 @@
    "event": "Playoffs",
    "prob_a": 0.6267,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-16T18:45:41Z",
    "status": "pending",
    "market_a": 0.635,
@@ -557,7 +563,7 @@
    "event": "Group A",
    "prob_a": 0.3463,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-17T16:26:46Z",
    "status": "pending",
    "market_a": 0.345,
@@ -582,15 +588,15 @@
    "event": "Playoffs",
    "prob_a": 0.3773,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-17T22:28:54Z",
+   "predicted_at": "2026-12-17T22:36:42Z",
    "first_predicted_at": "2026-12-16T15:33:26Z",
    "status": "pending",
-   "market_a": 0.185,
+   "market_a": 0.175,
    "games_a": 74,
    "games_b": 79,
    "pm_odds": [
-    5.263,
-    1.22
+    5.556,
+    1.205
    ],
    "bk_odds": [
     3.7,
@@ -683,7 +689,10 @@
     1.389,
     3.448
    ],
-   "bk_odds": null,
+   "bk_odds": [
+    1.36,
+    2.837
+   ],
    "market_brier": 0.0812,
    "value_bets": [],
    "winner": "Heroic",
@@ -691,7 +700,9 @@
    "brier": 0.0976,
    "score": "2-1",
    "settled_at": "2026-12-17T22:03:08Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1865413",
@@ -713,7 +724,10 @@
     2.083,
     1.887
    ],
-   "bk_odds": null,
+   "bk_odds": [
+    1.943,
+    1.763
+   ],
    "market_brier": 0.2256,
    "value_bets": [
     {
@@ -723,6 +737,14 @@
      "edge": 0.0985,
      "won": true,
      "profit": 0.887
+    },
+    {
+     "source": "bookmaker",
+     "side": "b",
+     "odds": 1.763,
+     "edge": 0.0612,
+     "won": true,
+     "profit": 0.763
     }
    ],
    "winner": "B8",
@@ -730,7 +752,9 @@
    "brier": 0.1381,
    "score": "1-2",
    "settled_at": "2026-12-17T22:28:54Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1865412",
@@ -752,7 +776,10 @@
     1.471,
     3.03
    ],
-   "bk_odds": null,
+   "bk_odds": [
+    1.43,
+    2.61
+   ],
    "market_brier": 0.1056,
    "value_bets": [],
    "winner": "Inner Circle Esports",
@@ -760,7 +787,9 @@
    "brier": 0.0924,
    "score": "2-0",
    "settled_at": "2026-12-17T21:06:37Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1865415",
@@ -782,15 +811,29 @@
     4.348,
     1.266
    ],
-   "bk_odds": null,
+   "bk_odds": [
+    3.925,
+    1.215
+   ],
    "market_brier": 0.6084,
-   "value_bets": [],
+   "value_bets": [
+    {
+     "source": "bookmaker",
+     "side": "a",
+     "odds": 3.925,
+     "edge": 0.0945,
+     "won": true,
+     "profit": 2.925
+    }
+   ],
    "winner": "STATE",
    "correct": false,
    "brier": 0.4234,
    "score": "2-1",
    "settled_at": "2026-12-17T21:55:13Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1875133",
@@ -838,7 +881,10 @@
     1.124,
     7.692
    ],
-   "bk_odds": null,
+   "bk_odds": [
+    1.03,
+    9.3
+   ],
    "market_brier": 0.0144,
    "value_bets": [],
    "winner": "EYEBALLERS",
@@ -846,7 +892,9 @@
    "brier": 0.0105,
    "score": "2-1",
    "settled_at": "2026-12-17T21:06:37Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865619",
@@ -868,7 +916,10 @@
     6.667,
     1.111
    ],
-   "bk_odds": null,
+   "bk_odds": [
+    5.55,
+    1.09
+   ],
    "market_brier": 0.0156,
    "value_bets": [],
    "winner": "WBT Academy",
@@ -876,7 +927,9 @@
    "brier": 0.0469,
    "score": "0-1",
    "settled_at": "2026-12-17T18:13:52Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 1
   },
   {
    "id": "pandascore-1871199",
@@ -924,7 +977,10 @@
     1.449,
     3.125
    ],
-   "bk_odds": null,
+   "bk_odds": [
+    1.26,
+    3.35
+   ],
    "market_brier": 0.0992,
    "value_bets": [
     {
@@ -934,6 +990,14 @@
      "edge": 0.0899,
      "won": false,
      "profit": -1.0
+    },
+    {
+     "source": "bookmaker",
+     "side": "b",
+     "odds": 3.35,
+     "edge": 0.1114,
+     "won": false,
+     "profit": -1.0
     }
    ],
    "winner": "SAW",
@@ -941,7 +1005,9 @@
    "brier": 0.168,
    "score": "2-0",
    "settled_at": "2026-12-17T19:07:11Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 1
   },
   {
    "id": "pandascore-1865419",
@@ -963,7 +1029,10 @@
     5.263,
     1.22
    ],
-   "bk_odds": null,
+   "bk_odds": [
+    4.7,
+    1.13
+   ],
    "market_brier": 0.0342,
    "value_bets": [
     {
@@ -980,7 +1049,9 @@
    "brier": 0.0217,
    "score": "0-2",
    "settled_at": "2026-12-17T18:40:35Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865420",
@@ -1002,7 +1073,10 @@
     1.408,
     3.333
    ],
-   "bk_odds": null,
+   "bk_odds": [
+    1.417,
+    2.62
+   ],
    "market_brier": 0.497,
    "value_bets": [
     {
@@ -1012,6 +1086,14 @@
      "edge": 0.2325,
      "won": true,
      "profit": 2.333
+    },
+    {
+     "source": "bookmaker",
+     "side": "b",
+     "odds": 2.62,
+     "edge": 0.1508,
+     "won": true,
+     "profit": 1.62
     }
    ],
    "winner": "Monte",
@@ -1019,7 +1101,9 @@
    "brier": 0.2186,
    "score": "0-2",
    "settled_at": "2026-12-17T18:40:35Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1865421",
@@ -1039,7 +1123,10 @@
     3.125,
     1.449
    ],
-   "bk_odds": null,
+   "bk_odds": [
+    3.075,
+    1.29
+   ],
    "market_brier": 0.0992,
    "value_bets": [
     {
@@ -1049,6 +1136,14 @@
      "edge": 0.1059,
      "won": false,
      "profit": -1.0
+    },
+    {
+     "source": "bookmaker",
+     "side": "a",
+     "odds": 3.075,
+     "edge": 0.1007,
+     "won": false,
+     "profit": -1.0
     }
    ],
    "winner": "9INE",
@@ -1056,7 +1151,9 @@
    "brier": 0.1814,
    "score": "0-2",
    "settled_at": "2026-12-17T17:20:29Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865078",
@@ -1101,8 +1198,8 @@
     2.083
    ],
    "bk_odds": [
-    1.62,
-    2.22
+    1.72,
+    1.993
    ],
    "market_brier": 0.2756,
    "value_bets": [
@@ -1117,10 +1214,10 @@
     {
      "source": "bookmaker",
      "side": "b",
-     "odds": 2.22,
-     "edge": 0.0891,
+     "odds": 1.993,
+     "edge": 0.0378,
      "won": true,
-     "profit": 1.22
+     "profit": 0.993
     }
    ],
    "winner": "magic",
@@ -1128,7 +1225,9 @@
    "brier": 0.212,
    "score": "1-2",
    "settled_at": "2026-12-17T17:20:29Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1871198",
@@ -1185,7 +1284,10 @@
     1.408,
     3.333
    ],
-   "bk_odds": null,
+   "bk_odds": [
+    1.35,
+    2.93
+   ],
    "market_brier": 0.087,
    "value_bets": [
     {
@@ -1202,7 +1304,9 @@
    "brier": 0.1315,
    "score": "2-1",
    "settled_at": "2026-12-17T17:20:29Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865617",
@@ -1284,8 +1388,8 @@
     1.818
    ],
    "bk_odds": [
-    2.12,
-    1.68
+    2.083,
+    1.657
    ],
    "market_brier": 0.297,
    "value_bets": [
@@ -1303,7 +1407,9 @@
    "brier": 0.3894,
    "score": "2-1",
    "settled_at": "2026-12-17T16:26:46Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1865410",
@@ -1324,8 +1430,8 @@
     4.545
    ],
    "bk_odds": [
-    1.12,
-    5.6
+    1.19,
+    4.1
    ],
    "market_brier": 0.0462,
    "value_bets": [],
@@ -1334,7 +1440,9 @@
    "brier": 0.0579,
    "score": "2-0",
    "settled_at": "2026-12-17T16:26:46Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865409",
@@ -1355,8 +1463,8 @@
     3.03
    ],
    "bk_odds": [
-    1.52,
-    2.44
+    1.443,
+    2.547
    ],
    "market_brier": 0.1056,
    "value_bets": [
@@ -1371,8 +1479,8 @@
     {
      "source": "bookmaker",
      "side": "b",
-     "odds": 2.44,
-     "edge": 0.1188,
+     "odds": 2.547,
+     "edge": 0.136,
      "won": false,
      "profit": -1.0
     }
@@ -1382,7 +1490,9 @@
    "brier": 0.2794,
    "score": "2-1",
    "settled_at": "2026-12-17T16:26:46Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1865411",
@@ -1402,7 +1512,10 @@
     1.316,
     4.0
    ],
-   "bk_odds": null,
+   "bk_odds": [
+    1.235,
+    3.5
+   ],
    "market_brier": 0.06,
    "value_bets": [
     {
@@ -1419,7 +1532,9 @@
    "brier": 0.0812,
    "score": "2-0",
    "settled_at": "2026-12-17T16:26:46Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865615",
@@ -1439,7 +1554,12 @@
     1.111,
     8.333
    ],
-   "bk_odds": null
+   "bk_odds": [
+    1.04,
+    8.85
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865618",
@@ -1459,7 +1579,10 @@
     1.087,
     11.111
    ],
-   "bk_odds": null,
+   "bk_odds": [
+    1.05,
+    8.05
+   ],
    "market_brier": 0.0072,
    "value_bets": [],
    "winner": "SAW",
@@ -1467,7 +1590,9 @@
    "brier": 0.0653,
    "score": "2-0",
    "settled_at": "2026-12-17T16:26:46Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1872496",
@@ -1487,15 +1612,29 @@
     5.556,
     1.205
    ],
-   "bk_odds": null,
+   "bk_odds": [
+    3.75,
+    1.213
+   ],
    "market_brier": 0.0306,
-   "value_bets": [],
+   "value_bets": [
+    {
+     "source": "bookmaker",
+     "side": "a",
+     "odds": 3.75,
+     "edge": 0.0935,
+     "won": false,
+     "profit": -1.0
+    }
+   ],
    "winner": "TYLOO",
    "correct": true,
    "brier": 0.1297,
    "score": "0-2",
    "settled_at": "2026-12-17T12:30:51Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1856459",
@@ -1515,7 +1654,10 @@
     1.299,
     4.0
    ],
-   "bk_odds": null,
+   "bk_odds": [
+    1.235,
+    3.55
+   ],
    "market_brier": 0.0576,
    "value_bets": [
     {
@@ -1525,6 +1667,14 @@
      "edge": 0.0725,
      "won": false,
      "profit": -1.0
+    },
+    {
+     "source": "bookmaker",
+     "side": "b",
+     "odds": 3.55,
+     "edge": 0.0408,
+     "won": false,
+     "profit": -1.0
     }
    ],
    "winner": "Phantom",
@@ -1532,7 +1682,9 @@
    "brier": 0.104,
    "score": "2-1",
    "settled_at": "2026-12-17T12:30:51Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865077",
@@ -1589,7 +1741,10 @@
     1.111,
     9.091
    ],
-   "bk_odds": null,
+   "bk_odds": [
+    1.09,
+    5.6
+   ],
    "market_brier": 0.011,
    "value_bets": [],
    "winner": "Marsborne",
@@ -1597,7 +1752,9 @@
    "brier": 0.0425,
    "score": "2-1",
    "settled_at": "2026-12-17T05:21:15Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 1
   },
   {
    "id": "pandascore-1871168",
@@ -1618,8 +1775,8 @@
     8.333
    ],
    "bk_odds": [
-    1.1,
-    6.4
+    1.083,
+    6.133
    ],
    "market_brier": 0.0132,
    "value_bets": [],
@@ -1628,7 +1785,9 @@
    "brier": 0.0333,
    "score": "2-0",
    "settled_at": "2026-12-17T04:27:46Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1875953",
@@ -1645,13 +1804,28 @@
    "status": "settled",
    "market_a": 0.745,
    "market_brier": 0.065,
-   "value_bets": [],
+   "value_bets": [
+    {
+     "source": "bookmaker",
+     "side": "b",
+     "odds": 3.125,
+     "edge": 0.0495,
+     "won": false,
+     "profit": -1.0
+    }
+   ],
    "winner": "Without a Roof",
    "correct": true,
    "brier": 0.1365,
    "score": "2-0",
    "settled_at": "2026-12-17T02:14:14Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_odds": [
+    1.3,
+    3.125
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1875957",
@@ -1727,13 +1901,28 @@
    "status": "settled",
    "market_a": 0.435,
    "market_brier": 0.3192,
-   "value_bets": [],
+   "value_bets": [
+    {
+     "source": "bookmaker",
+     "side": "a",
+     "odds": 2.12,
+     "edge": 0.0349,
+     "won": true,
+     "profit": 1.12
+    }
+   ],
    "winner": "ABT Esports",
    "correct": true,
    "brier": 0.2434,
    "score": "1-0",
    "settled_at": "2026-12-17T00:08:26Z",
-   "result_source": "PandaScore"
+   "result_source": "PandaScore",
+   "bk_odds": [
+    2.12,
+    1.64
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1871165",
@@ -1798,7 +1987,13 @@
    "score": "1-0",
    "settled_at": "2026-12-16T23:25:18Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.395,
+    2.75
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1873577",
@@ -1884,7 +2079,22 @@
    "score": "0-1",
    "settled_at": "2026-12-16T20:19:53Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [
+    {
+     "source": "bookmaker",
+     "side": "a",
+     "odds": 3.575,
+     "edge": 0.0527,
+     "won": false,
+     "profit": -1.0
+    }
+   ],
+   "bk_odds": [
+    3.575,
+    1.255
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865578",
@@ -1926,7 +2136,13 @@
    "score": "2-0",
    "settled_at": "2026-12-16T22:02:31Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.407,
+    2.75
+   ],
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1865406",
@@ -1947,7 +2163,13 @@
    "score": "2-0",
    "settled_at": "2026-12-16T21:14:41Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.01,
+    9.25
+   ],
+   "bk_source": "closing",
+   "bk_books": 1
   },
   {
    "id": "pandascore-1873580",
@@ -1982,7 +2204,13 @@
    "score": "1-2",
    "settled_at": "2026-12-16T22:36:42Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.41,
+    2.725
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865404",
@@ -2003,7 +2231,13 @@
    "score": "2-1",
    "settled_at": "2026-12-16T22:10:55Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.303,
+    3.133
+   ],
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1865405",
@@ -2024,7 +2258,13 @@
    "score": "0-2",
    "settled_at": "2026-12-16T21:14:41Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.175,
+    4.175
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865568",
@@ -2087,7 +2327,13 @@
    "score": "0-2",
    "settled_at": "2026-12-16T19:52:10Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.453,
+    2.49
+   ],
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1871196",
@@ -2129,7 +2375,13 @@
    "score": "2-1",
    "settled_at": "2026-12-16T18:45:41Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.06,
+    7.0
+   ],
+   "bk_source": "closing",
+   "bk_books": 1
   },
   {
    "id": "pandascore-1865349",
@@ -2150,7 +2402,13 @@
    "score": "2-0",
    "settled_at": "2026-12-16T17:23:28Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.045,
+    7.825
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865386",
@@ -2171,7 +2429,13 @@
    "score": "0-2",
    "settled_at": "2026-12-16T18:18:06Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.14,
+    5.025
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865387",
@@ -2192,7 +2456,13 @@
    "score": "2-1",
    "settled_at": "2026-12-16T19:21:12Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.225,
+    3.575
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865395",
@@ -2213,7 +2483,22 @@
    "score": "1-0",
    "settled_at": "2026-12-16T15:33:26Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [
+    {
+     "source": "bookmaker",
+     "side": "a",
+     "odds": 1.533,
+     "edge": 0.1252,
+     "won": true,
+     "profit": 0.533
+    }
+   ],
+   "bk_odds": [
+    1.533,
+    2.33
+   ],
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1865612",
@@ -2234,7 +2519,13 @@
    "score": "0-1",
    "settled_at": "2026-12-16T17:23:28Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    2.345,
+    1.525
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865613",
@@ -2255,7 +2546,13 @@
    "score": "0-1",
    "settled_at": "2026-12-16T17:23:28Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    3.225,
+    1.295
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865610",
@@ -2276,7 +2573,22 @@
    "score": "1-0",
    "settled_at": "2026-12-16T16:00:59Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [
+    {
+     "source": "bookmaker",
+     "side": "b",
+     "odds": 2.885,
+     "edge": 0.0924,
+     "won": false,
+     "profit": -1.0
+    }
+   ],
+   "bk_odds": [
+    1.355,
+    2.885
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865609",
@@ -2297,7 +2609,13 @@
    "score": "0-1",
    "settled_at": "2026-12-16T16:00:59Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    4.4,
+    1.17
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1871191",
@@ -2318,7 +2636,13 @@
    "score": "0-2",
    "settled_at": "2026-12-16T16:00:59Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    3.233,
+    1.297
+   ],
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1871192",
@@ -2339,7 +2663,13 @@
    "score": "1-2",
    "settled_at": "2026-12-16T17:23:28Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    2.235,
+    1.55
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1871193",
@@ -2353,7 +2683,13 @@
    "model_version": "bt-map-v2",
    "predicted_at": "2026-12-16T13:43:35Z",
    "first_predicted_at": "2026-12-16T01:07:36Z",
-   "status": "pending"
+   "status": "pending",
+   "bk_odds": [
+    1.477,
+    2.423
+   ],
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1871194",
@@ -2395,7 +2731,13 @@
    "score": "1-0",
    "settled_at": "2026-12-16T14:38:44Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.375,
+    2.825
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865607",
@@ -2416,7 +2758,13 @@
    "score": "1-0",
    "settled_at": "2026-12-16T14:38:44Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.53,
+    2.325
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865084",
@@ -2437,7 +2785,13 @@
    "score": "2-1",
    "settled_at": "2026-12-16T16:00:59Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.055,
+    7.625
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1868402",
@@ -2479,7 +2833,13 @@
    "score": "2-0",
    "settled_at": "2026-12-16T14:38:44Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.11,
+    5.125
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865339",
@@ -2500,7 +2860,13 @@
    "score": "2-0",
    "settled_at": "2026-12-16T14:11:14Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.147,
+    4.75
+   ],
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1865623",
@@ -2521,7 +2887,22 @@
    "score": "2-0",
    "settled_at": "2026-12-16T13:43:35Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [
+    {
+     "source": "bookmaker",
+     "side": "a",
+     "odds": 1.295,
+     "edge": 0.0334,
+     "won": true,
+     "profit": 0.295
+    }
+   ],
+   "bk_odds": [
+    1.295,
+    3.1
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865604",
@@ -2542,7 +2923,13 @@
    "score": "1-0",
    "settled_at": "2026-12-16T13:16:21Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.935,
+    1.765
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1856458",
@@ -2577,7 +2964,22 @@
    "score": "1-0",
    "settled_at": "2026-12-16T12:49:09Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [
+    {
+     "source": "bookmaker",
+     "side": "b",
+     "odds": 3.8,
+     "edge": 0.0494,
+     "won": false,
+     "profit": -1.0
+    }
+   ],
+   "bk_odds": [
+    1.215,
+    3.8
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865597",
@@ -2598,7 +3000,22 @@
    "score": "0-1",
    "settled_at": "2026-12-16T11:53:46Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [
+    {
+     "source": "bookmaker",
+     "side": "b",
+     "odds": 3.925,
+     "edge": 0.1731,
+     "won": true,
+     "profit": 2.925
+    }
+   ],
+   "bk_odds": [
+    1.205,
+    3.925
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1865596",
@@ -2619,7 +3036,13 @@
    "score": "1-0",
    "settled_at": "2026-12-16T11:26:10Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.295,
+    3.225
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1856457",
@@ -2640,7 +3063,22 @@
    "score": "2-0",
    "settled_at": "2026-12-16T11:53:46Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [
+    {
+     "source": "bookmaker",
+     "side": "b",
+     "odds": 3.775,
+     "edge": 0.211,
+     "won": false,
+     "profit": -1.0
+    }
+   ],
+   "bk_odds": [
+    1.21,
+    3.775
+   ],
+   "bk_source": "closing",
+   "bk_books": 2
   },
   {
    "id": "pandascore-1875952",
@@ -2703,7 +3141,22 @@
    "score": "1-0",
    "settled_at": "2026-12-16T01:07:36Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [
+    {
+     "source": "bookmaker",
+     "side": "b",
+     "odds": 3.267,
+     "edge": 0.1854,
+     "won": false,
+     "profit": -1.0
+    }
+   ],
+   "bk_odds": [
+    1.293,
+    3.267
+   ],
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1871189",
@@ -2745,7 +3198,22 @@
    "score": "1-0",
    "settled_at": "2026-12-16T01:07:36Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [
+    {
+     "source": "bookmaker",
+     "side": "b",
+     "odds": 3.067,
+     "edge": 0.0823,
+     "won": false,
+     "profit": -1.0
+    }
+   ],
+   "bk_odds": [
+    1.323,
+    3.067
+   ],
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1871184",
@@ -2766,7 +3234,13 @@
    "score": "1-2",
    "settled_at": "2026-12-16T01:07:36Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    2.627,
+    1.427
+   ],
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1871185",
@@ -2787,7 +3261,13 @@
    "score": "2-1",
    "settled_at": "2026-12-16T01:07:36Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.49,
+    2.42
+   ],
+   "bk_source": "closing",
+   "bk_books": 3
   },
   {
    "id": "pandascore-1871186",
@@ -2843,7 +3323,13 @@
    "score": "2-0",
    "settled_at": "2026-12-15T16:14:21Z",
    "result_source": "PandaScore",
-   "value_bets": []
+   "value_bets": [],
+   "bk_odds": [
+    1.85,
+    1.8
+   ],
+   "bk_source": "closing",
+   "bk_books": 1
   }
  ]
 }
