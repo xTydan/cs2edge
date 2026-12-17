@@ -104,12 +104,15 @@
     out.pick = out.a.edge >= out.b.edge ? 'a' : 'b';
     return out;
   }
-  function computeOpportunities() {
+  // One pick per match, match winner only. Map bets stay on the match page: before the veto nobody knows which
+  // map is map 1 or 2, so the same "average map" chance would be listed as a separate bet for every map.
+  function computeOpportunities(source) {
     const now = Date.now(), out = [];
     fixtures.forEach(f => {
       const t = parseDate(f.starts_at);
       if (f.status === 'live' || !f.market || f.market.in_play || !f.prediction || (t && t.getTime() <= now)) return;
       Object.entries(f.market.markets || {}).forEach(([key, m]) => {
+        if (key !== 'match' || (source && source !== 'polymarket')) return;
         const v = m.value; if (!v || v[v.pick].edge < VALUE_EDGE || !valueAllowed(v[v.pick].decimal_odds, f)) return;
         const sd = v.pick;
         out.push({ fixture_id: f.id, market: key, team: sd === 'a' ? f.team_a : f.team_b, opponent: sd === 'a' ? f.team_b : f.team_a, side: sd,
@@ -118,13 +121,15 @@
     });
     fixtures.forEach(f => {
       const t = parseDate(f.starts_at), bk = f.bookmaker, v = bk?.value;
-      if (f.status === 'live' || !f.prediction || !v || !bk.fresh || (t && t.getTime() <= now) || v[v.pick].edge < VALUE_EDGE || !valueAllowed(v[v.pick].odds, f)) return;
+      if ((source && source !== 'bookmaker') || f.status === 'live' || !f.prediction || !v || !bk.fresh || (t && t.getTime() <= now) || v[v.pick].edge < VALUE_EDGE || !valueAllowed(v[v.pick].odds, f)) return;
       const sd = v.pick;
       out.push({ fixture_id: f.id, market: 'match', source: 'bookmaker', team: sd === 'a' ? f.team_a : f.team_b, opponent: sd === 'a' ? f.team_b : f.team_a, side: sd,
         model: sd === 'a' ? f.prediction.series_a : 1 - f.prediction.series_a, price: v[sd].price, decimal_odds: v[sd].odds, edge: v[sd].edge, ev: v[sd].ev,
         starts_at: f.starts_at, event: f.event, best_of: f.best_of, url: bk.url });
     });
-    return out.sort((x, y) => (y.ev || 0) - (x.ev || 0)).slice(0, 40);
+    out.sort((x, y) => (y.ev || 0) - (x.ev || 0));
+    const seen = new Set();
+    return out.filter(o => !seen.has(o.fixture_id) && seen.add(o.fixture_id)).slice(0, 40);
   }
   async function refreshPrices() {
     if (LIVE.busy) return;
@@ -251,7 +256,7 @@
       (o.url ? '<a class="table-link" href="' + esc(o.url) + '" target="_blank" rel="noopener">' + (o.source === 'bookmaker' ? 'Match page' : 'Polymarket') + ' ↗</a>' : '') + '</td></tr>').join('');
     return '<div class="table-scroll sticky-head"><table class="workspace-table value-table"><thead><tr><th>START</th><th>PICK</th><th>MARKET</th><th>ODDS</th><th>MODEL ODDS</th><th>VALUE</th><th></th></tr></thead><tbody>' + rows + '</tbody></table></div>';
   }
-  const VALUE_NOTE = '<p class="value-note"><b>How to read it:</b> model odds = 1 ÷ model chance (the odds at which a bet would break even if the model is right). Value = model chance × odds − 1: +20% means 1.20 back per 1 staked on average, <i>if</i> the model is right. ' +
+  const VALUE_NOTE = '<p class="value-note"><b>One pick per match, match winner only</b> (the side with the highest value). Map bets are on each match page: before the veto it is not known which map will be map 1 or 2. <b>How to read it:</b> model odds = 1 ÷ model chance (the odds at which a bet would break even if the model is right). Value = model chance × odds − 1: +20% means 1.20 back per 1 staked on average, <i>if</i> the model is right. ' +
     'Listed when the model gives the pick at least ' + (VALUE_EDGE * 100) + ' percentage points more than the odds imply, the odds are ' + num(VALUE_MAX_ODDS, 2) + ' or lower and both teams have ' + VALUE_MIN_GAMES + '+ rated matches (long odds and thinly rated teams make the value too uncertain). The model has not yet been shown to beat the market (see Analytics), and a big gap often means news it cannot see, such as a stand-in. Not betting advice.</p>';
   function renderValue() {
     const root = $('#valuePanel'); if (!root) return;
@@ -264,10 +269,9 @@
   }
   function renderOpportunities() {
     const root = $('#opportunitiesWorkspace'); if (!root) return;
-    const src = $('#oppSource')?.value || '', mkt = $('#oppMarket')?.value || '', min = parseFloat($('#oppMin')?.value || '0'), noBig = $('#oppNoBig')?.checked;
-    const list = computeOpportunities().filter(o => (!src || o.source === src) && (!mkt || (mkt === 'match' ? o.market === 'match' : o.market !== 'match')) &&
-      (o.ev || 0) >= min && !(noBig && o.edge > 0.15));
-    root.innerHTML = '<p class="card-sub" style="margin:0 0 10px">' + list.length + ' markets · ' + esc(priceAge()) + '</p>' +
+    const src = $('#oppSource')?.value || '', min = parseFloat($('#oppMin')?.value || '0'), noBig = $('#oppNoBig')?.checked;
+    const list = computeOpportunities(src).filter(o => (o.ev || 0) >= min && !(noBig && o.edge > 0.15));
+    root.innerHTML = '<p class="card-sub" style="margin:0 0 10px">' + (list.length + (list.length === 1 ? ' match' : ' matches')) + ' · ' + esc(priceAge()) + '</p>' +
       (list.length ? oppTable(list) : '<div class="empty-list-note">Nothing matches these filters right now.</div>') + VALUE_NOTE;
   }
 
@@ -322,7 +326,7 @@
   const FILTERS = { status: 'all', flags: new Set(), tier: '', day: '', sort: 'time' };
   const bestValue = f => {
     const vals = [];
-    Object.values(f.market?.markets || {}).forEach(m => { if (m.value) vals.push(m.value[m.value.pick].ev); });
+    const mm = f.market?.markets?.match; if (mm?.value) vals.push(mm.value[mm.value.pick].ev);
     const v = f.bookmaker?.value; if (v && f.bookmaker.fresh) vals.push(v[v.pick].ev);
     return vals.length ? Math.max(...vals) : null;
   };
@@ -920,7 +924,7 @@
   $$('#matchFilterBar [data-flag]').forEach(c => c.addEventListener('change', () => { if (c.checked) FILTERS.flags.add(c.dataset.flag); else FILTERS.flags.delete(c.dataset.flag); syncFilters(); }));
   [['#filterTier', 'tier'], ['#filterDay', 'day'], ['#filterSort', 'sort']].forEach(([sel, key]) => $(sel)?.addEventListener('change', e => { FILTERS[key] = e.target.value; syncFilters(); }));
   $('#filterReset')?.addEventListener('click', () => { applyFilterQuery(''); syncFilters(); });
-  ['#oppSource', '#oppMarket', '#oppMin', '#oppNoBig'].forEach(sel => $(sel)?.addEventListener('change', renderOpportunities));
+  ['#oppSource', '#oppMin', '#oppNoBig'].forEach(sel => $(sel)?.addEventListener('change', renderOpportunities));
   $('#matchSearch').addEventListener('input', syncFilters);
   $('#mobileMenu').addEventListener('click', () => $('#sidebar').classList.toggle('open'));
 

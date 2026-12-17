@@ -103,12 +103,20 @@ class MarketTests(unittest.TestCase):
         self.assertEqual(match["model_a"], 0.35)
         self.assertIsNone(f["market"]["markets"]["map2"]["value"])  # unreliable book, no value shown
         opps = opportunities([f, live], NOW)               # the live fixture is never listed
-        # map 1: Hype Tech costs 1 - 0.64 = 0.36, model 0.45 -> edge 0.09; match: 0.35 vs 0.27 -> edge 0.08
-        self.assertEqual(sorted((o["fixture_id"], o["market"], o["team"]) for o in opps),
-                         [("ps-1", "map1", "Hype Tech"), ("ps-1", "match", "Hype Tech")])
-        by_market = {o["market"]: o for o in opps}
-        self.assertAlmostEqual(by_market["match"]["edge"], 0.08)
-        self.assertAlmostEqual(by_market["map1"]["edge"], 0.09)
+        # map 1 has value on the match page (Hype Tech costs 1 - 0.64 = 0.36, model 0.45 -> edge 0.09) but is not a
+        # pick: before the veto the map is unknown. One pick per match, match winner only: 0.35 vs 0.27 -> edge 0.08
+        self.assertAlmostEqual(f["market"]["markets"]["map1"]["value"]["a"]["edge"], 0.09)
+        self.assertEqual([(o["fixture_id"], o["market"], o["team"]) for o in opps], [("ps-1", "match", "Hype Tech")])
+        self.assertAlmostEqual(opps[0]["edge"], 0.08)
+
+    def test_one_pick_per_match_across_sources(self):
+        f = fixture("Hype Tech", "Luminosity", p_series=0.35, p_map=0.45)
+        attach_markets([f], self.odds, None, None, NOW)
+        f["bookmaker"] = {"fresh": True, "url": "u", "value": {"pick": "a", "a": {"odds": 4.0, "price": 0.25, "edge": 0.10, "ev": 0.40},
+                                                               "b": {"odds": 1.25, "price": 0.8, "edge": -0.15, "ev": -0.19}}}
+        opps = opportunities([f], NOW)
+        self.assertEqual(len(opps), 1)
+        self.assertEqual(opps[0]["source"], "bookmaker")   # the higher value of the two sources
 
     def test_market_price_is_logged_and_compared_after_the_result(self):
         f = fixture("Hype Tech", "Luminosity", p_series=0.35)

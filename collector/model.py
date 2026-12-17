@@ -761,13 +761,18 @@ def value_allowed(odds: float | None, f: dict[str, Any]) -> bool:
 
 
 def opportunities(fixtures: list[dict[str, Any]], now: datetime) -> list[dict[str, Any]]:
-    """Upcoming matches where the model's chance is above the price to buy by at least VALUE_MIN_EDGE."""
+    """Upcoming matches where the model's chance is above the price to buy by at least VALUE_MIN_EDGE.
+
+    One pick per match (the highest value), match winner only: before the veto the map order is unknown, so
+    map-winner and maps-played markets are shown on the match page but never listed as picks."""
     out = []
     for f in fixtures:
         start = parse_time(f.get("starts_at"))
         if f.get("status") == "live" or not f.get("prediction") or (start and start <= now):
             continue
         for key, m in ((f.get("market") or {}).get("markets") or {}).items():
+            if key != "match":
+                continue
             v = m.get("value")
             if not v:
                 continue
@@ -794,7 +799,13 @@ def opportunities(fixtures: list[dict[str, Any]], now: datetime) -> list[dict[st
                         "price": v[side]["price"], "decimal_odds": v[side]["odds"], "edge": v[side]["edge"], "ev": v[side]["ev"],
                         "starts_at": f.get("starts_at"), "event": f.get("event"), "best_of": f.get("best_of"), "url": bk.get("url")})
     out.sort(key=lambda o: -(o["ev"] or 0))
-    return out[:40]
+    seen: set[str] = set()
+    best = []
+    for o in out:
+        if o["fixture_id"] not in seen:
+            seen.add(o["fixture_id"])
+            best.append(o)
+    return best[:40]
 
 
 # ---------------------------------------------------------------- prediction log
