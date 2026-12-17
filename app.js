@@ -761,14 +761,44 @@
     }
     const state = e => e.status === 'settled' ? (e.correct ? 'correct' : 'wrong') : e.status;
     const label = { pending: 'Pending', correct: 'Correct', wrong: 'Wrong', void: 'No result' };
-    root.innerHTML = '<div class="workspace-metric-grid">' + metric('Graded', String(s.settled || 0), 'predictions with a result') + metric('Accuracy', pct(s.accuracy, 1), 'favourite won') +
-      metric('Brier score', num(s.brier, 3), 'lower is better, coin flip 0.250') + metric('Pending', String(s.pending || 0), 'waiting for start or result') + '</div>' +
-      '<section class="panel workspace-panel">' + heading('Prediction log', 'Probability as it stood when the match started. Values are never changed afterwards.', MODEL?.model_version) +
-      '<div class="table-scroll"><table class="workspace-table"><thead><tr><th>START</th><th>MATCH</th><th>PREDICTION</th><th>RESULT</th><th>STATUS</th></tr></thead><tbody>' +
-      log.map(e => '<tr><td><strong>' + esc(fmtDay(e.starts_at)) + '</strong><small>' + esc(fmtTime(e.starts_at)) + '</small></td><td><strong>' + esc(e.team_a + ' vs ' + e.team_b) + '</strong><small>' + esc((e.event || '') + (e.best_of ? ' · BO' + e.best_of : '')) +
-        '</small></td><td>' + probBlock({ prediction: { series_a: e.prob_a } }, true) + (e.market_a != null ? '<small>Polymarket ' + pct(e.market_a) + ' / ' + pct(1 - e.market_a) + '</small>' : '') + '</td><td>' + esc(e.status === 'settled' ? e.winner + (e.score && !e.score.includes('null') ? ' ' + e.score : '') : '—') +
-        '</td><td><span class="state-pill ' + state(e) + '">' + label[state(e)] + '</span></td></tr>').join('') + '</tbody></table></div></section>';
+    const vm = s.vs_market, vb = s.value_bets || {};
+    const roiCard = (src, name) => { const x = vb[src]; return metric('Value bets · ' + name, x ? (x.roi > 0 ? '+' : '') + (x.roi * 100).toFixed(1) + '%' : '—',
+      x ? plural(x.bets, 'bet') + ', ' + x.wins + ' won, ' + (x.profit > 0 ? '+' : '') + num(x.profit, 2) + ' units' : 'no settled value bets yet'); };
+    const pair = (a, b, cls) => '<span class="odds-pair ' + (cls || '') + '">' + a + '<i>·</i>' + b + '</span>';
+    const winnerSide = e => e.status === 'settled' ? (e.winner === e.team_a ? 'a' : 'b') : null;
+    const oddsCell = (odds, e, note) => {
+      if (!odds) return '<span class="workspace-muted">—</span>';
+      const w = winnerSide(e);
+      return pair('<b class="' + (w === 'a' ? 'won' : '') + '">' + num(odds[0], 2) + '</b>', '<b class="' + (w === 'b' ? 'won' : '') + '">' + num(odds[1], 2) + '</b>') + (note ? '<small>' + note + '</small>' : '');
+    };
+    const pmCell = e => e.pm_odds ? oddsCell(e.pm_odds, e) : (e.market_a != null ? oddsCell([1 / e.market_a, 1 / (1 - e.market_a)], e, 'mid price') : oddsCell(null, e));
+    const betCell = e => {
+      const bets = e.value_bets;
+      if (e.status !== 'settled') {
+        const pending = [['Polymarket', e.pm_odds], ['bookmaker', e.bk_odds]].map(([n, o]) => {
+          if (!o) return null;
+          const opts = [['a', e.prob_a, o[0]], ['b', 1 - e.prob_a, o[1]]].map(([sd, q, x]) => ({ sd, edge: q - 1 / x, x }));
+          const best = opts.sort((u, v) => v.edge - u.edge)[0];
+          return best.edge >= VALUE_EDGE ? esc(best.sd === 'a' ? e.team_a : e.team_b) + ' @ ' + num(best.x, 2) + ' <small>' + n + '</small>' : null;
+        }).filter(Boolean);
+        return pending.length ? pending.join('<br>') : '<span class="workspace-muted">no value</span>';
+      }
+      if (!bets || !bets.length) return '<span class="workspace-muted">' + (e.pm_odds || e.bk_odds ? 'no value' : '—') + '</span>';
+      return bets.map(x => '<span class="' + (x.won ? 'edge-pos' : 'edge-neg') + '">' + esc(x.side === 'a' ? e.team_a : e.team_b) + ' @ ' + num(x.odds, 2) + ' → ' + (x.profit > 0 ? '+' : '') + num(x.profit, 2) +
+        '</span> <small>' + (x.source === 'bookmaker' ? 'bookmaker' : 'Polymarket') + '</small>').join('<br>');
+    };
+    root.innerHTML = '<div class="workspace-metric-grid">' + metric('Graded', String(s.settled || 0), (s.pending || 0) + ' pending') + metric('Accuracy', pct(s.accuracy, 1), 'favourite won') +
+      metric('Model vs market', vm ? num(vm.model_brier, 3) + ' vs ' + num(vm.market_brier, 3) : '—', vm ? 'Brier on ' + vm.matches + (vm.matches === 1 ? ' match' : ' matches') + ', lower is better' + (vm.matches < 100 ? ' · too early to judge' : '') : 'needs settled matches with a Polymarket price') +
+      roiCard('polymarket', 'Polymarket') + roiCard('bookmaker', 'bookmaker') + '</div>' +
+      '<section class="panel workspace-panel">' + heading('Prediction log', 'Model odds and the market odds as they stood at the last update before the start; never changed afterwards. The winner\'s odds are in green.', MODEL?.model_version) +
+      '<div class="table-scroll"><table class="workspace-table history-table"><thead><tr><th>START</th><th>MATCH</th><th>MODEL ODDS</th><th>POLYMARKET</th><th>BOOKMAKER</th><th>RESULT</th><th>VALUE BET (1 UNIT)</th><th>STATUS</th></tr></thead><tbody>' +
+      log.map(e => '<tr><td><strong>' + esc(fmtDay(e.starts_at)) + '</strong><small>' + esc(fmtTime(e.starts_at)) + '</small></td><td><strong>' + esc(e.team_a) + '</strong> <span class="versus">vs</span> <strong>' + esc(e.team_b) +
+        '</strong><small>' + esc((e.event || '') + (e.best_of ? ' · BO' + e.best_of : '')) + '</small></td><td>' + oddsCell([1 / e.prob_a, 1 / (1 - e.prob_a)], e, pct(e.prob_a) + ' · ' + pct(1 - e.prob_a)) +
+        '</td><td>' + pmCell(e) + '</td><td>' + oddsCell(e.bk_odds, e) + '</td><td>' + esc(e.status === 'settled' ? e.winner + (e.score && !e.score.includes('null') ? ' ' + e.score : '') : '—') +
+        '</td><td>' + betCell(e) + '</td><td><span class="state-pill ' + state(e) + '">' + label[state(e)] + '</span></td></tr>').join('') + '</tbody></table></div>' +
+      '<p class="value-note">Value bet = a 1-unit bet on the side whose odds were above the model\'s fair odds by at least ' + (VALUE_EDGE * 100) + ' points of chance, at the last odds before the start (Polymarket: price to buy, fees not included). Older entries logged before odds were recorded show "—". Hypothetical results, not betting advice.</p></section>';
   }
+
 
   // ---------------------------------------------------------------- navigation
   const TITLES = { dashboard: 'Dashboard', matches: 'Matches', opportunities: 'Opportunities', activity: 'Market activity', analytics: 'Analytics',

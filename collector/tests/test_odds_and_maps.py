@@ -323,3 +323,27 @@ class AnomalyTests(unittest.TestCase):
         a = market_anomaly(self.base(0.60, 0.36, None, None, bk), NOW)
         self.assertEqual(a["side"], "b")
         self.assertTrue(any("bookmaker" in r for r in a["reasons"]))
+
+
+class HistoryOddsTests(unittest.TestCase):
+    def test_closing_odds_are_logged_and_value_bets_settled(self):
+        ev = pm.normalize_event(gamma_event(), NOW)              # Luminosity 0.73 / 0.84
+        f = fixture("Hype Tech", "Luminosity", p_series=0.35)
+        attach_markets([f], {"events": [ev]}, None, None, NOW)
+        f["bookmaker"] = {"fresh": True, "close": {"a": 4.5, "b": 1.2}}
+        log = update_prediction_log([], [f], [], NOW)
+        e = log[0]
+        self.assertEqual(e["pm_odds"], [round(1 / 0.27, 3), round(1 / 0.84, 3)])   # Hype Tech buys at 0.27
+        self.assertEqual(e["bk_odds"], [4.5, 1.2])
+        played = parse_time("2026-12-17T13:00:00Z")
+        res = {"id": "x", "_ka": team_key("Luminosity"), "_kb": team_key("Hype Tech"), "_t": played,
+               "_winner_key": team_key("Hype Tech"), "score_a": 1, "score_b": 2, "source": "PandaScore"}
+        log = update_prediction_log(log, [], [res], played + timedelta(hours=3))
+        bets = {b["source"]: b for b in log[0]["value_bets"]}
+        self.assertEqual(set(bets), {"polymarket", "bookmaker"})
+        self.assertTrue(bets["bookmaker"]["won"])
+        self.assertAlmostEqual(bets["bookmaker"]["profit"], 3.5)
+        self.assertAlmostEqual(bets["polymarket"]["profit"], round(1 / 0.27 - 1, 3), places=2)
+        vb = log_summary(log)["value_bets"]
+        self.assertEqual((vb["bookmaker"]["bets"], vb["bookmaker"]["wins"]), (1, 1))
+        self.assertAlmostEqual(vb["bookmaker"]["roi"], 3.5)

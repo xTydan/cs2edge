@@ -106,3 +106,8 @@ body { font-size: 15.5px; line-height: 1.45; }
 .is-high .anomaly-score { color: #b8403c; background: #fde0df; }
 .anomaly-strip { display: block; margin: -4px 0 14px; padding: 9px 12px; border-radius: 9px; background: #fff4e0; color: #8a5a1c; font-weight: 700; font-size: 13.5px; text-decoration: none; border: 1px solid #f4dcb2; }
 .text-button { text-decoration: none; }
+.odds-pair { display: inline-flex; gap: 5px; align-items: baseline; font-size: 14.5px; }
+.odds-pair i { font-style: normal; color: #a9b5c4; }
+.odds-pair b { font-weight: 700; color: #2b4565; }
+.odds-pair b.won { color: #0f8a62; }
+.history-table td small { display: block; }

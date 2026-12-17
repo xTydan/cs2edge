@@ -706,12 +706,20 @@ def update_prediction_log(log: list[dict[str, Any]], fixtures: list[dict[str, An
             continue
         match_market_ = ((fixture.get("market") or {}).get("markets") or {}).get("match") or {}
         market_a = match_market_.get("mid_a") if match_market_.get("reliable") else None
+        # odds to back each side, as they stood at the last update before the start
+        pm_odds = None
+        if match_market_.get("reliable") and match_market_.get("ask_a") and match_market_.get("bid_a") is not None and match_market_["bid_a"] < 1:
+            pm_odds = [round(1 / match_market_["ask_a"], 3), round(1 / (1 - match_market_["bid_a"]), 3)]
+        bk = fixture.get("bookmaker") or {}
+        bk_odds = [bk["close"]["a"], bk["close"]["b"]] if bk.get("fresh") and bk.get("close") else None
         by_id[fixture["id"]] = {
             "id": fixture["id"], "source": fixture["source"], "team_a": fixture["team_a"], "team_b": fixture["team_b"],
             "starts_at": fixture["starts_at"], "best_of": fixture.get("best_of"), "event": fixture.get("event"),
             "prob_a": pred["series_a"], "model_version": MODEL_VERSION, "predicted_at": iso(now),
             "first_predicted_at": (entry or {}).get("first_predicted_at") or iso(now), "status": "pending",
             "market_a": market_a if market_a is not None else (entry or {}).get("market_a"),
+            "pm_odds": pm_odds or (entry or {}).get("pm_odds"),
+            "bk_odds": bk_odds or (entry or {}).get("bk_odds"),
         }
 
     results_by_id = {str(r.get("id")): r for r in results}
@@ -735,6 +743,7 @@ def update_prediction_log(log: list[dict[str, Any]], fixtures: list[dict[str, An
             p = entry["prob_a"]
             if entry.get("market_a") is not None:
                 entry["market_brier"] = round((entry["market_a"] - y) ** 2, 4)
+            entry["value_bets"] = settle_value_bets(entry, p, y)
             entry.update({
                 "status": "settled", "winner": entry["team_a"] if y else entry["team_b"],
                 "correct": (p >= 0.5) == bool(y), "brier": round((p - y) ** 2, 4),
@@ -745,6 +754,22 @@ def update_prediction_log(log: list[dict[str, Any]], fixtures: list[dict[str, An
             entry.update({"status": "void", "settled_at": iso(now), "note": "No result found within 7 days."})
     entries = sorted(by_id.values(), key=lambda e: e.get("starts_at") or "", reverse=True)
     return entries[:3000]
+
+
+def settle_value_bets(entry: dict[str, Any], p: float, y: int) -> list[dict[str, Any]]:
+    """A 1-unit bet on the side the model valued (edge >= VALUE_MIN_EDGE at the last pre-start odds), per odds source."""
+    bets = []
+    for source, odds in (("polymarket", entry.get("pm_odds")), ("bookmaker", entry.get("bk_odds"))):
+        if not odds or len(odds) != 2 or not all(o and o > 1 for o in odds):
+            continue
+        side, q, o = max((("a", p, odds[0]), ("b", 1 - p, odds[1])), key=lambda x: x[1] - 1 / x[2])
+        edge = q - 1 / o
+        if edge < VALUE_MIN_EDGE:
+            continue
+        won = (side == "a") == bool(y)
+        bets.append({"source": source, "side": side, "odds": o, "edge": round(edge, 4), "won": won,
+                     "profit": round(o - 1 if won else -1.0, 3)})
+    return bets
 
 
 def log_summary(entries: list[dict[str, Any]]) -> dict[str, Any]:
@@ -759,6 +784,13 @@ def log_summary(entries: list[dict[str, Any]]) -> dict[str, Any]:
         out["vs_market"] = {"matches": len(priced),
                             "model_brier": round(sum(e["brier"] for e in priced) / len(priced), 4),
                             "market_brier": round(sum(e["market_brier"] for e in priced) / len(priced), 4)}
+    bets: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for e in settled:
+        for b in e.get("value_bets") or []:
+            bets[b["source"]].append(b)
+    if bets:  # flat 1-unit stakes on every value pick, at the last odds before the start
+        out["value_bets"] = {src: {"bets": len(bs), "wins": sum(b["won"] for b in bs), "profit": round(sum(b["profit"] for b in bs), 2),
+                                   "roi": round(sum(b["profit"] for b in bs) / len(bs), 4)} for src, bs in bets.items()}
     return out
 
 
