@@ -1,40 +1,40 @@
 {
   "pandascore_fixtures": {
-    "last_attempt_at": "2026-12-18T22:15:49Z",
+    "last_attempt_at": "2026-12-18T22:42:37Z",
     "ok": true,
     "message": "OK",
-    "last_success_at": "2026-12-18T22:15:49Z",
+    "last_success_at": "2026-12-18T22:42:37Z",
     "count": null
   },
   "pandascore_results": {
-    "last_attempt_at": "2026-12-18T22:15:49Z",
+    "last_attempt_at": "2026-12-18T22:42:37Z",
     "ok": true,
     "message": "OK",
-    "last_success_at": "2026-12-18T22:15:49Z",
+    "last_success_at": "2026-12-18T22:42:37Z",
     "count": null
   },
   "fixtures": {
-    "last_attempt_at": "2026-12-18T22:15:49Z",
+    "last_attempt_at": "2026-12-18T22:42:37Z",
     "ok": false,
     "message": "HLTV returned HTTP 403. Collector will not try to bypass access controls or rate limits."
   },
   "results": {
-    "last_attempt_at": "2026-12-18T22:16:50Z",
+    "last_attempt_at": "2026-12-18T22:43:38Z",
     "ok": false,
     "message": "The source returned an anti-bot challenge, not results data."
   },
   "polymarket_odds": {
-    "last_attempt_at": "2026-12-18T22:16:50Z",
+    "last_attempt_at": "2026-12-18T22:43:39Z",
     "ok": true,
-    "message": "39 matches, 28 with a usable price",
-    "last_success_at": "2026-12-18T22:16:50Z",
-    "count": 39
+    "message": "37 matches, 27 with a usable price",
+    "last_success_at": "2026-12-18T22:43:39Z",
+    "count": 37
   },
   "polymarket_flow": {
-    "last_attempt_at": "2026-12-18T22:16:53Z",
+    "last_attempt_at": "2026-12-18T22:43:42Z",
     "ok": true,
-    "message": "2405 buys in 20 matches, 12 imbalances",
-    "last_success_at": "2026-12-18T22:16:53Z",
-    "count": 2405
+    "message": "2425 buys in 18 matches, 10 imbalances",
+    "last_success_at": "2026-12-18T22:43:42Z",
+    "count": 2425
   }
 }
