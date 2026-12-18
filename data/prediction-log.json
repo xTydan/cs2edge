@@ -12,7 +12,7 @@
    "event": "Group B",
    "prob_a": 0.4149,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-18T10:30:47Z",
    "status": "pending",
    "market_a": null,
@@ -31,7 +31,7 @@
    "event": "Group A",
    "prob_a": 0.6811,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-18T09:37:18Z",
    "status": "pending",
    "market_a": null,
@@ -50,15 +50,15 @@
    "event": "Playoffs",
    "prob_a": 0.3156,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-18T14:06:16Z",
    "status": "pending",
-   "market_a": 0.375,
+   "market_a": 0.39,
    "games_a": 101,
    "games_b": 73,
    "pm_odds": [
-    2.564,
-    1.562
+    2.439,
+    1.587
    ],
    "bk_odds": null
   },
@@ -72,7 +72,7 @@
    "event": "Playoffs",
    "prob_a": 0.4939,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-17T19:07:11Z",
    "status": "pending",
    "market_a": null,
@@ -89,15 +89,18 @@
    "starts_at": "2026-12-19T18:30:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.4924,
+   "prob_a": 0.4923,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-18T20:56:04Z",
    "status": "pending",
-   "market_a": null,
+   "market_a": 0.49,
    "games_a": 105,
    "games_b": 43,
-   "pm_odds": null,
+   "pm_odds": [
+    1.818,
+    1.754
+   ],
    "bk_odds": null
   },
   {
@@ -110,7 +113,7 @@
    "event": "Playoffs",
    "prob_a": 0.3696,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-18T20:56:04Z",
    "status": "pending",
    "market_a": null,
@@ -127,9 +130,9 @@
    "starts_at": "2026-12-19T17:00:00Z",
    "best_of": 5,
    "event": "Playoffs",
-   "prob_a": 0.291,
+   "prob_a": 0.2909,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-18T21:49:47Z",
    "status": "pending",
    "market_a": null,
@@ -146,9 +149,9 @@
    "starts_at": "2026-12-19T16:00:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.4613,
+   "prob_a": 0.4614,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-18T20:56:04Z",
    "status": "pending",
    "market_a": null,
@@ -167,15 +170,15 @@
    "event": "Playoffs",
    "prob_a": 0.3526,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-18T18:52:18Z",
    "status": "pending",
-   "market_a": 0.26,
+   "market_a": 0.275,
    "games_a": 67,
    "games_b": 78,
    "pm_odds": [
-    3.704,
-    1.333
+    3.571,
+    1.37
    ],
    "bk_odds": null
   },
@@ -189,15 +192,15 @@
    "event": "Playoffs",
    "prob_a": 0.52,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-18T18:25:25Z",
    "status": "pending",
-   "market_a": 0.53,
+   "market_a": 0.515,
    "games_a": 71,
    "games_b": 69,
    "pm_odds": [
-    1.818,
-    2.041
+    1.887,
+    2.0
    ],
    "bk_odds": null
   },
@@ -209,9 +212,9 @@
    "starts_at": "2026-12-19T13:00:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.3116,
+   "prob_a": 0.3114,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-18T21:49:47Z",
    "status": "pending",
    "market_a": null,
@@ -230,15 +233,15 @@
    "event": "Playoffs",
    "prob_a": 0.5603,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-18T20:56:04Z",
    "status": "pending",
-   "market_a": 0.475,
+   "market_a": 0.515,
    "games_a": 131,
    "games_b": 66,
    "pm_odds": [
-    2.041,
-    1.852
+    1.852,
+    1.961
    ],
    "bk_odds": null
   },
@@ -250,17 +253,17 @@
    "starts_at": "2026-12-19T12:00:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.631,
+   "prob_a": 0.6313,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-18T21:22:58Z",
    "status": "pending",
-   "market_a": 0.705,
+   "market_a": 0.735,
    "games_a": 45,
    "games_b": 85,
    "pm_odds": [
-    1.37,
-    3.125
+    1.316,
+    3.448
    ],
    "bk_odds": null
   },
@@ -274,7 +277,7 @@
    "event": "Playoffs",
    "prob_a": 0.4621,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-18T22:43:42Z",
    "status": "pending",
    "market_a": null,
@@ -293,7 +296,7 @@
    "event": "Group B",
    "prob_a": 0.4733,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-17T11:11:00Z",
    "status": "pending",
    "market_a": 0.445,
@@ -315,7 +318,7 @@
    "event": "Playoffs",
    "prob_a": 0.6535,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-17T12:30:51Z",
    "status": "pending",
    "market_a": 0.685,
@@ -337,15 +340,15 @@
    "event": "Group A",
    "prob_a": 0.8381,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-17T10:17:30Z",
    "status": "pending",
-   "market_a": 0.73,
+   "market_a": 0.75,
    "games_a": 83,
    "games_b": 17,
    "pm_odds": [
-    1.351,
-    3.571
+    1.299,
+    3.704
    ],
    "bk_odds": null
   },
@@ -357,17 +360,17 @@
    "starts_at": "2026-12-19T09:00:00Z",
    "best_of": 3,
    "event": "Playoffs",
-   "prob_a": 0.5776,
+   "prob_a": 0.5774,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-17T10:44:23Z",
    "status": "pending",
-   "market_a": 0.535,
+   "market_a": 0.555,
    "games_a": 137,
    "games_b": 44,
    "pm_odds": [
-    1.852,
-    2.128
+    1.786,
+    2.222
    ],
    "bk_odds": null
   },
@@ -381,15 +384,15 @@
    "event": "Playoffs",
    "prob_a": 0.4611,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-18T11:51:02Z",
    "status": "pending",
-   "market_a": 0.455,
+   "market_a": 0.44,
    "games_a": 8,
    "games_b": 8,
    "pm_odds": [
-    2.174,
-    1.818
+    2.222,
+    1.754
    ],
    "bk_odds": null
   },
@@ -403,15 +406,15 @@
    "event": "Group B",
    "prob_a": 0.6461,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-17T16:26:46Z",
    "status": "pending",
-   "market_a": 0.755,
+   "market_a": 0.745,
    "games_a": 41,
    "games_b": 15,
    "pm_odds": [
-    1.316,
-    4.0
+    1.333,
+    3.846
    ],
    "bk_odds": [
     1.25,
@@ -426,17 +429,17 @@
    "starts_at": "2026-12-19T02:00:00Z",
    "best_of": 5,
    "event": "Playoffs",
-   "prob_a": 0.7097,
+   "prob_a": 0.7099,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-18T04:50:31Z",
    "status": "pending",
-   "market_a": 0.795,
+   "market_a": 0.745,
    "games_a": 61,
    "games_b": 75,
    "pm_odds": [
-    1.25,
-    4.762
+    1.333,
+    3.846
    ],
    "bk_odds": [
     1.18,
@@ -453,15 +456,15 @@
    "event": "Playoffs",
    "prob_a": 0.3791,
    "model_version": "bt-map-v2",
-   "predicted_at": "2026-12-18T22:43:42Z",
+   "predicted_at": "2026-12-18T23:10:31Z",
    "first_predicted_at": "2026-12-17T06:41:12Z",
    "status": "pending",
-   "market_a": 0.265,
+   "market_a": 0.255,
    "games_a": 42,
    "games_b": 80,
    "pm_odds": [
-    3.704,
-    1.351
+    3.846,
+    1.333
    ],
    "bk_odds": [
     3.1,
